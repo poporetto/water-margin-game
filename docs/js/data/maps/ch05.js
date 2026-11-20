@@ -58,7 +58,7 @@
   var sR = { r2: si.room(1, 1, 7, 7), r5: si.room(9, 1, 7, 7), r7: si.room(17, 1, 7, 7), tavern: si.room(25, 1, 8, 8) };
   si.stamp(2, 3, ['k..j.', '.....', '..t..']); si.stamp(10, 3, ['k..j.', '.....', '..t..']); si.stamp(18, 3, ['k..j.', '.....', '..t..']);
   si.stamp(26, 3, ['h...h.', '......', 't...t.', '......', 'cc....']);
-  WM.defEvents('shijie_in', [{ id: 'sjwaiter', x: 28, y: 4, npc: 'waiter', dir: 'down', text: ['Fish from the lake this morning, and wine from the jar. Sit wherever you like.'] }]);
+  WM.defEvents('shijie_in', [{ id: 'sjwaiter', x: 26, y: 6, npc: 'waiter', dir: 'right', text: ['Fish from the lake this morning, and wine from the jar. Sit wherever you like.'] }]);
   WM.defMap('shijie_in', { name: '', interior: true, theme: 'marsh', music: 'field', rows: si.rows(), spawn: [4, 6] });
   [[r2, sR.r2], [r5, sR.r5], [r7, sR.r7], [tavern, sR.tavern]].forEach(function (p) { L.link({ map: 'shijie', x: p[0].x, y: p[0].y }, { map: 'shijie_in', x: p[1].x, y: p[1].y }); });
   WM.data.shijie = { rooms: sR };
@@ -92,8 +92,8 @@
   WM.defMap('erlong', { name: 'Mount Erlong — Baozhu Temple', theme: 'autumn', music: 'dungeon', rows: e.rows(), spawn: [15, 34], battleBg: 'mountain',
     exits: [WM.toWorld('erlong', 13, 35, 5, 1)], encounters: { rate: 0.06, troops: [['roadbandit', 'roadbandit'], ['wolf2', 'wolf2'], ['bear']], cond: function (S2) { return !S2.has('ch5_erlongtaken'); } } });
   var ei = L.grid(18, 11, 'x');
-  var eR = ei.room(1, 1, 16, 9, { floor: 'N' });
-  ei.stamp(2, 3, ['L...111...L...', '....222.......', '...4.3.4......', '..t........t..']);   // the Buddha hall of Baozhu Temple
+  var eR = ei.room(1, 1, 15, 9, { floor: 'N' });   // (an odd width, so the hall has a true centre line at x 8)
+  ei.stamp(2, 3, ['L....111....L', '.....222.....', '....4.3.4....', '.t.........t.']);   // the Buddha hall of Baozhu Temple: the three Buddhas, the altar and the censer on the centre line
   WM.defMap('erlong_in', { name: 'Baozhu Temple', interior: true, theme: 'autumn', music: 'dungeon', rows: ei.rows(), spawn: [9, 8] });
   L.link({ map: 'erlong', x: bz.x, y: bz.y }, { map: 'erlong_in', x: eR.x, y: eR.y });
 
@@ -155,9 +155,9 @@
   f.scatter('T', 0.06, 231, '.', [1, 1, 30, 24]); L.clearAround(f, ':', 'T', '.');
   WM.defMap('songfarm', { name: 'Song Family Farm', theme: 'summer', music: 'field', rows: f.rows(), spawn: [15, 24], battleBg: 'plains', exits: [WM.toWorld('songfarm', 14, 25, 3, 1)] });
   var fi = L.grid(30, 10, 'x');
-  var fR = { hall: fi.room(1, 1, 14, 8, { floor: 'N' }), shrine: fi.room(16, 1, 10, 8, { floor: 'N' }) };
+  var fR = { hall: fi.room(1, 1, 14, 8, { floor: 'N' }), shrine: fi.room(16, 1, 9, 8, { floor: 'N' }) };   // (the shrine an odd width: its centre line is x 20)
   fi.stamp(2, 3, ['h..A.....Akk', '..........kk', '..t.........', '............']);
-  fi.stamp(17, 3, ['...11...', '...AA...', '........', '........', '......SS']);   // the Buddha hall: one Buddha (the great Buddha's figure, drawn two tiles wide) over one altar in the middle; the cellar steps, two wide, in the back corner
+  fi.stamp(17, 3, ['..111..', '..222..', '.......', '.......', '.....SS']);   // the Buddha hall: the Buddhas and the offering altar on the centre line; the cellar steps, two wide, in the corner
   WM.defMap('songfarm_in', { name: '', interior: true, theme: 'summer', music: 'field', rows: fi.rows(), spawn: [8, 7] });
   L.link({ map: 'songfarm', x: hall.x, y: hall.y }, { map: 'songfarm_in', x: fR.hall.x, y: fR.hall.y });
   L.link({ map: 'songfarm', x: shrine.x, y: shrine.y }, { map: 'songfarm_in', x: fR.shrine.x, y: fR.shrine.y });

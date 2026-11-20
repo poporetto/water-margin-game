@@ -274,26 +274,36 @@
   // ---------------- Yellow Earth Ridge ----------------
   WM.defEvents('huangni', [
     { id: 'ch5_heat', trigger: 'auto', once: true, x: 0, y: 0, cond: function (S2) { return S2.has('ch5_escort'); }, run: async function (s) {
-      s.spawn('steward', 'laoduguan', 1, 13, 'right'); s.spawn('s1', 'soldier', 0, 12, 'right'); s.spawn('s2', 'soldier', 0, 13, 'right');
+      s.spawn('steward', 'laoduguan', 1, 13, 'right'); s.spawn('s1', 'soldier', 0, 12, 'right'); s.spawn('s2', 'soldier', 0, 13, 'right'); s.spawn('s3', 'soldier', 1, 11, 'right');
       await s.narrate('It was the hottest time of the year. Yang Zhi made them start late and stop early at first. But once they came to the mountains, where the bandits were, he drove them on through the burning midday, beating any man who lagged.');
       await s.say('soldier', 'We\'re carrying a hundred catties each in this heat! Even the dogs lie in the shade!');
       await s.say('laoduguan', 'Officer Yang, have pity on the men. You don\'t rank so high that you can drive them like oxen.');
       await s.say('yangzhi:angry', 'You don\'t know these roads. This is bandit country. Keep moving!');
-      s.follow(['steward', 's1', 's2']);   // the escort trudges along behind him
-      s.despawn('steward'); s.despawn('s1'); s.despawn('s2');
+      s.follow(['steward', 's1', 's2', 's3']);   // the escort trudges along behind him (all four, so none is waiting up on the ridge)
+      s.despawn('steward'); s.despawn('s1'); s.despawn('s2'); s.despawn('s3');
       await s.say(null, '(Lead the escort over the ridge. The pine grove at the crest offers shade.)');
     } },
     { id: 'ch5_ridge', x: 16, y: 4, w: 14, h: 9, trigger: 'touch', once: true, cond: function (S2) { return S2.has('ch5_escort'); }, idle: { steward: 'You drive these men too hard, Officer Yang. The Governor\'s lady would not want them to die on the road.', s1: 'Officer Yang, the sun is splitting the stones. Only a little rest in the shade...', s2: '(The soldier groans under his carrying pole and does not look up.)', s3: 'Bandits, bandits! He beats us with his rattan and shouts about bandits. I\'ve seen nothing but dust.' },
       run: async function (s) {
       s.music('tense');
-      s.spawn('steward', 'laoduguan', 20, 9, 'up'); s.spawn('s1', 'soldier', 21, 10, 'up'); s.spawn('s2', 'soldier', 23, 10, 'up'); s.spawn('s3', 'soldier', 19, 10, 'right');
+      // the escort, who have trudged up behind him, walk on to where they throw themselves down
+      var esc = [['steward', 'laoduguan', 20, 9, 'up'], ['s1', 'soldier', 21, 10, 'up'], ['s2', 'soldier', 23, 10, 'up'], ['s3', 'soldier', 19, 10, 'right']];
+      var fld = WM.field, walking = [];
+      esc.forEach(function (e) {
+        var a = fld && Array.isArray(fld.actors) ? fld.findActor(e[0]) : null;
+        if (a && a.visible !== false) { a.following = false; walking.push(s.walkTo(e[0], e[2], e[3]).then(function () { s.face(e[0], e[4]); })); }
+        else s.spawn(e[0], e[1], e[2], e[3], e[4]);
+      });
       await s.walkTo('player', 22, 8); s.face('player', 'down');   // up into the shade of the pines with them, wherever on the slope the ridge was reached
+      await Promise.all(walking);
       await s.narrate('At noon they reached the top of Yellow Earth Ridge. The soldiers dropped their loads and threw themselves down in the shade of the pines, and no amount of beating would make them get up.');
       await s.say('yangzhi:angry', 'Up! This is the worst place on the whole road — Yellow Earth Ridge! Bandits rob here in broad daylight!');
+      s.faceEach('steward', 'player');
       await s.say('laoduguan:angry', 'Let them rest, Officer Yang! You\'re always talking of bandits. Where are they?');
       s.spawn('m1', 'chaogai', 24, 6, 'down'); s.spawn('m2', 'liutang', 24, 7, 'left'); s.spawn('m3', 'ruanxiaoqi', 23, 6, 'down');
       await s.emote('player', '!');
       await s.say('yangzhi:angry', 'You see? There\'s someone watching us in the trees! Who are you?');
+      await s.walkTo('m1', 23, 8); s.faceEach('m1', 'player');   // he comes down out of the trees to face Yang Zhi
       await s.say('chaogai', 'Who are you, then? We\'re seven brothers from Haozhou, taking dates to the capital to sell. We stopped here to rest in the shade. We heard there were robbers on this ridge, and when we saw you, we were afraid you were the robbers!');
       await s.say('yangzhi', '...Small traders. Very well.');
       s.spawn('bai', 'baisheng', 14, 12, 'right');
@@ -301,18 +311,31 @@
       await s.say('baisheng', '(singing) "The sun burns down like fire, and scorches all the grain; the farmers\' hearts are boiling, the young lords fan in vain..."');
       await s.move('bai', 'R6 U2');
       baiA.emote = null; baiA.emoteT = 0;   // and stops when the soldiers hail him
+      s.walkTo('s2', 20, 11, { run: true }); s.faceEach('s1', 'bai');   // the thirsty soldiers crowd round him
       await s.say('soldier', 'What\'s in those buckets?');
       await s.say('baisheng', 'White wine. Five strings a bucket.');
       await s.say('soldier', 'Let\'s buy some! We\'re dying of thirst!');
+      await s.walkTo('player', 21, 9, { run: true }); s.faceEach('player', 'bai');   // he strides over between them
+      s.walkTo('s2', 22, 11);
       await s.say('yangzhi:angry', 'Don\'t touch it! Strangers\' wine on a bandit road — how many travellers have been drugged that way?');
       await s.say('baisheng:angry', 'Drugged? Who says my wine\'s drugged? I wasn\'t going to sell to you anyway!');
+      await s.emote('bai', 'anger');
+      await s.walkTo('bai', 22, 10); s.face('bai', 'up');   // off he goes, toward the date merchants
+      s.walkTo('m2', 24, 9); s.walkTo('m3', 23, 9); s.faceEach('m1', 'bai');
       await s.say('chaogai', 'We\'ll buy a bucket! We\'re thirsty too.');
+      s.face('m2', 'down'); s.face('m3', 'down');
       await s.narrate('The seven "date merchants" bought a bucket, and drank it all with their own ladles, laughing. When it was gone, one of them took a ladle of the second bucket — and the wine-seller snatched it away and poured it back. "No more for free!"');
+      s.emote('m1', 'note'); s.emote('m2', 'note'); await s.emote('m3', 'note');
+      await s.walkTo('steward', 20, 8); s.faceEach('steward', 'player');   // the steward comes to plead with him
       await s.say('laoduguan', 'They drank a whole bucket and nothing happened to them. Officer Yang, let the men buy the other. Your suspicions shame us all.');
       await s.say('yangzhi', '(They drank from the same wine and nothing happened... and I saw him pour the ladle back myself.) ...Very well. Buy it, then.');
+      await s.walkTo('bai', 20, 10);   // back to the soldiers with the second bucket
+      s.walkTo('s1', 20, 11); s.walkTo('s2', 21, 11); s.walkTo('s3', 19, 11); ['s1', 's2', 's3'].forEach(function (k) { s.face(k, 'up'); });
+      s.emote('s1', 'heart'); await s.emote('s2', 'heart');
       await s.narrate('The soldiers bought the second bucket, and shared it out; the old steward drank, and the officers, and in the end Yang Zhi, hot and tired, drank half a bowl himself.');
       s.sfx('wind');
       await s.say(null, 'Falling... falling...');
+      await s.walkTo('m1', 22, 8); s.faceEach('m1', 'player');   // standing over him, laughing
       await s.say('chaogai:smile', '(laughing) Down you go! Down you go!');
       s.lie('steward'); s.lie('s1'); s.lie('s2'); s.lie('s3'); s.lie('player');
       await s.fadeOut(1.5);
@@ -409,10 +432,10 @@
   WM.defEvents('erlong_in', [
     { id: 'ch5_denglong', trigger: 'auto', once: true, x: 0, y: 0, cond: function (S2) { return S2.has('ch5_erlonginside'); }, run: async function (s) {
       // brought in with Yang Zhi: the 'bound' monk and his captor, either side of him
+      s.spawn('deng', 'denglong', 8, 7, 'down');   // waiting in his hall, before the censer
       var yt = s.actor('player').tile();
       s.spawn('lu', 'luzhishen', yt.x - 1, yt.y, 'up'); s.spawn('cz', 'caozheng', yt.x + 1, yt.y, 'up');
       await s.wait(0.3);
-      s.spawn('deng', 'denglong', 9, 4, 'down');
       await s.say('denglong:smile', 'So it\'s you, you bald thief — the one who kicked me! Tie him to a pillar and —');
       s.sfx('crit'); await s.shake(5, 0.4);
       await s.narrate('Lu Zhishen shook off the ropes, snatched his staff from Cao Zheng\'s hands, and leapt at Deng Long.');
@@ -450,18 +473,23 @@
       await s.say(null, '(Song Jiang must ride to East Creek village before the magistrate wakes. Leave town to the east, then south.)');
     } }
   ]);
-  WM.defEvents('dongxi', [
-    { id: 'ch5_warned', x: 14, y: 15, w: 3, h: 4, trigger: 'touch', once: true, cond: function (S2) { return S2.has('ch5_warn'); }, run: async function (s) {
-      s.spawn('chaogai', 'chaogai', 15, 13, 'down');
-      await s.say('chaogai', 'Brother Song! Why are you riding so hard in this heat?');
-      await s.say('songjiang:concerned', 'Brother, there\'s no time. The birthday gifts — Bai Sheng has confessed. He Tao is sitting in the teahouse in town with a warrant for you, waiting for the magistrate. I\'ve delayed him as long as I can. Go! Go now, all of you!');
-      await s.say('chaogai:shock', '...Brother, I will never forget this.');
-      await s.say('songjiang', 'Don\'t waste time with thanks. Run!');
-      s.despawn('chaogai', { leave: true });
-      // Song Jiang rides back to town as if nothing had happened
-      await s.walkTo('player', 17, 21);
+  // back at the teahouse, as if nothing had happened; He Tao still waiting over his tea
+  WM.defEvents('yuncheng_in', [
+    { id: 'ch5_backtea', trigger: 'auto', once: true, x: 0, y: 0, cond: function (S2) { return S2.has('ch5_rideback') && WM.state.x >= 18 && WM.state.x <= 27; }, run: async function (s) {
+      s.spawn('hetao', 'hetao', 23, 5, 'down');
+      await s.walkTo('player', 23, 7); s.faceEach('player', 'hetao');
+      await s.emote('player', 'sweat');
+      await s.say('hetao', 'Ah, Clerk Song. You were gone a long while.');
+      await s.say('songjiang', 'Business at the office, Inspector — forgive me. But the magistrate is up now. Come; I\'ll take you to him myself.');
+      await s.say('hetao', 'At last! Seven robbers, and the ringleader a stone\'s throw from here. The Governor will be pleased.');
+      s.despawn('hetao', { leave: true });
       await s.fadeOut(0.8);
-      await s.narrate('Song Jiang rode back to town and took He Tao to the magistrate as if nothing had happened. The magistrate sent the constables Zhu Tong and Lei Heng with soldiers to East Creek that night.');
+      await s.narrate('Song Jiang took He Tao to the magistrate as if nothing had happened. The magistrate sent the constables Zhu Tong and Lei Heng with soldiers to East Creek that night.');
+      await s.warp('dongxi', 17, 21, 'up', { noFade: true });
+      await eastCreekRaid(s);
+    } }
+  ]);
+  async function eastCreekRaid(s) {
       // that night: the raid on the manor, and Zhu Tong at the east road letting Chao Gai through
       s.hide('player'); s.night(true);
       s.camera(20, 16, 0.1);
@@ -507,6 +535,18 @@
       s.flag('protagonist', 'chaogai');
       s.heal();
       await s.warp('shijie', 3, 14, 'right');
+  }
+  WM.defEvents('dongxi', [
+    { id: 'ch5_warned', x: 14, y: 15, w: 3, h: 4, trigger: 'touch', once: true, cond: function (S2) { return S2.has('ch5_warn'); }, run: async function (s) {
+      s.spawn('chaogai', 'chaogai', 15, 13, 'down');
+      await s.say('chaogai', 'Brother Song! Why are you riding so hard in this heat?');
+      await s.say('songjiang:concerned', 'Brother, there\'s no time. The birthday gifts — Bai Sheng has confessed. He Tao is sitting in the teahouse in town with a warrant for you, waiting for the magistrate. I\'ve delayed him as long as I can. Go! Go now, all of you!');
+      await s.say('chaogai:shock', '...Brother, I will never forget this.');
+      await s.say('songjiang', 'Don\'t waste time with thanks. Run!');
+      s.despawn('chaogai', { leave: true });
+      // Song Jiang has to ride back to town himself, and be sitting with He Tao before anyone wonders where he went
+      s.flag('ch5_rideback');
+      await s.say(null, '(Ride back to the teahouse in Yuncheng before the magistrate wakes.)');
     } }
   ]);
 
@@ -618,14 +658,39 @@
       s.spawn('ha2', 'huangan', 24, 44, 'up'); s.spawn('lt6', 'liutang', 24, 45, 'up');
       s.move('ha2', 'U2', { wait: false }); await s.move('lt6', 'U2');   // brought up the jetty, bound
       await s.narrate('Huang An was taken in the reeds, and more than half his men drowned. From then on no official in Jizhou dared to attack Liangshan.');
+      await s.walkTo('player', 24, 41); s.faceEach('player', 'ha2');
+      await s.say('liutang', 'Brother Chao — here is the great Commander Huang An, fished out of the reeds like a carp.');
+      await s.emote('ha2', 'sweat');
+      await s.say('huangan:sad', '...A thousand men, a hundred boats. And a handful of fishermen in the reeds...');
+      await s.say('chaogai', 'Keep him well, Brother Liu, and treat him fairly. ...Brothers, Liangshan is ours now. But one of us is still in chains.');
+      await s.say('liutang', 'Bai Sheng. Still rotting in the Jizhou prison, for our sakes.');
+      await s.say('chaogai', 'Then we take silver to Jizhou. Every jailer has a price.');
+      await s.fadeOut(0.8);
       D.clear(s, ['ha2', 'lt6', 'lt5']);
       await s.narrate('Chao Gai sent men with silver to the Jizhou prison, to bribe the jailers. A few nights later Bai Sheng, the Daylight Rat, walked out of his cell and came to Liangshan.');
       s.flag('ch5_huanganbeaten');
+      // in the hall: the brothers waiting, and Bai Sheng brought up the hall to them
+      await s.warp('liangshan_in', 15, 4, 'down', { noFade: true });
+      s.camera(15, 7, 0.05);
+      s.spawn('wyh', 'wuyong', 13, 6, 'right'); s.spawn('lth', 'liutang', 17, 6, 'left'); s.spawn('gsh', 'gongsunsheng', 12, 7, 'right');
+      s.spawn('bsh', 'baisheng', 15, 12, 'up'); s.spawn('rxh', 'ruanxiaoer', 16, 12, 'up');
+      await s.fadeIn(0.8);
+      s.walkTo('rxh', 16, 8); await s.walkTo('bsh', 15, 7);
+      s.faceEach('player', 'bsh');
+      await s.say('ruanxiaoer', 'Brother! Look what came across the water in the night — thin as a stick and twice as cheeky.');
+      await s.emote('bsh', 'tears', 1.6);
+      await s.say('baisheng', 'Brother Chao Gai... I talked under the bamboo. I told them your name. And still you sent silver to buy me out.');
+      await s.say('chaogai', 'They beat it out of you, Brother Bai. Any man would have talked. You carried the wine up Yellow Earth Ridge for us — you are one of us, and you always were.');
+      await s.jump('bsh'); await s.emote('bsh', 'note');
+      await s.say('baisheng:smile', 'Then the Daylight Rat is yours, Brother, for good! ...Is there wine? The prison wine was all water.');
+      s.emote('lth', 'note'); await s.emote('wyh', 'note');
       await s.join('baisheng');
+      s.walkTo('bsh', 13, 8); s.face('bsh', 'up');
       await s.say('chaogai', 'We have a home, and silver, and brothers. But we owe our lives to Song Jiang of Yuncheng, who rode through the heat to warn us — and to Zhu Tong and Lei Heng, who let us go. We must not forget them.');
       await s.say('liutang', 'Let me take him a letter, and a hundred taels of gold.');
       await s.say('wuyong:concerned', 'Go, then. But be careful in Yuncheng. Your face is on every wall.');
       s.flag('ch5_done');
+      s.cameraReset();
       await s.endChapter();
       if (WM.data.chapters[6].begin) await WM.data.chapters[6].begin(s);
     } }

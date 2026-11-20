@@ -205,12 +205,15 @@
       s.tint('dusk');
       escortsIn(s, 'ez9', 'el9', [18, 15], [22, 15]);
       await s.fadeIn(0.8);
-      await s.walkTo('player', 7, 7);
-      s.walkTo('ez9', 6, 8); await s.walkTo('el9', 8, 8);
+      await s.walkTo('player', 7, 8);
+      s.walkTo('ez9', 6, 9); await s.walkTo('el9', 8, 9);
       s.face('player', 'up');
-      s.spawn('ik9', 'innkeep', 7, 6, 'down'); s.sfx('door');
+      // the innkeeper opens his door and steps out to him
+      s.sfx('door'); s.spawn('ik9', 'innkeep', 7, 6, 'down');
+      await s.walkTo('ik9', 7, 7); s.faceEach('ik9', 'player');
+      await s.emote('ik9', 'sweat');
       await s.say('innkeep:sad', 'No, no — no room. ...The Mu family sent word round: anyone who takes in the convict with the silver answers to them. Go on, please. Go.');
-      s.sfx('door'); s.hide('ik9'); s.despawn('ik9');
+      await s.walkTo('ik9', 7, 6); s.sfx('door'); s.hide('ik9'); s.despawn('ik9');   // back inside, and the door shut
       await s.emote('player', '...', 0.8);
       await s.narrate('Song Jiang and the escorts hurried out of town before dark — but no inn would take them: the Mu brothers had sent word.');
       // after dark, the gate of a big manor, and a kind old man
@@ -256,14 +259,17 @@
     { id: 'ch9_boat', trigger: 'auto', once: true, x: 0, y: 0, cond: function (S2) { return S2.has('ch9_river'); }, run: async function (s) {
       // a ferryman's boat at the foot of the landing, and the torches coming down the lane behind
       escortsIn(s, 'e1', 'e2', [19, 20], [21, 20]);
-      s.spawn('zhangheng', 'zhangheng', 21, 22, 'up'); s.boat('zhangheng', 4);
+      // a long sampan lying off the end of the jetty, out on the open water
+      s.spawn('zhangheng', 'zhangheng', 21, 24, 'up'); s.boat('zhangheng', 5);
+      s.face('player', 'down');
       await s.say('zhangheng', 'Need a boat? Hop in, quick — I see torches behind you!');
-      // down into the boat, and off into the dark current
-      s.moveTo('e1', 19, 22); s.moveTo('e2', 22, 22); await s.moveTo('player', 20, 22);
-      ['player', 'e1', 'e2'].forEach(function (k) { s.boat(k, 'ride'); s.face(k, 'down'); });
-      s.face('zhangheng', 'down');
+      // down the jetty at a run, and over the side into the boat, one seat each
+      s.walkTo('e1', 19, 23, { run: true }); s.walkTo('e2', 22, 23, { run: true }); await s.walkTo('player', 20, 23, { run: true });
       var crew = ['zhangheng', 'player', 'e1', 'e2'], xs = [21, 20, 19, 22];
-      crew.forEach(function (k, n) { s.moveTo(k, xs[n], 26); }); await s.wait(1.6);
+      for (var bi = 1; bi < 4; bi++) { s.boat(crew[bi], 'ride'); s.jump(crew[bi], 4); await s.moveTo(crew[bi], xs[bi], 24); s.face(crew[bi], 'down'); }
+      s.face('zhangheng', 'down');
+      // and off into the dark current, all together
+      crew.forEach(function (k, n) { s.moveTo(k, xs[n], 27, { speed: 30 }); }); await s.wait(2.2);
       await s.narrate('The ferryman pushed off into the dark river. The torches of the Mu brothers stopped at the bank. Out in the middle of the current, the ferryman shipped his oar, and drew a broad knife from under the boards.');
       s.face('zhangheng', 'left'); s.face('player', 'right'); s.face('e1', 'right'); s.face('e2', 'left');
       s.sfx('block'); await s.emote('zhangheng', 'anger', 0.8);
@@ -273,27 +279,29 @@
       s.emote('e1', 'sweat', 1); await s.emote('e2', 'sweat', 1);
       // a fast boat comes flying down the river from upstream
       await s.narrate('Just then a fast boat came flying downstream, with three men at the oars.');
-      s.spawn('lijun', 'lijun', 2, 27, 'right'); s.boat('lijun', 3); s.spawn('tw', 'tongwei', 1, 27, 'right'); s.boat('tw', 'ride'); s.spawn('tm', 'tongmeng', 3, 27, 'right'); s.boat('tm', 'ride');
-      s.moveTo('tw', 13, 27); s.moveTo('tm', 15, 27); await s.moveTo('lijun', 14, 27);
+      s.spawn('lijun', 'lijun', 2, 28, 'right'); s.boat('lijun', 3); s.spawn('tw', 'tongwei', 1, 28, 'right'); s.boat('tw', 'ride'); s.spawn('tm', 'tongmeng', 3, 28, 'right'); s.boat('tm', 'ride');
+      s.moveTo('tw', 13, 28); s.moveTo('tm', 15, 28); await s.moveTo('lijun', 14, 28);
       await s.say('lijun', 'Ho there! Who\'s working the river tonight?');
       s.face('zhangheng', 'left');
       await s.say('zhangheng', 'Zhang Heng, brother!');
       await s.say('lijun', 'Who\'ve you got?');
       await s.say('zhangheng:smile', 'Three fat sheep — a convict and two escorts.');
       await s.say('lijun:shock', 'A convict? Is it Song Jiang of Yuncheng?');
-      s.moveTo('tw', 16, 27); s.moveTo('tm', 18, 27); await s.moveTo('lijun', 17, 27);
+      s.moveTo('tw', 15, 28); s.moveTo('tm', 17, 28); await s.moveTo('lijun', 16, 28);
       await s.emote('lijun', '!', 0.6);
       await s.say('lijun', 'It is! Zhang Heng, you fool, put down that knife! This is Song Gongming!');
       await s.emote('zhangheng', '!', 0.6);
       await s.say('zhangheng:shock', '...Timely Rain? Brother, forgive me! I nearly made knife-noodles of you!');
       // both boats pull back to the landing, and everyone climbs ashore
-      crew.forEach(function (k, n) { s.moveTo(k, xs[n], 22); }); s.moveTo('tw', 16, 23); s.moveTo('tm', 18, 23); s.moveTo('lijun', 17, 23);
-      await s.wait(1.6);
+      crew.forEach(function (k, n) { s.moveTo(k, xs[n], 24, { speed: 30 }); }); s.moveTo('tw', 15, 25, { speed: 30 }); s.moveTo('tm', 17, 25, { speed: 30 }); s.moveTo('lijun', 16, 25, { speed: 30 });
+      await s.wait(1.8);
+      // ashore at the landing (the boats tied up at the jetty)
+      await s.fadeOut(0.6);
       ['player', 'e1', 'e2', 'zhangheng', 'lijun', 'tw', 'tm'].forEach(function (k) { s.boat(k, false); });
-      s.moveTo('player', 20, 20); s.moveTo('e1', 19, 21); s.moveTo('e2', 22, 21); s.moveTo('zhangheng', 22, 20); s.moveTo('lijun', 17, 21);
-      s.moveTo('tw', 16, 21); await s.moveTo('tm', 18, 21);
+      s.place('player', 20, 20, 'up'); s.place('e1', 19, 21, 'up'); s.place('e2', 22, 21, 'up'); s.place('zhangheng', 22, 20, 'left'); s.place('lijun', 17, 21, 'right');
       WM.data.clear(s, ['tw', 'tm']);
       s.night(false);
+      await s.fadeIn(0.6);
       // Li Jun brings the Mu brothers and Xue Yong down to the landing, ashamed
       s.spawn('mh', 'muhong', 20, 15, 'down'); s.spawn('mc', 'muchun', 21, 15, 'down'); s.spawn('xy', 'xueyong', 19, 15, 'down');
       s.walkTo('mh', 19, 18); s.walkTo('mc', 21, 18); await s.walkTo('xy', 18, 19);
@@ -306,9 +314,9 @@
       s.face('zhangheng', 'up'); s.face('player', 'down');
       await s.say('zhangheng', 'Brother, take this with you to Jiangzhou. My younger brother, Zhang Shun, is a fish-broker there. Give him this letter, and he will look after you.');
       s.sfx('item');
-      WM.data.clear(s, ['mh', 'mc', 'xy']);
-      // on, down the river, to Jiangzhou
+      // on, down the river, to Jiangzhou (everyone still on the bank until the screen is dark)
       await s.fadeOut(0.8);
+      WM.data.clear(s, ['mh', 'mc', 'xy']);
       await s.narrate('They drank together on the bank until dawn. Then Song Jiang and his escorts said goodbye and went on down the great river. Some days later the walls of Jiangzhou rose above the water ahead of them, and they went up through the north gate to the prison camp.');
       s.despawn('zhangheng'); s.despawn('lijun');
       escortsFollow(s, ['e1', 'e2']);   // (the escorts walk on with him to Jiangzhou)
@@ -323,7 +331,8 @@
       // the escorts hand him in at the camp, and set off home
       escortsIn(s, 'ez10', 'el10', [26, 4], [28, 4]);
       await s.fadeIn(0.8);   // (in through the north gate, from the road down the river)
-      await s.say({ name: 'Escort' }, 'Jiangzhou at last. Come, Clerk Song — the camp is this way, and then our job is done.');
+      s.faceEach('ez10', 'player');
+      await s.say('escortzhang', 'Jiangzhou at last. Come, Clerk Song — the camp is this way, and then our job is done.');
       s.despawn('ez10', { leave: true }); s.despawn('el10', { leave: true });
       await s.narrate('At the Jiangzhou prison camp, Song Jiang gave silver to everyone — the warden, the guards, the clerks — and was made a clerk in the camp office, without a single stroke of the "welcoming" stick. Only one man he did not pay: the superintendent of the prison, Dai Zong.');
       s.spawn('daizong', 'daizong', 27, 5, 'down');
@@ -409,7 +418,8 @@
       s.moveTo('zhangshun', 33, 36); await s.moveTo('likui', 32, 36);
       s.swim('zhangshun', false); s.swim('likui', false);
       s.moveTo('zhangshun', 33, 35); await s.moveTo('likui', 32, 35);
-      s.face('likui', 'left'); s.camera(30, 33, 0.6); await s.emote('likui', 'sweat', 1);
+      s.face('likui', 'left'); s.face('zhangshun', 'left'); s.face('player', 'right'); s.face('dz9', 'right');   // the two on the sand and the two come to fetch them, face to face
+      s.camera(30, 33, 0.6); await s.emote('likui', 'sweat', 1);
       await s.narrate('So Zhang Shun the White Streak in the Waves, and Li Kui the Black Whirlwind, became friends, though Li Kui would never again go near water if he could help it.');
       // the crowd drifts off along the bank, and the brothers go up through the water gate into the city, out of sight
       s.walkTo('w1', 6, 35); s.walkTo('w2', 5, 35); s.walkTo('w3', 50, 35); s.walkTo('w4', 51, 35); s.walkTo('w5', 49, 35);
@@ -513,13 +523,22 @@
   ]);
   WM.defEvents('liangshan_in', [
     { id: 'ch9_forgery', trigger: 'auto', once: true, x: 0, y: 0, cond: function (S2) { return S2.has('ch9_forge') && WM.state.x < 31 && WM.state.y < 17; }, run: async function (s) {
-      s.spawn('chaogai', 'chaogai', 15, 6, 'down'); s.spawn('wuyong', 'wuyong', 13, 8, 'right'); s.spawn('zhugui', 'zhugui', 18, 8, 'left');
+      s.spawn('chaogai', 'chaogai', 15, 5, 'down'); s.spawn('wuyong', 'wuyong', 13, 8, 'right'); s.spawn('zhugui', 'zhugui', 18, 8, 'left');
+      s.place('player', 16, 10, 'up');
+      // Zhu Gui hands the prefect's letter up to Chao Gai, who reads it and comes down off the dais in a fury
+      await s.walkTo('zhugui', 16, 6); s.faceEach('zhugui', 'chaogai'); s.sfx('item');
+      await s.emote('chaogai', '!');
+      await s.walkTo('chaogai', 15, 8, { run: true }); s.face('chaogai', 'down');
       await s.say('chaogai:angry', 'They mean to kill Song Jiang! Brothers, we ride for Jiangzhou tonight!');
+      await s.walkTo('wuyong', 14, 8); s.faceEach('wuyong', 'chaogai');   // he catches Chao Gai's sleeve
       await s.say('wuyong', 'Wait. It is a long way, and if we fail, Song Jiang dies. There is a better way. We write Cai Jing\'s reply ourselves: "Do not execute the rebel there. Send him to the capital under guard." On the road, we take him.');
+      await s.walkTo('player', 15, 9); s.faceEach('player', 'wuyong');
       await s.say('daizong', 'But who can copy the Prime Minister\'s hand, and his seal?');
       await s.say('wuyong:smile', 'In Jizhou there is a scholar, Xiao Rang, who can write in the style of any master — Su, Huang, Mi or Cai. And Jin Dajian, who carves seals in jade and stone better than anyone alive. We will invite them to Liangshan... to carve an inscription for a temple.');
+      s.faceEach('chaogai', 'player');
       await s.say('chaogai', 'And Dai Zong carries the reply back himself — no courier on earth is faster.');
       await s.say('daizong', 'Eight hundred li a day with the charms on my legs. The prefect will have it in his hands before he has missed me.');
+      await s.walkTo('zhugui', 16, 8); s.faceEach('zhugui', 'wuyong');
       await s.say('zhugui', 'Then I will send men to Jizhou tonight, Professor. A temple inscription, you say? They will need a little... persuading.');
       await s.say('wuyong:smile', 'Gently, brother. We want their brushes and their knives, not their fear.');
       // some days later: the two are brought up from Jizhou
@@ -658,19 +677,28 @@
       await s.say('songjiang:sad', 'Brother Chao, I have brought you all to this. If we die here, it is my doing.');
       s.face('player', 'down'); await s.emote('player', '!', 0.8);
       await s.say('chaogai', 'Wait — look! Sails, on the river!');
+      s.music('heroic');   // the river brothers to the rescue
       // three boats come down the current under sail, packed with men
       var boats = [['zs', 'zhangshun', 3, 16, 3], ['zh', 'zhangheng', 2, 16, 'ride'], ['ll', 'lili', 4, 16, 'ride'],
         ['lj', 'lijun', 3, 18, 3], ['tw', 'tongwei', 2, 18, 'ride'], ['tm', 'tongmeng', 4, 18, 'ride'],
         ['mh', 'muhong', 3, 20, 3], ['mc', 'muchun', 2, 20, 'ride'], ['xy', 'xueyong', 4, 20, 'ride']];
       boats.forEach(function (b) { s.spawn(b[0], b[1], b[2], b[3], 'right'); s.boat(b[0], b[4]); });
       var last = null;
-      boats.forEach(function (b) { last = s.moveTo(b[0], b[2] + 8, b[3]); });
+      // the three boats come in alongside the jetty, two to the west of it and one to the east
+      var dock = { zs: 10, zh: 9, ll: 11, lj: 10, tw: 9, tm: 11, mh: 19, mc: 18, xy: 20 }, dockY = { zs: 15, zh: 15, ll: 15, lj: 16, tw: 16, tm: 16, mh: 15, mc: 15, xy: 15 };
+      boats.forEach(function (b) { last = s.moveTo(b[0], dock[b[0]], dockY[b[0]]); });
       await last;
+      boats.forEach(function (b) { s.face(b[0], 'up'); });
       await s.say('zhangshun', 'Brother Song Jiang! We heard in Jieyang that they meant to behead you today — we came as fast as the current would carry us!');
-      // over the side and up onto the jetty
-      var ashore = { zs: [14, 14], zh: [13, 14], ll: [15, 14], lj: [16, 14], tw: [13, 15], tm: [14, 15], mh: [15, 15], mc: [16, 15], xy: [14, 13] };
-      boats.forEach(function (b) { s.boat(b[0], false); s.jump(b[0], 4); last = s.moveTo(b[0], ashore[b[0]][0], ashore[b[0]][1]); });
-      await last;
+      // one by one over the side onto the jetty boards, and up the jetty onto the bank (never a step on the water)
+      var land = { zs: [13, 13], zh: [10, 13], ll: [13, 12], lj: [17, 13], tw: [10, 12], tm: [18, 13], mh: [17, 12], mc: [18, 12], xy: [19, 13] };
+      for (var bi = 0; bi < boats.length; bi++) {
+        var bk = boats[bi][0], jx = dock[bk] < 13 ? 13 : 16;
+        s.boat(bk, false); s.jump(bk, 5); s.place(bk, jx, 15, 'up');
+        s.walkTo(bk, jx, 13).then((function (k) { return function () { return s.walkTo(k, land[k][0], land[k][1]); }; })(bk));
+        await s.wait(0.35);
+      }
+      await s.wait(1.4);
       boats.forEach(function (b) { s.face(b[0], 'up'); });
       s.face('sj', 'down'); await s.emote('sj', '!', 0.8);
       await s.say('songjiang:shock', 'Zhang Shun... Li Jun... the Mu brothers — all of you, here?');
@@ -749,11 +777,17 @@
       s.walkTo('op', 20, 11); s.walkTo('jj', 21, 12); s.walkTo('ml', 21, 10); await s.walkTo('tz', 22, 11);
       await s.emote('lk', 'anger', 0.8);
       await s.say('oupeng', 'Halt! We are the chiefs of Huangmen Mountain. We heard that Song Jiang of Yuncheng was taken from the execution ground at Jiangzhou — is he with you?');
-      s.faceEach('sj', 'op');
+      s.walkTo('sj', 18, 11); await s.walkTo('player', 16, 12); s.face('player', 'right');   // Song Jiang steps out in front of them
+      ['op', 'jj', 'ml', 'tz'].forEach(function (k) { s.faceEach(k, 'sj'); }); s.face('sj', 'right');
       await s.say('songjiang', 'I am Song Jiang.');
+      await s.emote('op', '!');
+      ['op', 'jj', 'ml', 'tz'].forEach(function (k) { s.jump(k, 3); });   // down on their knees
       await s.say('oupeng', 'Brother! I am Ou Peng, the Golden-Winged Eagle. This is Jiang Jing, the Divine Mathematician; Ma Lin, the Iron Flute Immortal; and Tao Zongwang, the Nine-Tailed Turtle. We meant to storm Jiangzhou ourselves to save you. Take us with you to Liangshan!');
+      await s.walkTo('jj', 20, 12); s.faceEach('jj', 'sj');
       await s.say('jiangjing', 'I keep accounts better than any clerk in the empire, brother. An army needs one who can count.');
+      await s.walkTo('ml', 20, 10); s.faceEach('ml', 'sj'); await s.emote('ml', 'note');
       await s.say('malin', 'And one to play it into battle.');
+      s.faceEach('tz', 'sj');
       await s.say('songjiang:smile', 'Welcome, brothers. There is room for all of you.');
       WM.data.clear(s, ['op', 'jj', 'ml', 'tz', 'sj', 'lk']);
       s.party(['songjiang', 'likui', 'daizong', 'huarong']); s.setLeader('songjiang');

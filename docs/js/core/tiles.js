@@ -1165,6 +1165,7 @@
     'W': { draw: wallPlaster, solid: true, wall: true },
     'O': { draw: wallPlaster, solid: true, wall: true },
     'R': { draw: wallRed, tall: wallRedOver, solid: true, wall: true },
+    '▥': { draw: wallRed, solid: true, wall: true },   // a tiled courtyard wall
     '#': { draw: wallStone, solid: true, wall: true },
     // the tower over the passage hides anyone in the passage or on the road behind it (sorted after its own row)
     'G': { draw: cityGate, tall: cityGateOver, sortDy: 17, sortAt: function (m, tx, ty) { var g = sideGate(m, tx, ty); return g ? (g.bottom + 2) * S : null; } },   // (a side gate's tower sorts below its stone base)
@@ -1307,7 +1308,7 @@
     map._worldSymbols = worldSymbols(map);
     var terrain=T.worldTerrainLayout(map);
     for (var ty = 0; ty < h; ty++) for (var tx = 0; tx < w; tx++) {
-      var ch = (worldSymbolAt(map,tx,ty) || terrain.occupied[tx+','+ty]) ? '.' : map.get(tx, ty);
+      var ch = (worldSymbolAt(map,tx,ty) || terrain.occupied[tx+','+ty] || buildingArtAt(map, tx, ty)) ? '.' : map.get(tx, ty);
       var d = T.DEF[ch] || T.DEF['.'];
       if(map.def && map.def.world && ch==='r'&&SHEETS.part2Extra){water(c,tx*S,ty*S,tx,ty,th,map);U.drawArt(c,SHEETS.part2Extra,(U.hash2(tx,ty,44)>.5?32:0),64,16,16,tx*S,ty*S,16,16);continue;}
       if(map.def && map.def.world && ch==='b' && SHEETS.worldIcons){grass(c,tx*S,ty*S,tx,ty,th);U.drawArt(c,SHEETS.worldIcons,48,64,48,32,tx*S,ty*S+5,16,11);continue;}
@@ -1317,7 +1318,7 @@
     // (a tile drawn from art brings its own overhang, if it has one)
     for (ty = 0; ty < h; ty++) for (tx = 0; tx < w; tx++) {
       ch = map.get(tx, ty); d = T.DEF[ch];
-      if (!worldSymbolAt(map,tx,ty) && d && d.over && !groundArt(ch, map)) d.over(c, tx * S, ty * S, tx, ty, th, map, ch);
+      if (!worldSymbolAt(map,tx,ty) && !buildingArtAt(map, tx, ty) && d && d.over && !groundArt(ch, map)) d.over(c, tx * S, ty * S, tx, ty, th, map, ch);
     }
     terrain.items.forEach(function(l){
       var i=l.kind==='forest'?9:13+(U.hash2(l.x,l.y,61)>.5?1:0),scale=Math.min(l.w/3,l.h/2),dw=48*scale,dh=32*scale;
@@ -1336,6 +1337,13 @@
   // time. See assets/tiles.js for the format.
   T.artVersion = 0;
   var ART = null, SHEETS = {}, artWaiting = 0;
+  // Map-specific building art replaces drawing only. The original tiles still handle collision and doors.
+  function buildingArtAt(map, tx, ty) {
+    var buildings = map.def && map.def.buildingArt;
+    return buildings && buildings.some(function (b) {
+      return SHEETS[b.sheet] && tx >= b.x && tx < b.x + b.w && ty >= b.y && ty < b.y + b.h;
+    });
+  }
   function artInit() {
     if (ART !== null) return;
     var cfg = WM.TILE_ART || {};
@@ -1392,6 +1400,8 @@
     }
 
     if(T.worldTerrainLayout(map).occupied[tx+','+ty])return true;
+    // a bed is drawn one tile up (over the wall), so the front row of its two is open floor
+    if(map.get(tx,ty)==='k'&&map.get(tx,ty-1)==='k'&&map.get(tx,ty+1)!=='k')return false;
     var layout = T.propLayout(map);
     return !!layout.occupied[tx + ',' + ty] || (!T.isRemovedRoof(map, tx, ty) && T.solid(map.get(tx, ty)));
   };
@@ -1426,6 +1436,14 @@
     c.restore();
   }
   function buildingGround(c, x, y, tx, ty, map, ch, e) {
+    if (e.building === 'boundary') {
+      if (map.interior) return false;
+      propGround(c, x, y, tx, ty, map);
+      var mask = (map.get(tx, ty - 1) === ch ? 1 : 0) + (map.get(tx + 1, ty) === ch ? 2 : 0)
+        + (map.get(tx, ty + 1) === ch ? 4 : 0) + (map.get(tx - 1, ty) === ch ? 8 : 0);
+      blit(c, sheetOf(e), [mask % 4, Math.floor(mask / 4)], S, S, x, y);
+      return true;
+    }
     if (!SHEETS.buildingWalls) return false;
     var th = THEMES[map.theme] || THEMES.spring, side = buildingSide(map, tx, ty, 'WODdR');
     if (e.building === 'roof') {
@@ -1460,12 +1478,7 @@
     else if(e.building === 'refined-paving') blit(c,SHEETS.refinedPaving,[tx%2,ty%2],S,S,x,y);
     else if (e.building === 'paving') buildingCell(c, U.hash2(tx, ty, 408) > 0.5 ? 15 : 16, x, y);
     else if (e.building === 'well') { propGround(c,x,y,tx,ty,map); buildingCell(c, 24, x, y); }
-    else if (e.building === 'fence') {
-      propGround(c,x,y,tx,ty,map);
-      var n = map.get(tx, ty - 1) === 'F', s = map.get(tx, ty + 1) === 'F', w = map.get(tx - 1, ty) === 'F', east = map.get(tx + 1, ty) === 'F';
-      var index = !n && !s && !w && !east ? 23 : (n || s) && !(w || east) ? 18 : !(n || s) ? 17 : s && east ? 19 : s && w ? 20 : n && east ? 21 : 22;
-      buildingCell(c, index, x, y);
-    } else if (e.building === 'gate') {
+    else if (e.building === 'gate') {
       if (!gateEligible(map, tx, ty)) return false;
       px(c, x, y, S, S, '#181b1c');
       if (map.get(tx, ty + 1) !== 'G') U.drawArt(c, SHEETS.buildingWalls, 7 * S, S + 12, S, 4, x, y + 12, S, 4);
@@ -1617,7 +1630,7 @@
     if (ch === '[') dx = x - S;
     if (placement) {
       var bounds=placement.anchors[tx+','+ty];
-      if(bounds){dx=x+(bounds.x-tx)*S;w=bounds.w*S;baseY=y+(bounds.bottom-ty)*S;}
+      if(bounds){dx=x+(bounds.x-tx)*S;w=bounds.w*S;baseY=y+(bounds.bottom-ty)*S;if(ch==='k')baseY-=S;   /* beds are drawn one tile up: their back posts overlap the wall */}
     }
     // Never stretch an object's width independently of its height to fill a map run.
     var sourceW = o.w || S, fit = ch === 'b' ? 1 : Math.min(1, w / sourceW), drawW = sourceW * fit, drawH = h * fit;
@@ -1652,6 +1665,7 @@
       var same = e.auto.same || ch, m = 0;
       [[0, -1, 1], [1, 0, 2], [0, 1, 4], [-1, 0, 8]].forEach(function (d) { var n = map.get(tx + d[0], ty + d[1]); if (n == null || same.indexOf(n) >= 0) m |= d[2]; });
       if (e.auto.diagonal) [[1, -1, 16], [1, 1, 32], [-1, 1, 64], [-1, -1, 128]].forEach(function (d) { var n = map.get(tx + d[0], ty + d[1]); if (n == null || same.indexOf(n) >= 0) m |= d[2]; });
+      if (e.auto.borderless) m = 255;   // (no painted shore: no brown rim or white foam line round the water)
       cell = e.auto.cells && e.auto.cells[m];
       if (cell) { var choices = cellList(cell); cell = choices[Math.floor(U.hash2(tx, ty, 404) * choices.length) % choices.length]; }
       if (cell && e.auto.frames) { var offset = e.auto.frames[frame % e.auto.frames.length]; cell = [cell[0] + offset[0], cell[1] + offset[1]]; }
@@ -1665,6 +1679,14 @@
   // animated tiles in view are drawn over the baked ground each frame
   T.animateArt = function (c, map, camX, camY, time) {
     if (!ART) return;
+    var buildings = map.def && map.def.buildingArt;
+    if (buildings) buildings.forEach(function (building) {
+      var sheet = SHEETS[building.sheet];
+      if (!sheet) return;
+      var w = building.w * S, h = building.h * S;
+      var opened = building.openFlag && WM.state && WM.state.flags && WM.state.flags[building.openFlag];
+      U.drawArt(c, sheet, opened ? w : 0, 0, w, h, building.x * S - camX, building.y * S - camY, w, h);
+    });
     var x0 = Math.floor(camX / S), y0 = Math.floor(camY / S);
     for (var ty = y0; ty < y0 + 16; ty++) for (var tx = x0; tx < x0 + 21; tx++) {
       var ch = map.get(tx, ty), e = ch && artEntry(ch, map);
@@ -1692,6 +1714,7 @@
     return false;
   }
   T.drawTall = function (c, x, y, tx, ty, th, map, ch) {
+    if (buildingArtAt(map, tx, ty)) return;
     if (ch === 'L' && !c.wmMirror && lanternFaces(map, tx, ty)) {
       c.save(); c.translate(2 * x + S, 0); c.scale(-1, 1); c.wmMirror = true;
       try { T.drawTall(c, x, y, tx, ty, th, map, ch); } finally { c.wmMirror = false; c.restore(); }

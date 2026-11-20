@@ -45,7 +45,7 @@
       var sp = resolveSpeaker(speaker);
       var hasPortrait = sp && sp.portrait;
       var boxX = 24, boxW = WM.W - 48, boxH = 196, boxY = opt.top ? 20 : WM.H - boxH - 18;
-      var textX = boxX + (hasPortrait ? 190 : 34), textW = boxW - (hasPortrait ? 214 : 68);
+      var textX = boxX + (hasPortrait ? 190 : 34), textW = boxW - (hasPortrait ? 214 : 68) - 30;   // (kept clear of the 'more' arrow in the bottom-right corner)
       var named = !!(sp && sp.name), textY = boxY + (named ? 60 : 26);   // the name sits level with the top of the portrait; text below it
       var pages = paginate(text, textW, 25, named ? 4 : 5);
       var page = 0, shown = 0, speed = opt.speed || 55, blipT = 0;
@@ -246,7 +246,7 @@
   function drawStaticMessage(sp, text) {
     var hasPortrait = sp && sp.portrait;
     var boxX = 24, boxW = WM.W - 48, boxH = 196, boxY = WM.H - boxH - 18;
-    var textX = boxX + (hasPortrait ? 190 : 34), textW = boxW - (hasPortrait ? 214 : 68);
+    var textX = boxX + (hasPortrait ? 190 : 34), textW = boxW - (hasPortrait ? 214 : 68) - 30;   // (same wrap as UI.message)
     G.window(boxX, boxY, boxW, boxH);
     if (hasPortrait) WM.portraits.drawFramed(sp.portrait, sp.expr, boxX + 20, boxY + 14);
     var named = !!(sp && sp.name), textY = boxY + (named ? 60 : 26);

@@ -68,7 +68,7 @@
   // ---------------- Zengtou ----------------
   var z = L.grid(52, 40, '.');
   z.rect(0, 30, 52, 10, '.'); z.rect(0, 34, 52, 2, ':');                       // the Liangshan camp to the south
-  [[6, 31], [12, 31], [38, 31], [44, 31], [6, 37], [44, 37]].forEach(function (p) { z.set(p[0], p[1], 'V'); }); z.set(24, 31, 'Y'); z.set(28, 31, 'Y');
+  [[6, 31], [12, 31], [38, 31], [44, 31], [6, 37], [44, 37]].forEach(function (p) { z.set(p[0], p[1], 'V'); });
   z.frame(14, 2, 26, 18, '#'); z.rect(26, 19, 2, 1, 'G');                      // the walled market town of the Zeng family
   var zhall = z.house(19, 4, 16, 6, { roof: 'Z', wall: 'R', door: 8 }); z.rect(26, 10, 2, 9, '=');
   z.house(16, 12, 6, 4, { roof: '^', door: false, windows: [2] }); z.house(32, 12, 6, 4, { roof: '^', door: false, windows: [3] });

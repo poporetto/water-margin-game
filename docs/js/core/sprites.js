@@ -406,6 +406,45 @@
     c.imageSmoothingEnabled = sm;
   };
 
+  // Static battle art for enemies (WM.ASSETS.foes): one pose facing screen-left, drawn mirrored so the foe faces the party.
+  SP.foeImgs = {};
+  SP.tryFoe = function (file) {
+    if (SP.foeImgs[file] !== undefined) return;
+    SP.foeImgs[file] = null;
+    var img = new Image();
+    img.onload = function () {
+      var cv = U.makeCanvas(img.width, img.height), g = cv.getContext('2d');
+      g.translate(img.width, 0); g.scale(-1, 1); g.drawImage(img, 0, 0);
+      cv.artScale = 6.4; cv.isStatic = true;   // (256px tall = 40 logical units: a person stands 32, a beast a little shorter)
+      SP.foeImgs[file] = cv;
+    };
+    img.onerror = function () {};
+    img.src = 'assets/sprites/' + file + '.png';
+  };
+  // Static art for creatures that walk in the field (WM.ASSETS.beasts): drawn facing right, mirrored by the field for left.
+  SP.beastImgs = {};
+  SP.tryBeast = function (file, mirror) {
+    if (SP.beastImgs[file] !== undefined) return;
+    SP.beastImgs[file] = null;
+    var img = new Image();
+    img.onload = function () {
+      var cv = U.makeCanvas(img.width, img.height), g = cv.getContext('2d');
+      if (mirror) { g.translate(img.width, 0); g.scale(-1, 1); }
+      g.drawImage(img, 0, 0);
+      cv.artScale = 6; cv.isStatic = true;   // (256px tall = 43 logical units, the figure itself about 28)
+      SP.beastImgs[file] = cv;
+    };
+    img.onerror = function () {};
+    img.src = 'assets/sprites/' + file + '.png';
+  };
+  SP.beastArt = function (art, params) {
+    var b = WM.ASSETS && WM.ASSETS.beasts; if (!b) return null;
+    var body = params && params.body ? String(params.body).replace('#', '').toLowerCase() : '';
+    var e = (body && b[art + ':' + body]) || b[art];
+    return (e && SP.beastImgs[e.file]) || null;
+  };
+  SP.foeArt = function (eid) { var f = WM.ASSETS && WM.ASSETS.foes && WM.ASSETS.foes[eid]; return (f && SP.foeImgs[f]) || null; };
+
   // Load optional PNG override for a sprite sheet.
   SP.tryOverride = function (id) {
     var img = new Image();

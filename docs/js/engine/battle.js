@@ -131,7 +131,9 @@
       hp: d.hp, mhp: d.hp, atk: d.atk, dfs: d.dfs, spd: d.spd, skl: d.skl || d.lv * 2 + 10, mgc: d.mgc || 5, luk: d.luk || 8,
       range: d.range || 'S', status: {}, pos: POS.enemy[idx].slice(), anim: { ox: 0, oy: 0, flash: 0, alpha: 0 }
     };
-    if (d.sprite.kind === 'human') u.sheet = WM.sprites.get('en:' + eid, d.sprite.look);
+    var foeArt = WM.sprites.foeArt(eid);
+    if (foeArt) u.img = foeArt;
+    else if (d.sprite.kind === 'human') u.sheet = WM.sprites.get('en:' + eid, d.sprite.look);
     else u.img = WM.monsters.get(d.sprite.art, d.sprite.params);
     return u;
   }
@@ -969,7 +971,7 @@
       }
     }
     c.restore();
-    var top = u.img ? u.img.height * PX : 125;
+    var top = u.img ? (u.img.isStatic ? u.img.height / u.img.artScale * PX : u.img.height * PX) : 125;
     if (bt.active === u) { G.cursor(x - 14, y - top - 14 + Math.sin(WM.time * 6) * 3); }
     if (u.defending && !ko) G.text('Guard', x, y - top - 20, { size: 16, align: 'center', color: '#a0d0ff' });
     if (u.status.sleep && !ko) G.text('z z', x + 20, y - top - (WM.time * 20 % 20), { size: 20, color: '#c0c0ff' });

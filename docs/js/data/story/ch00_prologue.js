@@ -12,7 +12,7 @@
   // ---------------- Shangqing Temple at the foot of the mountain ----------------
   var g = L.grid(32, 30, '.');
   g.border('P', 2, [{ side: 'n', from: 2, to: 3 }, { side: 's', from: 15, to: 16 }]);
-  g.frame(4, 6, 24, 20, 'R');
+  g.frame(4, 6, 24, 20, '▥');
   g.rect(15, 25, 2, 1, '=');
   g.rect(15, 14, 2, 11, '=');
   g.rect(9, 19, 14, 1, '=');
@@ -29,8 +29,13 @@
   g.scatter('P', 0.18, 5, '.', [2, 2, 28, 4]);
   g.scatter('T', 0.12, 6, '.', [17, 26, 13, 2]);
   g.set(14, 27, 'I');
+  g.set(14, 28, '.'); g.set(14, 29, '.');   // (no pine standing under the signboard)
   WM.defMap('longhu', {
     name: 'Shangqing Temple, Dragon-Tiger Mountain', theme: 'summer', music: 'palace', rows: g.rows(), spawn: [15, 27],
+    buildingArt: [
+      { x: hall.x - 6, y: hall.y - 3, w: 12, h: 4, sheet: 'shangqingHall' },
+      { x: demon.x - 1, y: demon.y - 3, w: 3, h: 4, sheet: 'subduedDemonsHall', openFlag: 'pro_tour' }
+    ],
     exits: [WM.toWorld('longhu', 15, 29, 2, 1), { x: 2, y: 0, w: 2, h: 1, to: 'longhu_path', tx: 11, ty: 38, dir: 'up' }]
   });
 
@@ -83,10 +88,10 @@
     'XXXXXXXXXXXXXXX',
     'XXXXXXXXXXXXXXX',
     'XNNNNNNNNNNNNNX',
-    'XNNNNNNQQNNNNNX',
+    'XNNNNNQQQNNNNNX',
     'XNNNNNNNNNNNNNX',
     'XNNNNNNNNNNNNNX',
-    'XNLNNNNNNNNNLNX',
+    'XNNNNNNNNNNNNNX',
     'XNNNNNNNNNNNNNX',
     'XNNNNNNNNNNNNNX',
     'XNNNNNNNNNNNNNX',
@@ -166,12 +171,12 @@
       await s.move('player', 'U1');
     } },
     { id: 'pondmsg', x: 14, y: 27, trigger: 'check', text: ['Shangqing Temple, seat of the Celestial Masters of the Zhang family since the Han dynasty.'] },
-    { id: 'dao1', x: 11, y: 17, npc: 'daoistA', wander: true, cond: function (S2) { return S2.has('pro_climb'); }, text: ['The Hall of Subdued Demons? The first Celestial Master sealed something there long ago. Every Master since has added a seal. No one goes near it.'] },
+    { id: 'dao1', x: 13, y: 18, npc: 'daoistA', wander: true, cond: function (S2) { return S2.has('pro_climb'); }, text: ['The Hall of Subdued Demons? The first Celestial Master sealed something there long ago. Every Master since has added a seal. No one goes near it.'] },
     { id: 'dao2', x: 24, y: 15, npc: 'daoistA', cond: function (S2) { return S2.has('pro_climb'); }, text: ['On the mountain there are tigers and serpents, Excellency. But they say a man with a sincere heart passes untouched.'] },
     // return from the mountain
     { id: 'returned', trigger: 'auto', once: true, x: 0, y: 0, cond: function (S2) { return S2.has('pro_met') && WM.state.map === 'longhu'; }, run: async function (s) {
-      s.spawn('abbotT', 'abbot', 3, 6, 'down');
-      await s.move('abbotT', 'D3', { speed: 90 });
+      s.spawn('abbotT', 'abbot', 3, 14, 'up');   // (he comes up the road from the temple to meet the Marshal)
+      await s.move('abbotT', 'U10', { speed: 90 });
       s.faceEach('player', 'abbotT');
       await s.say('abbot:concerned', 'Your Excellency! Did you meet the Master?');
       await s.say('hongxin:angry', 'Your mountain nearly killed me twice over! First a great tiger with hanging eyes and a white forehead sprang at me from the pines. Then a snake as thick as a rice bucket came hissing out of the bamboo. If my life were not so precious to the dynasty, I would be bones on that path now.');
@@ -273,7 +278,7 @@
       'Look at the writing on that tablet, sir. Like dragons and tadpoles. Not one of us can read a word of it.',
       'The old monks say that on still nights you can hear something breathing under the floor. ...I always thought they were joking.'
     ] },
-    { id: 'tablet', x: 7, y: 3, w: 2, trigger: 'check', cond: beforeOpening, run: async function (s) {
+    { id: 'tablet', x: 6, y: 3, w: 3, trigger: 'check', cond: beforeOpening, run: async function (s) {
       await s.say(null, 'In the middle of the empty hall stands a stone tablet five or six feet high, set on a stone turtle half buried in the earth. The front is covered in ancient seal characters no one can read.');
       await s.say('hongxin', 'Bring torches round the back. Is there writing there too?');
       await s.say(null, 'On the back, four large characters are cut deep into the stone: 遇洪而開 — "Opened when Hong arrives."');

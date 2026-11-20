@@ -129,7 +129,7 @@
       await s.say(null, '(The drill ground is in the north-east corner of the city.)');
     } },
     { id: 'ch4_drill', x: 44, y: 14, w: 11, h: 4, trigger: 'touch', once: true, cond: function (S2) { return S2.has('ch4_contest'); }, run: async function (s) {
-      s.spawn('liang', 'liangzhongshu', 49, 7, 'down');
+      s.spawn('liang', 'liangzhongshu', 49, 8, 'down');   // (before the reviewing stand)
       s.spawn('zhoujin', 'zhoujin', 50, 11, 'down');
       s.spawn('suochao', 'suochao', 46, 9, 'down');
       s.spawn('s1', 'soldier', 45, 12, 'right'); s.spawn('s2', 'soldier', 53, 12, 'left');

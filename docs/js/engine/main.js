@@ -100,6 +100,8 @@
       WM.portraits.tryExpressionSheet(id, man.portraitSheets[id]);
     });
     (man.sprites || []).forEach(function (id) { WM.sprites.tryOverride(id); });
+    Object.keys(man.beasts || {}).forEach(function (k) { WM.sprites.tryBeast(man.beasts[k].file, man.beasts[k].mirror); });
+    Object.keys(man.foes || {}).forEach(function (id) { WM.sprites.tryFoe(man.foes[id]); });
     if (WM.validateData) WM.validateData();
     WM.setScene(WM.scenes.title);
     requestAnimationFrame(frame);

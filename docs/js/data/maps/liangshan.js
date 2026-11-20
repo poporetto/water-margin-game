@@ -38,16 +38,23 @@
     if (k !== 0) return;
     s.sfx('splash'); await s.warp('liangshan', 24, 44, 'up');
   };
+  // the boatman comes once the whistling arrow has been shot for whoever is travelling now (Lin Chong, then Chao
+  // Gai's band), so a guest who wanders back out to the tavern can still cross again; and always, once it is ours
+  var canCross = function (S2) {
+    if (S2.has('castle')) return true;
+    var who = WM.state.flags.protagonist;
+    return who === 'chaogai' ? S2.has('ev:zhugui_in:ch5_zhugui') : who === 'linchong' ? S2.has('ev:zhugui_in:ch3_zhugui') : false;
+  };
   WM.defEvents('zhugui', [
     // walking out to the end of the pier is enough: the boatman is there
-    { id: 'zg_pier', x: 13, y: 3, w: 2, h: 1, trigger: 'touch', cond: function (S2) { return S2.has('castle'); }, run: ferry },
-    { id: 'zg_pier0', x: 13, y: 3, w: 2, h: 1, trigger: 'touch', cond: function (S2) { return !S2.has('castle'); }, run: async function (s) { await s.say(null, '(A sampan is tied at the end of the pier, its mat awning dark. No boatman comes unless the whistling arrow calls him.)'); } },
-    { id: 'zg_ferry', x: 15, y: 4, trigger: 'check', cond: function (S2) { return S2.has('castle'); }, run: async function (s) {
+    { id: 'zg_pier', x: 13, y: 3, w: 2, h: 1, trigger: 'touch', cond: canCross, run: ferry },
+    { id: 'zg_pier0', x: 13, y: 3, w: 2, h: 1, trigger: 'touch', cond: function (S2) { return !canCross(S2); }, run: async function (s) { await s.say(null, '(A sampan is tied at the end of the pier, its mat awning dark. No boatman comes unless the whistling arrow calls him.)'); } },
+    { id: 'zg_ferry', x: 15, y: 4, trigger: 'check', cond: canCross, run: async function (s) {
       var k = await s.ask(null, 'A Liangshan boatman sits in the stern of the sampan, his hand on the oar. Cross the marsh to the fortress?', ['Cross over', 'Not now']);
       if (k !== 0) return;
       s.sfx('splash'); await s.warp('liangshan', 24, 44, 'up');
     } },
-    { id: 'zg_ferry0', x: 15, y: 4, trigger: 'check', cond: function (S2) { return !S2.has('castle'); }, text: ['(A sampan is tied at the end of the pier, its mat awning dark. No boatman comes unless the whistling arrow calls him.)'] }
+    { id: 'zg_ferry0', x: 15, y: 4, trigger: 'check', cond: function (S2) { return !canCross(S2); }, text: ['(A sampan is tied at the end of the pier, its mat awning dark. No boatman comes unless the whistling arrow calls him.)'] }
   ]);
 
   // ---------------- the fortress ----------------
@@ -127,12 +134,15 @@
     L.clearAround(g, ':', 'T', '.');
     Object.keys(doors).forEach(function (k) { var d = doors[k]; g.set(d.x, d.y + 1, ':'); });
     WM.data.lsDoors = doors;
+    // the Luotian rite: the hole the fire from heaven made, and the stone tablet dug out of it, set up beside it
+    if (S.has('stage:digpit')) { g.set(31, 13, '_'); g.set(32, 13, '_'); }
+    if (S.has('stage:tablet')) g.set(33, 13, 'Q');
     return g.rows();
   }
 
   WM.defMap('liangshan', {
     name: 'Liangshan', theme: 'marsh', rows: build, spawn: [24, 40], entry: [24, 40], battleBg: 'marsh',
-    cacheKey: function () { return level() + '|' + Object.keys(SLOTS).filter(open).join(',') + '|' + S.has('loyaltyhall') + S.has('grand_assembly') + (WM.castle && WM.castle.has('huangfuduan')) + (WM.castle && WM.castle.has('lingzhen')); },
+    cacheKey: function () { return (S.has('stage:digpit') ? 'pit|' : '') + (S.has('stage:tablet') ? 'tab|' : '') + level() + '|' + Object.keys(SLOTS).filter(open).join(',') + '|' + S.has('loyaltyhall') + S.has('grand_assembly') + (WM.castle && WM.castle.has('huangfuduan')) + (WM.castle && WM.castle.has('lingzhen')); },
     music: function (S2) { return S2.has('lsWangLun') ? 'tense' : S2.has('castle') ? 'stronghold' : 'castle'; },   // once it is the brothers' own, the bustling stronghold tune
     get exits() {
       var out = [];
@@ -160,7 +170,13 @@
   ROOMS.engrave = I.room(42, 10, 9, 7, { floor: 'N' }); I.stamp(43, 12, ['h.A.h..', '.......', '.ccc...']);
   ROOMS.records = I.room(52, 10, 9, 7); I.stamp(53, 12, ['hhhhhh.', '.......', '..t....']);
   ROOMS.banquet = I.room(1, 18, 20, 10, { floor: 'N' }); I.stamp(2, 20, ['h...L......L...h.', '..................', '.t..t..t..t..t..t.', '..................', '.t..t..t..t..t..t.', '..................']);
-  WM.defMap('liangshan_in', { name: '', interior: true, theme: 'marsh', music: function (S2) { return S2.has('lsWangLun') ? 'tense' : 'castle'; }, rows: I.rows(), spawn: [16, 15] });
+  // Song Jiang's own chamber, behind the hall: a bed in the corner, his desk and his books (only scenes come here)
+  ROOMS.chamber = I.room(22, 18, 10, 8, { floor: 'N' }); I.stamp(23, 20, ['kk...L.h', 'kk......', '........', '....t...']);
+  // the feast of the Double Ninth: a table of wine and dishes set before the chiefs (flag stage:feast) until Li Kui
+  // kicks it over
+  var hallRows = WM.growBeds(I.rows()), feastRows = hallRows.map(function (r, y) { return y === 9 ? r.slice(0, 17) + 't' + r.slice(18) : r; });
+  var feast = function () { return !!(WM.state && WM.state.flags && WM.state.flags['stage:feast']); };
+  WM.defMap('liangshan_in', { name: '', interior: true, theme: 'marsh', music: function (S2) { return S2.has('lsWangLun') ? 'tense' : 'castle'; }, rows: function () { return feast() ? feastRows : hallRows; }, cacheKey: function () { return feast() ? 'feast' : 'hall'; }, spawn: [16, 15] });
   // exits from rooms back to the fortress (door positions are known only after the fortress is built)
   Object.defineProperty(WM.data.maps.liangshan_in, 'exits', { get: function () {
     var doors = WM.data.lsDoors; if (!doors) { build(); doors = WM.data.lsDoors; }
@@ -190,7 +206,7 @@
       WM.state.gold -= 300; await s.fadeOut(0.6); s.music('victory'); WM.S.restoreAll(); await s.wait(1.5); await s.fadeIn(0.6);
       await s.give('beef', 3); await s.give('wine', 2);
     } },
-    { id: 'ls_roster', x: 16, y: 6, npc: 'outlaw', cond: function (S2) { return S2.has('castle') && notWL(S2); }, run: async function (s) {
+    { id: 'ls_roster', x: 22, y: 7, npc: 'outlaw', cond: function (S2) { return S2.has('castle') && notWL(S2); }, run: async function (s) {
       var k = await s.ask('outlaw', 'Shall I call the brothers together, so you can choose who rides out with you?', ['Choose the party', 'Look at the roll', 'Not now']);
       if (k === 0) await s.roster(); else if (k === 1) await s.tablet();
     } }

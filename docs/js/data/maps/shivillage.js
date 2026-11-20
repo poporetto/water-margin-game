@@ -19,13 +19,14 @@
   g.house(6, 11, 5, 4, { roof: 'z', door: false, windows: [2] });       // granary
   g.house(22, 11, 4, 4, { roof: 'z', door: false, windows: [1] });      // stable
   g.rect(12, 11, 9, 6, '=');                                             // practice yard
-  g.set(12, 11, 'j'); g.set(20, 11, 'j'); g.set(13, 16, '⚔'); g.set(20, 16, 'L'); g.set(12, 13, 'L');
+  g.set(12, 11, '⚔'); g.set(20, 11, 'j');   // (the weapon rack stands in the north-west corner of the yard, where a wine jar was)
+  g.set(20, 16, 'L'); g.set(12, 13, 'L');
   g.rect(16, 10, 1, 1, ':');
   g.vline(16, 10, 10, ':');
   g.stamp(6, 16, ['ff.', 'T..']); g.stamp(24, 16, ['.T']);
   // village houses and fields
   var houseA = g.house(2, 23, 6, 4, { roof: 'z', door: 3 });
-  var shopH = g.house(9, 23, 6, 4, { roof: 'z', door: 3, windows: [1] });
+  var shopH = g.house(9, 23, 4, 4, { roof: 'z', door: 2, windows: [0] });   // (narrowed so its roof stops short of the road at x 13)
   var houseB = g.house(18, 23, 6, 4, { roof: 'z', door: 2, windows: [4] });
   g.rect(26, 23, 11, 7, 'y'); g.frame(25, 22, 13, 9, 'F'); g.set(31, 22, ':');
   g.rect(2, 28, 9, 3, 'y');
