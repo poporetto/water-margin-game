@@ -1,0 +1,59 @@
+{
+  "character": "npc-linwife",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-linwife-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "2433c323d7297155c7d84e5fe323c0d8d8b4e7ae068bb2a9fcb1ad122b226d21"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "d4fb651a0d0098c48854dd94c35e70dda03256c08ac57213020f9ed1ffca659a"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "106ab304fef5513169535ec8e8e33d0130d803cf2fd79aba5a12c7fed15cfc99"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "d61d36a8a8ea94aad18b286dd1ea2fb65c175a8ff79db0bf9a460289c958b1a7"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-linwife-walking.png",
+    "sha256": "94987fbb06fb25035f6139d26c3029bbdde75d15abad23970dced29008850202"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-linwife-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "rightOppositePhaseCorrection": {
+    "prompt": "right-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-opposite-phase.png"
+  },
+  "rightDirectionPhaseCorrection": {
+    "prompt": "right-direction-and-phase-correction-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-direction-phase-correction.png"
+  },
+  "rightAlphaCleanup": {
+    "prompt": "right-alpha-cleanup-prompt.txt",
+    "preservedPriorRaw": "right-raw-before-alpha-cleanup.png"
+  }
+}

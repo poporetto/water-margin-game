@@ -1,0 +1,33 @@
+{
+  "character": "dengfei",
+  "approved": "../dengfei-classic-v1",
+  "native": {
+    "front": {
+      "source": "../dengfei-classic-v1/dengfei-original.png",
+      "bounds": {
+        "left": 251,
+        "top": 71,
+        "width": 384,
+        "height": 763
+      }
+    },
+    "left": {
+      "source": "../dengfei-classic-v1/dengfei-original.png",
+      "bounds": {
+        "left": 772,
+        "top": 71,
+        "width": 253,
+        "height": 767
+      }
+    },
+    "back": {
+      "source": "../dengfei-classic-v1/dengfei-original.png",
+      "bounds": {
+        "left": 1143,
+        "top": 71,
+        "width": 384,
+        "height": 762
+      }
+    }
+  }
+}

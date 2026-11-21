@@ -1,0 +1,27 @@
+{
+  "character": "chenda",
+  "status": "review-ready",
+  "rawDirections": [
+    "front",
+    "left",
+    "right",
+    "back"
+  ],
+  "remaining": [],
+  "visualQAPassed": true,
+  "parentGameQAPending": false,
+  "revisionBaseline": "art/chenda-classic-motion-v1",
+  "revisionScope": "proportion",
+  "refinementComplete": true,
+  "proportionReview": "front whole strip revised; left/right/back retained pending full proportion comparison",
+  "parentPackedReviewPassed": true,
+  "gameQAPassed": true,
+  "selectedRevisedDirections": [
+    "front"
+  ],
+  "retainedDirections": [
+    "left",
+    "right",
+    "back"
+  ]
+}

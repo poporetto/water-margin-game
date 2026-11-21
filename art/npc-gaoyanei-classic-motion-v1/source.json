@@ -1,0 +1,41 @@
+{
+  "character": "npc-gaoyanei",
+  "standingPrefix": "gaoyanei",
+  "approved": "../npc-gaoyanei-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-gaoyanei-classic-v1/gaoyanei-original.png",
+      "bounds": {
+        "left": 137,
+        "top": 91,
+        "width": 353,
+        "height": 875
+      }
+    },
+    "left": {
+      "source": "../npc-gaoyanei-classic-v1/gaoyanei-original.png",
+      "bounds": {
+        "left": 623,
+        "top": 91,
+        "width": 272,
+        "height": 876
+      }
+    },
+    "back": {
+      "source": "../npc-gaoyanei-classic-v1/gaoyanei-original.png",
+      "bounds": {
+        "left": 1045,
+        "top": 91,
+        "width": 350,
+        "height": 877
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "fac9dc33da2ddd261880f47d51a9c05f35a1ae60a1b7fbc297bbb8ff1f022aa6",
+    "left": "853714ab5d682c33deefa9d0d841473e48d530ab2c4e35ffa50c24625dac80f5",
+    "back": "c4376795ba47c30b312bbed8918148778f6cd8b821c72b3635231bbaefb6cc64"
+  },
+  "standingSheetSHA256": "cecd98900c57095bc443bfdfd5a9c041bdaacc91ee7e0497cae5537c03c6b45d",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/gaoyanei-expressions.png"
+}

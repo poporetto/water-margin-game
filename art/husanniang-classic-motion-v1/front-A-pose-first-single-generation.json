@@ -1,0 +1,32 @@
+{
+  "character": "husanniang",
+  "method": "built-in imagegen whole full-body frame correction",
+  "raw": "front-A-pose-first-single-raw.png",
+  "prompt": "front-A-pose-first-prompt.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-7305eff1-44a6-4371-9058-d169515a87f9.png",
+  "sha256": "42815082ff21b08ef66c3d57c83f0132cb47dba37a4630f02ce6667dce6290ad",
+  "status": "selected-whole-frame",
+  "noHeadSplice": true,
+  "normalization": {
+    "method": "one uniform full-body native resolution calibration, nearest neighbour",
+    "scale": 0.5857707509881422,
+    "sourceBounds": {
+      "left": 187,
+      "top": 95,
+      "width": 615,
+      "height": 1265
+    },
+    "targetBounds": {
+      "left": 133,
+      "top": 49,
+      "width": 360,
+      "height": 741
+    },
+    "originalFrameBounds": {
+      "left": 770,
+      "top": 49,
+      "width": 320,
+      "height": 741
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "character": "gongsunsheng",
+  "approved": "../gongsunsheng-classic-v1",
+  "native": {
+    "front": {
+      "source": "../gongsunsheng-classic-v1/gongsunsheng-original.png",
+      "bounds": {
+        "left": 285,
+        "top": 76,
+        "width": 350,
+        "height": 768
+      }
+    },
+    "left": {
+      "source": "../gongsunsheng-classic-v1/gongsunsheng-original.png",
+      "bounds": {
+        "left": 763,
+        "top": 79,
+        "width": 256,
+        "height": 765
+      }
+    },
+    "back": {
+      "source": "../gongsunsheng-classic-v1/gongsunsheng-original.png",
+      "bounds": {
+        "left": 1143,
+        "top": 76,
+        "width": 350,
+        "height": 768
+      }
+    }
+  }
+}

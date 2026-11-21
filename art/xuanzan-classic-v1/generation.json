@@ -1,0 +1,24 @@
+{
+  "character": "xuanzan",
+  "method": "built-in imagegen",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a171e8-bcd9-72b2-beaa-c80ed99935cd/exec-7b5f024e-5fc2-415f-bdfc-dbcf8eecc3fc.png",
+  "status": "review-ready",
+  "standingOnly": true,
+  "name": "Xuan Zan",
+  "nativeSource": "xuanzan-original.png",
+  "selectedPrompt": "prompt-side-correction.txt",
+  "portrait": "assets/portraits/xuanzan-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "reason": "anatomical-right cheek scar hidden in left profile",
+  "visualQA": {
+    "nativeAndPacked": true,
+    "frontFaceForward": true,
+    "leftProfileBackChecked": true,
+    "identityCostumeBuildChecked": true,
+    "originalHeadProportionsChecked": true,
+    "cleanAlphaNoHaze": true,
+    "standingOnly": true,
+    "parentPackedAndGameBackgroundPassed": true
+  },
+  "packing": "One native nearest sampling of coordinate indices, then byte-exact source RGBA copying; no palette reduction"
+}

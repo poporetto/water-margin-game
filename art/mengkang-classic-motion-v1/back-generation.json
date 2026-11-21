@@ -1,0 +1,13 @@
+{
+  "tool": "built-in imagegen",
+  "prompt": "back-arms-prompt.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-0ca2a475-63ae-4257-99c2-861ce5319f02.png",
+  "nativeSha256": "9fc807fcc3172bd2d7c17fc0197a8e04d5942f135c954f9266f48d3052ec9c9b",
+  "editTarget": "back-prior-raw.png",
+  "priorGeneration": "back-prior-generation.json",
+  "referenceRoles": [
+    "previous whole directional strip: edit target",
+    "approved standing native: identity/costume/proportions",
+    "cropped gait guide: pose-only"
+  ]
+}

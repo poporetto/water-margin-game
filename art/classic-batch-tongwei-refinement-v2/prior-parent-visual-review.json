@@ -1,0 +1,216 @@
+{
+  "tongwei": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "5312c8ad0a2070247798a6b7c80c07ef1e92dc9c3eb0ff13b505ef08a229d597",
+    "sourceAudit": "export-audit-tongwei.json",
+    "notes": [
+      "All four directions and both stride phases checked against neutral at packed and actual game size.",
+      "Left B near arm corrected to oppose A; right rope remains on anatomical-left far side rather than mirrored onto near shoulder.",
+      "Frontal face stays straight; skull/body proportions and blue-gray/skin/rope tone families visually consistent.",
+      "Three exact standing neutrals, nine native frames and twelve lossless atlas cells independently audited."
+    ],
+    "checkedAt": "2026-11-01T07:21:31.691259+00:00"
+  },
+  "songwan": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "840647dac34198f74f3cb30ed88c35e154b1be550ca7b72b8f548b248a34bd3b",
+    "sourceAudit": "export-audit-songwan.json",
+    "notes": [
+      "Revised front/right scale and head/body landmarks checked at packed and game size against exact neutral.",
+      "Front/back opposite boots and arms; left near-arm phases and independently drawn right-facing row corrected.",
+      "Brown/cream tone matching inspected across all8 strides; colour-only pixel/alpha/outline audit passes.",
+      "Exact3standingneutrals and12losslessatlas cells; game4directions/bothstride phases pass."
+    ],
+    "checkedAt": "2026-11-01T12:32:37.658455+00:00"
+  },
+  "duqian": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "5f137d8a62e376476aa5ee40b8d0603d0e48b9ae3cf9c6fc49d3b3244f47111a",
+    "sourceAudit": "export-audit-duqian.json",
+    "notes": [
+      "Packed4directionatlas and actualgame all8strides inspected.",
+      "Front/back opposite boots/fists corrected; profile neararm/contact phases and anatomicalright facing consistent.",
+      "Original tall adult scale, narrow face/goatee, redtie/strap identity and russet/cream tones visually match neutral.",
+      "Colouronly audit preserves alpha/outline/geometry; exact3neutrals and12losslessatlascells pass."
+    ],
+    "checkedAt": "2026-11-01T12:37:39.536946+00:00"
+  },
+  "tongmeng": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "10e421a2f314a95b53494c794dcbc3c1df52c19a04c8e0beb15cb949f77a9743",
+    "sourceAudit": "export-audit-tongmeng.json",
+    "notes": [
+      "Corrected rearB lifts imageRIGHT sole oppositeA LEFT; front oppositeboots/fists.",
+      "Packed4directionatlas plus gameall8strides reviewed for natural limb/contact changes, truefacing, stablehead/body and olive/cream tones.",
+      "Three frozen standingneutrals, nine nativeframes and12losslessatlascells independentlyverified."
+    ],
+    "checkedAt": "2026-11-02T05:42:18.158733+00:00"
+  },
+  "xueyong": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "f8a9feb321d89491331b5b43858a0eff20fa331e9aa3dd2770029679c681b452",
+    "sourceAudit": "export-audit-xueyong.json",
+    "notes": [
+      "Packed and actualgame all8stride views checked: oppositefront/backboots/fists and profilearm/contact phases.",
+      "Narrow stubbledface, patchedrobe/gourd andoriginal slimproportions retained; earthtones close withoutcolourcorrection.",
+      "Three frozenstandingneutrals, nine nativeframes and12losslessatlascells independentlyverified."
+    ],
+    "checkedAt": "2026-11-02T05:48:38.950752+00:00"
+  },
+  "taozongwang": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "3ec46ee9b2a2f75cd33fdde079ff6ae7bebeb2df14855304601ac0fa91b92555",
+    "sourceAudit": "export-audit-taozongwang-mengkang.json",
+    "notes": [
+      "Native95%front/94%left scale calibration matcheshead/body; rightnative redraw restoresstandingheight matchingapprovedleft withoutoversizedskull.",
+      "All4directions/bothsteps checked atpacked/game size; neararms andfront/backfeet alternate.",
+      "Authorisedbrown/cream matching inspected; alpha/darkoutline/invisibleRGB preserved, exact3neutrals/12atlascells audited."
+    ],
+    "checkedAt": "2026-11-02T05:51:49.848076+00:00"
+  },
+  "songqing": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "c6164079f54ee9782234c0e5d94923f42de35b862a8a4a423de96610f4e434a9",
+    "sourceAudit": "export-audit-songqing-shien.json",
+    "notes": [
+      "Front/left96%native calibration matchesneutralhead/body withsmallnaturalbob; otherdirectionheightsstable.",
+      "All4directions/bothstridesgamechecked, oppositefront/backboots/arms andsidecontactphases.",
+      "Warmivorycream correction preservesred/goldcostume/skin detail; alpha/outline/neutrals/atlas auditpass."
+    ],
+    "checkedAt": "2026-11-03T22:07:33.865927+00:00"
+  },
+  "houjian": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "349adc1e8555a93bd8aff705ef617962b1d1fe06bcf7ed3ae44ba4473390a4d6",
+    "sourceAudit": "export-audit-houjian-mengkang-yuehe-lizhong.json",
+    "notes": [
+      "Packed atlas and all eight game stride views checked against approved neutral: opposing arm/foot contact phases, stable straight face and body proportions.",
+      "Gray-brown robe, cream measuring trim and skin tones remain consistent with standing; no colour correction needed.",
+      "Three exact standing neutrals, nine native/pre-colour frames and twelve lossless atlas cells independently verified."
+    ],
+    "checkedAt": "2026-11-03T22:19:19.264218+00:00"
+  },
+  "mengkang": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "b9c49dbba1584e0d437d87b6ce74947ac5176b18dbb9f5368e4b4e75d8b28494",
+    "sourceAudit": "export-audit-houjian-mengkang-yuehe-lizhong.json",
+    "notes": [
+      "Packed atlas and all eight game stride views checked: opposing gait, stable skull/body landmarks, true four-direction facing.",
+      "Revised full-range material colour matching keeps blue highlights/shadows consistent with standing; alpha, invisible RGB and dark outline guards independently pass.",
+      "Three exact standing neutrals, nine native/pre-colour frames and twelve lossless atlas cells independently verified."
+    ],
+    "checkedAt": "2026-11-03T22:19:19.265472+00:00"
+  },
+  "yuehe": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "ab54cf41bf8e0d5fbb6a55058181b498a3e87e888527a568bd31911751bdbb8f",
+    "sourceAudit": "export-audit-houjian-mengkang-yuehe-lizhong.json",
+    "notes": [
+      "Packed atlas and all eight actual-game stride crops checked for direction, alternating gait and stable proportions.",
+      "Teal brocade and cream tones stable, straight frontal face and compact body proportions retained.",
+      "Three exact standing neutrals, nine native/pre-colour frames and twelve lossless atlas cells independently verified."
+    ],
+    "checkedAt": "2026-11-04T03:59:55.590638+00:00"
+  },
+  "lizhong": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "4ee0d29af4c290ab5c49aa9d279e62b45fdd2216f72fec5c59657bea09e6173b",
+    "sourceAudit": "export-audit-houjian-mengkang-yuehe-lizhong.json",
+    "notes": [
+      "Packed atlas and all eight actual-game stride crops checked for direction, alternating gait and stable proportions.",
+      "Taupe costume tones stable; front skull landmark widths neutral56/52, A57/52, B57/53 px confirm consistent head scale with natural bob.",
+      "Three exact standing neutrals, nine native/pre-colour frames and twelve lossless atlas cells independently verified."
+    ],
+    "checkedAt": "2026-11-04T03:59:55.592059+00:00"
+  },
+  "shien": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "e774c756f0f580df653cb2e6cc9f21d38260c5d1fda3621c1b1387c53e56a9d5",
+    "sourceAudit": "export-audit-shien.json",
+    "notes": [
+      "Packed atlas and all eight actual-game stride crops checked for direction, alternating gait and stable proportions.",
+      "Blue/gold/cream material colour matching checked; revised CIELAB L*<=8 guard preserves source outlines exactly.",
+      "Three exact standing neutrals, nine native/pre-colour frames and twelve lossless atlas cells independently verified."
+    ],
+    "checkedAt": "2026-11-04T03:59:55.592826+00:00"
+  },
+  "chenda": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "a700e52a4bde5ad0179d909ebdf79f0e041f4f3cd37383db41002979480d5d39",
+    "sourceAudit": "export-audit-chenda.json",
+    "notes": [
+      "Packed atlas and all eight actual-game stride crops checked for direction, alternating gait and stable proportions.",
+      "Ochre/brown/red costume tones stable; broad adult face/body landmarks and headband identity retained.",
+      "Three exact standing neutrals, nine native/pre-colour frames and twelve lossless atlas cells independently verified."
+    ],
+    "checkedAt": "2026-11-04T03:59:55.593856+00:00"
+  },
+  "gongwang": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "c09949e1a5cd71223235ecc924f18d77ebea43c6791eb3fe73868d61f4d7d0a6",
+    "sourceAudit": "export-audit-gongwang.json",
+    "notes": [
+      "Packed atlas and all eight actual-game stride crops checked; opposite front/back feet/arms and side contact phases.",
+      "Helmet/skull, armoured torso and body proportions consistent with neutral; metal, olive cloth and cream trim tones stable.",
+      "Three exact neutrals, nine native frames and twelve lossless atlas cells independently audited."
+    ],
+    "checkedAt": "2026-11-04T04:00:59.440904+00:00"
+  },
+  "yangchun": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "76f087bb73c41971fe22839c0edd2dfdd089f5a3071b6d5601d539e424a3d2e9",
+    "sourceAudit": "export-audit-yangchun.json",
+    "notes": [
+      "Packed atlas and all eight actual-game strides reviewed: opposite boots/arms and independent right-facing art.",
+      "Corrected v2 frontal face remains straight with stable skull/torso proportions; pale robe and slate trim tones match standing.",
+      "Three exact standing neutrals, nine native frames and twelve lossless atlas cells independently verified."
+    ],
+    "checkedAt": "2026-11-04T06:00:42.972447+00:00"
+  },
+  "dingdesun": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "52317d1356a058d744d4f12304a7433493916a7a2b21cedba28f9aaa70336311",
+    "sourceAudit": "export-audit-dingdesun.json",
+    "notes": [
+      "Packed atlas and all eight actual-game strides reviewed for opposing gait and true facing.",
+      "Anatomical right cheek scar remains front screen-left/right profile, absent left; helmet/skull/armour proportions and bronze/green tones match neutral.",
+      "Three exact standing neutrals, nine native frames and twelve lossless atlas cells independently verified."
+    ],
+    "checkedAt": "2026-11-04T06:04:21.678320+00:00"
+  },
+  "zhoutong": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "3b1bbc9a4350d6ffa61f8ed109c1082885a1fb430244518725c4486a40237bf8",
+    "sourceAudit": "export-audit-zhoutong.json",
+    "notes": [
+      "Packed atlas and all eight actual-game strides reviewed; front/back opposite boots/arms, sides near-arm/contact alternation.",
+      "Corrected v2 frontal face stays straight; broad compact proportions and red/cream/skin tones remain stable.",
+      "Replacement native left strip clean; right zero-dx placement avoids clipping and retains readable game alignment.",
+      "Three exact mixed-v2/v1 standing neutrals, nine native frames and twelve lossless atlas cells independently verified."
+    ],
+    "checkedAt": "2026-11-04T06:15:36.903447+00:00"
+  },
+  "caozheng": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "3fd871eec333cd3fbc48c0d837835dfd4e1c13c6de8ae870f87f24556d55da2f",
+    "sourceAudit": "export-audit-caozheng.json",
+    "notes": [
+      "Packed atlas and all eight actual-game strides reviewed for opposite gait phases and four true facings.",
+      "Broad adult skull, torso/apron and approved scale retained; cream shirt, rust sash and charcoal apron tones remain consistent.",
+      "Three exact neutrals, nine native frames and twelve lossless atlas cells independently verified."
+    ],
+    "checkedAt": "2026-11-04T06:19:15.532142+00:00"
+  },
+  "zhengtianshou": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "c4608086c5c5a19da6ed9a458734709e3afab29293cb644aca8007e2042519ca",
+    "sourceAudit": "export-audit-zhengtianshou.json",
+    "notes": [
+      "Packed atlas and all eight actual-game stride views checked; front B corrected for opposite fist/boot, all four gait rows read clearly.",
+      "Lavender brocade and cream trim matched per material over shadow/midtone/highlight ranges; original face/body proportions preserved.",
+      "Final source CIELAB L*<=8 guard restores dark outlines exactly, with all alpha and invisible RGB unchanged.",
+      "Three exact standing neutrals, nine native/pre-colour frames and twelve lossless atlas cells independently verified."
+    ],
+    "checkedAt": "2026-11-04T06:25:48.826494+00:00"
+  }
+}

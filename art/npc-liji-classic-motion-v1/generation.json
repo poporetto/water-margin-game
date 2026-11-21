@@ -1,0 +1,51 @@
+{
+  "character": "npc-liji",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-liji-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "042d4b9c6bd8f2131954fc9287148b4a515ca32ea89b9e47cd153b0b9f106878"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "ceffbc8370de3e86bcda85ba802d9872fa3c70b94940caf05df7708ba0d55180"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "cbfc1e751c41c1ab3b7cfff87f4b16aeb9cbbc5add8acc05206ff27baa9f9126"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "e78fdd276cefaf063c03d21a8238699a63e877422cdbe8fb01a72fa9ec9a3823"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-liji-walking.png",
+    "sha256": "8cd5bbbe32f8caf856aec99e78a03dedf7c7636e0c7bd30da5de5a74750aa68f"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-liji-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "rightNeutralCorrection": {
+    "prompt": "right-neutral-correction-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-neutral-correction.png"
+  }
+}

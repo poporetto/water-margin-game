@@ -1,0 +1,190 @@
+{
+  "ready": true,
+  "partyWalks": 20,
+  "npcStandingSets": 3,
+  "npcWalks": 2,
+  "validatedWalkingFrames": 264,
+  "exactStandingNeutrals": 66,
+  "generator": "built-in imagegen",
+  "checks": [
+    {
+      "id": "npc-hanbolong",
+      "sheetSha256": "597beabe29818ace76c5e9388f208e296e1e848be4b2f272a92da4c25477e89b",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {},
+      "contact": "art/classic-final-field-sprites-v1/candidates/npc-hanbolong/npc-hanbolong-game-contact.png"
+    },
+    {
+      "id": "npc-ouyang",
+      "sheetSha256": "691cfba1ddc23beda380cf1718f4699cfb37da3192487e92808447ebb8d43896",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {},
+      "contact": "art/classic-final-field-sprites-v1/candidates/npc-ouyang/npc-ouyang-game-contact.png"
+    },
+    {
+      "id": "tanglong",
+      "sheetSha256": "3aaea31bb464c84f7ef0cb5a6613c3aa8602f95dd9417fabdc852a441c64dfab",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {
+        "front": "front-revision-original.png"
+      },
+      "contact": "art/classic-final-field-sprites-v1/candidates/tanglong/tanglong-game-contact.png"
+    },
+    {
+      "id": "duxing",
+      "sheetSha256": "b7c4ddcdad92f013e820d3f17fb8573a2ddd95cd60451d8fb8ecf80cdc4259cc",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {},
+      "contact": "art/classic-final-field-sprites-v1/candidates/duxing/duxing-game-contact.png"
+    },
+    {
+      "id": "zouyuan",
+      "sheetSha256": "9847f561ead8f603704692267a12c8b2194cebdc94909dc8a00e7628426eaeec",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {
+        "front": "front-revision-v2-original.png"
+      },
+      "contact": "art/classic-final-field-sprites-v1/candidates/zouyuan/zouyuan-game-contact.png"
+    },
+    {
+      "id": "zourun",
+      "sheetSha256": "26238b0c4ac9eb7094179bbebdb2ec9ed6e2795369b4c8d93024575a99b64cca",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {
+        "front": "front-revision-original.png"
+      },
+      "contact": "art/classic-final-field-sprites-v1/candidates/zourun/zourun-game-contact.png"
+    },
+    {
+      "id": "zhugui",
+      "sheetSha256": "2124f2cfd9aaaef7e835f777ef627ec4078657759b1a3c7538d3a9b3511c90e4",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {},
+      "contact": "art/classic-final-field-sprites-v1/candidates/zhugui/zhugui-game-contact.png"
+    },
+    {
+      "id": "zhufu",
+      "sheetSha256": "0d8395bdd2ce6d5a32b2f005aa5d08d4d1679fa4221174febccfb42d956f7c22",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {},
+      "contact": "art/classic-final-field-sprites-v1/candidates/zhufu/zhufu-game-contact.png"
+    },
+    {
+      "id": "caifu",
+      "sheetSha256": "731b4b508d9fa473b890a92355703bd94d930c5b5ae813bbe0cb50270a7289ef",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {
+        "front": "front-revision-original.png",
+        "left": "left-revision-original.png",
+        "right": "right-revision-v2-original.png"
+      },
+      "contact": "art/classic-final-field-sprites-v1/candidates/caifu/caifu-game-contact.png"
+    },
+    {
+      "id": "caiqing",
+      "sheetSha256": "1af3d0001871af6660c4d8becfd2c58609c2dc0f5bfc8ac5faf34494543c77cf",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {},
+      "contact": "art/classic-final-field-sprites-v1/candidates/caiqing/caiqing-game-contact.png"
+    },
+    {
+      "id": "lili",
+      "sheetSha256": "dbbf1171cb334e4f6d89a51687fac9c61d73b0009aae30164b0213ed2d417029",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {
+        "right": "right-revision-original.png"
+      },
+      "contact": "art/classic-final-field-sprites-v1/candidates/lili/lili-game-contact.png"
+    },
+    {
+      "id": "liyun",
+      "sheetSha256": "105ccfaa41bba8f26aa188cf36e853fbed7178e0dc41fff0ef94366539ef1e20",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {
+        "front": "front-revision-v2-original.png",
+        "back": "back-revision-original.png"
+      },
+      "contact": "art/classic-final-field-sprites-v1/candidates/liyun/liyun-game-contact.png"
+    },
+    {
+      "id": "jiaoting",
+      "sheetSha256": "da96be84cb5accd5e7b465774c5d3b0854cb3e06b8b6e9759071351b1bf6bc01",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {
+        "front": "front-revision-original.png"
+      },
+      "contact": "art/classic-final-field-sprites-v1/candidates/jiaoting/jiaoting-game-contact.png"
+    },
+    {
+      "id": "shiyong",
+      "sheetSha256": "4f77ccfb4cfa79703c2e85d99f7d5300fbaf8d2f670b4754a11019d0b17d39c1",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {},
+      "contact": "art/classic-final-field-sprites-v1/candidates/shiyong/shiyong-game-contact.png"
+    },
+    {
+      "id": "sunxin",
+      "sheetSha256": "d4bde636c0ab8e07e6782866cc86dd7d24b73248ee60c05e0c1909951921bebb",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {
+        "front": "front-revision-original.png"
+      },
+      "contact": "art/classic-final-field-sprites-v1/candidates/sunxin/sunxin-game-contact.png"
+    },
+    {
+      "id": "gudasao",
+      "sheetSha256": "fb9e20d6d685924a75d319e6a6f511a2faa724400e6a884cc75b0dd076da8743",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {
+        "front": "front-revision-original.png"
+      },
+      "contact": "art/classic-final-field-sprites-v1/candidates/gudasao/gudasao-game-contact.png"
+    },
+    {
+      "id": "zhangqing2",
+      "sheetSha256": "6a872a2e5918334a13331ac85cf796ff4880fa17dabcef650ae512034d3c7ccb",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {},
+      "contact": "art/classic-final-field-sprites-v1/candidates/zhangqing2/zhangqing2-game-contact.png"
+    },
+    {
+      "id": "sunerniang",
+      "sheetSha256": "cb9d83e9a264f18888df22dbe630a577d0d67783dd140bddf61d0ff99954c7bd",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {},
+      "contact": "art/classic-final-field-sprites-v1/candidates/sunerniang/sunerniang-game-contact.png"
+    },
+    {
+      "id": "wangdingliu",
+      "sheetSha256": "983525ae34b4c02ae12b6d73c2aadd7e4477cf469fcd8cdfaa7982d9dd01fab7",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {},
+      "contact": "art/classic-final-field-sprites-v1/candidates/wangdingliu/wangdingliu-game-contact.png"
+    },
+    {
+      "id": "yubaosi",
+      "sheetSha256": "2589d043f076e41c7224a10614174ef2f6f188839ae1e28b3f86ecdf9a1cd435",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {
+        "front": "front-revision-original.png"
+      },
+      "contact": "art/classic-final-field-sprites-v1/candidates/yubaosi/yubaosi-game-contact.png"
+    },
+    {
+      "id": "duanjingzhu",
+      "sheetSha256": "ca993fe23b39cce837b6f37b25e3ef7c84e7a8ed96e41824ba0fd72168b37974",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {
+        "front": "front-revision-v2-original.png"
+      },
+      "contact": "art/classic-final-field-sprites-v1/candidates/duanjingzhu/duanjingzhu-game-contact.png"
+    },
+    {
+      "id": "qiongying",
+      "sheetSha256": "9f29f1e047c652930383a4cd8dc14a65a57851db53c223f47af76f114facc2fd",
+      "original": "walk-guided-original.png",
+      "selectedRevisions": {},
+      "contact": "art/classic-final-field-sprites-v1/candidates/qiongying/qiongying-game-contact.png"
+    }
+  ]
+}

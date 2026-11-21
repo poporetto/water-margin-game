@@ -1,0 +1,41 @@
+{
+  "character": "huangxin",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "reviewed",
+      "sha256": "582e0a97e2ce35b76b781ad45b95c73c0a3b1e78da23f7b367bf78b62ffb2aca"
+    },
+    "right": {
+      "status": "reviewed",
+      "sha256": "ad731062709d0de91f43417a7a90574da1b47c77706a52268164cc445bb27609"
+    },
+    "left": {
+      "status": "reviewed",
+      "sha256": "cbfda0f16df6ee69f7eb27caf904f9db2778f28dd29c1227242c59a63479710b"
+    },
+    "back": {
+      "status": "reviewed",
+      "sha256": "1ea6fe4771731e4accaef87c2f107299c49b9226643a6d2ea2667d1be2b18e6b"
+    }
+  },
+  "parentReview": "../classic-batch-next20-motion-v1/parent-visual-review.json",
+  "pendingCorrections": [],
+  "visualQA": {
+    "native": true,
+    "packed": true,
+    "directions": [
+      "front",
+      "left",
+      "right",
+      "back"
+    ],
+    "checks": [
+      "opposing arm and leg phases",
+      "same identity and head/body proportions",
+      "original material hue and luminance family",
+      "visible alpha clean and silhouettes unclipped",
+      "exact original front/left/back neutral PNGs"
+    ]
+  }
+}

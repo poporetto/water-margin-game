@@ -1,0 +1,43 @@
+{
+  "scale": 0.2868525896414343,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "npc-liji",
+      "source": "npc-liji-original.png",
+      "bounds": [
+        {
+          "left": 301,
+          "top": 66,
+          "width": 286,
+          "height": 753
+        },
+        {
+          "left": 771,
+          "top": 66,
+          "width": 255,
+          "height": 753
+        },
+        {
+          "left": 1190,
+          "top": 66,
+          "width": 283,
+          "height": 753
+        }
+      ],
+      "sourceSize": [
+        1774,
+        887
+      ]
+    }
+  ]
+}

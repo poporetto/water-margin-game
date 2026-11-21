@@ -1,0 +1,28 @@
+{
+  "character": "lizhong",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "review-ready",
+      "source": "front-raw.png"
+    },
+    "left": {
+      "status": "review-ready",
+      "source": "left-raw.png"
+    },
+    "right": {
+      "status": "review-ready",
+      "source": "right-raw.png"
+    },
+    "back": {
+      "status": "review-ready",
+      "source": "back-raw.png"
+    }
+  },
+  "colourOnlyAuthorization": true,
+  "validation": "validation.json",
+  "review": "Root all 8 game views and independent source/neutral/atlas audit passed; face/skull widths within 1-2px of neutral. Frozen.",
+  "visualQAPassed": true,
+  "parentGameQAPending": false,
+  "parentReview": "Root packed/source/game review passed 4 November 2026. Frozen selected sheet."
+}

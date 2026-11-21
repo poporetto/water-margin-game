@@ -1,0 +1,51 @@
+{
+  "character": "npc-zhangsan",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-zhangsan-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "8811f3a899a1ee5c2ce6d3df92e78e32fdfa1e7ea294f55b6d8d6412da67ecbf"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "ec4ca07efb0bcd7db7bd3456e0d8af924897a5b18c1997f565585873a7941167"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "2eee0e7d6009c1ba8fd540523ecc62c998046efdf75f19a2fb8cb1a512e7e93e"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "fc24e791533ca2f6dc8b1d4421c721b8ead2c51757f6ff5e1e7f780c2a3ecec7"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-zhangsan-walking.png",
+    "sha256": "9ee4e0ad22cace22fce22d0772c47e9a8c2fad320315b5aa019031784650492b"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-zhangsan-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "rightNeutralCorrection": {
+    "prompt": "right-neutral-correction-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-neutral-correction.png"
+  }
+}

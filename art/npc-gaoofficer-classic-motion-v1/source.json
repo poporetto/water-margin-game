@@ -1,0 +1,41 @@
+{
+  "character": "npc-gaoofficer",
+  "standingPrefix": "npc-gaoofficer",
+  "approved": "../npc-gaoofficer-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-gaoofficer-classic-v1/npc-gaoofficer-original.png",
+      "bounds": {
+        "left": 273,
+        "top": 54,
+        "width": 301,
+        "height": 766
+      }
+    },
+    "left": {
+      "source": "../npc-gaoofficer-classic-v1/npc-gaoofficer-original.png",
+      "bounds": {
+        "left": 760,
+        "top": 54,
+        "width": 259,
+        "height": 766
+      }
+    },
+    "back": {
+      "source": "../npc-gaoofficer-classic-v1/npc-gaoofficer-original.png",
+      "bounds": {
+        "left": 1194,
+        "top": 54,
+        "width": 300,
+        "height": 766
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "1266f38e76d60560ff43ec205ff83bd17987856d79be723150150934b5b2e71d",
+    "left": "dafa183ef73f12d308407f296d554107208aa7d4ccd1e380cc55317326dc9c59",
+    "back": "a5a2148bfc1dfaeee69013667039321cfa29fd9b8814c870b17e9097e674fb34"
+  },
+  "standingSheetSHA256": "745ebad363f9ec54d6fd83cefe318774743e95cc1de4247bddbf2156c48d7e18",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/gaoofficer-expressions.png"
+}

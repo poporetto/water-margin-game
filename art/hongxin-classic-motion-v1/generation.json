@@ -1,0 +1,81 @@
+{
+  "character": "hongxin",
+  "method": "built-in image_gen whole directional strips and focused whole-strip corrections",
+  "approvedInputs": {
+    "character": "hongxin",
+    "approved": "../hongxin-classic-v2",
+    "native": {
+      "front": {
+        "source": "../hongxin-classic-v2/hongxin-original.png",
+        "bounds": {
+          "left": 71,
+          "top": 60,
+          "width": 466,
+          "height": 909
+        }
+      },
+      "left": {
+        "source": "../hongxin-classic-v2/hongxin-original.png",
+        "bounds": {
+          "left": 618,
+          "top": 62,
+          "width": 307,
+          "height": 910
+        }
+      },
+      "back": {
+        "source": "../hongxin-classic-v2/hongxin-original.png",
+        "bounds": {
+          "left": 1000,
+          "top": 60,
+          "width": 466,
+          "height": 909
+        }
+      }
+    }
+  },
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-qa-correction-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a168c2-f057-7373-b16b-33fd35a3a26e/exec-1fbc6cb0-0c66-48f5-adc1-8d1d417d8a01.png",
+      "sha256": "ca7b1279da609247ba95339b32f5c8b9351d4b54ba689e7c2924861c10ffccc7"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a168c2-f057-7373-b16b-33fd35a3a26e/exec-d421dd3e-f1b3-49cf-806f-85e809c3c7fe.png",
+      "sha256": "9d0281a7773cff2ff5092d664aa0a58c02783a0e55a5fe82f03d6a4bd9d09eb2"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a168c2-f057-7373-b16b-33fd35a3a26e/exec-6849f2dd-38ea-4144-9954-3ceb59d4cd48.png",
+      "sha256": "f8df0a929f4dd6573502fa0e3ca5c7a4745253cf73c9a67c05a433cc4bd0c731"
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-qa-correction-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a168c2-f057-7373-b16b-33fd35a3a26e/exec-f53e305c-f760-4046-bfd1-2b93a409e2be.png",
+      "sha256": "927b0d5f37de0536c5cecb8d1899dce8f0111168c6ec1d98d9efa0dba0815213"
+    }
+  },
+  "archive": [
+    {
+      "raw": "back-raw-before-qa-correction.png",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a168c2-f057-7373-b16b-33fd35a3a26e/exec-38de6f75-e3ae-4444-8202-ada46a28ed58.png",
+      "sha256": "38ea4135e5c8e85b5b8bf4af7219a99362a033766fa07f2e743b5d860d2fe250"
+    },
+    {
+      "raw": "front-raw-before-qa-correction.png",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a168c2-f057-7373-b16b-33fd35a3a26e/exec-9e304be7-3ccb-471a-9c79-a42e09a0e310.png",
+      "sha256": "bdc021159e4395e9584810631b5fd7a9a4cf1631b42fc216754753c19db5693e"
+    },
+    {
+      "raw": "front-raw-superseded-outfit.png",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a168c2-f057-7373-b16b-33fd35a3a26e/exec-5b12c222-329e-4dee-bf54-84dc7c2205c3.png",
+      "sha256": "b2f1ca5b4ab06fd8612e1ba37d78d6e2d0829f17b6f05b9954f76a334b930a78"
+    }
+  ],
+  "neutralPolicy": "Exact approved front/left/back PNGs retained. Separately authored right. No recolouring, head splices or palette reduction."
+}

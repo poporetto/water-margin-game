@@ -1,0 +1,44 @@
+{
+  "character": "npc-zhangbao",
+  "standingPrefix": "zhangbao",
+  "approved": "../../../npc-zhangbao-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-zhangbao-classic-v1/zhangbao-original.png",
+      "bounds": {
+        "left": 92,
+        "top": 106,
+        "width": 356,
+        "height": 887
+      }
+    },
+    "left": {
+      "source": "../../../npc-zhangbao-classic-v1/zhangbao-original.png",
+      "bounds": {
+        "left": 592,
+        "top": 107,
+        "width": 277,
+        "height": 886
+      }
+    },
+    "back": {
+      "source": "../../../npc-zhangbao-classic-v1/zhangbao-original.png",
+      "bounds": {
+        "left": 994,
+        "top": 107,
+        "width": 359,
+        "height": 886
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "05bf62c81a5a0ba6e753da9e3d434deedc502ed4528eb738aa619ead66aa0f33",
+    "left": "b931460e87c7d4113545864a4167329b5031bd10fb2622cf0eba834d9a09d9c1",
+    "back": "895671b5791c67551370521aeb6e7511c081da6ff49d6932e3c6a9072d4c582a"
+  },
+  "standingSheetSHA256": "2a16fa5e77a02d41c1a12c9ffda50c8d07a5b9ab6014017dfb7867735c8fee97",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-repair-original.png"
+  }
+}

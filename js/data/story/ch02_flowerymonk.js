@@ -515,8 +515,16 @@
   ]);
   // Shi Jin on the road below Waguan: talk to him, or walk into the clearing, and he comes at you
   async function shijinOnRoad(s) {
+      // he steps out from among the pines and bars the road, and Zhishen turns to him
+      var px = WM.state.x, py = WM.state.y, right = px <= 20;
+      if (Math.abs(20 - px) + Math.abs(24 - py) > 2) await s.walkTo('ch2_shijin', px + (right ? 2 : -2), py, { run: true });
+      s.face('ch2_shijin', right ? 'left' : 'right'); s.face('player', right ? 'right' : 'left');
       await s.say('shijin:angry', 'You there, monk! Whatever you carry, set it down on the road, and go on your way.');
       await s.duel('lu_shijin', { canLose: true });
+      // the two know each other's voices in the middle of the bout
+      await s.emote('player', '!');
+      await s.say('luzhishen', 'Hold! That voice — I know that voice. Aren\'t you Shi Jin, the Nine Dragons, who drank with me in Weizhou?');
+      await s.say('shijin:shock', '...Major Lu?! With a shaved head, and in a monk\'s robe? I took you for a stranger!');
       await s.say('shijin', 'Brother! After we parted at Weizhou, I went to Yan\'an to look for Master Wang and never found him. My money ran out, so I\'ve been... borrowing from travellers on the road.');
       await s.say('luzhishen', 'Ha! And I have been a monk. Here — do you have anything to eat? I\'ve had nothing all day.');
       await s.narrate('Shi Jin brought out dried meat and flatbread, and Zhishen ate it all. Then he told Shi Jin about the Waguan Monastery and the two villains.');

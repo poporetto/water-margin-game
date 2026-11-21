@@ -1,0 +1,42 @@
+{
+  "character": "npc-yanpoxi",
+  "standingPrefix": "yanpoxi",
+  "approved": "../../../npc-yanpoxi-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-yanpoxi-classic-v1/yanpoxi-original.png",
+      "bounds": {
+        "left": 138,
+        "top": 76,
+        "width": 318,
+        "height": 887
+      }
+    },
+    "left": {
+      "source": "../../../npc-yanpoxi-classic-v1/yanpoxi-original.png",
+      "bounds": {
+        "left": 620,
+        "top": 76,
+        "width": 283,
+        "height": 887
+      }
+    },
+    "back": {
+      "source": "../../../npc-yanpoxi-classic-v1/yanpoxi-original.png",
+      "bounds": {
+        "left": 1065,
+        "top": 76,
+        "width": 326,
+        "height": 887
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "505d418a8c4f34f92c8811140a4f6210e55b584bb593c8f0491b8566bbc790ca",
+    "left": "bcd5642f6c47a17dd90db0e47e94ba47c6f5b126647976fee6097ee4960fc7cd",
+    "back": "b4bf336034c297640519c19aae7e6fd4fc935fce1ce48888a6f453808951d989"
+  },
+  "standingSheetSHA256": "ce6a4a47d7b323c50b9a99fa78c9fa6ad736321eb4bf419dae3e6143e16429f0",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

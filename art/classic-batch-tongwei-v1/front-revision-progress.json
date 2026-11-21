@@ -1,0 +1,19 @@
+{
+  "status": "review-ready",
+  "request": "Straighten Yang Chun and Zhou Tong front faces; preserve original side/back views and all other characters.",
+  "characters": [
+    "yangchun",
+    "zhoutong"
+  ],
+  "method": "builtin imagegen full-body front correction, original left/back PNGs retained",
+  "productionInstalled": false,
+  "selectedFolders": [
+    "yangchun-classic-v2",
+    "zhoutong-classic-v2"
+  ],
+  "leftBackByteExact": true,
+  "other18DesignsUnchanged": true,
+  "previous74WalkingSetsUnchanged": true,
+  "browserErrors": [],
+  "comparison": "front-face-comparison.html"
+}

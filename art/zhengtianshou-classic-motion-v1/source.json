@@ -1,0 +1,33 @@
+{
+  "character": "zhengtianshou",
+  "approved": "../zhengtianshou-classic-v1",
+  "native": {
+    "front": {
+      "source": "../zhengtianshou-classic-v1/zhengtianshou-original.png",
+      "bounds": {
+        "left": 234,
+        "top": 22,
+        "width": 362,
+        "height": 837
+      }
+    },
+    "left": {
+      "source": "../zhengtianshou-classic-v1/zhengtianshou-original.png",
+      "bounds": {
+        "left": 744,
+        "top": 26,
+        "width": 324,
+        "height": 833
+      }
+    },
+    "back": {
+      "source": "../zhengtianshou-classic-v1/zhengtianshou-original.png",
+      "bounds": {
+        "left": 1181,
+        "top": 21,
+        "width": 347,
+        "height": 838
+      }
+    }
+  }
+}

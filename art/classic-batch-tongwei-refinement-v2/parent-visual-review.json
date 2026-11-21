@@ -1,0 +1,129 @@
+{
+  "houjian": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "66367936c28ad693b9424f0e5e4cdfce2aa69f500130db2248fb212538a4312c",
+    "sourceAudit": "revision-audit-houjian.json",
+    "notes": [
+      "Packed atlas and all eight standing/previous/revised game strides inspected at equal world scale.",
+      "Representative brown cloth and ivory trim corrected over shadow/midtone/highlight ranges; right uses approved left material tones.",
+      "Original pose geometry/alpha/dark outlines, three neutral PNGs, twelve atlas cells and all frozen v1 files independently verified."
+    ],
+    "checkedAt": "2026-11-04T11:02:38.311300+00:00"
+  },
+  "yangchun": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "fd186bf7cd43890cc5aaa27b8e1b32af12b6d933c07756c412c88d3246e45589",
+    "sourceAudit": "revision-audit-yangchun.json",
+    "notes": [
+      "Packed atlas and all eight standing/previous/revised game stride views inspected at equal world scale.",
+      "Ivory robe and slate trim independently matched by representative anatomical material samples; right uses approved left tones.",
+      "Corrected front face and geometry retained; alpha/invisible/dark outlines, exact3neutrals,12atlascells and allv1 files independently checked."
+    ],
+    "checkedAt": "2026-11-04T20:42:28.002664+00:00"
+  },
+  "songwan": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "de8ee61effda2b343883ba58546f8b517c3b6d193830815ffcb446f3ad02c080",
+    "sourceAudit": "revision-audit-songwan-duqian-taozongwang-tongwei-tongmeng.json",
+    "notes": [
+      "All eight standing/previous/revised game phases checked; final separate face/hand, upper/lower brown cloth and cream correction reduces pale skin/cuffs.",
+      "Front skin median now matches standing [230,161,102]; right materials use approved left reference. Exact geometry/alpha/outline protected.",
+      "Independent native/pre-colour, exact neutral/alpha/invisible/dark-outline,12atlas cells and all frozenv1 files verified."
+    ],
+    "checkedAt": "2026-11-05T02:26:50.227828+00:00"
+  },
+  "taozongwang": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "508d6a97e1ff488b22dca5a9fa36697c912fee341dfca1c84e2be6e8bdd13ec0",
+    "sourceAudit": "revision-audit-songwan-duqian-taozongwang-tongwei-tongmeng.json",
+    "notes": [
+      "All eight three-way game phases checked; whole-native redraw restores profile skull/torso ratio while retaining opposing gait.",
+      "Head-row widths front neutral55/56/49 vs strides54/53/43; left52/50/49 vs49/46/49; right48\u201349/45\u201347/48\u201349. Belt landmarks within1\u20135px.",
+      "Front skin highlights corrected to neutral Luma q90=171, cream mid/high now close; original three neutrals frozen.",
+      "Independent native/pre-colour, exact neutral/alpha/invisible/dark-outline,12atlas cells and all frozenv1 files verified."
+    ],
+    "checkedAt": "2026-11-05T02:26:50.228847+00:00"
+  },
+  "duqian": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "f492920bba686a1bd2eebcdc06628c64fa8c0c8ad13d67e58da0bb22618d62b7",
+    "sourceAudit": "revision-audit-songwan-duqian-taozongwang-tongwei-tongmeng.json",
+    "notes": [
+      "Packed atlas and all eight standing/previous/revised game phases reviewed.",
+      "Separate upper/lower russet cloth, cream, face and hand tones now closer approved reference; authored right uses approved left material ranges.",
+      "Tone-only geometry/alpha/invisible/dark outlines, exact3neutrals,12atlascells and allfrozenv1 files verified independently."
+    ],
+    "checkedAt": "2026-11-05T02:28:57.246485+00:00"
+  },
+  "xueyong": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "954469ca1f48dd7e51f09695e1802db9969da0a20cc70305153c0a25621b9682",
+    "sourceAudit": "revision-audit-tongwei-tongmeng-chenda-xueyong.json",
+    "notes": [
+      "All eight standing/previous/revised game phases and packed atlas inspected.",
+      "Whole-native profile redraw reduces expanded skull/cheek width toward standing while retaining slim torso, patches, gourd and four-direction gait.",
+      "Left skull rows neutral53/59/60/58 vs A49/56/54/53, B51/56/55/53; right near neutral51/51/56/56 with strides52\u201353/53/59\u201360/59\u201360.",
+      "Olive/cream/skin corrected from untouched sources; exact3neutrals, protected alpha/invisible/dark outlines, native samples,12atlascells and allfrozenv1 files independently pass."
+    ],
+    "checkedAt": "2026-11-05T02:38:22.378245+00:00"
+  },
+  "tongwei": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "be53dbb974200f62c4c25814bc15bb9d719e17cb040a3d1ad3792afd19526010",
+    "sourceAudit": "revision-audit-tongwei-tongmeng-chenda-xueyong.json",
+    "notes": [
+      "All eight standing/previous/revised game stride crops inspected at equal world scale.",
+      "Whole-native left profile revised to restore skull/collar-to-belt relation; retained front/right/back compared to original neutral without further alteration.",
+      "Exact3neutrals/nativeRGBA/12atlascells and frozenv1 files independently checked; allfourdirection gait retained."
+    ],
+    "checkedAt": "2026-11-05T02:42:39.585338+00:00"
+  },
+  "tongmeng": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "924ba38ba3761c51caa031ccaceda0002d41dc5d0ce6187fcc72190f6da5f2c0",
+    "sourceAudit": "revision-audit-tongwei-tongmeng-chenda-xueyong.json",
+    "notes": [
+      "All eight standing/previous/revised game stride crops inspected at equal world scale.",
+      "Whole-native left profile corrects cranial bulk; front/back shoulder/sleeve mass revised toward standing. Retained right row reviewed as consistent.",
+      "Left upper face width34/35px vs neutral34; rejected31px overnarrow edit preserved separately.",
+      "Exact3neutrals/nativeRGBA/12atlascells and frozenv1 files independently checked; allfourdirection gait retained."
+    ],
+    "checkedAt": "2026-11-05T02:42:39.586436+00:00"
+  },
+  "chenda": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "29374584f842e7e8cd9fde88713911a419c6b2ef03e58cc1502dff75d9a2025e",
+    "sourceAudit": "revision-audit-tongwei-tongmeng-chenda-xueyong.json",
+    "notes": [
+      "All eight standing/previous/revised game stride crops inspected at equal world scale.",
+      "Whole-native front redraw restores broad stocky vest/ochre shoulder mass toward neutral; head size and opposite arm/boot phases retained.",
+      "Original side/back rows compared to neutral and retained.",
+      "Exact3neutrals/nativeRGBA/12atlascells and frozenv1 files independently checked; allfourdirection gait retained."
+    ],
+    "checkedAt": "2026-11-05T02:42:39.587239+00:00"
+  },
+  "songqing": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "7b11c28985c796743a07e33f592f2a0e08ef94bccdea82ff7648fbeeab8108c6",
+    "sourceAudit": "revision-audit-songqing.json",
+    "notes": [
+      "All eight equal-scale standing/previous/revised game phases and final packed atlas inspected.",
+      "Whole-native four-direction redraw restores neutral skull and torso proportions; separate woven-gold and red-highlight tone matching reduces bright gait patches.",
+      "Gold front q90 128 matches neutral128; back123\u2013125 vs129. Red front highlights126 vs neutral127.",
+      "Exact three neutrals, native/pre-colour samples, alpha/invisible/dark outlines, twelve atlas cells and frozen v1 independently passed."
+    ],
+    "checkedAt": "2026-11-05T08:14:58.837771+00:00"
+  },
+  "gongwang": {
+    "status": "packed-review-passed",
+    "sheetSHA256": "70ed64916706ff98c52041b47e75cacb59190774ecaebd8320d8d2d7cc9091d3",
+    "sourceAudit": "revision-audit-gongwang.json",
+    "notes": [
+      "Packed atlas and all eight equal-scale standing/previous/revised game phases inspected.",
+      "Whole-native front strip keeps centered nose/chin and equal cheek visibility while retaining natural small bob and opposite arm/boot phases.",
+      "Separate skin, grey armour, olive fabric and ivory tone correction matches standing material levels across four directions.",
+      "Exact three neutrals, native/pre-colour sampling, alpha/invisible/dark outlines, twelve atlas cells and frozen v1 independently pass."
+    ],
+    "checkedAt": "2026-11-05T08:21:50.782923+00:00"
+  }
+}

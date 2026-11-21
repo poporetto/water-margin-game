@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-10-29T03:47:56.528Z",
+  "frames": [
+    {
+      "direction": "front",
+      "width": 192,
+      "height": 256,
+      "alphaBounds": [
+        48,
+        27,
+        143,
+        254
+      ],
+      "edgePixels": 0
+    },
+    {
+      "direction": "left",
+      "width": 192,
+      "height": 256,
+      "alphaBounds": [
+        57,
+        27,
+        134,
+        254
+      ],
+      "edgePixels": 0
+    },
+    {
+      "direction": "back",
+      "width": 192,
+      "height": 256,
+      "alphaBounds": [
+        48,
+        27,
+        143,
+        254
+      ],
+      "edgePixels": 0
+    }
+  ],
+  "checks": {
+    "nativeTransparency": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundDimensions": true,
+    "atlasDimensions": true,
+    "repeatedStandingRowsIdentical": true,
+    "rightRowBlank": true
+  },
+  "native": {
+    "width": 1774,
+    "height": 887,
+    "transparentPixels": 1134409,
+    "solidPixels": 394553
+  }
+}

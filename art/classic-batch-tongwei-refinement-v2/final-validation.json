@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "checkedAt": "2026-11-05T08:31:53.427584+00:00",
+  "reviewed": [
+    "houjian",
+    "yangchun",
+    "songwan",
+    "taozongwang",
+    "duqian",
+    "xueyong",
+    "tongwei",
+    "tongmeng",
+    "chenda",
+    "songqing",
+    "gongwang"
+  ],
+  "exactStandingFrames": 33,
+  "losslessAtlasCells": 132,
+  "frozenV1FilesPreserved": true,
+  "unaffectedSharedSets": 83,
+  "sharedRosterCount": 94,
+  "browserErrors": [],
+  "productionInstalled": false,
+  "sourceAudit": "revision-audit.json",
+  "visualReview": "parent-visual-review.json",
+  "browserCheck": "progress-browser-checks.json"
+}

@@ -1,0 +1,42 @@
+{
+  "character": "npc-waiter",
+  "standingPrefix": "waiter",
+  "approved": "../../../npc-waiter-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-waiter-classic-v1/waiter-original.png",
+      "bounds": {
+        "left": 94,
+        "top": 83,
+        "width": 353,
+        "height": 937
+      }
+    },
+    "left": {
+      "source": "../../../npc-waiter-classic-v1/waiter-original.png",
+      "bounds": {
+        "left": 584,
+        "top": 83,
+        "width": 257,
+        "height": 938
+      }
+    },
+    "back": {
+      "source": "../../../npc-waiter-classic-v1/waiter-original.png",
+      "bounds": {
+        "left": 995,
+        "top": 83,
+        "width": 356,
+        "height": 935
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "2d1245848fa351dd4acbdefbb61d7a66b91dc019d915f55e34cb653efd2f9432",
+    "left": "68beee2b9725175d0242141acc247e8f8d464fbf6aee31cd3d669ee10321c0ad",
+    "back": "72a8fd96e9cad791e1fa990993ec644e6f9a40d892cf18bb5a7cad4d0fcee7d0"
+  },
+  "standingSheetSHA256": "5c21dc144a7c949d97446f04c34c7a999cc639a510bc97270080a63bc26c2319",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

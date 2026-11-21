@@ -1,0 +1,55 @@
+{
+  "id": "npc-qiaodaoqing",
+  "name": "Qiao Daoqing",
+  "nativeSource": "qiaodaoqing-original.png",
+  "nativeSha256": "380a54ec3cdce69d064c1ad8db397484a4cd96676871699bfab96252bb231dd6",
+  "promptSha256": "108566d746d6623815fd4c322ed2d6f8a6e1735461cdc4adf3a3b4231e5a7b2c",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "qiaodaoqing-front.png",
+      "sha256": "bc44396efc8b1f81819f0a908bbf1faf015ae55d22eb2643384abecea8ccacf9",
+      "bounds": [
+        53,
+        40,
+        138,
+        254
+      ],
+      "visiblePixels": 11940
+    },
+    {
+      "facing": "left",
+      "file": "qiaodaoqing-left.png",
+      "sha256": "0a8a2ef519c73939c28becaa421eca7400162013c1c7641fd439fd567f36ff34",
+      "bounds": [
+        66,
+        39,
+        125,
+        254
+      ],
+      "visiblePixels": 9226
+    },
+    {
+      "facing": "back",
+      "file": "qiaodaoqing-back.png",
+      "sha256": "4194241eb987a1dad11463a8b14d74a70562a709fbbd696511a7b3e6a8627fda",
+      "bounds": [
+        53,
+        40,
+        138,
+        254
+      ],
+      "visiblePixels": 11770
+    }
+  ],
+  "sheetSha256": "130f069f51861f2bbf8e95de9c7ce27f1be12769ec59b01ec876c20981158234",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

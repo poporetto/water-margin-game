@@ -1,0 +1,33 @@
+{
+  "character": "ligun",
+  "approved": "../ligun-classic-v1",
+  "native": {
+    "front": {
+      "source": "../ligun-classic-v1/ligun-original.png",
+      "bounds": {
+        "left": 304,
+        "top": 82,
+        "width": 311,
+        "height": 734
+      }
+    },
+    "left": {
+      "source": "../ligun-classic-v1/ligun-original.png",
+      "bounds": {
+        "left": 785,
+        "top": 81,
+        "width": 252,
+        "height": 735
+      }
+    },
+    "back": {
+      "source": "../ligun-classic-v1/ligun-original.png",
+      "bounds": {
+        "left": 1159,
+        "top": 81,
+        "width": 311,
+        "height": 735
+      }
+    }
+  }
+}

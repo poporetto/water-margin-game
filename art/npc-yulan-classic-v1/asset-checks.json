@@ -1,0 +1,55 @@
+{
+  "id": "npc-yulan",
+  "name": "Yulan",
+  "nativeSource": "yulan-original.png",
+  "nativeSha256": "ef2dce042097486ae3f6b2040c6e0b8946dbf9a061719e55ace58ceb441b5da5",
+  "promptSha256": "155870b067264aca3e66bb18d07692d7375d45b35f2a1fbdd5325aefe1285703",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "yulan-front.png",
+      "sha256": "bd4c7812fd18034843ec18a727623fea8e2f9b2c3a07621fdeb8ce7f8d069657",
+      "bounds": [
+        57,
+        39,
+        133,
+        254
+      ],
+      "visiblePixels": 11800
+    },
+    {
+      "facing": "left",
+      "file": "yulan-left.png",
+      "sha256": "afd3ce4dc8f33f52f22b049e136588573e3b9472081a28c2550a82d543ca2ca9",
+      "bounds": [
+        61,
+        39,
+        129,
+        254
+      ],
+      "visiblePixels": 9637
+    },
+    {
+      "facing": "back",
+      "file": "yulan-back.png",
+      "sha256": "6a4cde7222fd3f54297dad4d540aa8de0f6bae0f23223a1ce39fc20f9e7d49d1",
+      "bounds": [
+        58,
+        39,
+        133,
+        254
+      ],
+      "visiblePixels": 11923
+    }
+  ],
+  "sheetSha256": "3be24034b45414cfe4cdf8e6276cd7ca14e2ba14bba86a5f988b23ce451e5b67",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

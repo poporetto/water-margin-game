@@ -1,0 +1,55 @@
+{
+  "id": "npc-lisi",
+  "name": "Li Si",
+  "nativeSource": "lisi-original.png",
+  "nativeSha256": "d6bab1b0b8053203577596f2b2e63a9c2a88690732f2de70a2a7fac8275aceb2",
+  "promptSha256": "d12a12607ce78218dc88cbef711e563a7c1c29ca1adee3d5a97c8f9cf6e22318",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "lisi-front.png",
+      "sha256": "9b77b0f1d0e1149528988833eae2235abfc0e024642226b7a5878c8df5863f13",
+      "bounds": [
+        54,
+        40,
+        137,
+        254
+      ],
+      "visiblePixels": 12066
+    },
+    {
+      "facing": "left",
+      "file": "lisi-left.png",
+      "sha256": "f514ef826f3179712ba428c8baa34bb20965d3273249f556ce7baa51f1964fb4",
+      "bounds": [
+        64,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 9140
+    },
+    {
+      "facing": "back",
+      "file": "lisi-back.png",
+      "sha256": "ccb4483d24ae327f3c5ed55e370fe9a7d969943f95d89cc082a80d3520d56954",
+      "bounds": [
+        54,
+        40,
+        137,
+        254
+      ],
+      "visiblePixels": 11714
+    }
+  ],
+  "sheetSha256": "57c77d407b7e2127f32d462d756f346ade3db8beee9ae73a5ae646a63857990c",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

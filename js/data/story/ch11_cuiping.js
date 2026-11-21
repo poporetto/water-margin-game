@@ -467,7 +467,7 @@
 
   // ---------------- the Zhu family inn ----------------
   WM.defEvents('zhuinn', [
-    { id: 'ch11_innarrive', trigger: 'auto', once: true, x: 0, y: 0, cond: function (S2) { return S2.has('ch11_cuiping'); }, run: async function (s) {
+    { id: 'ch11_innarrive', trigger: 'auto', once: true, x: 0, y: 0, cond: function (S2) { return S2.has('ch11_cuiping') && !S2.has('ev:zhuinn_in:ch11_rooster'); }   /* (not once the inn has burned) */, run: async function (s) {
       s.night(true);
       await s.narrate('Towards evening they came to an inn at the foot of a high ridge. Behind the counter hung a row of sharp halberds and spears, and outside the gate stood a sign: "The Zhu Family Inn."');
       await s.say(null, '(Go into the inn.)');

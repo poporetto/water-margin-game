@@ -1,0 +1,55 @@
+{
+  "id": "npc-jiangmenshen",
+  "name": "Jiang the Door God",
+  "nativeSource": "jiangmenshen-original.png",
+  "nativeSha256": "2033155c1025bbe85aae6ad2611177fd133dd268336142067efc352f8400a3aa",
+  "promptSha256": "e13c94cf4b985f674007eda1c99d3e23f3bea20b7d98d1533b12ef0e3ef82185",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "jiangmenshen-front.png",
+      "sha256": "d4c26ada72131bebdecc0f72f624dbb51110494a86fa84741ccd2fd0c168334f",
+      "bounds": [
+        46,
+        39,
+        144,
+        254
+      ],
+      "visiblePixels": 14485
+    },
+    {
+      "facing": "left",
+      "file": "jiangmenshen-left.png",
+      "sha256": "83fdc0fdd6458cb95db9cb4c0fe77d1a6dbfe9e6ebe15e70585f4669a0f050b8",
+      "bounds": [
+        61,
+        39,
+        129,
+        254
+      ],
+      "visiblePixels": 10348
+    },
+    {
+      "facing": "back",
+      "file": "jiangmenshen-back.png",
+      "sha256": "378aeccbfb1375473ea5078f913ac18a4c3386ec2160eaf2ad043dc66581a5be",
+      "bounds": [
+        45,
+        39,
+        146,
+        254
+      ],
+      "visiblePixels": 14554
+    }
+  ],
+  "sheetSha256": "246a1779217da36110960357aea19d91912b31bc36ce101f5c4e5948ec7c1d12",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

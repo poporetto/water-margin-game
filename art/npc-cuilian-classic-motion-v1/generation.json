@@ -1,0 +1,55 @@
+{
+  "character": "npc-cuilian",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-cuilian-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "e7211b820bb4f48e16dd3bb05b81dfe3b761cbf3396eb7c3fa7610da8d8cf370"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "48d2b7e26913643c2ebe06e0cf1faf3724cda4efeb8e5f2adff9fad679faad08"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "12735497567037c1ecafd8dfbb82528c428d15761fea5fa1ee8f82d64e428c0e"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "7daa8f67c01bef4b3dc3dc404d1f5a4c86f739db651f7a00ff4d73177aa15068"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-cuilian-walking.png",
+    "sha256": "a7df8889e09e1d3d1a6d9b6a03a0f6f9c4c798802b638403da02b312bd94dd8c"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-cuilian-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "backOppositePhaseCorrection": {
+    "prompt": "back-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "back-raw-before-opposite-phase.png"
+  },
+  "frontOppositePhaseCorrection": {
+    "prompt": "front-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "front-raw-before-opposite-phase.png"
+  }
+}

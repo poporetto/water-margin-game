@@ -1,0 +1,3 @@
+const path=require('path'),sharp=require('sharp'),fs=require('fs');
+const batch=JSON.parse(fs.readFileSync(__dirname+'/batch.json')),ids=batch.characters.map(c=>c.id),motion=Object.fromEntries(batch.characters.map(c=>[c.id,c.motion]));
+(async()=>{for(const dir of ['front','left','right','back'])await sharp({create:{width:1152,height:1280,channels:4,background:'#63503d'}}).composite(ids.map((id,i)=>({input:path.resolve(__dirname,'../'+motion[id]+'/'+dir+'-strip.png'),left:(i%2)*576,top:Math.floor(i/2)*256}))).png().toFile(path.join(__dirname,'motion-contact-'+dir+'.png'));console.log('Review contact sheets saved. Row order: '+ids.join(', '));})().catch(e=>{console.error(e);process.exitCode=1;});

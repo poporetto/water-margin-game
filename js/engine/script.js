@@ -231,14 +231,14 @@
         return s.move(key, steps, opt);
       },
       place: function (key, tx, ty, dir) { snap(key); var a = actor(key); a.x = tx * TS + 8; a.y = ty * TS + 15; a.path = []; if (dir) a.dir = dir; if (a.isPlayer) { F().lastTile = a.tile(); if (!F().camTarget) F().updateCamera(true); } },   // the view goes with the player
-      face: function (key, dir) { var a = actor(key); a.faced = true; if (a.entering) a.finalDir = dir; else a.dir = dir; },   // (turned on purpose: a line they speak will not turn them back to the leader)
+      face: function (key, dir) { var a = actor(key); a.faced = true; a.facedAt = SC.lineNo || 0; if (a.entering) a.finalDir = dir; else a.dir = dir; },   // (turned on purpose: a line they speak will not turn them back to the leader)
       faceEach: function (k1, k2) {
         var a = actor(k1), b = actor(k2);
         var at = function (o) { return o.entering && o.enterTo ? o.enterTo : o; }, turn = function (o, d) { if (o.entering) o.finalDir = d; else o.dir = d; };   // (someone still walking on: where they will stand)
         var dx = at(b).x - at(a).x, dy = at(b).y - at(a).y;
         if (Math.abs(dx) > Math.abs(dy)) { turn(a, dx > 0 ? 'right' : 'left'); turn(b, dx > 0 ? 'left' : 'right'); }
         else { turn(a, dy > 0 ? 'down' : 'up'); turn(b, dy > 0 ? 'up' : 'down'); }
-        a.faced = b.faced = true;
+        a.faced = b.faced = true; a.facedAt = b.facedAt = SC.lineNo || 0;
       },
       emote: function (key, type, dur) { snap(key); var a = actor(key); a.emote = type; a.emoteT = dur || 1.2; WM.audio.sfx(type === '!' ? 'cursor' : 'blip'); return WM.wait(Math.min(0.6, dur || 0.6)); },
       jump: function (key, h) { snap(key); var a = actor(key); a.jumpDur = a.jumpT = 0.35; a.jumpH = h || 6; return WM.wait(0.36); },
@@ -248,6 +248,8 @@
       refreshMap: function () { if (F().refreshMap) F().refreshMap(); },   // the map's own tiles changed with a story flag (a door broken open)
       swim: function (key, on) { snap(key); var a = actor(key); a.static = on === false ? null : 'swim'; if (on !== false) a.boat = false; },   // in the water, head and shoulders above it
       sit: function (key, on) { snap(key); actor(key).static = on === false ? null : 'sit'; },   // seated cross-legged (a monk at his meditation)
+      // something thrown from one actor to another (a stone, a dart): the pebble flies, then this resolves on impact
+      throwAt: function (from, to, dur) { var a = actor(from), b = actor(to); WM.audio.sfx('arrow'); return new Promise(function (res) { F().throwShot(a.x, a.y - 14, b.x, b.y - 18, dur || 0.3, res); }); },
       splash: function (key) { var a = actor(key); F().splash(a.x, a.y - 3); WM.audio.sfx('splash'); },   // someone goes into the water
       boat: function (key, on) { actor(key).boat = on === false ? false : (on == null || on === true ? true : on); },   // seat a character in a small boat (on water); a number is a sampan that many tiles long, 'ride' is a seat in someone else's
       spawn: function (key, who, tx, ty, dir) {
@@ -512,9 +514,35 @@
       if (v[0] * dx + v[1] * dy > 0) return;   // (already turned his way)
       a.dir = Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? 'right' : 'left') : (dy > 0 ? 'down' : 'up');
     };
+    // a conversation: whoever speaks turns to the one who spoke before him (if he is close by), and that one turns
+    // back; anyone speaking to the leader has the leader turn to him too. A character the scene has just turned on
+    // purpose keeps that facing for the next line or two.
+    var prevSpeaker = null;
+    var onStage = function (id) {
+      var f = F(); if (!id || !f.player || !f.actors) return null;
+      if (id === WM.state.leader) return f.player.visible === false ? null : f.player;
+      return f.actors.filter(function (o) { return o !== f.player && o.visible !== false && (o.sheetWho === id || (o.ev && (o.ev.char === id || o.ev.npc === id))); })[0] || null;
+    };
+    var turnTo = function (a, b) {
+      if (!a || !b || a === b || a.static || a.boat || a.entering || a.following || (a.path && a.path.length)) return;
+      if (a.faced && (a.facedAt || 0) >= (SC.lineNo || 0) - (a.isPlayer ? 1 : 2)) return;   // (turned on purpose only just now)
+      var t = a.tile(), u = b.tile(), dx = u.x - t.x, dy = u.y - t.y;
+      if (!(dx || dy) || Math.abs(dx) + Math.abs(dy) > 5) return;
+      a.dir = Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? 'right' : 'left') : (dy > 0 ? 'down' : 'up');
+    };
+    var converse = function (who) {
+      var id = typeof who === 'string' ? who.split(':')[0] : null, f = F();
+      var a = onStage(id); if (!a) return;
+      var b = prevSpeaker && prevSpeaker !== a && prevSpeaker.visible !== false && f.actors && (prevSpeaker === f.player || f.actors.indexOf(prevSpeaker) >= 0) ? prevSpeaker : null;
+      if (b) { var ta = a.tile(), tb = b.tile(); if (Math.abs(ta.x - tb.x) + Math.abs(ta.y - tb.y) > 5) b = null; }
+      if (!b && a !== f.player && f.player && f.player.visible !== false) b = f.player;   // (someone speaking up: to the leader)
+      if (b) { turnTo(a, b); turnTo(b, a); }
+      prevSpeaker = a;
+    };
     var say0 = s.say;
     s.say = function (who, text) {
-      showSpeaker(who); turnToLeader(who);
+      SC.lineNo = (SC.lineNo || 0) + 1;
+      showSpeaker(who); turnToLeader(who); if (who) converse(who);
       var id = typeof who === 'string' ? who.split(':')[0] : null, last = Array.isArray(text) ? text[text.length - 1] : text;
       if (id && last && !/^\(/.test(last)) lines[id] = last;   // remembered as what they say if spoken to afterwards
       return say0.apply(this, arguments);

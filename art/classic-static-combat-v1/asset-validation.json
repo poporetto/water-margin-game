@@ -1,0 +1,755 @@
+{
+  "count": 75,
+  "checked": [
+    {
+      "id": "wolf",
+      "width": 216,
+      "height": 256,
+      "visiblePixels": 14318,
+      "source": "sources/static-01/original.png",
+      "pngSha256": "b9e853ed342719456bb8187c64f687d8814a8b06651c79b37cb44727e549671d",
+      "sourceSha256": "9d445daff01a19e4125d5b80a77ddf62e08acd7390ca72dac75af9431de903f9",
+      "promptSha256": "2ebe2cc78ed3dff32f1225f86b21a903ec95293fd8b8345e4577b96bf8b65827"
+    },
+    {
+      "id": "wolf2",
+      "width": 216,
+      "height": 256,
+      "visiblePixels": 14371,
+      "source": "sources/static-01/original.png",
+      "pngSha256": "bdcccbdaa104bb721dd4ff45118a8164e19367c1bb04478d53dd71cc9cdd7890",
+      "sourceSha256": "9d445daff01a19e4125d5b80a77ddf62e08acd7390ca72dac75af9431de903f9",
+      "promptSha256": "2ebe2cc78ed3dff32f1225f86b21a903ec95293fd8b8345e4577b96bf8b65827"
+    },
+    {
+      "id": "boar",
+      "width": 216,
+      "height": 256,
+      "visiblePixels": 16295,
+      "source": "sources/static-01/original.png",
+      "pngSha256": "f0a0a17c141e1709e1a317b180640f691072234109031bb7bc5ba6c5fbddf563",
+      "sourceSha256": "9d445daff01a19e4125d5b80a77ddf62e08acd7390ca72dac75af9431de903f9",
+      "promptSha256": "2ebe2cc78ed3dff32f1225f86b21a903ec95293fd8b8345e4577b96bf8b65827"
+    },
+    {
+      "id": "snake",
+      "width": 200,
+      "height": 256,
+      "visiblePixels": 6637,
+      "source": "sources/static-01/original.png",
+      "pngSha256": "f25500a8502e2c5916b3ef299b4ea365e1cf7e2a5ebff2593999efd46cd0d4df",
+      "sourceSha256": "9d445daff01a19e4125d5b80a77ddf62e08acd7390ca72dac75af9431de903f9",
+      "promptSha256": "2ebe2cc78ed3dff32f1225f86b21a903ec95293fd8b8345e4577b96bf8b65827"
+    },
+    {
+      "id": "snake2",
+      "width": 216,
+      "height": 256,
+      "visiblePixels": 9401,
+      "source": "sources/static-02/original.png",
+      "pngSha256": "46d5f7b7347ced19591e87e0063d298e4398ad9d25a47114e0c3a10db2131d97",
+      "sourceSha256": "347fa372b005d6ff8c9e8c48fbcef9507721156c05a48cb6d79a06357a0dd0f0",
+      "promptSha256": "44c5a4b0bc0caa59426ac7fcf8d12b51da398fe58558ddd6e122d7d81bec84f8"
+    },
+    {
+      "id": "eagle",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 12153,
+      "source": "sources/static-02/original.png",
+      "pngSha256": "aaddb1d9d019017a2af6a3053ddbfb8f107a19e7c50b21b5fea941587610d750",
+      "sourceSha256": "347fa372b005d6ff8c9e8c48fbcef9507721156c05a48cb6d79a06357a0dd0f0",
+      "promptSha256": "44c5a4b0bc0caa59426ac7fcf8d12b51da398fe58558ddd6e122d7d81bec84f8"
+    },
+    {
+      "id": "bear",
+      "width": 304,
+      "height": 256,
+      "visiblePixels": 42056,
+      "source": "sources/static-02/original.png",
+      "pngSha256": "8af87d9fb012393a8f6ffc65dbb6c33b0d28fbfd9da6219470d3c623d001f7c1",
+      "sourceSha256": "347fa372b005d6ff8c9e8c48fbcef9507721156c05a48cb6d79a06357a0dd0f0",
+      "promptSha256": "44c5a4b0bc0caa59426ac7fcf8d12b51da398fe58558ddd6e122d7d81bec84f8"
+    },
+    {
+      "id": "monkey",
+      "width": 216,
+      "height": 256,
+      "visiblePixels": 15384,
+      "source": "sources/static-02/original.png",
+      "pngSha256": "b9ca90e87291548c6cd5398681b1255e3292b656e663469858768e51442cde5e",
+      "sourceSha256": "347fa372b005d6ff8c9e8c48fbcef9507721156c05a48cb6d79a06357a0dd0f0",
+      "promptSha256": "44c5a4b0bc0caa59426ac7fcf8d12b51da398fe58558ddd6e122d7d81bec84f8"
+    },
+    {
+      "id": "bat",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 5937,
+      "source": "sources/static-03/original.png",
+      "pngSha256": "727b005c7351e0df98e3a08a1ad64dfe8e438fa241d534450dd8b4dfded06cde",
+      "sourceSha256": "8c7a612847a817c78882da79071c8743ffe3b4555c3556f51b30fc5192e57b6f",
+      "promptSha256": "127cc6714538bf6f85de31f9ea8e6a7635d57e4d7dac2a2fa674dbfc5aa0f8f1"
+    },
+    {
+      "id": "ghostfire",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 9316,
+      "source": "sources/static-03/original.png",
+      "pngSha256": "1b01d61e76d4e9d6f671dd38dbf69e75db07149e108ded23a2759c1ecb1d2865",
+      "sourceSha256": "8c7a612847a817c78882da79071c8743ffe3b4555c3556f51b30fc5192e57b6f",
+      "promptSha256": "127cc6714538bf6f85de31f9ea8e6a7635d57e4d7dac2a2fa674dbfc5aa0f8f1"
+    },
+    {
+      "id": "crocodile",
+      "width": 256,
+      "height": 256,
+      "visiblePixels": 13845,
+      "source": "sources/static-03/original.png",
+      "pngSha256": "196c14321153c43603d58464c10bf1f5e57273da3d47b773470f8a4a380abbc1",
+      "sourceSha256": "8c7a612847a817c78882da79071c8743ffe3b4555c3556f51b30fc5192e57b6f",
+      "promptSha256": "127cc6714538bf6f85de31f9ea8e6a7635d57e4d7dac2a2fa674dbfc5aa0f8f1"
+    },
+    {
+      "id": "toad",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 7501,
+      "source": "sources/static-03/original.png",
+      "pngSha256": "c1801b32f05d75f3dac78329994dfb2524e4f9a28a3ad6f86fb5c27a3ec5a054",
+      "sourceSha256": "8c7a612847a817c78882da79071c8743ffe3b4555c3556f51b30fc5192e57b6f",
+      "promptSha256": "127cc6714538bf6f85de31f9ea8e6a7635d57e4d7dac2a2fa674dbfc5aa0f8f1"
+    },
+    {
+      "id": "tiger",
+      "width": 256,
+      "height": 256,
+      "visiblePixels": 23173,
+      "source": "sources/static-04/original.png",
+      "pngSha256": "29e48dd39cdf3278c46ddabe5f2b86a1dbb95b949647b383d80b9f20c0e87236",
+      "sourceSha256": "a3d1c883f862e00c7db797dfe5face3f296cb41c3ca6a0245fb515b09d03def7",
+      "promptSha256": "7d2142edd57d196b8f7a0a3d12a04b78d273af09dbeb2af4beacf831d6246e49"
+    },
+    {
+      "id": "tiger_cub",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 6875,
+      "source": "sources/static-04/original.png",
+      "pngSha256": "55b9853419f53fd516cd156a611970b8ba027a27b4392cbeb43a820145df1ac0",
+      "sourceSha256": "a3d1c883f862e00c7db797dfe5face3f296cb41c3ca6a0245fb515b09d03def7",
+      "promptSha256": "7d2142edd57d196b8f7a0a3d12a04b78d273af09dbeb2af4beacf831d6246e49"
+    },
+    {
+      "id": "yi_tiger",
+      "width": 232,
+      "height": 256,
+      "visiblePixels": 21404,
+      "source": "sources/static-04/original.png",
+      "pngSha256": "b0a1a9b188f6db4598fe4f989ff9187ffcb00d601975a37ac4d94c6d7690d1f8",
+      "sourceSha256": "a3d1c883f862e00c7db797dfe5face3f296cb41c3ca6a0245fb515b09d03def7",
+      "promptSha256": "7d2142edd57d196b8f7a0a3d12a04b78d273af09dbeb2af4beacf831d6246e49"
+    },
+    {
+      "id": "n_wolf",
+      "width": 240,
+      "height": 256,
+      "visiblePixels": 16413,
+      "source": "sources/static-04/original.png",
+      "pngSha256": "98581b86759caa322ba153773abd9dfa352b0aba4d729f33b1ea4d81b1832ffb",
+      "sourceSha256": "a3d1c883f862e00c7db797dfe5face3f296cb41c3ca6a0245fb515b09d03def7",
+      "promptSha256": "7d2142edd57d196b8f7a0a3d12a04b78d273af09dbeb2af4beacf831d6246e49"
+    },
+    {
+      "id": "horse",
+      "width": 240,
+      "height": 256,
+      "visiblePixels": 20566,
+      "source": "sources/static-05/original.png",
+      "pngSha256": "fc7874fc88dea30a5512017743e9cfe6d84f709f946241ea33b1511989d99616",
+      "sourceSha256": "9aafda4e7141c3e2a198ae875c0961258f259533752a98f698a429e595ca3919",
+      "promptSha256": "280f60d7fc9ecf313171c8fee816fbdb9a7ec7f0d6daaa9785f7b71a82539394"
+    },
+    {
+      "id": "oxboy",
+      "width": 272,
+      "height": 256,
+      "visiblePixels": 21986,
+      "source": "sources/oxboy-rear-facing-rider-v2/original.png",
+      "pngSha256": "83aceb64b5fef335775e1c71f0d12e41622b4ddbbdd23926785a9a573d21efb0",
+      "sourceSha256": "5f844434ee6e77abf48269e98c370fa109cd29c513bef5ad0223a50aa7ee0b15",
+      "promptSha256": "a4e51d585467727eba40164cf451b368ea582686d362a41fdf5db44e0e6bf7af"
+    },
+    {
+      "id": "dog",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 6297,
+      "source": "sources/static-05/original.png",
+      "pngSha256": "c9b3b8753d33d62be4d95610a9824acc78b6c8f4b6bdd185e46ec8b1c16256c6",
+      "sourceSha256": "9aafda4e7141c3e2a198ae875c0961258f259533752a98f698a429e595ca3919",
+      "promptSha256": "280f60d7fc9ecf313171c8fee816fbdb9a7ec7f0d6daaa9785f7b71a82539394"
+    },
+    {
+      "id": "tigress",
+      "width": 328,
+      "height": 256,
+      "visiblePixels": 27094,
+      "source": "sources/static-05/original.png",
+      "pngSha256": "ad8ec0ce2676e945a11e306dce58af9ea23fdbdd01bfe528c0c43e12221a520c",
+      "sourceSha256": "9aafda4e7141c3e2a198ae875c0961258f259533752a98f698a429e595ca3919",
+      "promptSha256": "280f60d7fc9ecf313171c8fee816fbdb9a7ec7f0d6daaa9785f7b71a82539394"
+    },
+    {
+      "id": "white_snake",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 3712,
+      "source": "sources/static-06/original.png",
+      "pngSha256": "6d135ca34875d4a36a800f2d305824d8091c3ca7e78d7c1bd0e60a6f91624d6b",
+      "sourceSha256": "1297a36f574bad4c61c1909304a61abd2a793376c21f96f2a12dd56242349c55",
+      "promptSha256": "8f98f994ada4873c8d29a53d3b59a24d505aae4d3e83349befd0bd9baa25a20b"
+    },
+    {
+      "id": "demonqi",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 14297,
+      "source": "sources/static-06/original.png",
+      "pngSha256": "3b350445880c1c5cc39c53d483ed16f5f08be06f1077c1d449b5601d108de339",
+      "sourceSha256": "1297a36f574bad4c61c1909304a61abd2a793376c21f96f2a12dd56242349c55",
+      "promptSha256": "8f98f994ada4873c8d29a53d3b59a24d505aae4d3e83349befd0bd9baa25a20b"
+    },
+    {
+      "id": "golem",
+      "width": 280,
+      "height": 256,
+      "visiblePixels": 28578,
+      "source": "sources/static-06/original.png",
+      "pngSha256": "4c30fbf5349db597f68a08385599cfac4b942d9584a69442e0b8686605a03488",
+      "sourceSha256": "1297a36f574bad4c61c1909304a61abd2a793376c21f96f2a12dd56242349c55",
+      "promptSha256": "8f98f994ada4873c8d29a53d3b59a24d505aae4d3e83349befd0bd9baa25a20b"
+    },
+    {
+      "id": "bandit",
+      "width": 232,
+      "height": 256,
+      "visiblePixels": 18599,
+      "source": "sources/static-07/original.png",
+      "pngSha256": "70376109f47b90354e1b03ad7e16ede1d0a84232939dc87cc8e467073ac9e347",
+      "sourceSha256": "ce80bed5c197257e99656de8c304b306fcd9bf5e0ef5b351bbbb06e139f06a62",
+      "promptSha256": "f5df5581812738fbe47b40843fb291700871c318a63998784d0b2244091a6ced"
+    },
+    {
+      "id": "bandit2",
+      "width": 264,
+      "height": 256,
+      "visiblePixels": 27294,
+      "source": "sources/static-07/original.png",
+      "pngSha256": "25cb0776d755d62646ac0d15e26479dae20a24756f7ef0e52ad63f7cb682072f",
+      "sourceSha256": "ce80bed5c197257e99656de8c304b306fcd9bf5e0ef5b351bbbb06e139f06a62",
+      "promptSha256": "f5df5581812738fbe47b40843fb291700871c318a63998784d0b2244091a6ced"
+    },
+    {
+      "id": "banditArcher",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 15712,
+      "source": "sources/static-08/original.png",
+      "pngSha256": "89ab442076e44fd785ecfbeee13e5264d0bc1eac5334d8d222d531e190d1824d",
+      "sourceSha256": "077a3f845bb0534566c6f7569bed2b1f686dc2e7dd23b319e10584d71d325622",
+      "promptSha256": "cb2be91e4dd62b618a3d194b4d0a8add54c410076de53350bcee4b6b67c5fef0"
+    },
+    {
+      "id": "thug",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 15958,
+      "source": "sources/static-08/original.png",
+      "pngSha256": "60458c2f52735a730b5c11776b1636409f09813a5cb7efadbd47fc597ab95ec5",
+      "sourceSha256": "077a3f845bb0534566c6f7569bed2b1f686dc2e7dd23b319e10584d71d325622",
+      "promptSha256": "cb2be91e4dd62b618a3d194b4d0a8add54c410076de53350bcee4b6b67c5fef0"
+    },
+    {
+      "id": "soldier",
+      "width": 248,
+      "height": 256,
+      "visiblePixels": 17722,
+      "source": "sources/static-09/original.png",
+      "pngSha256": "85a4c5ae31d344fa700d44164cd47601ba49c0d6c7e866dbebe2368b8c53bf80",
+      "sourceSha256": "b9dfcfd5b56e1193be13a22160ea7eeeeaa7d231212392a25f464688b812d608",
+      "promptSha256": "083564db617db774660e48499f818281360e557eb277e3d47e89e3801d268a57"
+    },
+    {
+      "id": "archer",
+      "width": 200,
+      "height": 256,
+      "visiblePixels": 17740,
+      "source": "sources/static-09/original.png",
+      "pngSha256": "da336c2f78183ab0f18b62297ee8c6ab5828a75fff846386d0a2060f5a8c97dd",
+      "sourceSha256": "b9dfcfd5b56e1193be13a22160ea7eeeeaa7d231212392a25f464688b812d608",
+      "promptSha256": "083564db617db774660e48499f818281360e557eb277e3d47e89e3801d268a57"
+    },
+    {
+      "id": "constable",
+      "width": 240,
+      "height": 256,
+      "visiblePixels": 20375,
+      "source": "sources/static-10/original.png",
+      "pngSha256": "02ad1aa0e2710e56d5db6408cee99b5e962f4037e3b32234181c7f9c5af8539a",
+      "sourceSha256": "f037549a72297ee6e71f05d4d9c2db7619e0bae7e95c7cfa16badecc07d0c5e6",
+      "promptSha256": "fdf908512ccc891798c205d8697fdc34db2f2ee552e7b396f6059fd701d1df16"
+    },
+    {
+      "id": "officer2",
+      "width": 232,
+      "height": 256,
+      "visiblePixels": 19453,
+      "source": "sources/static-10/original.png",
+      "pngSha256": "385157bb85f445c9a677448a80a8a5ae32067f1503ec493f4ce2aeaa6f9f2204",
+      "sourceSha256": "f037549a72297ee6e71f05d4d9c2db7619e0bae7e95c7cfa16badecc07d0c5e6",
+      "promptSha256": "fdf908512ccc891798c205d8697fdc34db2f2ee552e7b396f6059fd701d1df16"
+    },
+    {
+      "id": "liji_boss",
+      "width": 200,
+      "height": 256,
+      "visiblePixels": 17337,
+      "source": "sources/static-11/original.png",
+      "pngSha256": "aa9dfacc8539e4a7d18dcacde86dca6b07f2a88ab21ed84b281770566654f2fd",
+      "sourceSha256": "5648ce306b55ac2720f6fd7ae6ca0f4cc64ab7cf7931001255a58ee0c5c83011",
+      "promptSha256": "20041e05001776b1f0cff8a94903174837922d82742a5d962c6d6da177a73d82"
+    },
+    {
+      "id": "duty_boss",
+      "width": 216,
+      "height": 256,
+      "visiblePixels": 18560,
+      "source": "sources/static-11/original.png",
+      "pngSha256": "ee5a64b6a55626779a5fd02aa52668ec4b0d6011691aedacb9abe8d506f73962",
+      "sourceSha256": "5648ce306b55ac2720f6fd7ae6ca0f4cc64ab7cf7931001255a58ee0c5c83011",
+      "promptSha256": "20041e05001776b1f0cff8a94903174837922d82742a5d962c6d6da177a73d82"
+    },
+    {
+      "id": "wutai_monk",
+      "width": 216,
+      "height": 256,
+      "visiblePixels": 20398,
+      "source": "sources/static-12/original.png",
+      "pngSha256": "abfcff305833e7524ec7d7e465dbff713db8d3b95e03c051605ac3c9512a4bd2",
+      "sourceSha256": "f9e5c78ad7a818fa707e60eb5c9af38ad98fdf1657f9ad2eda6d84329025a863",
+      "promptSha256": "d6fdb43cc39527426cc3a731e0102aef0fa6eaa31a2f15c28a036ef05cc1b902"
+    },
+    {
+      "id": "wutai_monk2",
+      "width": 224,
+      "height": 256,
+      "visiblePixels": 20098,
+      "source": "sources/static-12/original.png",
+      "pngSha256": "39ee82f25493bb6f2e92e8c13cb5219b206ea3fc02a2b8912a6b159ddf1f473c",
+      "sourceSha256": "f9e5c78ad7a818fa707e60eb5c9af38ad98fdf1657f9ad2eda6d84329025a863",
+      "promptSha256": "d6fdb43cc39527426cc3a731e0102aef0fa6eaa31a2f15c28a036ef05cc1b902"
+    },
+    {
+      "id": "zhoutong_boss",
+      "width": 248,
+      "height": 256,
+      "visiblePixels": 19379,
+      "source": "sources/static-13/original.png",
+      "pngSha256": "2f2e9463f406bf196a8e1ba0b8f442d48ac927b38cd2db60aecce17fd252c336",
+      "sourceSha256": "2461b1f25871d7f0e5fa90c959bbe2087b163ae52e8bd99de6ab0e204d1c3db0",
+      "promptSha256": "69cdccf4e4edf94da474e264b740cf075997590c1b66dbaaafead8a9405ab5b7"
+    },
+    {
+      "id": "cui_boss",
+      "width": 288,
+      "height": 256,
+      "visiblePixels": 28688,
+      "source": "sources/static-13/original.png",
+      "pngSha256": "e91c9e52f356b49c170c237297115533f83bbec56996b080b5702a87e21435b1",
+      "sourceSha256": "2461b1f25871d7f0e5fa90c959bbe2087b163ae52e8bd99de6ab0e204d1c3db0",
+      "promptSha256": "69cdccf4e4edf94da474e264b740cf075997590c1b66dbaaafead8a9405ab5b7"
+    },
+    {
+      "id": "qiu_boss",
+      "width": 232,
+      "height": 256,
+      "visiblePixels": 16534,
+      "source": "sources/static-14/original.png",
+      "pngSha256": "18268de394635c9fbf1e8324653bed8081cd697ce584e9995f1f5195dba2ad70",
+      "sourceSha256": "58600e19ea25cf1c7994c569d8f6f1af28ce3ab307085923a45f558f0c79cb36",
+      "promptSha256": "561c8fb93f85768138e209fc263b8370fe4b949058964b0efaa7be6a5deb7a6a"
+    },
+    {
+      "id": "luqian_foe",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 15195,
+      "source": "sources/static-14/original.png",
+      "pngSha256": "8b8799f822212fc65be61f9c42702e024fb8a29c7744d770f98a55bd66adda87",
+      "sourceSha256": "58600e19ea25cf1c7994c569d8f6f1af28ce3ab307085923a45f558f0c79cb36",
+      "promptSha256": "561c8fb93f85768138e209fc263b8370fe4b949058964b0efaa7be6a5deb7a6a"
+    },
+    {
+      "id": "fuan_foe",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 16847,
+      "source": "sources/unarmed-stance-revision-v2/original.png",
+      "pngSha256": "144f47cbaec596adcc1bdc94fd7b2f126be7684dcae313a579eb0edf57a0f874",
+      "sourceSha256": "082a213efd4df82f61a846c595933eb4b1204380253ff8f0c26afb10d7eaac7b",
+      "promptSha256": "a188ca9eed073147db3ac54f62e09349baf450bc5397a9f9e7a20fdc21498c1e"
+    },
+    {
+      "id": "overseer_foe",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 16866,
+      "source": "sources/unarmed-stance-revision-v2/original.png",
+      "pngSha256": "4c6b1bd63450e71f408eed96a3acea0468219ed380df8f9a0eb2916e1c7a168e",
+      "sourceSha256": "082a213efd4df82f61a846c595933eb4b1204380253ff8f0c26afb10d7eaac7b",
+      "promptSha256": "a188ca9eed073147db3ac54f62e09349baf450bc5397a9f9e7a20fdc21498c1e"
+    },
+    {
+      "id": "denglong_boss",
+      "width": 272,
+      "height": 256,
+      "visiblePixels": 25687,
+      "source": "sources/static-16/original.png",
+      "pngSha256": "16cae86dcb259d97e6d9827c77bf8521fd6f4ee5d42993aded47333805e7b396",
+      "sourceSha256": "f2f17ab8cdddeada57af6557d9496ff0147843260e2a9318a2a77be078fef514",
+      "promptSha256": "d98593ebe3608457c1cbca0413a2b3ee680fd906addccbfc572c30e1e619f2ae"
+    },
+    {
+      "id": "ximen_boss",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 15800,
+      "source": "sources/static-16/original.png",
+      "pngSha256": "28d4a3a9a9846667ee460c2df573844312f706959db3a5d904cab424bd7cd821",
+      "sourceSha256": "f2f17ab8cdddeada57af6557d9496ff0147843260e2a9318a2a77be078fef514",
+      "promptSha256": "d98593ebe3608457c1cbca0413a2b3ee680fd906addccbfc572c30e1e619f2ae"
+    },
+    {
+      "id": "jiang_boss",
+      "width": 208,
+      "height": 256,
+      "visiblePixels": 20413,
+      "source": "sources/jiang-zhang-stance-revision-v2/original.png",
+      "pngSha256": "44ee1bee4dbab5f73933c9d82903593c5e93589989714f1d3671f17b77f14996",
+      "sourceSha256": "e04dadfb8c3191d0d4c5c7a83d98ad8a970d5ca4f2a62572b4206aa589d7c406",
+      "promptSha256": "59f83427176e48343dfde49b9bf7b88675a565bf713c4c9d6c92974ba951f2e9"
+    },
+    {
+      "id": "zhangdu_boss",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 17656,
+      "source": "sources/jiang-zhang-stance-revision-v2/original.png",
+      "pngSha256": "1e3de3debc226ebe0b39e8eeaed1f9fea98f0ac30b9692fc3e737ba6678872af",
+      "sourceSha256": "e04dadfb8c3191d0d4c5c7a83d98ad8a970d5ca4f2a62572b4206aa589d7c406",
+      "promptSha256": "59f83427176e48343dfde49b9bf7b88675a565bf713c4c9d6c92974ba951f2e9"
+    },
+    {
+      "id": "zhangtuan_boss",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 14726,
+      "source": "sources/static-18/original.png",
+      "pngSha256": "fc54dabe813409a5a2e6f4ef27be50c9b8d0aa705ab2af75fd9b817fcddb2000",
+      "sourceSha256": "c6799193a637080f925a1613580c2126b0a0ad6c2317649a3ef56fc2593ea0b6",
+      "promptSha256": "4db4db8dd6fc9f79ec82d7888d9202be9df141ef6758e5769851bfcbf8313620"
+    },
+    {
+      "id": "daoist_boss",
+      "width": 224,
+      "height": 256,
+      "visiblePixels": 17714,
+      "source": "sources/static-18/original.png",
+      "pngSha256": "6c022244894d2b2b3b4c4cbc775b23abeb59fbb7edfc7997f86f0ba2099b415b",
+      "sourceSha256": "c6799193a637080f925a1613580c2126b0a0ad6c2317649a3ef56fc2593ea0b6",
+      "promptSha256": "4db4db8dd6fc9f79ec82d7888d9202be9df141ef6758e5769851bfcbf8313620"
+    },
+    {
+      "id": "daoist_boy",
+      "width": 200,
+      "height": 256,
+      "visiblePixels": 10778,
+      "source": "sources/static-19/original.png",
+      "pngSha256": "722273b4e5dcbe3ca9531d4326abffc36de4679d2d5ea2c23dcb90142a1b2442",
+      "sourceSha256": "d9282ffa69e5fcba57e01221fc9787a62a25ecc96f5a4eabcfd1c38455609f49",
+      "promptSha256": "71bc50822ae2b85cffab313c3253ab5e6f7cc65523cce302596df64b6f1c6ddf"
+    },
+    {
+      "id": "huangxin_boss",
+      "width": 248,
+      "height": 256,
+      "visiblePixels": 20923,
+      "source": "sources/static-19/original.png",
+      "pngSha256": "5223cca802a3ef18cda4980c77e17fb41ef1c74a24b61ef7c615eb3f306f3b23",
+      "sourceSha256": "d9282ffa69e5fcba57e01221fc9787a62a25ecc96f5a4eabcfd1c38455609f49",
+      "promptSha256": "71bc50822ae2b85cffab313c3253ab5e6f7cc65523cce302596df64b6f1c6ddf"
+    },
+    {
+      "id": "liugao_boss",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 18042,
+      "source": "sources/unarmed-stance-revision-v2/original.png",
+      "pngSha256": "ac71f5053eb0440d837590eb6e1af8cabc59284921512b5ba4cb127fb72fdfa9",
+      "sourceSha256": "082a213efd4df82f61a846c595933eb4b1204380253ff8f0c26afb10d7eaac7b",
+      "promptSha256": "a188ca9eed073147db3ac54f62e09349baf450bc5397a9f9e7a20fdc21498c1e"
+    },
+    {
+      "id": "huang_boss",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 18243,
+      "source": "sources/unarmed-stance-revision-v2/original.png",
+      "pngSha256": "114b0749ed4447bfc0ed9ec5f3ef5323265a905740317ea2c99c6a26720173dd",
+      "sourceSha256": "082a213efd4df82f61a846c595933eb4b1204380253ff8f0c26afb10d7eaac7b",
+      "promptSha256": "a188ca9eed073147db3ac54f62e09349baf450bc5397a9f9e7a20fdc21498c1e"
+    },
+    {
+      "id": "ligui_foe",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 16976,
+      "source": "sources/static-21/original.png",
+      "pngSha256": "247d6f44ab60fae60638361c44f5c9d4ee3d07be2bb11486a9f9b6a4795d8bd6",
+      "sourceSha256": "181d2111eb951654658a05a4be65f2d7c0aba79ccc0b81461586969c54be02db",
+      "promptSha256": "403c381ec449908eff7cc748251a79e231013eb32528248f9382af58e166c269"
+    },
+    {
+      "id": "zhangbao_foe",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 20595,
+      "source": "sources/static-21/original.png",
+      "pngSha256": "5f2e8a2ab62fab359e66a11d1e159f69a9826ea2eee3d1a57b604ae0b0a2215a",
+      "sourceSha256": "181d2111eb951654658a05a4be65f2d7c0aba79ccc0b81461586969c54be02db",
+      "promptSha256": "403c381ec449908eff7cc748251a79e231013eb32528248f9382af58e166c269"
+    },
+    {
+      "id": "baoji_foe",
+      "width": 264,
+      "height": 256,
+      "visiblePixels": 24275,
+      "source": "sources/static-22/original.png",
+      "pngSha256": "afb4c88292ccb7e94b714b30203279f1cc700ee6abe27343e61311e877e370a8",
+      "sourceSha256": "afec21865f7011efe1844cf95dbbd4294b9edaa3fd30d2f52d3ad740c2916501",
+      "promptSha256": "31de043bbab83d594ae40783e6bcfbb587894bd3a360b26d7a83266d9c3e610e"
+    },
+    {
+      "id": "yin_boss",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 16563,
+      "source": "sources/static-22/original.png",
+      "pngSha256": "a501c2ad4d6474cafbaccd6d9dc19769eaa1f4cb68ca0e3dab13f022764bb772",
+      "sourceSha256": "afec21865f7011efe1844cf95dbbd4294b9edaa3fd30d2f52d3ad740c2916501",
+      "promptSha256": "31de043bbab83d594ae40783e6bcfbb587894bd3a360b26d7a83266d9c3e610e"
+    },
+    {
+      "id": "lingzhen_foe",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 20782,
+      "source": "sources/static-23/original.png",
+      "pngSha256": "3814afca8f739675539aca6840ca254281148b9420736b8e8cce70fd258f37e4",
+      "sourceSha256": "1a034bd766f31f4a54e25b2000830ee24125121e6a62caaff968ec41f07f10ee",
+      "promptSha256": "310b89153a0b47943a55760e9439f7cdcf67f56453eb3ce62e7cfdf18e78c674"
+    },
+    {
+      "id": "xiang_foe",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 19888,
+      "source": "sources/static-23/original.png",
+      "pngSha256": "f90c500151930943ddbb01880596b30efb30f6ec21cf3822f5e9f651f5c53142",
+      "sourceSha256": "1a034bd766f31f4a54e25b2000830ee24125121e6a62caaff968ec41f07f10ee",
+      "promptSha256": "310b89153a0b47943a55760e9439f7cdcf67f56453eb3ce62e7cfdf18e78c674"
+    },
+    {
+      "id": "ligun_foe",
+      "width": 208,
+      "height": 256,
+      "visiblePixels": 22618,
+      "source": "sources/static-24/original.png",
+      "pngSha256": "a3002e8608c0b38dd527002d05f6c07309ed383813c492b00fca99168da07e71",
+      "sourceSha256": "a2d11241bd1d6d04c97a216f3e02020ebb9c4f3bb3e49336df69374e5dab93d0",
+      "promptSha256": "f920cec31f7fa82ccc68a1f6dc6c65959ebfc3dfc6070b586b9f7bf39737fff4"
+    },
+    {
+      "id": "lu_liutang",
+      "width": 248,
+      "height": 256,
+      "visiblePixels": 20840,
+      "source": "sources/static-24/original.png",
+      "pngSha256": "e2eefee4e00f359ed6769716f83b00ac769cc444d3306bd374cb84534624acd3",
+      "sourceSha256": "a2d11241bd1d6d04c97a216f3e02020ebb9c4f3bb3e49336df69374e5dab93d0",
+      "promptSha256": "f920cec31f7fa82ccc68a1f6dc6c65959ebfc3dfc6070b586b9f7bf39737fff4"
+    },
+    {
+      "id": "lu_muhong",
+      "width": 256,
+      "height": 256,
+      "visiblePixels": 18752,
+      "source": "sources/static-25/original.png",
+      "pngSha256": "e37c970b2b95f181434721268f48fe1d3e25ee1179b796d5558153e40523ecae",
+      "sourceSha256": "b6a436b8e5e51424573101b13e974d016b4b6eebd2a1ff82a8b6928381377088",
+      "promptSha256": "8eeac0ed1047dee1ef3f6f4eaa7beff19000860d2f3620f8a0bad71decb6e261"
+    },
+    {
+      "id": "lu_liying",
+      "width": 264,
+      "height": 256,
+      "visiblePixels": 19377,
+      "source": "sources/static-25/original.png",
+      "pngSha256": "eb3e254f746502329c31a39b2ae63b37fb011c695eb5202ffc24a8bbd84073f6",
+      "sourceSha256": "b6a436b8e5e51424573101b13e974d016b4b6eebd2a1ff82a8b6928381377088",
+      "promptSha256": "8eeac0ed1047dee1ef3f6f4eaa7beff19000860d2f3620f8a0bad71decb6e261"
+    },
+    {
+      "id": "zhangwang_foe",
+      "width": 232,
+      "height": 256,
+      "visiblePixels": 18401,
+      "source": "sources/static-26/original.png",
+      "pngSha256": "72c130179f8d67721ccb20670178505d360da42ac237ead188e37fbcd67c2054",
+      "sourceSha256": "313291ab529fbb6d140e5b3485081713d50541b43fdfde5ba1b69a0e4560f61d",
+      "promptSha256": "843402cebcad72711a02d84e83fac7c7c6df45edae1274b9095740d9f200d382"
+    },
+    {
+      "id": "lz_fire",
+      "width": 264,
+      "height": 256,
+      "visiblePixels": 18762,
+      "source": "sources/static-26/original.png",
+      "pngSha256": "6c4fb7f56a89d4c3525f34fab7b135b1d882655dd5ecf0a53c174ab160eaa309",
+      "sourceSha256": "313291ab529fbb6d140e5b3485081713d50541b43fdfde5ba1b69a0e4560f61d",
+      "promptSha256": "843402cebcad72711a02d84e83fac7c7c6df45edae1274b9095740d9f200d382"
+    },
+    {
+      "id": "zhangqing_foe",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 15502,
+      "source": "sources/static-27/original.png",
+      "pngSha256": "30141916002db8c8def602f44d517661d7643feee6e2eab5bedaf54faec97404",
+      "sourceSha256": "d25a41203ff752c7402f676e5c5f10beceada3a25a6e5904d5388e7b71271192",
+      "promptSha256": "cb0f8b7095c825c1aced5c8bf954c9cef775cbca9a83b032982c9c5f4ea738c7"
+    },
+    {
+      "id": "gongwang_foe",
+      "width": 240,
+      "height": 256,
+      "visiblePixels": 19047,
+      "source": "sources/static-27/original.png",
+      "pngSha256": "c563ef9265d490ee77bfedc0ae69b0e32bc3c0ece710b59291fb10af6508710b",
+      "sourceSha256": "d25a41203ff752c7402f676e5c5f10beceada3a25a6e5904d5388e7b71271192",
+      "promptSha256": "cb0f8b7095c825c1aced5c8bf954c9cef775cbca9a83b032982c9c5f4ea738c7"
+    },
+    {
+      "id": "dingdesun_foe",
+      "width": 240,
+      "height": 256,
+      "visiblePixels": 19170,
+      "source": "sources/static-28/original.png",
+      "pngSha256": "0f14206097019073f5084b496cd25aadeab2a248ffab7abd47489acfda0cb1de",
+      "sourceSha256": "ee05fe47b1db00ac47cdd1b4237a23ec258cc3769301f434e79a1a7860a589dc",
+      "promptSha256": "9ac108968778fb954db28eff367bd6acdbc02fb12f6de10ac21cbd6e98edd85f"
+    },
+    {
+      "id": "liao_rider",
+      "width": 248,
+      "height": 256,
+      "visiblePixels": 18734,
+      "source": "sources/static-28/original.png",
+      "pngSha256": "db65c2322f0ba3492e2982e3ea8e155c4f6df4d8ceb52439a044815a146300b6",
+      "sourceSha256": "ee05fe47b1db00ac47cdd1b4237a23ec258cc3769301f434e79a1a7860a589dc",
+      "promptSha256": "9ac108968778fb954db28eff367bd6acdbc02fb12f6de10ac21cbd6e98edd85f"
+    },
+    {
+      "id": "liao_archer",
+      "width": 208,
+      "height": 256,
+      "visiblePixels": 18218,
+      "source": "sources/static-29/original.png",
+      "pngSha256": "ddfb1cb0c7c43f88607f6cf679d5ab2d7ac5ef6cd49a656277f7c2c1e695cec1",
+      "sourceSha256": "e1191241d1ca6c8ebba2ce017fb38631f23c0120c20162b991eea573fa76dd55",
+      "promptSha256": "e927a842f51752f473cddb9db0a23cca24c81a0e41c59dadde1c7b7cf85488ef"
+    },
+    {
+      "id": "aliqi_foe",
+      "width": 272,
+      "height": 256,
+      "visiblePixels": 19458,
+      "source": "sources/static-29/original.png",
+      "pngSha256": "9153db9e9718d1e33a82fc2ce0702b103d98466b889a384946b44f4c3a99ff2f",
+      "sourceSha256": "e1191241d1ca6c8ebba2ce017fb38631f23c0120c20162b991eea573fa76dd55",
+      "promptSha256": "e927a842f51752f473cddb9db0a23cca24c81a0e41c59dadde1c7b7cf85488ef"
+    },
+    {
+      "id": "qiao_foe",
+      "width": 256,
+      "height": 256,
+      "visiblePixels": 18543,
+      "source": "sources/static-30/original.png",
+      "pngSha256": "2994d12be74f250f4efa87ff2443515fbef15e5f55809c489143d2b8383aaab4",
+      "sourceSha256": "813177b1645610eedce50fec76ccd80d2dbd2a35a3cb7655d88754c1c6e0406f",
+      "promptSha256": "466eaff91d461e533f34b04cf631820fb4a6b9d842a7912a68216468dfdcefec"
+    },
+    {
+      "id": "paper_soldier",
+      "width": 264,
+      "height": 256,
+      "visiblePixels": 17838,
+      "source": "sources/paper-soldier-ivory-revision-v2/original.png",
+      "pngSha256": "29d2ca389f7f72b4a475a05061998552a2dd7c48d41bf36b92f383551ca73f0e",
+      "sourceSha256": "7a79a52e345fe29d4bc663ee306c5ea5efec0d55efd1f1669235608452050e0c",
+      "promptSha256": "e1e0024104b241460f97ffdc8f3120063f02c6c306176b86e2f35cc36e01aab4"
+    },
+    {
+      "id": "south_spear",
+      "width": 264,
+      "height": 256,
+      "visiblePixels": 18222,
+      "source": "sources/static-31/original.png",
+      "pngSha256": "74d0dc1e807cdf63ca6ed52d8061668c2eb17b108d1a723b94269b69029e2916",
+      "sourceSha256": "37516efe313fa7e7d98e7c3207d07ec9621ac32d10f71404fd0daeff2cb5c38f",
+      "promptSha256": "65551fc17293390d7a20947a9ebe149e47c781fe482c29b9d9bba93a4637cc22"
+    },
+    {
+      "id": "south_archer",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 15357,
+      "source": "sources/static-31/original.png",
+      "pngSha256": "fe932f392ec125c3749c51a6fd18d4aff5ae4b13bac8682ded9e674cb0f09aa0",
+      "sourceSha256": "37516efe313fa7e7d98e7c3207d07ec9621ac32d10f71404fd0daeff2cb5c38f",
+      "promptSha256": "65551fc17293390d7a20947a9ebe149e47c781fe482c29b9d9bba93a4637cc22"
+    },
+    {
+      "id": "fangmao_foe",
+      "width": 248,
+      "height": 256,
+      "visiblePixels": 18115,
+      "source": "sources/static-32/original.png",
+      "pngSha256": "08490d3ff89dd9507ca1df028521b4ba36a12d85542a6ab53e754d6317dfa0bc",
+      "sourceSha256": "ab79747cde5354ed5591c771fc332ff8c0edcca78659c02faef06e1eefd79236",
+      "promptSha256": "b0446580cbe7d4a31df289e85c5743e8764bb44e2a76a9a2ab027b8023038a20"
+    },
+    {
+      "id": "pangwanchun_foe",
+      "width": 192,
+      "height": 256,
+      "visiblePixels": 18264,
+      "source": "sources/static-32/original.png",
+      "pngSha256": "2d0610e5d1e2a5c5b08e28afad726148464005ccecd54be8a0c1e379e0b90d03",
+      "sourceSha256": "ab79747cde5354ed5591c771fc332ff8c0edcca78659c02faef06e1eefd79236",
+      "promptSha256": "b0446580cbe7d4a31df289e85c5743e8764bb44e2a76a9a2ab027b8023038a20"
+    }
+  ]
+}

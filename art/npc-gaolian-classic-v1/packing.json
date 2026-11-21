@@ -1,0 +1,43 @@
+{
+  "scale": 0.2647058823529412,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "gaolian",
+      "source": "gaolian-original.png",
+      "bounds": [
+        {
+          "left": 206,
+          "top": 52,
+          "width": 335,
+          "height": 816
+        },
+        {
+          "left": 726,
+          "top": 52,
+          "width": 250,
+          "height": 816
+        },
+        {
+          "left": 1173,
+          "top": 52,
+          "width": 336,
+          "height": 816
+        }
+      ],
+      "sourceSize": [
+        1717,
+        916
+      ]
+    }
+  ]
+}

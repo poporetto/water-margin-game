@@ -1,0 +1,230 @@
+{
+  "checkedAt": "2026-10-30T20:36:09.641Z",
+  "results": [
+    {
+      "id": "yanshun",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "09c76b24be24b1b27f3eb62d7396f99a74b77b9d71754f39f276dc17ddd516c6",
+          "source": "front-raw.png",
+          "visiblePixels": 21252,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "ad6d3ad98241a339e8d4b7303158efaa51ab779f4a31eb66304fdbbd2d329de2",
+          "source": "front-revision-raw.png",
+          "visiblePixels": 21905,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "0d17d5aa9a044daef1ca513cc32927eeda67e116fb71ff3a5683fd6d2924b502",
+          "source": "left-raw.png",
+          "visiblePixels": 21785,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "84863ff54142a9af6c4a701be3e8f0c790f3f64dcd936908d1eaf2e0d9f6ef1b",
+          "source": "left-revision-raw.png",
+          "visiblePixels": 21131,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "60f79a03a3920a0a73dbbee3031802f1de4d1d6b34821f732f00f6c1b5d8bf6b",
+          "source": "right-raw.png",
+          "visiblePixels": 18005,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "bbc547785def3901255cc0ebda40139d011701b72f085269640c27324ec72708",
+          "source": "right-raw.png",
+          "visiblePixels": 21996,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "38e824934610d9f39759d410dd6796ce1bbfaa3097f1a07006e4a3841be9c82c",
+          "source": "right-b-corrected-raw.png",
+          "visiblePixels": 20195,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "1997d4b6eef70bdd50f59cffa5132c4d67a35c98a8abf292b9bef080d7bce7be",
+          "source": "back-raw.png",
+          "visiblePixels": 20596,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "ec6d16f9f0f126d79f8a3e5de1c3212e931b3e69391d0fa90ce966dfe405fe48",
+          "source": "back-b-corrected-raw.png",
+          "visiblePixels": 19829,
+          "exactNativeRGBATuples": true
+        }
+      ],
+      "completeExports": true,
+      "losslessAtlasCells": 12
+    },
+    {
+      "id": "yanglin",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "e179496bbf291ac7beb10c0cf12298403fdba7bc4094d2310983673e53c91d96",
+          "source": "front-raw.png",
+          "visiblePixels": 15021,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "53da7aab6bd109a7dd12dcf8f16df97ec1cadded58aa817f643d9c1876833d28",
+          "source": "front-raw.png",
+          "visiblePixels": 14685,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "356111ab1a5ceae238c78998d8a93598832cdda3c35f337212afe69842b06d4a",
+          "source": "left-raw.png",
+          "visiblePixels": 15457,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "6ca1d36717724d1daa3bdc607ad932b0e0ecd4bb2b744d143f378b71f97959c1",
+          "source": "left-raw.png",
+          "visiblePixels": 15025,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "4812512c9c8b689b57ff2e310391e6b9487d39c8e7564cf1072dd2bf80c079db",
+          "source": "right-costume-revision-raw.png",
+          "visiblePixels": 13541,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "999278138ae3c7b264e4a77ac9a7cfd31a00cf0250f82f02978a4d44fbf5f6c6",
+          "source": "right-costume-revision-raw.png",
+          "visiblePixels": 16801,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "1cca7d64c78c3f718dd9140acebd0f10c3a8abb557bbb50613a6f9340a9c7e4d",
+          "source": "right-costume-revision-raw.png",
+          "visiblePixels": 16174,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "fe2264aa54d27e72e86f35f71a8788d348c3251e0c6e7e4b0764426646f0b29e",
+          "source": "back-raw.png",
+          "visiblePixels": 14175,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "a61730b334e115b3e7b38da9abbba6f862977576ad04b2b968d12fa072787d87",
+          "source": "back-raw.png",
+          "visiblePixels": 13708,
+          "exactNativeRGBATuples": true
+        }
+      ],
+      "completeExports": true,
+      "losslessAtlasCells": 12
+    },
+    {
+      "id": "lingzhen",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "6092cf21d804a7fffab668ceb3cbc3fb6acea8168fde828b580ff5cd34b13899",
+          "source": "front-raw.png",
+          "visiblePixels": 19639,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "76c9dc0bcc3bf29d17cab10a81ada9853d8f7d93cb49a627748338af7836d401",
+          "source": "front-raw.png",
+          "visiblePixels": 19677,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "823756467a28eee5c6eec4e446ee7d08ed815d96ac84719dbbdb085b578b83d2",
+          "source": "left-raw.png",
+          "visiblePixels": 19039,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "c31677c1e7c4222eda606d1ed1128ab333bfbf5e8ad940e8c30fd106700ef741",
+          "source": "left-raw.png",
+          "visiblePixels": 18854,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "a39f85cc2c9a364954d0ef00e9fdf26801cd1c6f65cde1eab3ed83516d947ee4",
+          "source": "right-raw.png",
+          "visiblePixels": 15574,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "a6865563428a7d66f96696242604a41729e6e99f3b0f872e49c077ed5fdf4f72",
+          "source": "right-raw.png",
+          "visiblePixels": 18914,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "9849bd289f52f19899754fd2d7725f262d09b253d28a317a344f99e3f0a8c1bc",
+          "source": "right-raw.png",
+          "visiblePixels": 18438,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "e85f1777145ab97a00a5c5d544cc3a3fa5165301b48b0443880d59ad1f12fdd0",
+          "source": "back-raw.png",
+          "visiblePixels": 19600,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "38d0f82372a24ab4a1d5058958645ffb1ee6cf2113c83ff2fc30ce227a43b5fa",
+          "source": "back-revision-raw.png",
+          "visiblePixels": 19579,
+          "exactNativeRGBATuples": true
+        }
+      ],
+      "completeExports": true,
+      "losslessAtlasCells": 12
+    }
+  ]
+}

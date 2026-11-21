@@ -1,0 +1,41 @@
+{
+  "character": "npc-lisi",
+  "standingPrefix": "lisi",
+  "approved": "../npc-lisi-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-lisi-classic-v1/lisi-original.png",
+      "bounds": {
+        "left": 159,
+        "top": 60,
+        "width": 357,
+        "height": 908
+      }
+    },
+    "left": {
+      "source": "../npc-lisi-classic-v1/lisi-original.png",
+      "bounds": {
+        "left": 626,
+        "top": 57,
+        "width": 267,
+        "height": 911
+      }
+    },
+    "back": {
+      "source": "../npc-lisi-classic-v1/lisi-original.png",
+      "bounds": {
+        "left": 1008,
+        "top": 60,
+        "width": 357,
+        "height": 908
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "9b77b0f1d0e1149528988833eae2235abfc0e024642226b7a5878c8df5863f13",
+    "left": "f514ef826f3179712ba428c8baa34bb20965d3273249f556ce7baa51f1964fb4",
+    "back": "ccb4483d24ae327f3c5ed55e370fe9a7d969943f95d89cc082a80d3520d56954"
+  },
+  "standingSheetSHA256": "57c77d407b7e2127f32d462d756f346ade3db8beee9ae73a5ae646a63857990c",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/lisi-expressions.png"
+}

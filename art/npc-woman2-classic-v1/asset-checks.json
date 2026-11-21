@@ -1,0 +1,55 @@
+{
+  "id": "npc-woman2",
+  "name": "Townswoman",
+  "nativeSource": "woman2-original.png",
+  "nativeSha256": "97a3e35fc261808db2f420b15c521a082dcfee13f359e9c6e48a92abbd9a1b7d",
+  "promptSha256": "f891962ea5164c218a72e7729ccdf2521f03b23608303e0c38d66dcc208d4323",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "woman2-front.png",
+      "sha256": "d12a2f315b44a8590dab5140df79890b6485e4b40e86391e538a22935e6aa764",
+      "bounds": [
+        56,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 12323
+    },
+    {
+      "facing": "left",
+      "file": "woman2-left.png",
+      "sha256": "cef200c2067566779da3366f7357eaf6f43b36ac8692a077b298d1c7efebeba9",
+      "bounds": [
+        65,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 10068
+    },
+    {
+      "facing": "back",
+      "file": "woman2-back.png",
+      "sha256": "5867a0998828f223275fa9f37e3e441720e0eda878c3c2aec7443c399c627731",
+      "bounds": [
+        56,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 12416
+    }
+  ],
+  "sheetSha256": "9fee31ee673e7097394c4c3a28a03916d04397974da337c4c095e6e71c0f0ce9",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

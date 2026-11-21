@@ -1,0 +1,55 @@
+{
+  "id": "npc-mutaigong",
+  "name": "Mu Taigong",
+  "nativeSource": "mutaigong-original.png",
+  "nativeSha256": "f3155ce6b97552e01e29ecfb65153567bbdf251e67136027dfc9749a1dc256f0",
+  "promptSha256": "db53d3d3b977ed443f9a2e6e22c6bd0f8c6044bf417e0996cd2677892f337a8d",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "mutaigong-front.png",
+      "sha256": "274835b0010d732ecb74f7665a77c3edd71c482eb3e456fdfb0e57c2d2ba1741",
+      "bounds": [
+        50,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 12616
+    },
+    {
+      "facing": "left",
+      "file": "mutaigong-left.png",
+      "sha256": "dfb567bda276bd93bc4f8549b3faedf44bf5bf719e507e5b7e6cb817676b4d55",
+      "bounds": [
+        63,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 10185
+    },
+    {
+      "facing": "back",
+      "file": "mutaigong-back.png",
+      "sha256": "9597ea3a7d00a71fd18f49b148a698b26ec7dec614996d79ee95e525303ff895",
+      "bounds": [
+        51,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 12461
+    }
+  ],
+  "sheetSha256": "d573a6e82baa7f844bd873eb9db96a427b5344ddcca5408aeb7b1844c773d1c7",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

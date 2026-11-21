@@ -1,0 +1,19 @@
+{
+  "character": "zhuwu",
+  "method": "built-in imagegen whole full-body frame correction",
+  "raw": "front-A-pose-first-single-raw.png",
+  "prompt": "front-A-pose-first-prompt.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-a19680d4-1093-4c8e-86bf-a1740f301e83.png",
+  "sha256": "f853355e0cbc15f0a48134543388fe76ca381b666c1a49744079dfcb95fffc7b",
+  "status": "selected-whole-frame",
+  "noHeadSplice": true,
+  "sourceCalibration": {
+    "file": "front-A-pose-first-single-raw.png",
+    "generation": "front-A-pose-first-single-generation.json",
+    "scaleToBase": 0.5406471981057617,
+    "originalPoseHeight": 685,
+    "sourcePoseHeight": 1267,
+    "normalization": "single shared whole-body source-resolution calibration; final sampling directly from original native only",
+    "noIntermediateRasterResize": true
+  }
+}

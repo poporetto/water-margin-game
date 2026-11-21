@@ -1,0 +1,45 @@
+{
+  "character": "qinming",
+  "version": "classic-motion-v2",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "reviewed",
+      "sha256": "9a356db4343ca828a7ffcdd544acc90064b3037e2fe2672b2e69151106074e3a"
+    },
+    "left": {
+      "status": "reviewed",
+      "sha256": "6ef895a8207608472e56e7f9d42e1dbc4c40eea0859ab57bf217d5bf9545ac50"
+    },
+    "right": {
+      "status": "reviewed",
+      "sha256": "fb10f9e8e11f7d43aaa1e4ada0e9ba49edda3346b7b943797cf8829628406982"
+    },
+    "back": {
+      "status": "reviewed",
+      "sha256": "d8aefc807ee70dd19bd31b1cf77333b07e44432405ff551b1938af0374289cbc"
+    }
+  },
+  "visualQA": {
+    "native": true,
+    "packed": true,
+    "directions": [
+      "front",
+      "left",
+      "right",
+      "back"
+    ],
+    "checks": [
+      "stable helmet/face horizontal anchor, plume excluded",
+      "front/back body art retained by whole-frame translation",
+      "natural vertical bob retained",
+      "right cape fits at original 229px target body height, shared source-resolution calibration only",
+      "opposing side arm and leg phases",
+      "original smaller head and armour tones retained",
+      "exact left frames and preserved neutrals",
+      "clean alpha, no clipping or head/body splicing"
+    ]
+  },
+  "validation": "validation.json",
+  "pendingImageCalls": 0
+}

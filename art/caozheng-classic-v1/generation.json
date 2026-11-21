@@ -1,0 +1,16 @@
+{
+  "selectedPrompt": "prompt-v1.txt",
+  "tool": "built-in image_gen",
+  "outputPath": "art/caozheng-classic-v1/caozheng-original.png",
+  "outputSha256": "96f5bac80f9b21ec133e08d050c95c41033cf870669ca09c8ae3042037bf6450",
+  "references": [
+    "art/songjiang-style-variations-v8/variant-a-original.png",
+    "assets/portraits/caozheng-expressions.png"
+  ],
+  "portraitDerivedNotes": "Broad butcher, short beard, white headband, rolled cream sleeves, dark leather apron with red-brown straps and rear cross ties; knife omitted.",
+  "name": "Cao Zheng",
+  "nativeSource": "caozheng-original.png",
+  "portrait": "assets/portraits/caozheng-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

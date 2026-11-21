@@ -190,7 +190,11 @@
     Object.keys(want).forEach(function (k) {
       if (F.findActor(k)) return;
       var sp = want[k], a = F.addActor(k, sp.who, sp.x, sp.y, sp.dir);
-      a.ev.staged = true; a.sheetWho = sp.who; a.solid = false;   // never in the way of the player walking up to their scene
+      // solid like anyone else, unless they stand on the very ground that sets their scene off (or in a doorway):
+      // there they must never stop the player walking up to it
+      var sc = sp.scene, onTrigger = sc.trigger === 'touch' && sp.x >= sc.x && sp.x < sc.x + (sc.w || 1) && sp.y >= sc.y && sp.y < sc.y + (sc.h || 1);
+      var t0 = F.map.get(sp.x, sp.y);
+      a.ev.staged = true; a.sheetWho = sp.who; a.solid = !(onTrigger || t0 === 'D' || t0 === 'G' || sc.trigger === 'auto' && !sc.cond);
       a.ev.idle = sp.scene.idle && sp.scene.idle[k];               // what they say if spoken to before it begins
     });
   };
@@ -718,6 +722,7 @@
     drawMarks(c, cx, cy);
     drawSplashes(c, cx, cy);
     drawFlames(c, cx, cy);
+    drawShots(c, cx, cy);   // (a thrown stone in flight, over everyone)
     drawClouds(c, cx, cy);
     if (room >= 0) {
       c.fillStyle = '#000';
@@ -732,7 +737,7 @@
       if (F.map.def.weather === 'snow' || WM.state.flags.weather === 'snow') drawSnow(c);
       if (F.map.def.weather === 'rain' || WM.state.flags.weather === 'rain') drawRain(c);
     }
-    var tint = (!F.map.interior && WM.state.flags.tintOverride) || F.map.def.tint || (WM.state.flags.night && !F.map.interior ? 'night' : null);
+    var tov = WM.state.flags.tintOverride, tint = ((!F.map.interior || tov === 'dream') && tov) || F.map.def.tint || (WM.state.flags.night && !F.map.interior ? 'night' : null);   // (a dream reaches indoors too)
     // night comes on (and goes off) gradually while the scene stays on one map; arriving somewhere it is simply night
     var nightGoal = tint === 'night' ? 1 : 0, nowT = WM.time || 0;
     if (F.nightMap !== F.map || F.nightK == null) { F.nightK = nightGoal; F.nightMap = F.map; }
@@ -745,6 +750,10 @@
     else if (tint === 'dusk') { c.fillStyle = 'rgba(120,50,20,0.18)'; c.fillRect(0, 0, WM.LOW_W, WM.LOW_H); }
     else if (tint === 'fire') { c.fillStyle = 'rgba(160,40,10,' + (0.22 + Math.sin(WM.time * 7) * 0.04).toFixed(3) + ')'; c.fillRect(0, 0, WM.LOW_W, WM.LOW_H); }
     else if (tint === 'burnt') { c.fillStyle = 'rgba(40,24,14,0.5)'; c.fillRect(0, 0, WM.LOW_W, WM.LOW_H); c.fillStyle = 'rgba(90,90,90,0.18)'; c.fillRect(0, 0, WM.LOW_W, WM.LOW_H); }   // the morning after a fire: everything charred and grey
+    else if (tint === 'dream') {   // a dream: a pale blue haze that breathes, brighter at the edges like mist
+      c.fillStyle = 'rgba(170,190,255,' + (0.26 + Math.sin(WM.time * 1.6) * 0.06).toFixed(3) + ')'; c.fillRect(0, 0, WM.LOW_W, WM.LOW_H);
+      var gv = c.createRadialGradient(WM.LOW_W / 2, WM.LOW_H / 2, WM.LOW_H * 0.25, WM.LOW_W / 2, WM.LOW_H / 2, WM.LOW_W * 0.7); gv.addColorStop(0, 'rgba(255,255,255,0)'); gv.addColorStop(1, 'rgba(235,240,255,0.55)'); c.fillStyle = gv; c.fillRect(0, 0, WM.LOW_W, WM.LOW_H);
+    }
     else if (tint === 'dark') { c.fillStyle = 'rgba(0,0,10,0.5)'; c.fillRect(0, 0, WM.LOW_W, WM.LOW_H); }
     G.present();
 
@@ -1107,6 +1116,17 @@
     });
   }
   // a building on fire: tongues of flame licking up over a rectangle of tiles, sparks and smoke rising (s.flames)
+  // thrown things in flight (Zhang Qing's stones): a small pixel pebble on an arc from one point to another
+  F.shots = [];
+  F.throwShot = function (x0, y0, x1, y1, dur, done) { F.shots.push({ x0: x0, y0: y0, x1: x1, y1: y1, t: 0, dur: dur || 0.35, done: done }); };
+  function drawShots(c, cx, cy) {
+    for (var i = F.shots.length - 1; i >= 0; i--) {
+      var sh = F.shots[i]; sh.t += 1 / 60;
+      var k = Math.min(1, sh.t / sh.dur), x = Math.round(sh.x0 + (sh.x1 - sh.x0) * k - cx), y = Math.round(sh.y0 + (sh.y1 - sh.y0) * k - Math.sin(k * Math.PI) * 6 - cy);
+      c.fillStyle = '#5a5a5a'; c.fillRect(x - 1, y - 1, 3, 3); c.fillStyle = '#b8b8b0'; c.fillRect(x - 1, y - 1, 1, 1);
+      if (k >= 1) { F.shots.splice(i, 1); if (sh.done) sh.done(); }
+    }
+  }
   F.flames = [];
   function drawFlames(c, cx, cy) {
     if (!F.flames.length) return;

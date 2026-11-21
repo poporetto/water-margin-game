@@ -1,0 +1,24 @@
+{
+  "character": "haosiwen",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "native-generated",
+      "sha256": "04a28c3113a403f98bb737e6ddce361c4241c43997ff94dbb83940d0c88326cb"
+    },
+    "left": {
+      "status": "native-generated",
+      "sha256": "9fa37c7cfb53c8b0ad72d886de681411faae1dd2b59f46a10b23c92a2c73baa3"
+    },
+    "right": {
+      "status": "native-generated",
+      "sha256": "bfd2474bae83c24f48764ae9869a0fbbb99b7b139935739a6d7075bc6605e222"
+    },
+    "back": {
+      "status": "native-generated",
+      "sha256": "21c0fd7e9d639709ee1353da31b4201f78da55527fbd2761401f602761c57dc9"
+    }
+  },
+  "pendingCorrections": [],
+  "review": "Parent visual and four-direction browser check passed; native RGBA and shared export audit passed after colour-only silver/green correction on 2026-10-27."
+}

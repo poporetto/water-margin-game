@@ -1,0 +1,34 @@
+{
+  "method": "FFmpeg RGBA decoding; visible frame tuples checked against directional native source",
+  "records": [
+    {
+      "id": "npc-liji",
+      "sourceSha256": "67b3c882d06fd2ce5de4a657147e23702fc5f36ab19be9bf4aa22aa6e9302b49",
+      "prompt": "prompt-v1.txt",
+      "promptSha256": "a6381fab43751ed335d0d2fcb3369e059eae44cd5e60f5644dc51833337d8d69",
+      "frames": [
+        {
+          "direction": "front",
+          "sha256": "ad46b3b85a3d358c93fa676389c91df69349e1b8d1204da28f894980912f2934",
+          "nativeSource": "npc-liji-original.png",
+          "nativeSHA256": "67b3c882d06fd2ce5de4a657147e23702fc5f36ab19be9bf4aa22aa6e9302b49",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "left",
+          "sha256": "d06970581f426687d1c4f2cad8531822990364fccac1e88600ea41cf87dae2ba",
+          "nativeSource": "npc-liji-original.png",
+          "nativeSHA256": "67b3c882d06fd2ce5de4a657147e23702fc5f36ab19be9bf4aa22aa6e9302b49",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "back",
+          "sha256": "3a050f70d37a2cd8d6c68c7a818da5a125d415d8248cee346647a6a20c7b4bd3",
+          "nativeSource": "npc-liji-original.png",
+          "nativeSHA256": "67b3c882d06fd2ce5de4a657147e23702fc5f36ab19be9bf4aa22aa6e9302b49",
+          "allVisibleRGBAFromNative": true
+        }
+      ]
+    }
+  ]
+}

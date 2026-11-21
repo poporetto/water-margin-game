@@ -1,0 +1,43 @@
+{
+  "scale": 0.26248548199767713,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "innkeep",
+      "source": "innkeep-original.png",
+      "bounds": [
+        {
+          "left": 92,
+          "top": 77,
+          "width": 423,
+          "height": 861
+        },
+        {
+          "left": 630,
+          "top": 77,
+          "width": 260,
+          "height": 861
+        },
+        {
+          "left": 1012,
+          "top": 78,
+          "width": 420,
+          "height": 860
+        }
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    }
+  ]
+}

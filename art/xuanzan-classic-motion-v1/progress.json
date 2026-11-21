@@ -1,0 +1,24 @@
+{
+  "character": "xuanzan",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "native-generated",
+      "sha256": "c25ec9734d7e99d6858e02163cf511e0334327dbb79230e14298ac1138257995"
+    },
+    "left": {
+      "status": "native-generated",
+      "sha256": "7d4fae9ab485cc6865f1db1087ae1a058c58fcd7fc3be80401b980f1b8dfc2a1"
+    },
+    "right": {
+      "status": "native-generated",
+      "sha256": "eb03190034373e7286fdd306c0422df8337929d67306b8f82b06935e4d60c4fe"
+    },
+    "back": {
+      "status": "native-generated",
+      "sha256": "04491126f109edd789cf320f1451d431b088b0bac25f80f538589b2484328695"
+    }
+  },
+  "pendingCorrections": [],
+  "review": "Parent visual, native RGBA audit and four-direction browser check passed on 2026-10-27."
+}

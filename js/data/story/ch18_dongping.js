@@ -34,14 +34,15 @@
 
   WM.data.wars.ch18_zengtou = {
     name: 'The Fire-Carts of Zengtou', goal: 'rout', turns: 12, music: 'war',
+    // one road from the Liangshan camp straight to the gate, and on into the town behind the wall
     map: [
-      '..TT....#.....',
-      '.......:#..H..',
-      '..:::::.G.....',
-      '::....:.G..H..',
-      '..:::::.G.....',
-      '.......:#..H..',
-      '..TT....#.....'
+      '..TT....#...T.',
+      '........#.....',
+      '........G.....',
+      '::::::::G:::::',
+      '........G.....',
+      '........#.....',
+      '..TT....#...T.'
     ],
     player: [
       { leader: 'songjiang', support: ['wuyong'], type: 'inf', x: 0, y: 3, commander: true },
@@ -63,6 +64,8 @@
     events: [{ turn: 2, run: async function (s, api) {
       await s.say(null, 'A hundred carts of reeds and brushwood rolled down on the south gate and were lit. Gongsun Sheng called up a wind, and the fire leapt the walls.');
       s.sfx('fire'); s.sfx('wind'); api.weaken('enemy', 0.75);
+      // the wall and its gate burn for two turns; whoever stands in or beside the fire is burned
+      await api.burn(function (x, y, t) { return x === 8 && t && (t.block || t.name === 'Gate'); }, 2);
     } }],
     win: [['songjiang', 'Zengtou is burning. Find Shi Wengong!']], lose: [['songjiang:sad', 'Fall back!']]
   };
@@ -124,20 +127,31 @@
       await s.say('shiqian', 'Brother! The Zengs have five camps round the town, and before the north and the south camp they\'ve dug pits — dozens of them, under a skin of earth and straw. I put a little flag beside every one.');
       await s.say('wuyong:smile', 'Then the pits are theirs, not ours. Brother, send the horse out to the north camp by the flags, and let them run when the Zengs come after them. The Zeng cavalry will find their own pits.');
       await s.say('songjiang', 'For Brother Chao Gai. Sound the drums!');
-      s.despawn('sq');
+      s.hide('sq'); s.despawn('sq');   // (gone at once: nobody left standing on his spot when the servant comes)
       s.music('war'); s.sfx('drum'); await s.wait(0.3); s.sfx('drum');
       await s.war('ch18_zengtou');
       await s.narrate('Hua Rong\'s arrow took Zeng Tu in the arm, and Lü Fang and Guo Sheng finished him with their halberds.');
       s.spawn('zm', 'servant', 26, 28, 'down');
-      await s.walkTo('zm', 26, 33);
+      await s.walkTo('zm', 26, 33); s.faceEach('zm', 'player');
       await s.jump('zm');
       await s.say('servant', 'Great King — a letter from my master, Zeng Nong. He asks for terms. He will give back the horses, and pay for the war.');
       s.despawn('zm', { leave: true });
       await s.say('wuyong', 'Let us talk. Send hostages both ways. And their Yu Baosi, the Dangerous Road God, who took our horses — I want to speak with him.');
+      s.beside('wuyong'); s.face('wuyong', 'up');
+      // the five hostages go up the road into Zengtou
+      var hos = [['h1', 'shiqian'], ['h2', 'likui'], ['h3', 'fanrui'], ['h4', 'xiangchong'], ['h5', 'ligun']];
+      var hp = [[22, 34], [23, 34], [29, 34], [30, 34], [31, 34]]; hos.forEach(function (h, i) { s.spawn(h[0], h[1], hp[i][0], hp[i][1], i < 2 ? 'right' : 'left'); });
+      await s.walkTo('h1', 26, 33);
+      s.faceEach('h1', 'player');
+      await s.say('shiqian', 'Don\'t worry, Brother. If they lock us in, I\'ll be out by the window before supper.');
+      await s.emote('h2', 'anger');
+      await s.say('likui:angry', 'Hostage! I\'d rather go in through the wall with my axes.');
+      await s.say('songjiang', 'Behave, Iron Ox. When the bell rings, you\'ll know what to do.');
+      hos.forEach(function (h, i) { s.despawn(h[0], { to: [26 + (i % 2), 20] }); });   // up the road, single file, to the gate
       await s.narrate('Shi Qian, Li Kui, Fan Rui, Xiang Chong and Li Gun went into Zengtou as hostages.');
       s.night(true);
       s.spawn('yb', 'yubaosi', 26, 28, 'down');
-      await s.walkTo('yb', 26, 33);
+      await s.walkTo('yb', 26, 33); s.beside('wuyong'); s.face('wuyong', 'up');
       await s.say('yubaosi', 'Yu Baosi, the Dangerous Road God. You sent for me, Song Jiang? I\'m the man who took your horses.');
       await s.say('songjiang', 'Sit down, brother. I don\'t want to talk about horses. I want to talk about you — and about what a man of your strength is doing guarding the Zeng family\'s stables.');
       await s.fadeOut(0.8); await s.wait(0.4); await s.fadeIn(0.8);
@@ -145,13 +159,70 @@
       s.despawn('yb', { leave: true });
       s.night(false);
       await s.join('yubaosi');
-      await s.narrate('Yu Baosi went back and told the Zeng family that Song Jiang meant only to get the Jade Lion back and then fall on them, and that his camp was carelessly kept. That night Shi Wengong and the Zeng brothers came to raid it — and found it empty. The hostages broke loose inside the town; Shi Qian rang the temple bell.');
+      // in the Zeng family's hall: Yu Baosi tells his tale
+      await s.fadeOut(0.8);
+      s.hide('player');
+      await s.warp('zengtou_in', 8, 8, 'up', { noFade: true });
+      s.spawn('zn', 'zengnong', 8, 3, 'down'); s.spawn('swg', 'shiwengong', 10, 5, 'left'); s.spawn('zk2', 'zengkui', 6, 5, 'right');
+      s.spawn('yb2', 'yubaosi', 9, 8, 'up');
+      await s.fadeIn(0.8);
+      await s.walkTo('yb2', 8, 6); s.faceEach('yb2', 'zn');
+      await s.say('yubaosi', 'Master, I sat with Song Jiang all night. He wants the Jade Lion back — and the moment he has it, he means to fall on Zengtou anyway. But his camp is carelessly kept. His men are drunk on their talk of peace.');
+      await s.emote('zn', '...');
+      await s.say('zengnong', 'Then the talks are a trap...');
+      s.faceEach('swg', 'yb2');
+      await s.say('shiwengong:angry', 'Then we spring it on him first. Tonight, while they sleep, we raid their camp — and this time my arrow finds Song Jiang, as it found Chao Gai.');
+      await s.emote('zk2', 'anger');
+      await s.say('zengkui', 'All four of us brothers will ride with you, Master Shi!');
+      // the empty camp, by night
+      await s.fadeOut(0.8);
+      WM.data.clear(s, ['zn', 'swg', 'zk2', 'yb2']);
+      await s.warp('zengtou', 26, 33, 'up', { noFade: true });
+      s.camera(26, 34, 0.05);
+      s.spawn('swn', 'shiwengong', 26, 24, 'down'); s.spawn('zkn', 'zengkui', 25, 23, 'down');
+      var zr = WM.data.troop(s, 'zr', 'soldier', [[27, 23], [24, 22], [28, 22]], 'down');
+      await s.fadeIn(0.8);
+      s.walkTo('zkn', 25, 32); zr.forEach(function (k, i) { s.walkTo(k, 24 + i * 2, 33); }); await s.walkTo('swn', 26, 33);
+      await s.emote('swn', '?');
+      await s.say('shiwengong', 'Empty...! The tents are empty — not a man, not a horse —');
+      await s.emote('zkn', '!');
+      await s.say('zengkui:shock', 'It\'s a trap! Back to the town — back!');
+      s.sfx('gong'); await s.shake(4, 0.4);
+      await s.narrate('Inside Zengtou the hostages broke loose; Shi Qian climbed the temple tower and rang the bell, and fires sprang up in every street.');
+      s.sfx('gong'); s.tint('fire');
+      await s.say('shiwengong:angry', 'The town is burning behind us! Ride — ride for the gate!');
+      zr.forEach(function (k) { s.despawn(k, { to: [26, 20] }); }); s.despawn('zkn', { to: [25, 20] }); s.despawn('swn', { to: [26, 20] });
+      await s.fadeOut(0.8);
+      s.tint(null); s.cameraReset(); s.show('player');
       s.night(true);
       s.party(['lujunyi', 'yanqing']); s.setLeader('lujunyi'); s.flag('protagonist', 'lujunyi');
       await s.battle('ch18_zeng', { bg: 'night' });
-      await s.narrate('Xie Zhen forked Zeng Suo; Zhu Tong cut down Zeng Mi; Zeng Kui was trampled under the horses; Yang Zhi and Shi Jin shot Su Ding at the north gate. The old master, Zeng Nong, hanged himself. And Shi Wengong broke out on the Jade Lion and fled west into the woods — where Lu Junyi and Yan Qing were waiting.');
-      s.spawn('sw', 'shiwengong', 8, 22, 'right');
+      await s.narrate('Xie Zhen forked Zeng Suo; Zhu Tong cut down Zeng Mi; Zeng Kui was trampled under the horses; Yang Zhi and Shi Jin shot Su Ding at the north gate.');
+      // the old master alone in his burning hall
+      await s.fadeOut(0.6);
+      s.hide('player');
+      await s.warp('zengtou_in', 8, 8, 'up', { noFade: true });
+      s.tint('fire'); s.spawn('zn2', 'zengnong', 8, 4, 'down');
+      await s.fadeIn(0.6);
+      await s.emote('zn2', 'tears', 2);
+      await s.say('zengnong:sad', 'Five sons... all gone, for a horse and a quarrel I need never have picked. ...I will not be led through the streets in a cage.');
+      await s.fadeOut(1);
+      await s.narrate('The old master, Zeng Nong, hanged himself in his hall.');
+      WM.data.clear(s, ['zn2']); s.tint(null);
+      // in the woods west of the town, Lu Junyi and Yan Qing waiting by the road
+      await s.warp('zengtou', 8, 22, 'right', { noFade: true });
+      s.show('player'); s.spawn('yq', 'yanqing', 8, 23, 'right');
+      s.spawn('sw', 'shiwengong', 14, 27, 'up');
+      await s.fadeIn(0.8);
+      await s.say('yanqing', '(whispering) Master — hoofbeats. One rider, coming fast from the town.');
+      await s.walkTo('sw', 11, 22, { run: true }); s.faceEach('player', 'sw');
+      await s.emote('sw', '!');
+      await s.say('shiwengong:shock', 'Out of my way! I ride the Jade Lion — no horse in the north can catch me!');
+      await s.say('lujunyi', 'Shi Wengong. Your arrow killed Chao Gai, the Heavenly King of Liangshan. You will not ride any further tonight.');
       await s.duel('lu_shiwengong', { hero: 'lujunyi', canLose: true });
+      await s.walkTo('yq', 10, 23, { run: true });
+      await s.say('yanqing', 'Bound, Master — hand and foot. And the Jade Lion with him.');
+      s.despawn('yq', { leave: true });
       s.despawn('sw', { leave: true });
       s.night(false);
       s.flag('ch18_shi');
@@ -161,21 +232,33 @@
   WM.defEvents('liangshan_in', [
     { id: 'ch18_offering', trigger: 'auto', once: true, x: 0, y: 0, cond: function (S2) { return S2.has('ch18_shi') && WM.state.x < 31 && WM.state.y < 17; }, run: async function (s) {
       s.music('sad');
-      s.spawn('sj', 'songjiang', 15, 5, 'down'); s.spawn('lu', 'lujunyi', 15, 7, 'up');
+      s.party(['songjiang', 'wuyong']); s.setLeader('songjiang'); s.flag('protagonist', 'songjiang');   // (Lu Junyi on stage, not at Song Jiang's side)
+      s.place('player', 15, 4, 'down');   // Song Jiang on the dais
+      s.camera(15, 7, 0.05);
+      s.spawn('lu', 'lujunyi', 15, 11, 'up'); s.spawn('lk', 'likui', 19, 12, 'up');
       await s.narrate('Before Chao Gai\'s spirit tablet in the Hall of Loyalty, Shi Wengong was put to death, and his heart was offered to the spirit of the Heavenly King. All the chiefs wept.');
+      s.emote('player', 'tears', 3); await s.emote('lu', 'tears', 2);
+      await s.walkTo('lu', 15, 6); s.faceEach('lu', 'player');   // up the hall, to Song Jiang
       await s.say('songjiang', 'Brother Chao Gai said: whoever takes the man who shot me shall be lord of Liangshan. Brother Lu Junyi took him. Brother, take the seat.');
+      await s.emote('lu', '!');
       await s.say('lujunyi', 'I could not. I am new to the mountain, and you are its heart.');
+      await s.emote('lk', 'anger');
+      await s.walkTo('lk', 17, 7, { run: true }); s.faceEach('lk', 'lu');
       await s.say('likui:angry', 'If anybody but Brother Song Jiang sits there, I\'ll —!');
+      s.faceEach('player', 'lk');
+      await s.say('songjiang', 'Iron Ox! Enough.');
+      await s.emote('lk', 'sweat');
+      s.face('player', 'down');
       await s.say('songjiang', '...Then let Heaven decide. East of Liangshan are two cities with grain, Dongping and Dongchang. Brother Lu and I will draw lots, and each attack one. Whoever takes his city first becomes lord.');
-      s.despawn('sj'); s.despawn('lu');
+      s.despawn('lk', { leave: true });
       s.flag('ch18_lots');
-      s.spawn('sj', 'songjiang', 15, 5, 'down'); s.spawn('lu', 'lujunyi', 15, 7, 'up');
+      s.spawn('wyu', 'wuyong', 13, 6, 'right');
       await s.say('wuyong', 'Two slips in the urn. Brother Song Jiang first.');
-      s.sfx('item'); await s.emote('sj', '!');
+      s.sfx('item'); await s.emote('player', '!');
       await s.say('songjiang', '...Dongping.');
       s.sfx('item'); await s.emote('lu', '!');
       await s.say('lujunyi', 'Dongchang. Then Heaven has spoken. Good fortune, brother.');
-      s.despawn('sj'); s.despawn('lu');
+      s.despawn('lu', { leave: true }); s.despawn('wyu', { leave: true }); s.cameraReset();
       s.party(['songjiang', 'shijin', 'wuyong', 'xuning', 'husanniang', 'gudasao']); s.setLeader('songjiang'); s.flag('protagonist', 'songjiang');
       WM.unlock('dongping', 'dongchang');
       await s.warp('dongping', 2, 17, 'right');
@@ -257,7 +340,7 @@
       s.flag('ch18_dongping');
       await s.narrate('Song Jiang had taken his city first. By the lots, the seat of Liangshan stayed his — though he said nothing of it, and only asked after Lu Junyi.');
       s.spawn('bs', 'baisheng', 0, 17, 'right');
-      await s.walkTo('bs', 4, 17, { run: true });
+      await s.walkTo('bs', 4, 17, { run: true }); s.faceEach('player', 'bs');
       await s.say('baisheng', 'Brother! Brother Lu Junyi has been beaten twice at Dongchang! Their general is Zhang Qing, the Featherless Arrow — he throws stones, and he never misses!');
       s.despawn('bs', { leave: true });
       s.party(['songjiang', 'lujunyi', 'dongping', 'guansheng', 'luzhishen', 'wusong']); s.setLeader('songjiang');
@@ -267,40 +350,116 @@
   ]);
   WM.defEvents('dongchang', [
     { id: 'ch18_stones', trigger: 'auto', once: true, x: 0, y: 0, cond: function (S2) { return S2.has('ch18_dongping'); }, run: async function (s) {
+      // Song Jiang's generals drawn up behind him on the road; Zhang Qing alone before Dongchang
+      s.place('player', 5, 12, 'right'); s.camera(10, 12, 0.05);
+      var ch = [['xn', 'xuning'], ['ht', 'hantao'], ['pq', 'pengqi'], ['xz', 'xuanzan'], ['lt', 'liutang'], ['lh', 'leiheng'], ['lzs', 'luzhishen'], ['gsh', 'guansheng'], ['dp2', 'dongping']];
+      var at = [[3, 11], [3, 13], [2, 11], [2, 13], [1, 11], [1, 13], [3, 14], [2, 10], [2, 14]];
+      ch.forEach(function (c, i) { s.spawn(c[0], c[1], at[i][0], at[i][1], 'right'); });
       s.spawn('zq', 'zhangqing', 16, 12, 'left');
+      await s.walkTo('zq', 15, 12);
       await s.say('zhangqing', '(with a bag of round stones at his saddle) Zhang Qing of Dongchang. Send me your best, Song Jiang — one at a time, or all together.');
-      var ch = [['xn', 'xuning'], ['ht', 'hantao'], ['pq', 'pengqi'], ['xz', 'xuanzan'], ['lt', 'liutang'], ['lh', 'leiheng']];
-      for (var ci = 0; ci < ch.length; ci++) {
-        s.spawn(ch[ci][0], ch[ci][1], 6, 12, 'right');
-        await s.walkTo(ch[ci][0], 12, 12, { run: true });
-        s.sfx('arrow'); await s.wait(0.15); s.sfx('hit'); await s.jump(ch[ci][0], 6); await s.emote(ch[ci][0], 'sweat', 0.6);
-        if (ci === 0) await s.say('xuning:shock', 'Between the eyes —!');
-        await s.walkTo(ch[ci][0], 5, 13, { run: true });
-        s.hide(ch[ci][0]); s.despawn(ch[ci][0]);
+      // one by one they ride out, and one by one a stone sends them back
+      var cries = { xn: 'Between the eyes —!', lzs: 'My head! Like being hit by a temple bell!' };
+      for (var ci = 0; ci < 7; ci++) {
+        var k = ch[ci][0];
+        await s.walkTo(k, 11, 12, { run: true }); s.face(k, 'right');
+        await s.throwAt('zq', k);
+        s.sfx('hit'); await s.jump(k, 6); await s.emote(k, 'sweat', 0.6);
+        if (cries[k]) await s.say(ch[ci][1] + ':shock', cries[k]);
+        await s.walkTo(k, at[ci][0], at[ci][1], { run: true }); s.face(k, 'right');
       }
-      s.spawn('gsh', 'guansheng', 6, 11, 'right'); s.spawn('dp2', 'dongping', 6, 13, 'right');
-      s.walkTo('gsh', 12, 11, { run: true }); await s.walkTo('dp2', 12, 13, { run: true });
-      s.sfx('block'); await s.shake(2, 0.2); s.sfx('hit'); await s.jump('dp2');
+      // two at once: Guan Sheng and Dong Ping
+      s.walkTo('gsh', 11, 11, { run: true }); await s.walkTo('dp2', 11, 13, { run: true });
+      s.throwAt('zq', 'gsh'); await s.wait(0.12);
+      s.sfx('block'); await s.shake(2, 0.2);
+      await s.throwAt('zq', 'dp2'); s.sfx('hit'); await s.jump('dp2');
       await s.say('guansheng:shock', 'He struck my blade aside — with a pebble!');
       await s.say('dongping:angry', 'My helmet...!');
-      WM.data.clear(s, ['gsh', 'dp2']);
+      s.walkTo('gsh', 2, 10, { run: true }); await s.walkTo('dp2', 2, 14, { run: true });
+      await s.emote('player', 'sweat');
+      await s.say('songjiang', 'Fifteen generals, and not one has crossed swords with him... Brothers, together — all of you!');
       s.despawn('zq', { leave: true });
       await s.battle('ch18_stones', { bg: 'field', canLose: true, rounds: 5 });
-      await s.say('songjiang', 'I swear it: if I do not take this man, I will not take the army home!');
-      await s.narrate('Yan Qing shot Ding Desun\'s horse from under him, and Lü Fang and Guo Sheng took him. Lin Chong and Hua Rong took Gong Wang. But Zhang Qing captured Liu Tang and went back into the city.');
+      // the generals gather round Song Jiang, bruised; he swears an oath
+      await s.fadeOut(0.5);
+      ch.forEach(function (c, i) { s.place(c[0], [4, 6, 3, 7, 4, 6, 3, 7, 5][i], [11, 11, 12, 12, 13, 13, 11, 13, 14][i], 'up'); });
+      s.place('player', 5, 12, 'down');
+      await s.fadeIn(0.5);
+      s.emote('xn', 'sweat'); s.emote('lzs', 'anger'); await s.emote('dp2', 'sweat');
+      await s.say('songjiang:angry', 'Fifteen of my brothers sent back with bloody faces by one man\'s pebbles. I swear it: if I do not take this man, I will not take the army home!');
+      ch.forEach(function (c) { s.emote(c[0], '!', 0.8); });
+      await s.say('guansheng', 'Then tomorrow we ride against him together, Brother.');
+      await s.fadeOut(0.8);
+      WM.data.clear(s, ch.map(function (c) { return c[0]; }));
+      // next day: Zhang Qing's two lieutenants ride out with him
+      s.place('player', 4, 12, 'right');
+      var ours2 = [['yq3', 'yanqing', 6, 11], ['lf3', 'lufang', 6, 13], ['gs3', 'guosheng', 7, 13], ['lc3', 'linchong', 7, 11], ['hr3', 'huarong', 5, 11], ['lt3', 'liutang', 5, 13]];
+      ours2.forEach(function (o) { s.spawn(o[0], o[1], o[2], o[3], 'right'); });
+      s.spawn('zq3', 'zhangqing', 17, 12, 'left'); s.spawn('dd3', 'dingdesun', 16, 13, 'left'); s.spawn('gw3', 'gongwang', 16, 11, 'left');
+      await s.fadeIn(0.8);
+      await s.narrate('The next day Zhang Qing rode out again, and with him his two lieutenants: Gong Wang, the Flowery-Necked Tiger, who threw javelins, and Ding Desun, the Arrow-Struck Tiger, who threw steel forks.');
+      s.walkTo('dd3', 11, 13, { run: true }); await s.walkTo('gw3', 11, 11, { run: true });
+      // Yan Qing's crossbow: Ding Desun's horse goes down
+      await s.throwAt('yq3', 'dd3', 0.25); s.sfx('hit'); await s.jump('dd3', 4); s.lie('dd3');
+      await s.say('yanqing', 'His horse is down! Brothers — take him!');
+      s.walkTo('lf3', 10, 13, { run: true }); await s.walkTo('gs3', 12, 13, { run: true });
+      s.sfx('hit'); await s.shake(2, 0.2);
+      await s.say('dingdesun:shock', 'Let go — let go of me, you halberd-swinging —!');
+      // Lin Chong and Hua Rong close on Gong Wang from both sides
+      s.walkTo('lc3', 10, 11, { run: true }); await s.walkTo('hr3', 12, 10, { run: true });
+      s.faceEach('lc3', 'gw3');
+      await s.emote('gw3', '!');
+      await s.say('linchong', 'Throw your javelins, Gong Wang — you have only so many hands.');
+      s.sfx('hit'); await s.jump('gw3'); await s.emote('gw3', 'sweat');
+      // but Liu Tang runs too far ahead — and Zhang Qing takes him
+      await s.walkTo('lt3', 14, 12, { run: true });
+      await s.say('liutang:angry', 'Zhang Qing! Throw your stones at me, then!');
+      await s.throwAt('zq3', 'lt3', 0.25); s.sfx('hit'); await s.jump('lt3', 6); await s.emote('lt3', 'sweat');
+      await s.walkTo('zq3', 15, 12, { run: true }); s.faceEach('zq3', 'lt3');
+      await s.say('zhangqing', 'One for my cage, at least. Back to the city!');
+      s.despawn('lt3', { to: [19, 12] }); s.despawn('zq3', { to: [19, 12] });
+      await s.emote('player', '!');
+      await s.say('songjiang:angry', 'Liu Tang!');
+      await s.say('linchong', 'We have Ding Desun and Gong Wang, Brother. He has Liu Tang. And Zhang Qing has gone back behind his walls.');
+      await s.fadeOut(0.8);
+      WM.data.clear(s, ours2.map(function (o) { return o[0]; }).filter(function (k) { return k !== 'lt3'; }).concat(['dd3', 'gw3'])); s.cameraReset();
+      await s.fadeIn(0.5);
       await s.war('ch18_dongchang');
-      s.spawn('zq', 'zhangqing', 14, 12, 'left');
-      await s.say(null, '(They bring Zhang Qing up out of the river, dripping.)');
-      s.spawn('lz', 'luzhishen', 8, 11, 'right');
+      // after the battle: the captives brought up the road, the generals behind Song Jiang
+      s.place('player', 9, 12, 'right');
+      s.spawn('lz', 'luzhishen', 7, 11, 'right'); s.spawn('lc4', 'linchong', 7, 13, 'right');
+      s.spawn('zq', 'zhangqing', 14, 12, 'left'); s.spawn('dd4', 'dingdesun', 15, 11, 'left'); s.spawn('gw4', 'gongwang', 15, 13, 'left');
+      await s.say(null, '(They bring Zhang Qing up out of the river, dripping, and his two lieutenants with him.)');
+      await s.emote('lz', 'anger');
       await s.say('luzhishen:angry', 'YOU! My head still rings from your stone! Let me at him!');
       s.walkTo('lz', 12, 11, { run: true });
-      await s.walkTo('player', 13, 12, { run: true });
-      s.face('player', 'left');
+      await s.walkTo('player', 11, 12, { run: true });
+      s.faceEach('player', 'lz');
       await s.say('songjiang', 'Brother — stop!');
-      s.despawn('lz', { leave: true });
+      await s.emote('lz', 'sweat');
+      s.walkTo('lz', 7, 11); s.face('player', 'right');
       await s.say('songjiang', 'Brothers, in battle every man serves his master. Whoever bears a grudge for what was done today, Heaven will strike him. General Zhang, will you stay with us?');
+      s.faceEach('player', 'zq');
+      await s.emote('zq', '...', 1.2);
       await s.say('zhangqing', '...I will. And let me bring you one more: there is a horse-doctor in Dongchang, Huangfu Duan, the Purple-Bearded Earl. There is no sickness of a horse he cannot cure.');
-      s.despawn('zq', { leave: true });
+      s.faceEach('player', 'gw4');
+      await s.say('gongwang', 'Where General Zhang goes, Gong Wang\'s javelins go. I have thrown them at Liangshan long enough.');
+      s.faceEach('player', 'dd4');
+      await s.say('dingdesun', 'And Ding Desun\'s forks. ...Though I\'d thank your Yan Qing to leave my next horse alone.');
+      await s.say('songjiang:smile', 'Then welcome, all three of you. Brother Lin Chong, have them untied.');
+      await s.walkTo('lc4', 13, 12); s.sfx('item');
+      ['dd4', 'gw4', 'lz', 'lc4'].forEach(function (k) { s.despawn(k, { leave: true }); });
+      // Zhang Qing fetches the horse-doctor from the city
+      s.despawn('zq', { to: [19, 12] });
+      await s.fadeOut(0.6); await s.wait(0.3);
+      s.spawn('zq', 'zhangqing', 13, 12, 'left'); s.spawn('hf', 'huangfuduan', 14, 12, 'left');
+      await s.fadeIn(0.6);
+      await s.walkTo('hf', 12, 12); s.faceEach('player', 'hf');
+      await s.say('zhangqing', 'Brother, here he is: Huangfu Duan, the Purple-Bearded Earl.');
+      await s.say('huangfuduan', '(stroking a purple beard) General Song. Zhang Qing tells me Liangshan has a thousand horses and no one who truly knows them. A horse with colic, a horse with a split hoof, a horse that won\'t eat — I have cured them all.');
+      await s.say('songjiang:smile', 'Then the stables of Liangshan are yours, Earl. Our horses will thank you before we do.');
+      await s.emote('hf', 'note');
+      s.despawn('zq', { leave: true }); s.despawn('hf', { leave: true });
       await s.joinMany(['zhangqing', 'gongwang', 'dingdesun', 'huangfuduan']);
       await s.narrate('So Dongchang fell, and Liu Tang was brought out of its prison unharmed. Its prefect, who was an honest man, was spared, and the grain was shared out among the people. When the army had returned to the mountain, Song Jiang counted the chiefs in the Hall of Loyalty. There were one hundred and eight.');
       s.flag('ch18_done');

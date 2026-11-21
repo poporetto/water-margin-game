@@ -1,0 +1,59 @@
+{
+  "character": "xiebao",
+  "tool": "built-in imagegen",
+  "transparentBackground": true,
+  "directions": {
+    "front": {
+      "raw": "front-raw.png",
+      "sha256": "e762504508a8d73158e36a5d1f3caf0de2fd505404265c13ab232a8bfda5893c",
+      "promptFile": "front-prompt.txt",
+      "prompt": "Create ONE horizontal transparent pixel-art sprite strip with THREE equal full-body slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native directional edit canvas; input2 is a HEADLESS limb-motion guide ONLY and must not transfer its costume or colours; input3 is the exact directional standing identity reference. Retain original head/cheek width, expression, adult body scale, outfit detail and material tones. No chibi enlargement, colour grading, new accessories, weapon, scenery, labels, shadow or redesign. Same stable head/torso anchor and foot baseline, with only a small natural bob. Keep all figures separate and complete with transparent margins. Xie Bao, younger CLEAN-SHAVEN narrow-faced man with black topknot and brown forehead band/tails, olive-green robe, crossed tan fur/leather shoulder straps, dark brown sash, ivory cuffs/hem, black loose trousers, brown bracers and boots. Preserve his original adult stature, narrow head and the asymmetric crossed straps. All three figures strictly straight FRONT-facing. Neutral arms down. A: image LEFT fist forward at belt, image RIGHT hand low/behind; image LEFT boot projects toward viewer and RIGHT boot trails. B: image RIGHT fist forward at belt, image LEFT hand low/behind; image RIGHT boot projects toward viewer and LEFT boot trails. Both visible fists and forward boots MUST exchange image sides.\n",
+      "references": [
+        "front-edit.png",
+        "gait-body-front.png",
+        "front-seed.png"
+      ]
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "sha256": "852a95e032a7dad0ad4c30a4d4476ed8747d5d1cdf9b6e78ed229cc9e1494f8f",
+      "promptFile": "left-prompt.txt",
+      "prompt": "Create ONE horizontal transparent pixel-art sprite strip with THREE equal full-body slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native directional edit canvas; input2 is a HEADLESS limb-motion guide ONLY and must not transfer its costume or colours; input3 is the exact directional standing identity reference. Retain original head/cheek width, expression, adult body scale, outfit detail and material tones. No chibi enlargement, colour grading, new accessories, weapon, scenery, labels, shadow or redesign. Same stable head/torso anchor and foot baseline, with only a small natural bob. Keep all figures separate and complete with transparent margins. Xie Bao, younger CLEAN-SHAVEN narrow-faced man with black topknot and brown forehead band/tails, olive-green robe, crossed tan fur/leather shoulder straps, dark brown sash, ivory cuffs/hem, black loose trousers, brown bracers and boots. Preserve his original adult stature, narrow head and the asymmetric crossed straps. All three figures strict SCREEN-LEFT profile. A near arm trails behind the hip toward image RIGHT while near leg strides toward image LEFT; B near forearm/fist moves forward toward image LEFT at belt while near leg bends backward toward image RIGHT. Far limbs counter-swing; boots visibly change depth. Neutral stands arms down.\n",
+      "references": [
+        "left-edit.png",
+        "gait-body-left.png",
+        "left-seed.png"
+      ]
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "sha256": "bed601ca3877524385e2de44601ba59051def85d27a07fa4c488006e927321c2",
+      "promptFile": "right-prompt.txt",
+      "prompt": "Create ONE horizontal transparent pixel-art sprite strip with THREE equal full-body slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native directional edit canvas; input2 is a HEADLESS limb-motion guide ONLY and must not transfer its costume or colours; input3 is the exact directional standing identity reference. Retain original head/cheek width, expression, adult body scale, outfit detail and material tones. No chibi enlargement, colour grading, new accessories, weapon, scenery, labels, shadow or redesign. Same stable head/torso anchor and foot baseline, with only a small natural bob. Keep all figures separate and complete with transparent margins. Xie Bao, younger CLEAN-SHAVEN narrow-faced man with black topknot and brown forehead band/tails, olive-green robe, crossed tan fur/leather shoulder straps, dark brown sash, ivory cuffs/hem, black loose trousers, brown bracers and boots. Preserve his original adult stature, narrow head and the asymmetric crossed straps. All three figures strict SCREEN-RIGHT profile, including a separately authored new neutral. The left-facing standing reference establishes identity only; AUTHOR anatomically correct right-side view, do not copy the left-facing direction. A near arm trails behind toward image LEFT while near leg strides toward image RIGHT; B near fist moves forward toward image RIGHT at belt while near leg bends backward toward image LEFT. Far limbs counter-swing; boots visibly change depth. Neutral stands arms down.\n",
+      "references": [
+        "right-edit.png",
+        "gait-body-right.png",
+        "left-seed.png"
+      ]
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "sha256": "9a2aa46039438eb3b4a4473ae2375d270d810660e91931ac685f4d9841980412",
+      "promptFile": "back-prompt.txt",
+      "prompt": "Create ONE horizontal transparent pixel-art sprite strip with THREE equal full-body slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native directional edit canvas; input2 is a HEADLESS limb-motion guide ONLY and must not transfer its costume or colours; input3 is the exact directional standing identity reference. Retain original head/cheek width, expression, adult body scale, outfit detail and material tones. No chibi enlargement, colour grading, new accessories, weapon, scenery, labels, shadow or redesign. Same stable head/torso anchor and foot baseline, with only a small natural bob. Keep all figures separate and complete with transparent margins. Xie Bao, younger CLEAN-SHAVEN narrow-faced man with black topknot and brown forehead band/tails, olive-green robe, crossed tan fur/leather shoulder straps, dark brown sash, ivory cuffs/hem, black loose trousers, brown bracers and boots. Preserve his original adult stature, narrow head and the asymmetric crossed straps. All three figures strict BACK-facing, no face visible. Neutral arms down. A image RIGHT boot sole raised toward viewer, image LEFT boot planted; image LEFT fist hangs visible behind hip and image RIGHT hand is hidden forward. B image LEFT sole raised and image RIGHT boot planted; image RIGHT fist hangs visible behind hip and image LEFT hand is hidden forward. Both arms and raised soles MUST exchange image sides.\n",
+      "references": [
+        "back-edit.png",
+        "gait-body-back.png",
+        "back-seed.png"
+      ]
+    }
+  },
+  "corrections": [
+    {
+      "raw": "back-B-arm-single-raw.png",
+      "sha256": "aa5d3ed14cfe9353659519151aa7178a50fb347938f37b08af71e5643231d728",
+      "promptFile": "back-B-arm-prompt.txt",
+      "prompt": "Edit ONLY the ARMS in the FIRST Xie Bao strict BACK-facing full-body walking stride B. His leg phase is already correct: preserve EXACTLY the raised boot sole on the LEFT SIDE OF THE IMAGE and planted right boot, hem, coat shape, adult body size and brown headband tails. Swap the arms from reference A: the image RIGHT arm must hang behind with a clearly visible clenched fist at the right hip; the image LEFT arm bends forward away from camera so its hand is hidden. Preserve the original crossed tan fur/leather shoulder straps, olive-green back robe, ivory fur edging, dark brown sash, black trousers, brown bracers/boots, black topknot and muted palette. No face visible, no mirrored outfit, no extra objects. Return ONE complete transparent pixel-art sprite with margins, no scenery, shadow or text.\n"
+    }
+  ]
+}

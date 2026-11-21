@@ -1,0 +1,39 @@
+{
+  "character": "guansheng",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "reviewed",
+      "sha256": "233139428d8656d63ffd5b3db619e6b8ba78d351f95afb20e126bd0f9ed7a829"
+    },
+    "left": {
+      "status": "reviewed",
+      "sha256": "620211bb5e9be8d3646e68e3105805688f93ef3dbe26545df554ba5d07f8504e"
+    },
+    "right": {
+      "status": "reviewed",
+      "sha256": "2b8cf240204736065e2d14b8b4004d9001843105125fe965d856740670d85754"
+    },
+    "back": {
+      "status": "reviewed",
+      "sha256": "1aafc2e929269b4dd8827f7f455c24e3e9c740af399660d2eb7b575c507564f6"
+    }
+  },
+  "visualQA": {
+    "native": true,
+    "packed": true,
+    "directions": [
+      "front",
+      "left",
+      "right",
+      "back"
+    ],
+    "checks": [
+      "opposing arm and leg phases",
+      "same identity and head/body proportions",
+      "original material hue and luminance family",
+      "visible alpha clean and silhouettes unclipped",
+      "exact original front/left/back neutral PNGs"
+    ]
+  }
+}

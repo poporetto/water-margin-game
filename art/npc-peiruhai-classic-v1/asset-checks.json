@@ -1,0 +1,55 @@
+{
+  "id": "npc-peiruhai",
+  "name": "Pei Ruhai",
+  "nativeSource": "peiruhai-original.png",
+  "nativeSha256": "34511ac5b9c15e13825594b23c1652bcb48da55df418704fe4f9aeb94b4bb39a",
+  "promptSha256": "ce3f24f3c6eab29ac310919ac5560820249f39e8b69c9c0fcc423fc9475951fc",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "peiruhai-front.png",
+      "sha256": "d8c3d61775957fa7f7a78ac9f83b42df482fe9187111834f1d02176e0695905c",
+      "bounds": [
+        53,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 11906
+    },
+    {
+      "facing": "left",
+      "file": "peiruhai-left.png",
+      "sha256": "17ebfba0cfca8ce68fb1983af4d9ebb3ec9acb568d76e5f37e42d9304a2fcd1d",
+      "bounds": [
+        68,
+        39,
+        122,
+        254
+      ],
+      "visiblePixels": 9091
+    },
+    {
+      "facing": "back",
+      "file": "peiruhai-back.png",
+      "sha256": "8469c09120bba325facc8373feaa2c41c0ccea663ab46b2c4c25a9a82a3cdfd4",
+      "bounds": [
+        53,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 11957
+    }
+  ],
+  "sheetSha256": "c224f3f3692130219ddeb2ad7e509e93a7fe356db1bb56e066c07879017c4d94",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

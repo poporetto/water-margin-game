@@ -1,0 +1,24 @@
+{
+  "character": "dongping",
+  "status": "review-ready",
+  "standingNeutralsFrozen": true,
+  "rawDirections": [
+    "front",
+    "left",
+    "right",
+    "back"
+  ],
+  "remaining": [],
+  "correctionPending": [],
+  "visualQA": {
+    "native": true,
+    "packed": true,
+    "opposingArmsAndLegs": true,
+    "frontHeadStraight": true,
+    "headBodyScaleCompared": true,
+    "materialTonesCompared": true,
+    "completeRightPlume": true,
+    "cleanAlpha": true
+  },
+  "notes": "Right complete rounded helmet finials restored through imagegen with clear native margins; all3 selected from right-plume-raw. Exact original front/left/back neutrals frozen. Continuous silver-only front/back gains restore6\u201310RGB brightness drift; blue/side tones already coherent and retained. Original native/master and pre-colour frames retained. No production installation."
+}

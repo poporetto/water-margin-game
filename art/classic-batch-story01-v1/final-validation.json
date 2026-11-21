@@ -1,0 +1,27 @@
+{
+  "status": "review-ready",
+  "reviewedStandingSets": 20,
+  "previousRosterSetsUnchanged": 114,
+  "sharedPreviewSets": 134,
+  "frontLeftBackFrames": 60,
+  "nativeVisibleRGBAFromSource": true,
+  "standingNeutralRowsAndBlankRight": true,
+  "productionInstalled": false,
+  "browser": {
+    "method": "Codex in-app browser, actual Liangshan game location",
+    "directions": [
+      "front",
+      "left",
+      "back"
+    ],
+    "groupCount": 20,
+    "allRosterCount": 134,
+    "consoleErrors": [],
+    "screenshots": [
+      "final-front.png",
+      "final-left.png",
+      "final-back.png"
+    ]
+  },
+  "notes": "Individual worker packed/source checks, independent FFmpeg native RGBA audits, parent visual game-background review, and shared preview selection passed. Standing designs are review candidates, not user-approved walking or production assets."
+}

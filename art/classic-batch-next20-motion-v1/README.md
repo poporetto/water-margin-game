@@ -1,0 +1,21 @@
+# Next 20 · Approved Classic walking animation
+
+The user approved all 20 Classic v1 standing designs on 26 October 2026 and requested walking animation. Two Sol workers at medium reasoning split the batch; the parent owns shared integration and independent visual/browser review. On 27 October the remaining seven characters in each half resumed as `first_seven_walks` and `last_seven_walks` on `gpt-6-sol` with medium reasoning, preserving all six previously published sets and saved correction sources.
+
+Frozen standing-neutral hashes and worker ownership are recorded in `batch.json`. Preserve every approved front/left/back neutral PNG exactly. Walking uses four separately authored directions, neutral plus two opposing stride poses, 192 × 256 cells, artScale 8 and the 0–1–0–2 cycle. Preserve source colours, detail and original head/body proportions; stable face/helmet/torso anchors must exclude swinging plumes/capes.
+
+Review must compare head width, cheek shape, frontal face angle/expression, material tones, body scale and opposite arm/leg phases against each actual standing neutral. Natural vertical bob is allowed. No head/body splicing, palette reduction or production installation. Mu Hong's anatomical-left shoulder ornament and Xuan Zan's anatomical-right facial scar must remain consistent.
+
+Completed sets will be added progressively to the shared preview after both worker and parent QA. Unfinished entries retain their approved standing designs.
+
+`audit-exports.cjs` independently verifies all 60 frozen standing hashes, every available exact neutral export, and each generated frame's visible RGBA tuples against its recorded native source. It supports both workers' source-map formats and saves hashes in `export-audit.json`. A complete export set is not visual approval; gait, proportions and tone still require parent review before `integrate.py --ready-only` publishes it.
+
+The user explicitly authorized colour-only correction for this new20 batch on 26 October 2026. Apply it only where tones drift; retain pre-colour frames, native sources and continuous material-specific transform records in `colour-correction.json`. The audit checks pre-colour native RGBA fidelity and final alpha, transparent RGB and near-black outline preservation. Shapes, poses and detail remain unchanged.
+
+`progress.json` lists published walking sets and those still being prepared. `check-candidate.cjs <character-id> ...` can test candidate sheets on actual game backgrounds with an isolated browser catalog override before publication; it never alters the shared catalog. `check-browser.cjs` verifies the published selection and frame controls.
+
+The published/pending list in `progress.json` is authoritative during this ongoing batch. Passing sets are progressively available in the shared preview, with evidence in `progress-browser-checks.json`; incomplete characters retain their approved standing artwork. Per-character progress and `parent-visual-review.json` record the exact outstanding corrections. If a worker reaches its account usage limit, retain all outputs and resume that existing worker from its checkpoint when capacity is available. No production sprites are installed by this review workflow.
+
+On 28 October, Xie Zhen and Xie Bao were reassigned from `first_seven_walks` to `last_seven_walks` before native generation began, balancing the remaining work. The former retains Xu Ning, Suo Chao, Mu Hong and Zhang Heng; the latter finishes Wei Dingguo, Xiao Rang and the two Xie brothers. Both remain Sol at medium reasoning.
+
+Completed on 28 October 2026: all 20 walking sets are review-ready and published in the shared preview. Final checks pass 80 direction rows and 240 frame cells, retain all 60 approved standing neutral PNGs exactly, and trace all 180 generated frames to their native sources or preserved pre-colour sources. The complete 20-character group and all-54 roster support right-facing movement with no browser errors. `progress-browser-checks.json`, `export-audit.json`, `parent-visual-review.json`, and the four `motion-contact-*.png` sheets retain the review evidence. Generation and targeted image edits used the built-in image tool under Sol-medium workers; each character folder retains exact prompts and native sources. These are completed walking review assets, not a production installation.

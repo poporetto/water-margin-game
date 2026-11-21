@@ -1,0 +1,45 @@
+{
+  "character": "liyun",
+  "standingPrefix": "liyun",
+  "approved": "../../../liyun-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../liyun-classic-v1/liyun-original.png",
+      "bounds": {
+        "left": 266,
+        "top": 69,
+        "width": 334,
+        "height": 758
+      }
+    },
+    "left": {
+      "source": "../../../liyun-classic-v1/liyun-original.png",
+      "bounds": {
+        "left": 773,
+        "top": 69,
+        "width": 233,
+        "height": 758
+      }
+    },
+    "back": {
+      "source": "../../../liyun-classic-v1/liyun-original.png",
+      "bounds": {
+        "left": 1172,
+        "top": 69,
+        "width": 333,
+        "height": 757
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "6d43de5c262e56b408e0546f81081f0903a49822b4b43c00453bdb8ebb442065",
+    "left": "c9116d944256e2341e06f6bb0847858e989c486bf5890b3c75372b3afe7b3316",
+    "back": "6ce2827b8f514225a62c1fe5e66c025c823ca02707c840ac34f11270945b3d24"
+  },
+  "standingSheetSHA256": "6f33766a2c7b0c12d92cb6eb57a7e6d3819a9446ca1dbef44a5c53225c896a31",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-revision-v2-original.png",
+    "back": "back-revision-original.png"
+  }
+}

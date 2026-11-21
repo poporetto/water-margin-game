@@ -1,0 +1,33 @@
+{
+  "character": "hongxin",
+  "approved": "../hongxin-classic-v2",
+  "native": {
+    "front": {
+      "source": "../hongxin-classic-v2/hongxin-original.png",
+      "bounds": {
+        "left": 71,
+        "top": 60,
+        "width": 466,
+        "height": 909
+      }
+    },
+    "left": {
+      "source": "../hongxin-classic-v2/hongxin-original.png",
+      "bounds": {
+        "left": 618,
+        "top": 62,
+        "width": 307,
+        "height": 910
+      }
+    },
+    "back": {
+      "source": "../hongxin-classic-v2/hongxin-original.png",
+      "bounds": {
+        "left": 1000,
+        "top": 60,
+        "width": 466,
+        "height": 909
+      }
+    }
+  }
+}

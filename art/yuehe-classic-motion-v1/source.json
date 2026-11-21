@@ -1,0 +1,33 @@
+{
+  "character": "yuehe",
+  "approved": "../yuehe-classic-v1",
+  "native": {
+    "front": {
+      "source": "../yuehe-classic-v1/yuehe-original.png",
+      "bounds": {
+        "left": 297,
+        "top": 71,
+        "width": 315,
+        "height": 746
+      }
+    },
+    "left": {
+      "source": "../yuehe-classic-v1/yuehe-original.png",
+      "bounds": {
+        "left": 770,
+        "top": 71,
+        "width": 235,
+        "height": 746
+      }
+    },
+    "back": {
+      "source": "../yuehe-classic-v1/yuehe-original.png",
+      "bounds": {
+        "left": 1162,
+        "top": 71,
+        "width": 315,
+        "height": 746
+      }
+    }
+  }
+}

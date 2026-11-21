@@ -1,0 +1,41 @@
+{
+  "character": "npc-shitaigong",
+  "standingPrefix": "npc-shitaigong",
+  "approved": "../npc-shitaigong-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-shitaigong-classic-v1/npc-shitaigong-original.png",
+      "bounds": {
+        "left": 302,
+        "top": 87,
+        "width": 321,
+        "height": 739
+      }
+    },
+    "left": {
+      "source": "../npc-shitaigong-classic-v1/npc-shitaigong-original.png",
+      "bounds": {
+        "left": 778,
+        "top": 89,
+        "width": 231,
+        "height": 737
+      }
+    },
+    "back": {
+      "source": "../npc-shitaigong-classic-v1/npc-shitaigong-original.png",
+      "bounds": {
+        "left": 1158,
+        "top": 90,
+        "width": 320,
+        "height": 735
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "190f17808789122788f2df6ab5c1cb54909818563be781cb8e758e9fd3d16b85",
+    "left": "d37f1c60501fcd843df2db096a48f384434a555907f27a1095384b01e495acae",
+    "back": "6c41628320f1526a431fca2b68f7eff85d8889b577d4ace272f0c6f6c35341e7"
+  },
+  "standingSheetSHA256": "21d213a2eb1d64e3535b23872cb6f04bcc71179fd6f60cf69da61d8ccb3c7a75",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/shitaigong-expressions.png"
+}

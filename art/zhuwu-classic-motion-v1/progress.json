@@ -1,0 +1,41 @@
+{
+  "character": "zhuwu",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "reviewed",
+      "sha256": "e0928f2d26c7c03564293511762b6ed4174826463779ef3434696946e48d37f8"
+    },
+    "left": {
+      "status": "reviewed",
+      "sha256": "f22cf58905daf13edd755389428cda7dcc9ba841ad28f543e79d35ca3aa5b67e"
+    },
+    "back": {
+      "status": "reviewed",
+      "sha256": "af3cdf8ba57873c25bdf95e5c127bcc730009e5bd4e702029d3c5358703a041c"
+    },
+    "right": {
+      "status": "reviewed",
+      "sha256": "b4d2a5a478653235fc6e56264e2a0261381e7f375f3667fe0bbfd7c802ba84e6"
+    }
+  },
+  "pendingCorrections": [],
+  "visualReview": "visual-review.json",
+  "visualQA": {
+    "native": true,
+    "packed": true,
+    "directions": [
+      "front",
+      "left",
+      "right",
+      "back"
+    ],
+    "checks": [
+      "opposing arm and leg phases",
+      "same identity and head/body proportions",
+      "original material hue and luminance family",
+      "visible alpha clean and silhouettes unclipped",
+      "exact original front/left/back neutral PNGs"
+    ]
+  }
+}

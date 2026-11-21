@@ -1,0 +1,42 @@
+{
+  "character": "npc-wangpo",
+  "standingPrefix": "wangpo",
+  "approved": "../../../npc-wangpo-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-wangpo-classic-v1/wangpo-original.png",
+      "bounds": {
+        "left": 110,
+        "top": 68,
+        "width": 356,
+        "height": 891
+      }
+    },
+    "left": {
+      "source": "../../../npc-wangpo-classic-v1/wangpo-original.png",
+      "bounds": {
+        "left": 620,
+        "top": 68,
+        "width": 274,
+        "height": 891
+      }
+    },
+    "back": {
+      "source": "../../../npc-wangpo-classic-v1/wangpo-original.png",
+      "bounds": {
+        "left": 1067,
+        "top": 68,
+        "width": 357,
+        "height": 891
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "1232234fa637bbea12a381ca46e8e2bf5c81c4ceaa4c364dfd81ca501ded19b6",
+    "left": "08e3567bb83196b0c5e3bbcae8e7bfdcd6ad89e8a98e54e94a3c1e173be2180d",
+    "back": "87514975b90c18470dceb71aad8923b598c19c6bd4d258967e68bd4971304bc4"
+  },
+  "standingSheetSHA256": "e2b660d162e37f844482cd75736b58b477609b67ad8ad67d825258daa1dfa062",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

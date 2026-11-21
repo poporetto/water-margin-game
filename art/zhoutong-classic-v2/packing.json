@@ -1,0 +1,48 @@
+{
+  "scale": 0.2814814814814815,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "zhoutong",
+      "source": "zhoutong-original.png",
+      "bounds": [
+        {
+          "left": 175,
+          "top": 47,
+          "width": 443,
+          "height": 815
+        },
+        {
+          "left": 727,
+          "top": 52,
+          "width": 402,
+          "height": 812
+        },
+        {
+          "left": 1157,
+          "top": 51,
+          "width": 456,
+          "height": 811
+        }
+      ],
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "directionSources": {
+        "front": "zhoutong-original.png",
+        "left": "../zhoutong-classic-v1/zhoutong-original.png",
+        "back": "../zhoutong-classic-v1/zhoutong-original.png"
+      }
+    }
+  ]
+}

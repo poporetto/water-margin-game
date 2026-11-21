@@ -1,0 +1,33 @@
+{
+  "character": "songwan",
+  "approved": "../songwan-classic-v1",
+  "native": {
+    "front": {
+      "source": "../songwan-classic-v1/songwan-original.png",
+      "bounds": {
+        "left": 222,
+        "top": 65,
+        "width": 427,
+        "height": 781
+      }
+    },
+    "left": {
+      "source": "../songwan-classic-v1/songwan-original.png",
+      "bounds": {
+        "left": 760,
+        "top": 84,
+        "width": 250,
+        "height": 763
+      }
+    },
+    "back": {
+      "source": "../songwan-classic-v1/songwan-original.png",
+      "bounds": {
+        "left": 1127,
+        "top": 82,
+        "width": 426,
+        "height": 765
+      }
+    }
+  }
+}

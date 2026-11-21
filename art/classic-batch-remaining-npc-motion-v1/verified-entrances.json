@@ -1,0 +1,30 @@
+[
+  {
+    "id": "npc-jademaiden",
+    "file": "js/data/story/ch10_heavenlybooks.js",
+    "line": 112,
+    "map": "huandao_in",
+    "paths": [
+      { "from": [7, 9], "to": [6, 6], "steps": 4 },
+      { "from": [7, 9], "to": [8, 6], "steps": 4 }
+    ]
+  },
+  {
+    "id": "npc-lida",
+    "file": "js/data/story/ch10_heavenlybooks.js",
+    "line": 278,
+    "map": "yishui_in",
+    "paths": [
+      { "from": [5, 7], "to": [6, 6], "steps": 2 }
+    ]
+  },
+  {
+    "id": "npc-zhongli",
+    "file": "js/data/story/ch12_zhujia.js",
+    "line": 580,
+    "map": "zhujia",
+    "paths": [
+      { "from": [30, 11], "to": [30, 18], "steps": 7 }
+    ]
+  }
+]

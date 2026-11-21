@@ -1,0 +1,23 @@
+{
+  "character": "tongwei",
+  "tool": "built-in imagegen",
+  "selectedPrompt": "prompt-v1.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-03e79707-3c31-4103-860d-fbfc9389ca9b.png",
+  "nativeSha256": "b263a735204b05ad3c064e72cc0fb2e7f027ef367f9b6bff8ddd0afbad12f4a9",
+  "referenceRoles": [
+    {
+      "path": "assets/portraits/tongwei-expressions.png",
+      "role": "identity, hair, costume, palette"
+    },
+    {
+      "path": "art/songjiang-style-variations-v8/variant-a-original.png",
+      "role": "approved Classic pixel style and adult proportions"
+    }
+  ],
+  "designNotes": "design-notes.md",
+  "name": "Tong Wei",
+  "nativeSource": "tongwei-original.png",
+  "portrait": "assets/portraits/tongwei-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

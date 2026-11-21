@@ -1,0 +1,33 @@
+{
+  "character": "yangchun",
+  "approved": "../yangchun-classic-v2",
+  "native": {
+    "front": {
+      "source": "../yangchun-classic-v2/yangchun-original.png",
+      "bounds": {
+        "left": 250,
+        "top": 76,
+        "width": 362,
+        "height": 770
+      }
+    },
+    "left": {
+      "source": "../yangchun-classic-v1/yangchun-original.png",
+      "bounds": {
+        "left": 769,
+        "top": 78,
+        "width": 275,
+        "height": 767
+      }
+    },
+    "back": {
+      "source": "../yangchun-classic-v1/yangchun-original.png",
+      "bounds": {
+        "left": 1167,
+        "top": 78,
+        "width": 351,
+        "height": 766
+      }
+    }
+  }
+}

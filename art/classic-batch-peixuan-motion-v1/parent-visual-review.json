@@ -1,0 +1,162 @@
+{
+  "guosheng": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-30T07:20:23.180899+00:00",
+    "sheetSHA256": "a05eec13b3bbaaa10a6d0ada1fdaaa3ab1f925c51658025969d060b0b9f94ede",
+    "notes": "Packed sheet and four game-background comparisons preserve approved head/body proportions, silver/ivory/blue materials and fine costume detail. Front/back legs and profile arm depths alternate. Exact-neutral, native RGBA and 12 lossless atlas cells pass.",
+    "sourceAudit": "export-audit-guosheng.json",
+    "browserErrors": []
+  },
+  "peixuan": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-30T07:24:27.889150+00:00",
+    "sheetSHA256": "95e9e4d802d953d1371542e782b65c70fa4c94c4681a3ce07205d167dae93bff",
+    "notes": "Packed and game-scale front/side/back checks pass; latest left arm depth and rear arm/sole alternation resolve repeated phases. Approved proportions, straight face, navy/ivory detail and tones preserved.",
+    "sourceAudit": "export-audit-peixuan.json",
+    "browserErrors": []
+  },
+  "lufang": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-30T07:25:36.786757+00:00",
+    "sheetSHA256": "acbc425a410e6420fa752d9c27961150f3a9ca9a25e86af824ede7ee0e7c9135",
+    "notes": "Revised side arm depth and rear soles give readable opposite strides. Front red cloth tone correction matches standing more closely while retaining skin, gold/ivory, outlines and alpha. Packed/game proportions and detail pass.",
+    "sourceAudit": "export-audit-lufang.json",
+    "browserErrors": []
+  },
+  "kongming": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-30T07:31:10.450911+00:00",
+    "sheetSHA256": "4b6905025577e40bfc4d8aaf9610cd9b78725e038f3dda4c59297d4ed2554a4b",
+    "notes": "Corrected B limb phases read at game scale. Approved head/body proportions, facial orientation and costume detail retained; material tones stable against own neutral. Independent native/pre-colour/alpha audit and 12 atlas cells pass.",
+    "sourceAudit": "export-audit-kongming-kongliang.json",
+    "browserErrors": []
+  },
+  "kongliang": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-30T07:31:10.451630+00:00",
+    "sheetSHA256": "5c8013f2753f39049706a2717470c892e4945c21620b3cfcec3d87da433342c1",
+    "notes": "Corrected B limb phases read at game scale. Approved head/body proportions, facial orientation and costume detail retained; material tones stable against own neutral. Independent native/pre-colour/alpha audit and 12 atlas cells pass.",
+    "sourceAudit": "export-audit-kongming-kongliang.json",
+    "browserErrors": []
+  },
+  "xiangchong": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-30T13:17:45.383452+00:00",
+    "sheetSHA256": "c3df7de84302d8594a6b212f76802b5245e6820e12726e64d931c0beeed765c4",
+    "notes": "Latest left B clearly connects near shoulder across chest to forward fist, resolving repeated arm swing. Opposing front/right/back strides, original head/torso proportions and skin/leather tones pass packed and game review.",
+    "sourceAudit": "export-audit-xiangchong.json",
+    "browserErrors": []
+  },
+  "ligun": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-30T13:21:11.014112+00:00",
+    "sheetSHA256": "346506482d86a6eb6718fc134fb0e4746534cf2872d4d56b3add1fc798351d89",
+    "notes": "Four-direction packed/game review passes: alternating limbs, clean-shaven approved face/head dimensions, stable green/gold material tones and outfit detail. Native source/atlas audit passes.",
+    "sourceAudit": "export-audit-ligun.json",
+    "browserErrors": []
+  },
+  "jindajian": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-30T13:26:36.012416+00:00",
+    "sheetSHA256": "d2c693da0377656b10454548de19057a91b820592ebbb9cbc39f0b76e6ff1057",
+    "notes": "Opposing front/side/rear phases read clearly. Original artisan head, apron details and brown/ochre tones remain consistent at packed and game scale. Source/neutral/atlas audit passes.",
+    "sourceAudit": "export-audit-jindajian.json",
+    "browserErrors": []
+  },
+  "malin": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-30T20:16:18.684942+00:00",
+    "sheetSHA256": "b6b9f1bab47bb332e384a3644bad1e1273bb55cd8658cc9be12e42a007191634",
+    "notes": "Corrected near-arm swings now alternate in both profiles. Original compact adult proportions and anatomical-left twin sword carry retained. Blue cloth correction preserves cream cloud details; source/pre-colour/alpha/atlas audit and game review pass.",
+    "sourceAudit": "export-audit-malin.json",
+    "browserErrors": []
+  },
+  "oupeng": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-30T20:22:38.175514+00:00",
+    "sheetSHA256": "bcb9c71046e6e6b92ed78a710655227a13ce64ba40dac1850566adf41b8c8eb4",
+    "notes": "Corrected opposing limbs in all four directions; head stays sufficiently frontal and original build/detail retained. Gold shoulder/chest colour-only adjustment reduces B orange/brightness shift while preserving outlines and alpha. Packed/game/source audits pass.",
+    "sourceAudit": "export-audit-oupeng.json",
+    "browserErrors": []
+  },
+  "andaoquan": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-30T20:34:00.995737+00:00",
+    "sheetSHA256": "eb7024e0e1de36748e4de10e14e09002d8914ac7e58756ff54783611c8ed8ee7",
+    "notes": "Final whole-strip front B preserves physician face/headscarf and robe detail with opposite fist/boot. Other11 frames retained; right pouch correctly hidden on far anatomical-left hip. Original head/body proportions, materials and game-size gait pass.",
+    "sourceAudit": "export-audit-andaoquan.json",
+    "browserErrors": []
+  },
+  "jiangjing": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-30T20:34:00.996876+00:00",
+    "sheetSHA256": "b04288c5c9cede4d343f0ec00646e84e10ca5ed5f1888385a83217829cb63c7a",
+    "notes": "Front B opposite fist/boot and right neutral orientation corrected. Original slim scholar proportions, hair stick, olive robe, brown shawl and cream trim preserved. Four-direction packed/game and source audit pass.",
+    "sourceAudit": "export-audit-jiangjing.json",
+    "browserErrors": []
+  },
+  "yanshun": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-30T20:37:19.907758+00:00",
+    "sheetSHA256": "64b3eea5c028af02180f28877fea0f0e664ddc2474ebcd1a39406a97e4fd0c2f",
+    "notes": "Whole-strip front B restores broad original head/torso proportions; corrected side near arms and rear arms alternate. Tiger coat/red mane materials and details remain coherent at game size.",
+    "sourceAudit": "export-audit-yanshun-yanglin-lingzhen.json",
+    "browserErrors": []
+  },
+  "yanglin": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-30T20:37:19.909943+00:00",
+    "sheetSHA256": "5db0430ef05889b43f0475f5ee0e6df4e35a7742c9b86f1e534c39dd35c75911",
+    "notes": "Corrected right row removes near anatomical-right clasp, preserving anatomical-left clasp elsewhere. Gait, head/body dimensions, green materials and detail pass.",
+    "sourceAudit": "export-audit-yanshun-yanglin-lingzhen.json",
+    "browserErrors": []
+  },
+  "lingzhen": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-30T20:37:19.910961+00:00",
+    "sheetSHA256": "436ed595135698ee5c0160dc0626e010ce9ec3f5824152feecb77b6562bc328b",
+    "notes": "Rear B arm reversal now complements alternating legs. Helmet, beard, broad original build, brown quilted armour and red trim retained; four directions pass.",
+    "sourceAudit": "export-audit-yanshun-yanglin-lingzhen.json",
+    "browserErrors": []
+  },
+  "dengfei": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-31T01:28:20.723565+00:00",
+    "sheetSHA256": "2f77d873e77740676609592f76af845e7190b26f5691cd1ccddc030f5dfe076b",
+    "notes": "Corrected left B near arm and opposing front/back gait pass. Authorized material-only oxblood matching keeps robes consistent, preserving pose, outlines, alpha and chain detail. Game/source/pre-colour audits pass.",
+    "sourceAudit": "export-audit-dengfei.json",
+    "browserErrors": []
+  },
+  "fanrui": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-31T01:28:20.724596+00:00",
+    "sheetSHA256": "4ac0510ee5f3dc2f27530041f7dbb3593a8dae876df00fbca47d820c8d57e685",
+    "notes": "Full-strip B phase corrections now alternate arms/legs in all four directions. Adult head/body proportions, shoulder chains and black/crimson materials retained. Game/source/atlas checks pass.",
+    "sourceAudit": "export-audit-fanrui.json",
+    "browserErrors": []
+  },
+  "huangfuduan": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-31T01:28:20.725227+00:00",
+    "sheetSHA256": "710be2c95732c162caf62cc9942a9dfd261f3c1ac4d1fd0abf126c6c0ee07ebe",
+    "notes": "Front B has opposite limbs with whole-strip detail, right row truly faces right with alternating near arms. Original purple-bearded identity and plum/cream tones stable. Actual game-background render has no visible halo; native alpha and hidden RGB retained. Source/atlas checks pass.",
+    "sourceAudit": "export-audit-huangfuduan.json",
+    "browserErrors": []
+  },
+  "wangying": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-31T01:37:51.703777+00:00",
+    "sheetSHA256": "346018bfe72a9cc9eb29b881da5f1e06723a530a065043625551248f12531243",
+    "notes": "Corrected near-arm swings and rear B arm/sole reversal read at game size. Intentionally short adult build, original head dimensions and russet/gold outfit detail retained; similar side foot silhouettes do not disrupt the neutral-stride cycle. Source/atlas checks pass.",
+    "sourceAudit": "export-audit-wangying.json",
+    "browserErrors": []
+  },
+  "baoxu": {
+    "status": "packed-review-passed",
+    "checkedAt": "2026-10-31T01:37:51.704571+00:00",
+    "sheetSHA256": "95c9957e58384ae9e54ecf05dc0c1db69ef9d09cc0055cfc966e5aa08dfd4f8c",
+    "notes": "New right row faces right throughout with alternating near arms. Left/back corrections read naturally; original broad build, head/beard and rope shoulder armour with earth-brown tones retained. Game/source/atlas checks pass.",
+    "sourceAudit": "export-audit-baoxu.json",
+    "browserErrors": []
+  }
+}

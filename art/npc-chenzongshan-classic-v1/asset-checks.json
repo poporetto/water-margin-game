@@ -1,0 +1,55 @@
+{
+  "id": "npc-chenzongshan",
+  "name": "Chen Zongshan",
+  "nativeSource": "chenzongshan-original.png",
+  "nativeSha256": "423fe72d324b4d73d600ba07b46b9fd7bba64340cd33e0b7f5573d6661267c39",
+  "promptSha256": "2fc1ae046f2383462b1928b7076cf8db42eaffd774656477621c621fdab91717",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "chenzongshan-front.png",
+      "sha256": "65225c803642daac22f6f916e67a5ca9b4671c33982d11ca18b044346f23b48e",
+      "bounds": [
+        54,
+        40,
+        136,
+        254
+      ],
+      "visiblePixels": 11903
+    },
+    {
+      "facing": "left",
+      "file": "chenzongshan-left.png",
+      "sha256": "bcc2c93e06aa9c5885cc4cc9669fbe8cdd6bed888525569c574ce2cfca0e4b22",
+      "bounds": [
+        68,
+        39,
+        122,
+        254
+      ],
+      "visiblePixels": 8750
+    },
+    {
+      "facing": "back",
+      "file": "chenzongshan-back.png",
+      "sha256": "0e1a1c9ed28a05db5f02285c9b5677afb596bec2610a51bfbb0d529d78088352",
+      "bounds": [
+        54,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 12006
+    }
+  ],
+  "sheetSha256": "54b47084fdcde6bc6ba8a651775fd170fca0f90eb249c2668ab4cadd4de1f4ef",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

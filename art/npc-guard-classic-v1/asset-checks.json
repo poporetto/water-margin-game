@@ -1,0 +1,55 @@
+{
+  "id": "npc-guard",
+  "name": "Guard",
+  "nativeSource": "guard-original.png",
+  "nativeSha256": "9fdd4086837c4129375c9e881cf9c7a2b8c8bbad32983b026d1c72476ebc7599",
+  "promptSha256": "234e1193abf798b14be5ccbcd3a3624484d32172498179b5990ec7d986f05144",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "guard-front.png",
+      "sha256": "9e5297aa690a66418697a92b79b08a035269398106ed70c15ab6f6ec904611c5",
+      "bounds": [
+        55,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 11817
+    },
+    {
+      "facing": "left",
+      "file": "guard-left.png",
+      "sha256": "3b44d77ff130f05df0af252bb2b414b71b31d22cd51792f55416452990240bd7",
+      "bounds": [
+        62,
+        39,
+        129,
+        254
+      ],
+      "visiblePixels": 9813
+    },
+    {
+      "facing": "back",
+      "file": "guard-back.png",
+      "sha256": "10babde12d11ce4a5ec81253b3388a5b42933982d4bda3d3acd35fecd6b809b4",
+      "bounds": [
+        55,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 11696
+    }
+  ],
+  "sheetSha256": "696a61e6035fdc84b68e9c2b43c1048f69ff181e80c8a2080f9c9d0353bcf160",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

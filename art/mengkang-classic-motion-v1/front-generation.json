@@ -1,0 +1,13 @@
+{
+  "tool": "built-in imagegen",
+  "prompt": "front-phase-prompt.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-6d011889-0cd0-465d-bdb9-237dc0ab47c0.png",
+  "nativeSha256": "121b8c2f430d471214eac255b3e9190e59772b5c9a410633d9e7bf4585c037a2",
+  "editTarget": "front-prior-raw.png",
+  "priorGeneration": "front-prior-generation.json",
+  "referenceRoles": [
+    "previous whole directional strip: edit target",
+    "approved standing native: identity/costume/proportions",
+    "cropped gait guide: pose-only"
+  ]
+}

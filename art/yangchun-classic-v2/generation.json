@@ -1,0 +1,38 @@
+{
+  "character": "yangchun",
+  "tool": "built-in imagegen",
+  "selectedPrompt": "prompt-v2.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-47006d18-f88a-4551-81d9-34dbdd10a566.png",
+  "nativeSha256": "b19de83c026978fb483325caee8e1ef702ef0247238332c44de7c59dd896ab14",
+  "editTarget": "art/yangchun-classic-v1/yangchun-original.png",
+  "referenceRoles": [
+    {
+      "path": "art/yangchun-classic-v1/yangchun-original.png",
+      "role": "whole native turnaround edit target, body and costume source"
+    },
+    {
+      "path": "assets/portraits/yangchun-expressions.png",
+      "role": "face and identity reference"
+    },
+    {
+      "path": "art/songjiang-style-variations-v8/variant-a-original.png",
+      "role": "straight front geometry and Classic proportions"
+    }
+  ],
+  "directionSources": {
+    "front": "yangchun-original.png",
+    "left": "../yangchun-classic-v1/yangchun-original.png",
+    "back": "../yangchun-classic-v1/yangchun-original.png"
+  },
+  "packedSideSources": {
+    "left": {
+      "path": "../yangchun-classic-v1/yangchun-left.png",
+      "sha256": "02cf778f8d8a9342f5d171e5926abbb63021c3baf3bf404d31b6f728711d2255"
+    },
+    "back": {
+      "path": "../yangchun-classic-v1/yangchun-back.png",
+      "sha256": "44f24ff6d3f03690724877f535121d00e86e2852b69e432e0376390661fb1a5d"
+    }
+  },
+  "status": "candidate-for-parent-qa"
+}

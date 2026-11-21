@@ -1,0 +1,114 @@
+{
+  "results": [
+    {
+      "id": "songqing",
+      "scope": "proportion-and-tone",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-0.png",
+          "sha256": "011b4b765c4ce7065c7f54ba604b37f63c4c84704718a12f3aea45eed7f5ba52",
+          "baselineSHA256": "011b4b765c4ce7065c7f54ba604b37f63c4c84704718a12f3aea45eed7f5ba52",
+          "unchanged": true
+        },
+        {
+          "file": "front-1.png",
+          "sha256": "fc4fd1e544863c587c009c02a6e807e89f97ae7a8de6fc16436e5406d2a6da0d",
+          "baselineSHA256": "37e22b0919d7e5e21c9c9aed005720af6df66330230c43c4ec0c55fb945c511e",
+          "unchanged": false,
+          "preColour": "pre-colour-v1/front-1.png",
+          "source": "front-raw.png",
+          "nativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "35b801f0a6f1b241e44055b874e8bfdcf5d077d1dcab16f25e30c5762024b79a",
+          "baselineSHA256": "e30cb3be224520c9c8f486e097066a07a1779ecf4dd37ac937593af4c3f2725c",
+          "unchanged": false,
+          "preColour": "pre-colour-v1/front-2.png",
+          "source": "front-raw.png",
+          "nativeRGBATuples": true
+        },
+        {
+          "file": "left-0.png",
+          "sha256": "9b37cfc9af211040ce73fb409d9af53108db6ab86166b35c0ab2813c73a9bbe4",
+          "baselineSHA256": "9b37cfc9af211040ce73fb409d9af53108db6ab86166b35c0ab2813c73a9bbe4",
+          "unchanged": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "b6c385983347d196f7882a54a140cfc6295538efede03ec3d06d8f555315ba95",
+          "baselineSHA256": "7442f27db7e46518688767ff919d9d4a5a24562013a750a9d3adea6503dc2ddf",
+          "unchanged": false,
+          "preColour": "pre-colour-v1/left-1.png",
+          "source": "left-raw.png",
+          "nativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "97870d8fb9fdac721355d08147fdc999774c9605b0233e9a71e8b762a5da9ee7",
+          "baselineSHA256": "0f4524711b8535314460a2a247e124cbc3ad5587ca9afd53ea6f0adee4117238",
+          "unchanged": false,
+          "preColour": "pre-colour-v1/left-2.png",
+          "source": "left-raw.png",
+          "nativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "4e1936c8bd090fc04f772289bee38f922cb32f51733823369da94217c5e8406d",
+          "baselineSHA256": "91ced7a71a11733fc98b1cbdf63c6053be45851da9add556d9dec861c3173dd1",
+          "unchanged": false,
+          "preColour": "pre-colour-v1/right-0.png",
+          "source": "right-raw.png",
+          "nativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "7fdea3b9982d7e0e72487ddbf7a527637ef9807e433d090cd85731d6edca0ab0",
+          "baselineSHA256": "4281be2989eca1e34fcf23faabee2db67f15d5891fc684426b2375d9e273f3e9",
+          "unchanged": false,
+          "preColour": "pre-colour-v1/right-1.png",
+          "source": "right-raw.png",
+          "nativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "35c4e2c86736d49b6b264476b3eda72b43136ff3fd8248c4807dcfe4e53ba167",
+          "baselineSHA256": "9a16a294417ee7563229d076ada0d38b9fde98fb1a289befd557fed2a5dc20b7",
+          "unchanged": false,
+          "preColour": "pre-colour-v1/right-2.png",
+          "source": "right-raw.png",
+          "nativeRGBATuples": true
+        },
+        {
+          "file": "back-0.png",
+          "sha256": "2d05d3e72f9866b80371242ff0a480d1211cf2b70861b017d15ef2c50adecb50",
+          "baselineSHA256": "2d05d3e72f9866b80371242ff0a480d1211cf2b70861b017d15ef2c50adecb50",
+          "unchanged": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "0028fd0365abe99afdf2137e9f62c9469ef7ec628474e77b0bd345d82c128f18",
+          "baselineSHA256": "54b221c940878a8896faffd2ec3c79fef7a376c0035a0884654e7e7ec18dd6f3",
+          "unchanged": false,
+          "preColour": "pre-colour-v1/back-1.png",
+          "source": "back-raw.png",
+          "nativeRGBATuples": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "067a10a12c1c0ef2470f25016f9b85d0a83ecbe81191d33b003f154a06dbc177",
+          "baselineSHA256": "a6aee7ac3a5b3486bdcac8f32b032f5f7aa7da61d808369be0ff37a2a5a49834",
+          "unchanged": false,
+          "preColour": "pre-colour-v1/back-2.png",
+          "source": "back-raw.png",
+          "nativeRGBATuples": true
+        }
+      ]
+    }
+  ]
+}

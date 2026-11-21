@@ -1,0 +1,59 @@
+{
+  "character": "npc-qiuxiaoyi",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-qiuxiaoyi-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "598361588979652b6fb04f0481c0093314486f383ab1be638ba42f6825b7755f"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "137439c23680b76b567e31845e3e9a6276eec98ebdc890b5242281113af21d56"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "62454c95bad18a15dc3e9459e5afdc2c7332baed36f43135b4ce116381fc7c9c"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "9986be29f2559a02fed5277bb6474a68085aa972bc63f87a68609860cbe93473"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-qiuxiaoyi-walking.png",
+    "sha256": "a32a71158c5663eb9d5ed16e6af5ef2d7a3096f9ce7daa54296036234311d669"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-qiuxiaoyi-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "rightNeutralCorrection": {
+    "prompt": "right-neutral-correction-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-neutral-correction.png"
+  },
+  "backOppositePhaseCorrection": {
+    "prompt": "back-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "back-raw-before-opposite-phase.png"
+  },
+  "backSwordSideCorrection": {
+    "prompt": "back-sword-side-correction-prompt.txt",
+    "preservedPriorRaw": "back-raw-before-sword-side.png"
+  }
+}

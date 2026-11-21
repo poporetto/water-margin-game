@@ -1,0 +1,24 @@
+{
+  "character": "npc-dongchao",
+  "name": "Dong Chao",
+  "method": "built-in imagegen whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "promptSha256": "2e71b58ea5bec9f1acecf1027ad97425c5e49716c94f9bf1d5b06df74f392099",
+  "nativeSource": "dongchao-original.png",
+  "nativeSha256": "c21ed9759e063e390b36c08a98df1094888bf4ae58b49a8572ce0df03722a5fb",
+  "portraitReference": "assets/portraits/dongchao-expressions.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral",
+  "targetHeight": 216,
+  "frame": [
+    192,
+    256
+  ],
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "status": "packed-review-ready; root visual/source/game checks passed",
+  "review": "Standing candidate only; no walking or production installation."
+}

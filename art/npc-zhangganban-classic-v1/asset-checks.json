@@ -1,0 +1,55 @@
+{
+  "id": "npc-zhangganban",
+  "name": "Secretary Zhang",
+  "nativeSource": "zhangganban-original.png",
+  "nativeSha256": "dc12a0388af6afb3b13f18ac7634f7c20803b3905196073ca3c2cfcde5b52c92",
+  "promptSha256": "4aad54026ab2614fa45a4e70e1db4a38c808e75ee4683e3e9acc137e1e078fb8",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "zhangganban-front.png",
+      "sha256": "cc35809f647b584fe3729d25b23f8225669610a7412a08f8e6d38b2e7dad6baa",
+      "bounds": [
+        53,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 12441
+    },
+    {
+      "facing": "left",
+      "file": "zhangganban-left.png",
+      "sha256": "a4ac10b0ce08921f774e73dca1871eb97027cf24c094f8e9f550758334ae429a",
+      "bounds": [
+        61,
+        39,
+        129,
+        254
+      ],
+      "visiblePixels": 9805
+    },
+    {
+      "facing": "back",
+      "file": "zhangganban-back.png",
+      "sha256": "2c705274a759c58b72704ffbee84eccec49fa52cf69e4d5f107594303bef44a8",
+      "bounds": [
+        52,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12317
+    }
+  ],
+  "sheetSha256": "f21f051c30481f6b60fa6765628da36c6398824e3102e8d6c2f3e197ba806f02",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

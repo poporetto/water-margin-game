@@ -1,0 +1,22 @@
+{
+  "character": "lijun",
+  "name": "Li Jun",
+  "status": "review-ready",
+  "method": "built-in imagegen",
+  "portrait": "assets/portraits/lijun-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "nativeSource": "lijun-original.png",
+  "selectedPrompt": "prompt-v1.txt",
+  "targetHeight": 228,
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a168c3-6dda-7072-8623-03cd1ffaae97/exec-f3b5c77e-8bf5-4d6b-9251-8d96e3a3f45e.png",
+  "visualQA": {
+    "nativeAndPacked": true,
+    "frontFaceForward": true,
+    "leftProfileBackChecked": true,
+    "identityCostumeBuildChecked": true,
+    "cleanAlphaNoHaze": true,
+    "asymmetry": "portrait ornaments retained",
+    "standingOnly": true,
+    "bodyScale": "228px target, body readable and proportional"
+  }
+}

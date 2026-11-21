@@ -1,0 +1,16 @@
+{
+  "character": "sunerniang",
+  "name": "Sun Erniang",
+  "method": "built-in imagegen native whole-strip edit",
+  "selectedPrompt": "prompt-v2.txt",
+  "inputs": [
+    "art/sunerniang-classic-v1/sunerniang-original.png",
+    "art/songjiang-style-variations-v8/variant-a-original.png",
+    "assets/portraits/sunerniang-expressions.png"
+  ],
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1ca51-4817-7441-b32d-2a165fdbae5c/exec-33ed3905-7587-40b2-a3d0-e45df590f2f5.png",
+  "nativeSource": "sunerniang-original.png",
+  "nativeSha256": "ea96acf169fbbe96e9eb25385fe8dbd48b0af9437c48403f74dcfd3e8eb41f31",
+  "transparentBackground": true,
+  "status": "standing-review-candidate"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-hunter",
+  "name": "Hunter",
+  "nativeSource": "hunter-original.png",
+  "nativeSha256": "1cb99fa084a10a9ae148f83ae811bec8857488ae87ec63aa150569fdcb5490a8",
+  "promptSha256": "54e02de4aabef5169482ed1d00b4534beebf2f1179d3111ceac4f1c47235000b",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "hunter-front.png",
+      "sha256": "5d5d636a2346aae99760892b26cc4e95db62818e0f50e97594e2f36524b3cf3d",
+      "bounds": [
+        52,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12678
+    },
+    {
+      "facing": "left",
+      "file": "hunter-left.png",
+      "sha256": "5a3f60d4b2476850cdea48bd0152ca20d34889201e0036650681dab90a5f519b",
+      "bounds": [
+        61,
+        40,
+        130,
+        254
+      ],
+      "visiblePixels": 9728
+    },
+    {
+      "facing": "back",
+      "file": "hunter-back.png",
+      "sha256": "accdd9cb1d732de54e83ff2b7481bc28e1916f227a49067b3e9f8d1ed27c6e5d",
+      "bounds": [
+        53,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 12635
+    }
+  ],
+  "sheetSha256": "807f0449954f9472980673bd5956b5a3fdde6157e6567f55780f3c44a8e23c65",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

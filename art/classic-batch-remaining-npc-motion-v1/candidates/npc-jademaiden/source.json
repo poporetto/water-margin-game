@@ -1,0 +1,42 @@
+{
+  "character": "npc-jademaiden",
+  "standingPrefix": "jademaiden",
+  "approved": "../../../npc-jademaiden-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-jademaiden-classic-v1/jademaiden-original.png",
+      "bounds": {
+        "left": 195,
+        "top": 99,
+        "width": 315,
+        "height": 850
+      }
+    },
+    "left": {
+      "source": "../../../npc-jademaiden-classic-v1/jademaiden-original.png",
+      "bounds": {
+        "left": 630,
+        "top": 99,
+        "width": 254,
+        "height": 851
+      }
+    },
+    "back": {
+      "source": "../../../npc-jademaiden-classic-v1/jademaiden-original.png",
+      "bounds": {
+        "left": 1026,
+        "top": 99,
+        "width": 317,
+        "height": 850
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "b10e03407ddbf7aecbe3272f15cc41d30121ff846e2355b4158570684ec97c6d",
+    "left": "89c9465d3bfec9f0a370a1d719e47952ad656d7757fa53ae0ebc6730942efd97",
+    "back": "cbe4976d1360598da77625a0ab031a57e87a22fa994d2507a089004bf0306029"
+  },
+  "standingSheetSHA256": "698a5039ac65a5d11cdefe4b64a4d4beaff9cea1c38cb874301f56fa8043f6cf",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

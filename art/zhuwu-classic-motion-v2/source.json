@@ -1,0 +1,47 @@
+{
+  "character": "zhuwu",
+  "approved": "../zhuwu-classic-v1",
+  "native": {
+    "front": {
+      "source": "../zhuwu-classic-v1/zhuwu-original.png",
+      "bounds": {
+        "left": 280,
+        "top": 66,
+        "width": 341,
+        "height": 781
+      }
+    },
+    "left": {
+      "source": "../zhuwu-classic-v1/zhuwu-original.png",
+      "bounds": {
+        "left": 769,
+        "top": 66,
+        "width": 237,
+        "height": 780
+      }
+    },
+    "back": {
+      "source": "../zhuwu-classic-v1/zhuwu-original.png",
+      "bounds": {
+        "left": 1150,
+        "top": 66,
+        "width": 343,
+        "height": 781
+      }
+    }
+  },
+  "frozenNeutrals": {
+    "front": {
+      "file": "../zhuwu-classic-v1/zhuwu-front.png",
+      "sha256": "c3033feecfaa34211313596878eabfb0636b9fc5ebdb9b40745ee61093518596"
+    },
+    "left": {
+      "file": "../zhuwu-classic-v1/zhuwu-left.png",
+      "sha256": "f7d8f1247474882b580c0fe37648914ae9bd2e8779ad2f6bb54256dc576ca3c5"
+    },
+    "back": {
+      "file": "../zhuwu-classic-v1/zhuwu-back.png",
+      "sha256": "8afc574a01dba7082f61e312afbbe06c50c2155603399d0fde4244fe43237204"
+    }
+  }
+}

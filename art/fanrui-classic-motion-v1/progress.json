@@ -1,0 +1,25 @@
+{
+  "character": "fanrui",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "packed-reviewed",
+      "source": "front-raw.png"
+    },
+    "left": {
+      "status": "packed-reviewed",
+      "source": "left-raw.png"
+    },
+    "right": {
+      "status": "packed-reviewed",
+      "source": "right-raw.png"
+    },
+    "back": {
+      "status": "packed-reviewed",
+      "source": "back-raw.png"
+    }
+  },
+  "colourOnlyAuthorization": true,
+  "validation": "validation.json",
+  "review": "Whole-strip corrected all four B phases after initial repeats. Front B right fist/left boot; sides B visible near shoulders connect to forward fist with raised forward boot; back B right sole/left raised arm. Adult head, black-crimson robe and metal chain orb preserved."
+}

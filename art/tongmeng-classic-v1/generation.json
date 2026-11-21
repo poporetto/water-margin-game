@@ -1,0 +1,23 @@
+{
+  "character": "tongmeng",
+  "tool": "built-in imagegen",
+  "selectedPrompt": "prompt-v1.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-45341fa0-32df-4545-a425-5c67d5e35f46.png",
+  "nativeSha256": "5188dbe3755f4dcb49c3bc930651383ac97ca0073e5e38f1a5fd891c07350fc5",
+  "referenceRoles": [
+    {
+      "path": "assets/portraits/tongmeng-expressions.png",
+      "role": "identity, hair, costume, palette"
+    },
+    {
+      "path": "art/songjiang-style-variations-v8/variant-a-original.png",
+      "role": "approved Classic pixel style and adult proportions"
+    }
+  ],
+  "designNotes": "design-notes.md",
+  "name": "Tong Meng",
+  "nativeSource": "tongmeng-original.png",
+  "portrait": "assets/portraits/tongmeng-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

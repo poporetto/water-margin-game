@@ -1,0 +1,19 @@
+{
+  "character": "duqian",
+  "revision": "v2",
+  "baseline": "../duqian-classic-motion-v1",
+  "baselineAtlasSHA256": "5f137d8a62e376476aa5ee40b8d0603d0e48b9ae3cf9c6fc49d3b3244f47111a",
+  "revisedAtlasSHA256": "f492920bba686a1bd2eebcdc06628c64fa8c0c8ad13d67e58da0bb22618d62b7",
+  "method": "region-tone-v2.py direct from untouched pre-colour frames",
+  "materialRegions": [
+    "russet_robe_upper",
+    "russet_robe_lower",
+    "cream_trim_upper",
+    "cream_trim_lower",
+    "skin_face",
+    "skin_hands"
+  ],
+  "geometryChanged": false,
+  "neutralChanged": false,
+  "review": "Root all eight three-way game views and independent revision audit passed; frozen"
+}

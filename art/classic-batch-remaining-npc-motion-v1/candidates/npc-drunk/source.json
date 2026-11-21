@@ -1,0 +1,42 @@
+{
+  "character": "npc-drunk",
+  "standingPrefix": "drunk",
+  "approved": "../../../npc-drunk-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-drunk-classic-v1/drunk-original.png",
+      "bounds": {
+        "left": 39,
+        "top": 371,
+        "width": 302,
+        "height": 725
+      }
+    },
+    "left": {
+      "source": "../../../npc-drunk-classic-v1/drunk-original.png",
+      "bounds": {
+        "left": 410,
+        "top": 372,
+        "width": 243,
+        "height": 724
+      }
+    },
+    "back": {
+      "source": "../../../npc-drunk-classic-v1/drunk-original.png",
+      "bounds": {
+        "left": 739,
+        "top": 371,
+        "width": 301,
+        "height": 725
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "4906fdb756361c8eddd4c43276995cd22f40c1c62f2cb6afb38c13d884613114",
+    "left": "8c9df67c236160228bff88c82e7d82910b3317b645b44c9bb0444e0e59544f3a",
+    "back": "4046259ef8ef6b87c824cb1d5925d72f696256ddd897876dffbc3ba328ce4ed1"
+  },
+  "standingSheetSHA256": "d6c947ae64d4c291c97e657a71d8895fa3a02f2f7f54a2d841c94810049b5a34",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

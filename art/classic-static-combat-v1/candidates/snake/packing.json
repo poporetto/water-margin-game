@@ -1,0 +1,21 @@
+{
+  "source": "sources/static-01/original.png",
+  "region": {
+    "left": 656,
+    "right": 1312,
+    "top": 599,
+    "bottom": 1199
+  },
+  "bounds": {
+    "left": 701,
+    "top": 798,
+    "width": 570,
+    "height": 265
+  },
+  "width": 200,
+  "height": 256,
+  "scale": 0.3169811320754717,
+  "solidAlpha": 200,
+  "edgeMargin": 2,
+  "sampler": "Nearest source RGBA, with background speckles outside the silhouette edge removed"
+}

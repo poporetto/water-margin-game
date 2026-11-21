@@ -1,0 +1,55 @@
+{
+  "id": "npc-zhangbao",
+  "name": "Zhang Bao",
+  "nativeSource": "zhangbao-original.png",
+  "nativeSha256": "ba9ec3287f0aa8e3cf120c35919bc419a94cbdc8ed498f2fb9e5c70887dd8b1c",
+  "promptSha256": "f09d267d45881416f7faa9a6435d0b8eb1b9fd4ee92eddbeda3dace6a28ede1d",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "zhangbao-front.png",
+      "sha256": "05bf62c81a5a0ba6e753da9e3d434deedc502ed4528eb738aa619ead66aa0f33",
+      "bounds": [
+        52,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12818
+    },
+    {
+      "facing": "left",
+      "file": "zhangbao-left.png",
+      "sha256": "b931460e87c7d4113545864a4167329b5031bd10fb2622cf0eba834d9a09d9c1",
+      "bounds": [
+        62,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 9797
+    },
+    {
+      "facing": "back",
+      "file": "zhangbao-back.png",
+      "sha256": "895671b5791c67551370521aeb6e7511c081da6ff49d6932e3c6a9072d4c582a",
+      "bounds": [
+        52,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12508
+    }
+  ],
+  "sheetSha256": "2a16fa5e77a02d41c1a12c9ffda50c8d07a5b9ab6014017dfb7867735c8fee97",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

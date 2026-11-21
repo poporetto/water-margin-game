@@ -1,0 +1,33 @@
+{
+  "character": "liutang",
+  "approved": "../liutang-classic-v3",
+  "native": {
+    "front": {
+      "source": "../liutang-classic-v3/liutang-original.png",
+      "bounds": {
+        "left": 207,
+        "top": 42,
+        "width": 395,
+        "height": 802
+      }
+    },
+    "left": {
+      "source": "../liutang-classic-v3/liutang-sides-original.png",
+      "bounds": {
+        "left": 714,
+        "top": 49,
+        "width": 349,
+        "height": 798
+      }
+    },
+    "back": {
+      "source": "../liutang-classic-v3/liutang-sides-original.png",
+      "bounds": {
+        "left": 1166,
+        "top": 49,
+        "width": 391,
+        "height": 796
+      }
+    }
+  }
+}

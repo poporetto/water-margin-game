@@ -1,0 +1,23 @@
+{
+  "character": "zhuwu",
+  "method": "built-in imagegen",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a171e8-bcd9-72b2-beaa-c80ed99935cd/exec-16e18be9-ed4a-41a6-bdcc-d8e670be6e4b.png",
+  "status": "review-ready",
+  "standingOnly": true,
+  "name": "Zhu Wu",
+  "nativeSource": "zhuwu-original.png",
+  "selectedPrompt": "prompt-v1.txt",
+  "portrait": "assets/portraits/zhuwu-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "visualQA": {
+    "nativeAndPacked": true,
+    "frontFaceForward": true,
+    "leftProfileBackChecked": true,
+    "identityCostumeBuildChecked": true,
+    "originalHeadProportionsChecked": true,
+    "cleanAlphaNoHaze": true,
+    "standingOnly": true,
+    "parentPackedAndGameBackgroundPassed": true
+  },
+  "packing": "One native nearest sampling of coordinate indices, then byte-exact source RGBA copying; no palette reduction"
+}

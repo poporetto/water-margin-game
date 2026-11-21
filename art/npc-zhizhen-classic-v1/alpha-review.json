@@ -1,0 +1,44 @@
+{
+  "character": "npc-zhizhen",
+  "status": "worker-passed-parent-review-pending",
+  "checks": {
+    "frontStraight": true,
+    "leftTrueProfile": true,
+    "backDirect": true,
+    "portraitIdentityAndCostume": true,
+    "classicAdultProportions": true,
+    "noVisibleHazeOnActualInterior": true,
+    "noVisibleHazeOnPaleBackground": true,
+    "connectedBeadsOrTowelWhereApplicable": true,
+    "nativeVisibleRGBATuplesPreserved": true,
+    "sourcePromptsPreserved": true
+  },
+  "frameAudits": [
+    {
+      "direction": "front",
+      "file": "zhizhen-front.png",
+      "sha256": "f2bd095679978b73ce316eb28fab66075321efc168b3fe3cd41dcbff81acc2de",
+      "visiblePixels": 15011,
+      "allVisibleRGBATuplesInNative": true
+    },
+    {
+      "direction": "left",
+      "file": "zhizhen-left.png",
+      "sha256": "9000985836ae6a05ce6ed255dcf4e48e22942c72037c6928a58874a965579f3f",
+      "visiblePixels": 11945,
+      "allVisibleRGBATuplesInNative": true
+    },
+    {
+      "direction": "back",
+      "file": "zhizhen-back.png",
+      "sha256": "91f254877eb6c228574a53ed2a185d4d53199a88844feb83076265464e96d7ed",
+      "visiblePixels": 15064,
+      "allVisibleRGBATuplesInNative": true
+    }
+  ],
+  "visualEvidence": [
+    "alpha-game-review.png",
+    "alpha-flat-review.png"
+  ],
+  "note": "Raw-image viewer may show dark hidden RGB outside silhouettes. Alpha-aware actual interior and pale-green composites are clean."
+}

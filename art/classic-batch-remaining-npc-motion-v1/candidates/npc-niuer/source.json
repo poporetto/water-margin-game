@@ -1,0 +1,42 @@
+{
+  "character": "npc-niuer",
+  "standingPrefix": "niuer",
+  "approved": "../../../npc-niuer-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-niuer-classic-v1/niuer-original.png",
+      "bounds": {
+        "left": 72,
+        "top": 95,
+        "width": 430,
+        "height": 859
+      }
+    },
+    "left": {
+      "source": "../../../npc-niuer-classic-v1/niuer-original.png",
+      "bounds": {
+        "left": 587,
+        "top": 94,
+        "width": 318,
+        "height": 863
+      }
+    },
+    "back": {
+      "source": "../../../npc-niuer-classic-v1/niuer-original.png",
+      "bounds": {
+        "left": 1029,
+        "top": 95,
+        "width": 424,
+        "height": 861
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "070fb949c4f1582585da31b827f093fc4b0efbc21a98badc4c18bfb7f57011ff",
+    "left": "9da8846f81445e694f245ccc9fead36aa1dd826722ce3c125c9054d8e9576c40",
+    "back": "dcdd9b0b131a5762b30470f8833440b4272444a6ea3ddf48b91ee88faf26b4bf"
+  },
+  "standingSheetSHA256": "9fa750462efa591ed6fd145de1a406cc35bf5c75343b01fef091c4fa4f19eff9",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

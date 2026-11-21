@@ -1,0 +1,43 @@
+{
+  "scale": 0.23326133909287258,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "bandit",
+      "source": "bandit-original.png",
+      "bounds": [
+        {
+          "left": 136,
+          "top": 96,
+          "width": 352,
+          "height": 919
+        },
+        {
+          "left": 600,
+          "top": 89,
+          "width": 251,
+          "height": 926
+        },
+        {
+          "left": 962,
+          "top": 93,
+          "width": 349,
+          "height": 923
+        }
+      ],
+      "sourceSize": [
+        1448,
+        1086
+      ]
+    }
+  ]
+}

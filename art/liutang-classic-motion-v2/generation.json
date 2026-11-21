@@ -1,0 +1,14 @@
+{
+  "character": "liutang",
+  "method": "built-in image_gen whole front strip head correction",
+  "previous": "../liutang-classic-motion-v1/generation.json",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a158a8-0bab-75d1-a8d6-f3488a581a16/exec-6426fa89-c345-434f-ad5a-6e7daccf7b17.png",
+  "prompt": "front-canvas-head-prompt.txt",
+  "input": [
+    "front-original-neutral-edit-canvas.png"
+  ],
+  "changes": "front stride heads; original neutral and all other direction frames retained exact",
+  "status": "review-ready",
+  "sha256": "240c255aa5a1167ddc3c4fc64db3b596f5b12b2ca8f18f085e0348407d2bbebc",
+  "visualReview": "Packed fronts checked against original neutral: head width and frontal orientation, material tone and existing opposing limb phases."
+}

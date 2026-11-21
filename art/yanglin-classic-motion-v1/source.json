@@ -1,0 +1,33 @@
+{
+  "character": "yanglin",
+  "approved": "../yanglin-classic-v1",
+  "native": {
+    "front": {
+      "source": "../yanglin-classic-v1/yanglin-original.png",
+      "bounds": {
+        "left": 302,
+        "top": 45,
+        "width": 319,
+        "height": 802
+      }
+    },
+    "left": {
+      "source": "../yanglin-classic-v1/yanglin-original.png",
+      "bounds": {
+        "left": 781,
+        "top": 45,
+        "width": 244,
+        "height": 802
+      }
+    },
+    "back": {
+      "source": "../yanglin-classic-v1/yanglin-original.png",
+      "bounds": {
+        "left": 1153,
+        "top": 45,
+        "width": 321,
+        "height": 802
+      }
+    }
+  }
+}

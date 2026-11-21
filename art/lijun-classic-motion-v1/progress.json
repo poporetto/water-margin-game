@@ -1,0 +1,39 @@
+{
+  "character": "lijun",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "reviewed",
+      "sha256": "bfc66adf3fc0e7d9978ce5bcc93d5fb291d22c78fca6ad7a71ee66cd6f94c95f"
+    },
+    "left": {
+      "status": "reviewed",
+      "sha256": "d5d86deafe6c8ad13f253b9196d1c57ce89ebfbe86cfb5fabc1651297902c996"
+    },
+    "right": {
+      "status": "reviewed",
+      "sha256": "6e24a22dd541e2bf68b1ac05e3458f9f75fb8e6541b668ce325cba643d4a51e7"
+    },
+    "back": {
+      "status": "reviewed",
+      "sha256": "0d4ede5ba9693483e28c3d1004ab37794e250dfc5eb516d395b32240825c9a73"
+    }
+  },
+  "visualQA": {
+    "native": true,
+    "packed": true,
+    "directions": [
+      "front",
+      "left",
+      "right",
+      "back"
+    ],
+    "checks": [
+      "opposing arm and leg phases",
+      "same identity and head/body proportions",
+      "original material hue and luminance family",
+      "visible alpha clean and silhouettes unclipped",
+      "exact original front/left/back neutral PNGs"
+    ]
+  }
+}

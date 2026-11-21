@@ -1,0 +1,13 @@
+{
+  "tool": "built-in imagegen",
+  "prompt": "front-proportion-prompt.txt",
+  "selectedPrompt": "front-proportion-prompt.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-f3e2c4a7-650b-4409-9ae7-0089d139029a.png",
+  "nativeSha256": "49b8e79c6e0d9e187bdf8c21301d9a24ab55df8b64df873de1e47e2adde373c1",
+  "referenceRoles": {
+    "previousFullStrip": "front-prior-raw.png",
+    "approvedNative": "../chenda-classic-v1/chenda-original.png"
+  },
+  "editTarget": "front-prior-raw.png",
+  "priorGeneration": "front-prior-generation.json"
+}

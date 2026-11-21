@@ -1,0 +1,42 @@
+{
+  "character": "npc-zengkui",
+  "standingPrefix": "zengkui",
+  "approved": "../../../npc-zengkui-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-zengkui-classic-v1/zengkui-original.png",
+      "bounds": {
+        "left": 148,
+        "top": 80,
+        "width": 351,
+        "height": 858
+      }
+    },
+    "left": {
+      "source": "../../../npc-zengkui-classic-v1/zengkui-original.png",
+      "bounds": {
+        "left": 619,
+        "top": 80,
+        "width": 278,
+        "height": 858
+      }
+    },
+    "back": {
+      "source": "../../../npc-zengkui-classic-v1/zengkui-original.png",
+      "bounds": {
+        "left": 1056,
+        "top": 87,
+        "width": 333,
+        "height": 851
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "97f95ca9a1f7ec86768d8477d5244ea5afb750e97c255329ffb09f723915a968",
+    "left": "dfb2ecdf669a1578d2d5a73225eac46d13f71a7f223fb3f9a9b5474cf86b4558",
+    "back": "ec7408345c2af7c9610a27f5e5c18f6116c126247bd8761e4911f2ed329abb0a"
+  },
+  "standingSheetSHA256": "5de06d03a3fc280daab75c32a45652c97395fd94773c216edb3e47b28e035a1d",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

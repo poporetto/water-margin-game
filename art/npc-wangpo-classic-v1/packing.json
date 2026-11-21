@@ -1,0 +1,43 @@
+{
+  "scale": 0.24242424242424243,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "wangpo",
+      "source": "wangpo-original.png",
+      "bounds": [
+        {
+          "left": 110,
+          "top": 68,
+          "width": 356,
+          "height": 891
+        },
+        {
+          "left": 620,
+          "top": 68,
+          "width": 274,
+          "height": 891
+        },
+        {
+          "left": 1067,
+          "top": 68,
+          "width": 357,
+          "height": 891
+        }
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    }
+  ]
+}

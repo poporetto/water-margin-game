@@ -1,0 +1,50 @@
+{
+  "character": "xuanzan",
+  "method": "built-in imagegen whole full-body frame correction",
+  "raw": "front-A-head-single-raw.png",
+  "prompt": "front-A-head-prompt.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-0678eef6-f567-426b-ac60-0773a36dd5f2.png",
+  "sha256": "160e08e768b38ff25517ede91f2c4018d44bcdecfd482b56beea6345f30634b2",
+  "status": "selected-whole-frame",
+  "noHeadSplice": true,
+  "sourceCalibration": {
+    "file": "front-A-head-single-raw.png",
+    "generation": "front-A-head-single-generation.json",
+    "scaleToBase": 0.5773524720893142,
+    "originalPoseHeight": 702,
+    "sourcePoseHeight": 1220,
+    "normalization": "uniform canvas-density/body-landmark calibration, not total-height fit; direct sampling from original single",
+    "noIntermediateRasterResize": true,
+    "heightFitDiagnostic": 0.5754098360655737,
+    "bodyLandmarks": {
+      "referenceCanvas": [
+        724,
+        724
+      ],
+      "outputCanvas": [
+        1254,
+        1254
+      ],
+      "sharedResolutionRatio": 0.5773524720893142,
+      "shoulderRow": {
+        "referenceY": 246,
+        "width": 259,
+        "outputY": 426,
+        "widthAtSourceDensity": 262.695374800638
+      },
+      "waistRow": {
+        "referenceY": 348,
+        "width": 313,
+        "outputY": 602,
+        "widthAtSourceDensity": 313.5023923444976
+      },
+      "bootRow": {
+        "referenceY": 688,
+        "width": 88,
+        "outputY": 1191,
+        "widthAtSourceDensity": 89.4896331738437
+      },
+      "headReductionNotCancelledByHeightFit": true
+    }
+  }
+}

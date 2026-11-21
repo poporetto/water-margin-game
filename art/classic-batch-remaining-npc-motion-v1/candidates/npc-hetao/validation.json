@@ -1,0 +1,171 @@
+{
+  "frame": [
+    192,
+    256
+  ],
+  "sheet": [
+    576,
+    1024
+  ],
+  "losslessPacking": true,
+  "nativeRGBAColors": true,
+  "checks": [
+    {
+      "direction": "front",
+      "exactApprovedNeutral": true,
+      "distinctFrames": true,
+      "noClipping": true,
+      "stats": [
+        {
+          "bounds": {
+            "left": 55,
+            "right": 137,
+            "top": 39,
+            "bottom": 254
+          },
+          "visible": 11390,
+          "sourceColors": true
+        },
+        {
+          "bounds": {
+            "left": 50,
+            "right": 141,
+            "top": 38,
+            "bottom": 253
+          },
+          "visible": 11675,
+          "sourceColors": true
+        },
+        {
+          "bounds": {
+            "left": 51,
+            "right": 141,
+            "top": 39,
+            "bottom": 252
+          },
+          "visible": 11474,
+          "sourceColors": true
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "exactApprovedNeutral": true,
+      "distinctFrames": true,
+      "noClipping": true,
+      "stats": [
+        {
+          "bounds": {
+            "left": 64,
+            "right": 126,
+            "top": 39,
+            "bottom": 254
+          },
+          "visible": 8576,
+          "sourceColors": true
+        },
+        {
+          "bounds": {
+            "left": 41,
+            "right": 137,
+            "top": 40,
+            "bottom": 253
+          },
+          "visible": 10635,
+          "sourceColors": true
+        },
+        {
+          "bounds": {
+            "left": 44,
+            "right": 137,
+            "top": 40,
+            "bottom": 253
+          },
+          "visible": 10168,
+          "sourceColors": true
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "exactApprovedNeutral": false,
+      "distinctFrames": true,
+      "noClipping": true,
+      "stats": [
+        {
+          "bounds": {
+            "left": 61,
+            "right": 128,
+            "top": 40,
+            "bottom": 253
+          },
+          "visible": 8837,
+          "sourceColors": true
+        },
+        {
+          "bounds": {
+            "left": 53,
+            "right": 147,
+            "top": 41,
+            "bottom": 253
+          },
+          "visible": 10682,
+          "sourceColors": true
+        },
+        {
+          "bounds": {
+            "left": 58,
+            "right": 150,
+            "top": 40,
+            "bottom": 253
+          },
+          "visible": 10732,
+          "sourceColors": true
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "exactApprovedNeutral": true,
+      "distinctFrames": true,
+      "noClipping": true,
+      "stats": [
+        {
+          "bounds": {
+            "left": 55,
+            "right": 136,
+            "top": 39,
+            "bottom": 254
+          },
+          "visible": 11293,
+          "sourceColors": true
+        },
+        {
+          "bounds": {
+            "left": 50,
+            "right": 143,
+            "top": 41,
+            "bottom": 253
+          },
+          "visible": 11914,
+          "sourceColors": true
+        },
+        {
+          "bounds": {
+            "left": 47,
+            "right": 139,
+            "top": 41,
+            "bottom": 253
+          },
+          "visible": 11977,
+          "sourceColors": true
+        }
+      ]
+    }
+  ],
+  "manualReview": [
+    "Facing and alternating gait",
+    "Head/body proportions",
+    "Transparency and game-background appearance"
+  ]
+}

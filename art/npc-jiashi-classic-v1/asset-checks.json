@@ -1,0 +1,55 @@
+{
+  "id": "npc-jiashi",
+  "name": "Lady Jia",
+  "nativeSource": "jiashi-original.png",
+  "nativeSha256": "092b8a02fa9908b49e615bf34acaaece36aea2754dd59ea8abfbfbfea83761fb",
+  "promptSha256": "8dc427c9449a534b4c70971d6642a07deb3cf41979caa2bf0981350ef4ed12ea",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "jiashi-front.png",
+      "sha256": "25eeddfd3f26f4bbd33a88a2c16db2b3d883fc7ef08b9d3069ba9090a3d9f088",
+      "bounds": [
+        56,
+        39,
+        134,
+        254
+      ],
+      "visiblePixels": 12088
+    },
+    {
+      "facing": "left",
+      "file": "jiashi-left.png",
+      "sha256": "80650749dd440cd9e63fcf73bd71b87c8cb19cabc6a3e267f50675c850d20703",
+      "bounds": [
+        67,
+        39,
+        124,
+        254
+      ],
+      "visiblePixels": 9493
+    },
+    {
+      "facing": "back",
+      "file": "jiashi-back.png",
+      "sha256": "195f9abf13e8a6aee152d118b88ec5a8dd6a0d752e957310ab715c339923a836",
+      "bounds": [
+        55,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 12163
+    }
+  ],
+  "sheetSha256": "3407f26242a273536239f41e3984dfe23699f5f23ff06a46fbcfff8d20a1046b",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

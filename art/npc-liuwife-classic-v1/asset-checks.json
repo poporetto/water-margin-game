@@ -1,0 +1,55 @@
+{
+  "id": "npc-liuwife",
+  "name": "Lady Liu",
+  "nativeSource": "liuwife-original.png",
+  "nativeSha256": "ac1211570d021459b1f6f321bac78ca0a42eefe429cddfbbceb1d7d5821be00c",
+  "promptSha256": "cf474b7d3721c4e44a05a8eeebf5eb7d8124706411ba430318984ccd86c6be8b",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "liuwife-front.png",
+      "sha256": "178e480b77e9ce47bca113a8bd4711171322eb907d4ca0be37cf91032bd335c8",
+      "bounds": [
+        56,
+        39,
+        134,
+        254
+      ],
+      "visiblePixels": 12492
+    },
+    {
+      "facing": "left",
+      "file": "liuwife-left.png",
+      "sha256": "5e2a2dff8685e70e26fb0f3d0bafe9e9bde99553f9bebdbb88f40faecc005f3d",
+      "bounds": [
+        62,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 10161
+    },
+    {
+      "facing": "back",
+      "file": "liuwife-back.png",
+      "sha256": "75a567280a4d75c3ea5106d7d5f2ad9a31f0126619dcb499f52efb2a8b2d0e69",
+      "bounds": [
+        55,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 12326
+    }
+  ],
+  "sheetSha256": "f236f158ffd7437f1ff2785f12e888635cd31ebc6c96875a8e3ac7750f0943fb",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

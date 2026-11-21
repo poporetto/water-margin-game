@@ -1,0 +1,24 @@
+{
+  "character": "npc-wutaimonk",
+  "name": "Monk of Wutai",
+  "method": "built-in imagegen whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "promptSha256": "fb86c546590fc2d33a836aedc221323daa2f957b7e096dfcd43173be3a76c898",
+  "nativeSource": "wutaimonk-original.png",
+  "nativeSha256": "6b99c4f9752b786f088ef6e27185a628ddde97cf4c50b101a2440f132e5df506",
+  "portraitReference": "assets/portraits/wutaimonk-expressions.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral",
+  "targetHeight": 216,
+  "frame": [
+    192,
+    256
+  ],
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "status": "packed-review-ready; root visual/source/game checks passed",
+  "review": "Standing candidate only; no walking or production installation."
+}

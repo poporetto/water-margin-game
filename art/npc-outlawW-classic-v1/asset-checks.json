@@ -1,0 +1,55 @@
+{
+  "id": "npc-outlawW",
+  "name": "Liangshan Woman",
+  "nativeSource": "outlawW-original.png",
+  "nativeSha256": "42e1997fd21c4a1f428dd538bb79ef96edf5be2bb4e04bc5f8b62cd231efd5a1",
+  "promptSha256": "f7f766abef78105c4f4d207d45472d060715a23f60b7dd3ba8a79e6a62d9d116",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "outlawW-front.png",
+      "sha256": "2943530a001b692293ba41618f807aea81fcfa1a59b4e9cecf832c67a6d1be70",
+      "bounds": [
+        59,
+        40,
+        131,
+        254
+      ],
+      "visiblePixels": 10138
+    },
+    {
+      "facing": "left",
+      "file": "outlawW-left.png",
+      "sha256": "e4119143e7f00afc9273453fd959c31a57b09de9805aa6503b443d845f0c28d2",
+      "bounds": [
+        66,
+        39,
+        124,
+        254
+      ],
+      "visiblePixels": 8418
+    },
+    {
+      "facing": "back",
+      "file": "outlawW-back.png",
+      "sha256": "a706d89c0eec81cf294357849c8a37d3115474d5ba910e99a2881f0163bc5b4e",
+      "bounds": [
+        59,
+        40,
+        132,
+        254
+      ],
+      "visiblePixels": 10296
+    }
+  ],
+  "sheetSha256": "ed5832bb865d8464891f707e70f8af5bd2181d851910dbf3f4ee63c632b1d9ea",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

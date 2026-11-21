@@ -1,0 +1,98 @@
+{
+  "authorization": "User explicitly authorized colour-only correction for Tong Wei through Zhou Tong walking batch on 1 November 2026",
+  "sourceMaster": "Uncorrected direct-native exports saved in pre-colour-v1/",
+  "frames": [
+    {
+      "file": "front-1.png",
+      "before": "pre-colour-v1/front-1.png",
+      "beforeSha256": "faedf85af62a717596f5d1f4a016d867b56bbde1c0220f58d760ffee52b8a91d",
+      "afterSha256": "cfe787649b7a7d221d31ec1cbde584e97b97b0e85676ed3c07ed5d6f4c91330c",
+      "material": "front warm ivory collar/hem, deep red sash/ribbon and muted brown robe",
+      "transform": {
+        "method": "continuous exclusive material-weighted per-channel gain with shadow-weighted red and brown gains",
+        "cream": [
+          0.93,
+          0.93,
+          0.93
+        ],
+        "red": [
+          0.85,
+          0.85,
+          0.84
+        ],
+        "brown": [
+          0.86,
+          0.86,
+          0.85
+        ],
+        "face": [
+          0.94,
+          0.94,
+          0.94
+        ],
+        "mask": "opaque front clothing regions with cream/red/brown smooth weights y=85..202; separately bounded facial tan y=55..101 x=67..125; hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3599,
+      "weightedPixels": {
+        "cream": 620,
+        "red": 1302,
+        "brown": 767
+      },
+      "protectedCounts": {
+        "transparent": 35031,
+        "dark": 3507,
+        "skin": 968
+      }
+    },
+    {
+      "file": "front-2.png",
+      "before": "pre-colour-v1/front-2.png",
+      "beforeSha256": "298c1f5fe62128f9f43adfd038e8befa554df78352939fa5ad808262a89cb7d6",
+      "afterSha256": "28b01a04f1d2c2a5c48d932aedb09d122d8c853ab67dd05c5774435572f815d2",
+      "material": "front warm ivory collar/hem, deep red sash/ribbon and muted brown robe",
+      "transform": {
+        "method": "continuous exclusive material-weighted per-channel gain with shadow-weighted red and brown gains",
+        "cream": [
+          0.92,
+          0.92,
+          0.92
+        ],
+        "red": [
+          0.85,
+          0.85,
+          0.84
+        ],
+        "brown": [
+          0.86,
+          0.86,
+          0.85
+        ],
+        "face": [
+          0.94,
+          0.94,
+          0.94
+        ],
+        "mask": "opaque front clothing regions with cream/red/brown smooth weights y=85..202; separately bounded facial tan y=55..101 x=67..125; hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3877,
+      "weightedPixels": {
+        "cream": 613,
+        "red": 1373,
+        "brown": 958
+      },
+      "protectedCounts": {
+        "transparent": 35018,
+        "dark": 3603,
+        "skin": 881
+      }
+    }
+  ]
+}

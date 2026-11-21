@@ -1,0 +1,43 @@
+{
+  "scale": 0.23684210526315788,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "hetao",
+      "source": "hetao-original.png",
+      "bounds": [
+        {
+          "left": 158,
+          "top": 63,
+          "width": 355,
+          "height": 912
+        },
+        {
+          "left": 644,
+          "top": 63,
+          "width": 267,
+          "height": 912
+        },
+        {
+          "left": 1036,
+          "top": 63,
+          "width": 351,
+          "height": 912
+        }
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    }
+  ]
+}

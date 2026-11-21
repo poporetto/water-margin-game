@@ -1,0 +1,55 @@
+{
+  "id": "npc-oldwoman",
+  "name": "Old Woman",
+  "nativeSource": "oldwoman-original.png",
+  "nativeSha256": "b2642c94ccb90e402363285eb35fb9190a9af0d92977857a03aeaac00adb610c",
+  "promptSha256": "7cf8dfadeee40ce619781c8ce88a1b9466e1d21526f5e50f7360c92e164c53d5",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "oldwoman-front.png",
+      "sha256": "977e2b55ab7fa058230c4c66c3c67f84aa7a78e7f9d891c72e1475135e8ac585",
+      "bounds": [
+        63,
+        39,
+        129,
+        254
+      ],
+      "visiblePixels": 10957
+    },
+    {
+      "facing": "left",
+      "file": "oldwoman-left.png",
+      "sha256": "8623344d06de494070bde87a0cd9af87e2b010e5049ea3890b2c479945a54eb7",
+      "bounds": [
+        66,
+        40,
+        125,
+        254
+      ],
+      "visiblePixels": 9702
+    },
+    {
+      "facing": "back",
+      "file": "oldwoman-back.png",
+      "sha256": "3739b07a9a99441c7d2eba8a8617c8c638cb862b8922dac90aae19412dab735d",
+      "bounds": [
+        62,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 10970
+    }
+  ],
+  "sheetSha256": "3e48fbd9546f3f4c8f62146d94a14962ba35cba9785d7826d1fea2095d87bd27",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

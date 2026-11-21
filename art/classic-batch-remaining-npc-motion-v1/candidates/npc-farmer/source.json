@@ -1,0 +1,42 @@
+{
+  "character": "npc-farmer",
+  "standingPrefix": "farmer",
+  "approved": "../../../npc-farmer-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-farmer-classic-v1/farmer-original.png",
+      "bounds": {
+        "left": 32,
+        "top": 360,
+        "width": 332,
+        "height": 820
+      }
+    },
+    "left": {
+      "source": "../../../npc-farmer-classic-v1/farmer-original.png",
+      "bounds": {
+        "left": 385,
+        "top": 352,
+        "width": 297,
+        "height": 828
+      }
+    },
+    "back": {
+      "source": "../../../npc-farmer-classic-v1/farmer-original.png",
+      "bounds": {
+        "left": 716,
+        "top": 353,
+        "width": 337,
+        "height": 827
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "fc0923129cdf2310721adad162684bae1acdd28d4d9d4d7491fc079ec34fd832",
+    "left": "f0256d069380963ba924528dc9af5967f6824c7f2c2152ed9a761a80ea678320",
+    "back": "8c15b1265b20a85841535af0d199e0c7d1151f60d1689910b0a73b8b613bf0bf"
+  },
+  "standingSheetSHA256": "fc28cd49aa6aa3d3f3837f825907256b6449d8997bc6df4d4056299d33c1fe97",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

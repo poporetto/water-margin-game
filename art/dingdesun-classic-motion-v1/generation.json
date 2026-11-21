@@ -1,0 +1,111 @@
+{
+  "character": "dingdesun",
+  "method": "built-in image_gen whole directional three-frame strips",
+  "approvedStanding": "../dingdesun-classic-v1",
+  "selected": [
+    {
+      "direction": "front",
+      "prompt": "front-prompt.txt",
+      "nativeSource": "front-raw.png",
+      "nativeSha256": "cd9b488bf20f0fed2261c1e7b8ad3e410c9c636ab7363e91df5c740417f6ac6f",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-26c07c82-1031-4239-b2e7-244417429036.png",
+      "frames": [
+        {
+          "file": "front-0.png",
+          "sha256": "eee680d14f368455897f6436470d5c31f1e1a1ae3fc7bc7256a10955a2201f69",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "front-1.png",
+          "sha256": "c84c6c4e5da830c03689782e8cb8d2b960010390e39375cb29e3b1d5bbfd45f8",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "188e0f153948bee63a391374076fbc13b7c103d44bbaf6fe7e93c169faa7ff22",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "prompt": "left-prompt.txt",
+      "nativeSource": "left-raw.png",
+      "nativeSha256": "097784fc755fc7e4735b20179d975fa58a1e684402b0d41f6fa1272c01dfd09b",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-c2a9197c-1b0c-4737-8c82-023a635cdb8c.png",
+      "frames": [
+        {
+          "file": "left-0.png",
+          "sha256": "6d83f249d2927b286f963d6dd74125d4661e9307e1163294fa8e5e7dba12909e",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "d83502cad0ce03504aeecaaa1f3a7f9951fe599fbe38744c204562e477bf1cc4",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "ec1a072c35b05d801a28e2480ca3e28ac7b43f4ae96854b84404b05b584b2848",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "prompt": "right-prompt.txt",
+      "nativeSource": "right-raw.png",
+      "nativeSha256": "94ac791563121222ee968d9296763b355b3b8221aa89822a9b7210c6a0e24704",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-7210a377-25fd-4eed-af89-4b1bcbd8953f.png",
+      "frames": [
+        {
+          "file": "right-0.png",
+          "sha256": "0658405b4f570030089843b1af9c310abac536e0532fe80df469ff271bc31a50",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "1488ba3fd3415d6d36fe9137986a34f2bdee5d27b3866eefe41a1065dc4d8407",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "217297b6e0a48c1608d692dc833d3564c61cfdd1b2b4c1c6164b0dc3598fc4f8",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "prompt": "back-prompt.txt",
+      "nativeSource": "back-raw.png",
+      "nativeSha256": "d6c50eb97d9491e2966b88be3483fed61bcbb4fd5e571c32cd465c53b205eb38",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-da8cf198-ef33-41e1-a8ae-41b284a4a443.png",
+      "frames": [
+        {
+          "file": "back-0.png",
+          "sha256": "1301f30411de89908f62e615564a967b3e62c66898b458b7962adee501723156",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "515ea8b7acb6e58d1366d09c36c7c1dc09565618d0d0ebc1be3a65142aa97244",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "8f00f51f898b155d0c8acc196b64bb07382c488a69594aebfeec4168f90bf918",
+          "exactApprovedNeutral": false
+        }
+      ]
+    }
+  ],
+  "frozenNeutralHashes": {
+    "front": "eee680d14f368455897f6436470d5c31f1e1a1ae3fc7bc7256a10955a2201f69",
+    "left": "6d83f249d2927b286f963d6dd74125d4661e9307e1163294fa8e5e7dba12909e",
+    "back": "1301f30411de89908f62e615564a967b3e62c66898b458b7962adee501723156"
+  },
+  "packedSheetSha256": "52317d1356a058d744d4f12304a7433493916a7a2b21cedba28f9aaa70336311",
+  "nativeMasterSha256": "382442965336985b7ecd812857d8c1f7f0662483bb4638b93477192d88b3d148",
+  "note": "Anatomical right cheek scars targeted in front and right profile, absent left profile. No colour transform."
+}

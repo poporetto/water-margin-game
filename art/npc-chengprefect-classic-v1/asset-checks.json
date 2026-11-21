@@ -1,0 +1,55 @@
+{
+  "id": "npc-chengprefect",
+  "name": "Prefect Cheng",
+  "nativeSource": "chengprefect-original.png",
+  "nativeSha256": "8fc20272609de302b4274af781282bb069d654d4e396cdc6e101d9e97b10f0ac",
+  "promptSha256": "56f246a6087355306737c4a295f753c0c51bfebb309bfaa6471d2b86cb6d6fc8",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "chengprefect-front.png",
+      "sha256": "1d2b2d29884c100ffaa12d544a055a2da4042de4542c75177687d483a7239135",
+      "bounds": [
+        48,
+        39,
+        142,
+        254
+      ],
+      "visiblePixels": 14296
+    },
+    {
+      "facing": "left",
+      "file": "chengprefect-left.png",
+      "sha256": "361bf61f73413f7aa4009b8dc741cceb9e11a662979dd6a01fd6d07d1c5d7a26",
+      "bounds": [
+        64,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 10634
+    },
+    {
+      "facing": "back",
+      "file": "chengprefect-back.png",
+      "sha256": "718f0c8924f4fc652c2808d14d92e120308c4481595650c004553c67e3d30946",
+      "bounds": [
+        48,
+        39,
+        142,
+        254
+      ],
+      "visiblePixels": 14336
+    }
+  ],
+  "sheetSha256": "30797b51a71fde94f6e13d17fe84e73469dcb27dc9da4093a7eeb975c62f719c",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

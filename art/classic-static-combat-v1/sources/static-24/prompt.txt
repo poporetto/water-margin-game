@@ -1,0 +1,11 @@
+Water Margin Classic pixel-art browser RPG. Generate isolated full-body static game sprites on a genuinely transparent RGBA canvas. Use reference image 1 for the original Classic dark outlines, crisp irregular pixel clusters, warm shadows, readable details and original adult head proportions. Keep the subjects distinct from the reference character.
+
+Layout: two equal side-by-side cells. Place exactly one fully visible sprite in each specified cell. Leave a generous transparent outer margin and a completely empty gutter along every midpoint. No dividers, labels, UI, swatches or decorative border. Any unused cell stays fully transparent.
+
+left half: Li Gun, facing screen-left. Northern Song Chinese combatant. Game appearance {"skin":"#c8905e","hairStyle":"headband","band":"#2a4a2a","beard":"stubble","body":"#3a4a2a","trim":"#c8a040","weapon":"shield","face":"square"}. Hold a wooden shield in a combat-ready position. Copy only Li Gun's identity, costume and proportions from reference image 2.
+
+right half: Liu Tang, facing screen-left. Northern Song Chinese combatant. Game appearance {"skin":"#c8905e","hair":"#a8301a","hairStyle":"wild","beard":"stubble","beardColor":"#a8301a","body":"#3a3a2a","trim":"#7a2a1a","weapon":"halberd","mark":"scar","face":"square","eyes":"round","fierce":true}. Hold a Chinese ji halberd in a combat-ready position. Copy only Liu Tang's identity, costume and proportions from reference image 3.
+
+Each subject has one still pose. Put grounded characters in a dynamic, physically clear stance with weight on the ground, complete feet, and readable silhouette. The whole head, tail, limbs, equipment and weapon must fit entirely inside that subject’s assigned cell. Keep all creature anatomy coherent and weapons in a natural grip. No background, cast shadow, platform, glow, motion blur, speed lines, combat effect, floating pixels, blood, scenery, text or checkerboard.
+
+Reference images in order: art/classic-batch-remaining-npcs-v1/songjiang-neutral.png; art/ligun-classic-v1/ligun-front.png; art/liutang-classic-v2/liutang-front.png.

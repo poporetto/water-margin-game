@@ -1,0 +1,13 @@
+{
+  "tool": "built-in imagegen",
+  "prompt": "back-proportion-prompt.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-4f964e1d-6ea4-4afc-9a98-ff17904f04f6.png",
+  "nativeSha256": "a13d4458b2d33f2486344a7f36e9d704889413b870522af3e138672f92ab5ca9",
+  "editTarget": "back-prior-raw.png",
+  "priorGeneration": "back-prior-generation.json",
+  "referenceRoles": {
+    "previousFullStrip": "back-prior-raw.png",
+    "approvedNative": "../tongmeng-classic-v1/tongmeng-original.png"
+  },
+  "selectedPrompt": "back-proportion-prompt.txt"
+}

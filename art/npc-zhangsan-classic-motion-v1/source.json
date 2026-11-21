@@ -1,0 +1,41 @@
+{
+  "character": "npc-zhangsan",
+  "standingPrefix": "zhangsan",
+  "approved": "../npc-zhangsan-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-zhangsan-classic-v1/zhangsan-original.png",
+      "bounds": {
+        "left": 76,
+        "top": 54,
+        "width": 391,
+        "height": 994
+      }
+    },
+    "left": {
+      "source": "../npc-zhangsan-classic-v1/zhangsan-original.png",
+      "bounds": {
+        "left": 571,
+        "top": 53,
+        "width": 293,
+        "height": 995
+      }
+    },
+    "back": {
+      "source": "../npc-zhangsan-classic-v1/zhangsan-original.png",
+      "bounds": {
+        "left": 993,
+        "top": 56,
+        "width": 380,
+        "height": 991
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "5a7426d215d7f5e71b99ecf73d62add9c33b85bdc2f7811562f292fb7cc3ecd5",
+    "left": "973ecf708c2241151ace6bdf4c0ceb97c46d1fbceba0caeebbabfe6da2bcd2f1",
+    "back": "1e4fd10a31b10430e1a2f708ad6d233051288109bd7dda29db1e0e805622771f"
+  },
+  "standingSheetSHA256": "a7a7802b74caee745f35b7dc24361c5aced0518ef35916e698a5d3a242637cd1",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/zhangsan-expressions.png"
+}

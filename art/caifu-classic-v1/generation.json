@@ -1,0 +1,24 @@
+{
+  "character": "caifu",
+  "tool": "built-in imagegen",
+  "selectedPrompt": "prompt-v1.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-d5021f3c-3b32-44ad-a24a-048466eecdbf.png",
+  "nativeSha256": "d0d5834fe2510f8cd1570821ead29fe850dc70fe5599b4ba319b527ca1396733",
+  "referenceRoles": [
+    {
+      "path": "assets/portraits/caifu-expressions.png",
+      "role": "identity, face, hair, costume, palette"
+    },
+    {
+      "path": "art/songjiang-style-variations-v8/variant-a-original.png",
+      "role": "approved Classic pixel style and adult proportions"
+    }
+  ],
+  "designNotes": "design-notes.md",
+  "name": "Cai Fu",
+  "nativeSource": "caifu-original.png",
+  "portrait": "assets/portraits/caifu-expressions.png",
+  "descriptionSource": "js/data/chars.js",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

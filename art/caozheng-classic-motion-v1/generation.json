@@ -1,0 +1,111 @@
+{
+  "character": "caozheng",
+  "method": "built-in image_gen whole directional three-frame strips",
+  "approvedStanding": "../caozheng-classic-v1",
+  "selected": [
+    {
+      "direction": "front",
+      "prompt": "front-prompt.txt",
+      "nativeSource": "front-raw.png",
+      "nativeSha256": "e52b007d2180ed6f5086f662a5f0965e63f62b7c325b358799f1b501830f6dff",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-80ab5224-ded8-4478-9773-dec60b074a86.png",
+      "frames": [
+        {
+          "file": "front-0.png",
+          "sha256": "c3b4b146daa93672cd3c790aed51b0278e95664a0c05da77f63e5a6862abc594",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "front-1.png",
+          "sha256": "d5f4213bce0be0b2e70baf729d0efb7a987d8be594ea0d4a830ef31f1b9c2b49",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "4d0acf4a5cedaf7ce98aeca418271f3bd8ed46df662a8493b2f7c80475cf7eb0",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "prompt": "left-prompt.txt",
+      "nativeSource": "left-raw.png",
+      "nativeSha256": "efcbff1048d3e859f01d4d4ed4a01e5134296f205b42562aaf90676e507c3f6d",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-eef615c2-2e85-436c-9fa0-f80a7a20dbd2.png",
+      "frames": [
+        {
+          "file": "left-0.png",
+          "sha256": "ba175b42a9c840eb007a80948fc7c1d3f54564ecba13f7314e69dfe1c1f37e70",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "3409b032e64ae684cd07bd9e25105eef545a2816ae14349545046c0d9787f768",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "a4d42ab1b7a3238b4157227f770d8f49c7d9342cdc9e5699ce6945ca2b4b042c",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "prompt": "right-prompt.txt",
+      "nativeSource": "right-raw.png",
+      "nativeSha256": "eb6fea3ee677a66f05cb161ec9215c96bae2da149aeeea0299841de2be0404d8",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-505d3bfe-6a5b-4177-8ae2-8fd7b4fea688.png",
+      "frames": [
+        {
+          "file": "right-0.png",
+          "sha256": "6656a3cb5f5c9abe37a671a1209947b76fe59d6ca49cfce7043c21759dddfc63",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "1b38aff075f30003032395737ee621fef90f883b1664b98a9dd0a1f0c2eb3f8a",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "7b96c893513fbb9b15d63d188e86c2938c3a8e7d3d080e5d8d619a952b135732",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "prompt": "back-prompt.txt",
+      "nativeSource": "back-raw.png",
+      "nativeSha256": "29b7bb7a7f5065df4d6f1923140a3e59e32bc8efea37c8825da29798d5b6f656",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-92989baf-d8ca-4ad9-a921-addfd94a26a9.png",
+      "frames": [
+        {
+          "file": "back-0.png",
+          "sha256": "8d2ad702c1b80e1c28b43c1fe8805ce9dabd8b802dff4a12cecb02ee5d1ca64c",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "64460af1cba0a30f46170eb7379b45f32336a6bd0ee839ff75d36f0ae9c5ac3a",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "871be4c70e9a30a4aecc3de3d3943b10fdf495ddc2e579b7af217a9b5b996650",
+          "exactApprovedNeutral": false
+        }
+      ]
+    }
+  ],
+  "frozenNeutralHashes": {
+    "front": "c3b4b146daa93672cd3c790aed51b0278e95664a0c05da77f63e5a6862abc594",
+    "left": "ba175b42a9c840eb007a80948fc7c1d3f54564ecba13f7314e69dfe1c1f37e70",
+    "back": "8d2ad702c1b80e1c28b43c1fe8805ce9dabd8b802dff4a12cecb02ee5d1ca64c"
+  },
+  "packedSheetSha256": "3fd871eec333cd3fbc48c0d837835dfd4e1c13c6de8ae870f87f24556d55da2f",
+  "nativeMasterSha256": "5979bcec9423520481b23ff12c8c5c444ba1709b034fe16cec9db1935fff78ac",
+  "note": "Broad sturdy character at approved 244px world stature. No colour transform."
+}

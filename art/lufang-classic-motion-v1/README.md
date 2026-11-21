@@ -1,0 +1,3 @@
+# Lü Fang Classic walking v1 review
+
+Four built-in-imagegen directional strips with exact approved front/left/back neutral PNGs, independently authored right view, 192×256 frames at 8× density and source-scale master. Left/right/back whole-strip phase and tone revisions are selected; initial raw strips retained. Front A/B red cloth received authorized continuous colour-only correction (see colour-correction.json) without geometry, alpha, transparent RGB or near-black outline changes. Walking sequence 0,1,0,2. Direct native RGBA sampling and byte-copy atlas, no palette reduction. See generation.json, frames.json and validation.json. Production unchanged; final parent QA pending.

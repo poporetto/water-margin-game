@@ -1,0 +1,43 @@
+{
+  "scale": 0.27341772151898736,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "maid",
+      "source": "maid-original.png",
+      "bounds": [
+        {
+          "left": 54,
+          "top": 355,
+          "width": 300,
+          "height": 790
+        },
+        {
+          "left": 432,
+          "top": 355,
+          "width": 204,
+          "height": 790
+        },
+        {
+          "left": 720,
+          "top": 355,
+          "width": 311,
+          "height": 790
+        }
+      ],
+      "sourceSize": [
+        1086,
+        1448
+      ]
+    }
+  ]
+}

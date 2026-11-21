@@ -1,0 +1,33 @@
+{
+  "character": "xiezhen",
+  "approved": "../xiezhen-classic-v1",
+  "native": {
+    "front": {
+      "source": "../xiezhen-classic-v1/xiezhen-original.png",
+      "bounds": {
+        "left": 270,
+        "top": 74,
+        "width": 324,
+        "height": 754
+      }
+    },
+    "left": {
+      "source": "../xiezhen-classic-v1/xiezhen-original.png",
+      "bounds": {
+        "left": 777,
+        "top": 74,
+        "width": 214,
+        "height": 754
+      }
+    },
+    "back": {
+      "source": "../xiezhen-classic-v1/xiezhen-original.png",
+      "bounds": {
+        "left": 1185,
+        "top": 74,
+        "width": 320,
+        "height": 749
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+const fs=require('node:fs');
+const path=require('node:path');
+const crypto=require('node:crypto');
+const assert=require('node:assert/strict');
+const sharp=require('sharp');
+const dir=__dirname,id='lufang';
+const cfg=JSON.parse(fs.readFileSync(path.join(dir,'colour-config.json')));
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const smooth=(a,b,x)=>{let t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t)};
+const light=(r,g,b)=>{const lin=v=>(v/=255)<=.04045?v/12.92:((v+.055)/1.055)**2.4;const y=.2126*lin(r)+.7152*lin(g)+.0722*lin(b);return y>216/24389?116*Math.cbrt(y)-16:24389/27*y};
+async function grid(rows,file){const out=Buffer.alloc(576*256*rows.length*4);for(let r=0;r<rows.length;r++)for(let c=0;c<3;c++){const p=await sharp(rows[r][c]).ensureAlpha().raw().toBuffer();for(let y=0;y<256;y++)p.copy(out,((r*256+y)*576+c*192)*4,y*192*4,(y+1)*192*4)}await sharp(out,{raw:{width:576,height:rows.length*256,channels:4}}).png().toFile(file)}
+(async()=>{const pre=path.join(dir,'pre-colour-v1');fs.mkdirSync(pre,{recursive:true});const records=[];
+for(const item of cfg.frames){const file=path.join(dir,item.file),before=path.join(pre,item.file);if(!fs.existsSync(before))fs.copyFileSync(file,before);const src=await sharp(before).ensureAlpha().raw().toBuffer({resolveWithObject:true});assert.equal(src.info.width,192);assert.equal(src.info.height,256);const out=Buffer.from(src.data);let changed=0,dark=0,transparent=0;
+for(let y=0;y<256;y++)for(let x=0;x<192;x++){const k=(y*192+x)*4,[r,g,b,a]=src.data.subarray(k,k+4);if(!a){transparent++;continue}if(light(r,g,b)<=8){dark++;continue}if(y<95)continue;const w=smooth(1.7,2.2,r/Math.max(g,1))*smooth(45,70,r)*(1-smooth(85,105,g))*(1-smooth(55,75,b));if(!w)continue;out[k]=Math.round(r*(1+w*(item.factors[0]-1)));if(out[k]!==r)changed++}
+for(let k=0;k<out.length;k+=4){const [r,g,b,a]=src.data.subarray(k,k+4);assert.equal(out[k+3],a);if(!a||light(r,g,b)<=8)assert(out.subarray(k,k+4).equals(src.data.subarray(k,k+4)))}await sharp(out,{raw:src.info}).png().toFile(file);records.push({file:item.file,before:'pre-colour-v1/'+item.file,beforeSha256:sha(before),afterSha256:sha(file),material:cfg.material,transform:{method:'continuous material-weighted red-channel gain',factors:item.factors,mask:'front y>=95, red-dominant cloth; gold, skin, ivory, dark outlines protected',alphaPreserved:true,transparentRGBPreserved:true,darkLabLAtMost8Preserved:true,pixelPositionsPreserved:true},changedPixels:changed,protectedCounts:{transparent,dark}})}
+const dirs=['front','left','right','back'],rows=dirs.map(d=>[0,1,2].map(c=>path.join(dir,`${d}-${c}.png`)));for(let r=0;r<4;r++)await grid([rows[r]],path.join(dir,dirs[r]+'-strip.png'));await grid(rows,path.join(dir,id+'-walking.png'));await grid(rows.map(r=>[r[0],r[0],r[0]]),path.join(dir,id+'-standing.png'));fs.writeFileSync(path.join(dir,'colour-correction.json'),JSON.stringify({authorization:'User explicitly authorized colour-only correction for Pei Xuan twenty walking batch on 30 October 2026',sourceMaster:'Uncorrected direct-native exports saved in pre-colour-v1/',frames:records},null,2)+'\n');console.log('Lü Fang front colour correction',records.map(x=>x.changedPixels))})().catch(e=>{console.error(e);process.exitCode=1});

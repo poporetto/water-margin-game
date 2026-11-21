@@ -1,0 +1,42 @@
+{
+  "character": "zhugui",
+  "standingPrefix": "zhugui",
+  "approved": "../../../zhugui-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../zhugui-classic-v1/zhugui-original.png",
+      "bounds": {
+        "left": 297,
+        "top": 89,
+        "width": 309,
+        "height": 726
+      }
+    },
+    "left": {
+      "source": "../../../zhugui-classic-v1/zhugui-original.png",
+      "bounds": {
+        "left": 787,
+        "top": 89,
+        "width": 217,
+        "height": 726
+      }
+    },
+    "back": {
+      "source": "../../../zhugui-classic-v1/zhugui-original.png",
+      "bounds": {
+        "left": 1168,
+        "top": 89,
+        "width": 310,
+        "height": 726
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "e08dd34db8fb21229b75febfb4e1e78042ed1af4d27678cc171df05a507e0586",
+    "left": "4e391c8d40af4513fd9e09604f77488c1b23260028b030ad590e020183899975",
+    "back": "c0871824cd8c4fe61045ebf5f7b8b1f583880382b00c637165759222c3d41523"
+  },
+  "standingSheetSHA256": "af73cf78fb20bbe4464342ee9b643f10ae3a060d4c35308e89ff9074a93dfd22",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

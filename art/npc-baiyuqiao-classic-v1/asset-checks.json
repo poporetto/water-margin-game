@@ -1,0 +1,55 @@
+{
+  "id": "npc-baiyuqiao",
+  "name": "Bai Yuqiao",
+  "nativeSource": "baiyuqiao-original.png",
+  "nativeSha256": "886dfd830e1569fc8ff56087bd486219e170f30fab6ed456b48a1fe509f231c8",
+  "promptSha256": "540fb7540912a4bbed34401090618a7578be5d7b522c92315f23efa23ea1f05f",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "baiyuqiao-front.png",
+      "sha256": "57dd64378cf5bcccd2514d0fb926cb58a44a7ec9ae56a0fbf2acc086a4b8b7b6",
+      "bounds": [
+        56,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 11480
+    },
+    {
+      "facing": "left",
+      "file": "baiyuqiao-left.png",
+      "sha256": "1fc99bb24133a3545adb240b180bd2fc397e0c7cbf63aa46a0d88c0898efa4e7",
+      "bounds": [
+        68,
+        39,
+        122,
+        254
+      ],
+      "visiblePixels": 8808
+    },
+    {
+      "facing": "back",
+      "file": "baiyuqiao-back.png",
+      "sha256": "66ed4e2719a73416b7cbd396e7a048d624be6a88ce1af4ef2c1edbde9cedb105",
+      "bounds": [
+        55,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 11437
+    }
+  ],
+  "sheetSha256": "f53afbd88215a72ab6b7ad0c5b28781cccec5d2c02b88b4a84b9838f502dc646",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

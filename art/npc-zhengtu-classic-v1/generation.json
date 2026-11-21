@@ -1,0 +1,33 @@
+{
+  "character": "zhengtu",
+  "name": "Zheng the Butcher",
+  "method": "Existing native built-in imagegen whole front/left/back strip; no new artwork on continuation.",
+  "nativeSource": "zhengtu-original.png",
+  "nativeSha256": "2d47020b3bc0f21bce2ff970607662ed380fc52782b66de2feeffbb83ee4d2ba",
+  "selectedPrompt": "prompt-v1.txt",
+  "portraitReference": "assets/portraits/zhengtu-expressions.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "scaleReference": "assets/sprites/songjiang.png original Classic front neutral",
+  "descriptionSource": "js/data/story/ch02_flowerymonk.js",
+  "targetHeight": 228,
+  "frame": [
+    192,
+    256
+  ],
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "packing": "pack.cjs, shared uniform nearest raw RGBA tuple sampling with byte-copy atlas. Existing PNGs unchanged.",
+  "status": "packed-review-ready; worker visual/source checks passed; parent review pending",
+  "generationOutputPath": "Not recovered; preserved repository native is authoritative. Exact native hash above.",
+  "laterCorrection": "No correction needed: alpha-aware composites confirmed clean transparency. Unused pending correction prompt is retained as history.",
+  "quotaAttempt": {
+    "type": "usage_limit_reached",
+    "resets_at": 1794613358,
+    "resets_in_seconds": 76311,
+    "outputProduced": false
+  },
+  "approval": "Review candidate only; not user-approved or installed."
+}

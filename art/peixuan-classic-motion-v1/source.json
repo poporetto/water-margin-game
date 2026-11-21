@@ -1,0 +1,33 @@
+{
+  "character": "peixuan",
+  "approved": "../peixuan-classic-v1",
+  "native": {
+    "front": {
+      "source": "../peixuan-classic-v1/peixuan-original.png",
+      "bounds": {
+        "left": 284,
+        "top": 76,
+        "width": 335,
+        "height": 757
+      }
+    },
+    "left": {
+      "source": "../peixuan-classic-v1/peixuan-original.png",
+      "bounds": {
+        "left": 783,
+        "top": 76,
+        "width": 246,
+        "height": 757
+      }
+    },
+    "back": {
+      "source": "../peixuan-classic-v1/peixuan-original.png",
+      "bounds": {
+        "left": 1153,
+        "top": 76,
+        "width": 337,
+        "height": 757
+      }
+    }
+  }
+}

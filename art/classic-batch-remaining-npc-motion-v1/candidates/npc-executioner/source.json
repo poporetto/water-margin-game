@@ -1,0 +1,44 @@
+{
+  "character": "npc-executioner",
+  "standingPrefix": "executioner",
+  "approved": "../../../npc-executioner-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-executioner-classic-v1/executioner-original.png",
+      "bounds": {
+        "left": 99,
+        "top": 116,
+        "width": 402,
+        "height": 865
+      }
+    },
+    "left": {
+      "source": "../../../npc-executioner-classic-v1/executioner-original.png",
+      "bounds": {
+        "left": 619,
+        "top": 115,
+        "width": 304,
+        "height": 866
+      }
+    },
+    "back": {
+      "source": "../../../npc-executioner-classic-v1/executioner-original.png",
+      "bounds": {
+        "left": 1030,
+        "top": 116,
+        "width": 388,
+        "height": 865
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "1930d351b6aa771999ed377d7186ff19fc5140a9d13eb938265d9fb6c168c426",
+    "left": "64d8575883ab3f4fdd905cea60d1918a4684282f378c95a18d3c7ceaa2a129ec",
+    "back": "7b9598a7efdaf414634af62fd6443c8b4058bb27e0492c09b45bde14e9d136c8"
+  },
+  "standingSheetSHA256": "d7d5d686cd476bb4f482307fa040997f6c0298400326425d00b0198517d1cc48",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-repair-original.png"
+  }
+}

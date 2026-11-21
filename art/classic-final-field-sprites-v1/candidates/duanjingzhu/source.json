@@ -1,0 +1,44 @@
+{
+  "character": "duanjingzhu",
+  "standingPrefix": "duanjingzhu",
+  "approved": "../../../duanjingzhu-classic-v4",
+  "native": {
+    "front": {
+      "source": "../../../duanjingzhu-classic-v4/duanjingzhu-original.png",
+      "bounds": {
+        "left": 309,
+        "top": 33,
+        "width": 309,
+        "height": 827
+      }
+    },
+    "left": {
+      "source": "../../../duanjingzhu-classic-v4/duanjingzhu-original.png",
+      "bounds": {
+        "left": 778,
+        "top": 33,
+        "width": 219,
+        "height": 827
+      }
+    },
+    "back": {
+      "source": "../../../duanjingzhu-classic-v4/duanjingzhu-original.png",
+      "bounds": {
+        "left": 1153,
+        "top": 33,
+        "width": 308,
+        "height": 827
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "13256ac6834adb3cb3a6c7d9f99d93080fac7c6f9d23882e99f69db774b85285",
+    "left": "f7ce3808acd14cea34a4f8792327a5ac9387edc2c1eef3f07b8d9a4e2c7885d4",
+    "back": "9b16a5b4f959aa26ca6f593c8f51534614e77f1ae9a4328caa71b580c32a2192"
+  },
+  "standingSheetSHA256": "ff74d6309036bcc2ddc50efc8f09bc486016fb664e664971d4cb3c150298962d",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-revision-v2-original.png"
+  }
+}

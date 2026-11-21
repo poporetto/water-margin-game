@@ -1,0 +1,55 @@
+{
+  "id": "npc-leimother",
+  "name": "Lei Heng's Mother",
+  "nativeSource": "leimother-original.png",
+  "nativeSha256": "b2ee39fb83ae81518e726cc3d13f86cd4c1a6165c7c9a0d731303d2dd88a5836",
+  "promptSha256": "6d86f8b5fc1c376f1b7f00a6d2eb93cd1c334bd569cd73499cff6b4ddd76d70b",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "leimother-front.png",
+      "sha256": "a2bf61f8e7c0674ea46d7debf856969597688c5a7706bc74c8e5356766d8351a",
+      "bounds": [
+        51,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 13831
+    },
+    {
+      "facing": "left",
+      "file": "leimother-left.png",
+      "sha256": "a2895bf9989bf675ef76efeaf0b448735e87759387fd95e3364a87658eec420e",
+      "bounds": [
+        61,
+        39,
+        130,
+        254
+      ],
+      "visiblePixels": 11694
+    },
+    {
+      "facing": "back",
+      "file": "leimother-back.png",
+      "sha256": "6f59d52a99d72feff688182e22c07bc2952f2f543d578918b2cdcf0dc6b559fb",
+      "bounds": [
+        50,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 13727
+    }
+  ],
+  "sheetSha256": "e784e89205255c1fce9d1e9fb9ca6e3a7c817f58215c054d9f8d1fdcf2a6c268",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-zhuhu",
+  "name": "Zhu Hu",
+  "nativeSource": "zhuhu-original.png",
+  "nativeSha256": "902b36011fdfd202af786caa0444f145c698e0d02348ae67b8e2ad9518dc02cd",
+  "promptSha256": "13eb75abf9b7598712266ffd38b587a28f7f93eaf17609c03584d08a89fc6f3f",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "zhuhu-front.png",
+      "sha256": "151c2b2c92e3c79cf41ec775dc8d6a56cab9f2460b90599371b05dc121ad6a15",
+      "bounds": [
+        53,
+        40,
+        137,
+        254
+      ],
+      "visiblePixels": 12124
+    },
+    {
+      "facing": "left",
+      "file": "zhuhu-left.png",
+      "sha256": "e5ca5118dd03c8dfe46ec5c7f7220ef72462f7d11c2b372e1c7f621095c93171",
+      "bounds": [
+        64,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 9422
+    },
+    {
+      "facing": "back",
+      "file": "zhuhu-back.png",
+      "sha256": "728d066357d1be954e563d1bb700716920c5df4b97730fff834deed492df3c2d",
+      "bounds": [
+        53,
+        40,
+        137,
+        254
+      ],
+      "visiblePixels": 12365
+    }
+  ],
+  "sheetSha256": "cf7f18c74f8ac88087800d20e89f76bff7fe44e0cfa593a8c7765e82dc13e0bf",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

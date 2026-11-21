@@ -1,0 +1,13 @@
+{
+  "tool": "built-in imagegen",
+  "prompt": "left-proportion-prompt.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-3deb9f53-3b30-4706-b211-d588ef6b047f.png",
+  "nativeSha256": "58e0db72703083ac764a745f59dd360387e6014bea627e3700af4c5b7935a7f8",
+  "editTarget": "left-prior-raw.png",
+  "priorGeneration": "left-prior-generation.json",
+  "referenceRoles": {
+    "previousFullStrip": "left-prior-raw.png",
+    "approvedNative": "../tongwei-classic-v1/tongwei-original.png"
+  },
+  "selectedPrompt": "left-proportion-prompt.txt"
+}

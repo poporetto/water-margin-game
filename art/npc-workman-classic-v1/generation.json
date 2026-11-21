@@ -1,0 +1,35 @@
+{
+  "character": "npc-workman",
+  "method": "built-in imagegen",
+  "status": "packed-review-ready",
+  "promptFile": "prompt-v1.txt",
+  "request": {
+    "prompt": "Use case: stylized-concept. Create ONE transparent native PNG with exactly THREE separate complete full-body neutral standing pixel-art views arranged left to right: directly FRONT with symmetric eyes and cheeks, true profile facing SCREEN LEFT, BACK. Same character, same scale and baseline. Match original approved Classic Song Jiang sprite anatomy and detailed dark-outlined pixel clusters from reference images 1 and 2. Adult face forehead-to-chin about 36px when figure is packed at 216px tall; head must not balloon or body become tall/thin. Keep balanced torso, clear belt, legs and shoes. Crisp restrained colour clusters, no painterly illustration. True transparent alpha outside figures, no floor, shadow, scenery, labels, border, text, grid, other people. Generous separation and outer margin. Identity reference image 3: rugged working man, dark brown topknot tied brown fabric, short moustache and chin stubble, tan skin, strong brows. Muted olive-brown work tunic with rolled sleeves and dark brown crossed lapels, cream inner collar, brown belt, charcoal trousers and brown cloth shoes. Neutral arms at sides, no tools. Preserve own portrait identity.",
+    "referenced_image_paths": [
+      "/Users/andriastaniwan/Documents/github/water-margin-game/art/songjiang-style-variations-v8/variant-a-original.png",
+      "/Users/andriastaniwan/Documents/github/water-margin-game/art/npc-abbot-classic-v1/songjiang-installed-neutral-reference.png",
+      "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/workman-expressions.png"
+    ],
+    "transparent_background": true
+  },
+  "attempted": true,
+  "targetHeight": 216,
+  "priorQuotaError": {
+    "checkedAt": "2026-11-13T02:30:35.476722+00:00",
+    "type": "usage_limit_reached",
+    "plan_type": "plus",
+    "resets_at": 1794613357,
+    "resets_in_seconds": 76338,
+    "limit_window_minutes": 1440,
+    "attemptedCharacter": "npc-workman"
+  },
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1d1e4-6f8a-7770-985f-59f3e73fa235/exec-9463b7f2-6e9f-470c-a452-d475d15424bf.png",
+  "nativeSource": "npc-workman-original.png",
+  "nativeSha256": "06e393fbb53f3d7bb6f9effe55607f7ce91bc3fc1106bee5895c53e838517b36",
+  "visualReview": {
+    "nativeDirections": "Front straight-on, true screen-left profile, back",
+    "identityAndCostume": "Matches portrait where available or exact story look; own identity retained",
+    "proportions": "Original Classic adult anatomy; face remains proportional",
+    "reviewScope": "Native artwork and packed turnaround; shared game-background review remains parent integration responsibility"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-liangzhongshu",
+  "name": "Liang Zhongshu",
+  "nativeSource": "liangzhongshu-original.png",
+  "nativeSha256": "03c9ab4c99661a63cb04d88fd83dbe580c769b1d1da6db798deec26ee7c83200",
+  "promptSha256": "48369260deff8d4943d442dc7c4b991f83a801147996bd517fbd6508eef8b121",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "liangzhongshu-front.png",
+      "sha256": "b4a9932933aa6f88ff20da07b3467d73887f00dbb5f3e91036efbde948f1d65e",
+      "bounds": [
+        52,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12829
+    },
+    {
+      "facing": "left",
+      "file": "liangzhongshu-left.png",
+      "sha256": "993776d23f7dced6bf39604e94f376c2bc169cea125a4fffca1415577dfcc766",
+      "bounds": [
+        63,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 9626
+    },
+    {
+      "facing": "back",
+      "file": "liangzhongshu-back.png",
+      "sha256": "4f5c452362156bedf4de5ca5758d0a7e8fa73436e106b689cb305dbc7e17f357",
+      "bounds": [
+        52,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12713
+    }
+  ],
+  "sheetSha256": "3cc449d1b1ab112654e13a8c9d95c041e1e823c180f351efd4aac89102356775",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

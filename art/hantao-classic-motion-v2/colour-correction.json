@@ -1,0 +1,198 @@
+{
+  "authorization": "User approved colour-only correction for all twenty classic walking sets, conveyed by parent",
+  "sourceMaster": "Uncorrected direct-native exports saved in pre-colour-v2/",
+  "frames": [
+    {
+      "file": "front-1.png",
+      "before": "pre-colour-v2/front-1.png",
+      "beforeSha256": "1f2359cf6e065bc3f09089c11fa3a5a1e17c976c8a0dea2c37ab5eccb168aa22",
+      "afterSha256": "67d66df2ebb2ec118083cac5690d517b0f0ed16272f5e4015fd6ed7f1d8b54fa",
+      "material": "deep red coat and skirt cloth",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "factors": [
+          0.94,
+          0.87,
+          0.87
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3018,
+      "protectedCounts": {
+        "transparent": 32631,
+        "dark": 5746
+      }
+    },
+    {
+      "file": "front-2.png",
+      "before": "pre-colour-v2/front-2.png",
+      "beforeSha256": "75d9601723d76b199c597c2ecbdf7b0b1bacf8090a3fcafe665f6ade94ce4ad7",
+      "afterSha256": "1b45a889d535a290519b6263495f5d89288c117e8bca73d654a0216ba02dadd2",
+      "material": "deep red coat and skirt cloth",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "factors": [
+          0.94,
+          0.87,
+          0.87
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3031,
+      "protectedCounts": {
+        "transparent": 32826,
+        "dark": 5427
+      }
+    },
+    {
+      "file": "left-1.png",
+      "before": "pre-colour-v2/left-1.png",
+      "beforeSha256": "0d69ebb71e3e66a73b9038f499aa53a9b0c6748f1f7cc2136f4da218eacfa82e",
+      "afterSha256": "5deb9a576cc004246c6dece5c0c0e9ff2148ee46483e7f200d7b9c743a0ae36f",
+      "material": "deep red coat and skirt cloth",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "factors": [
+          0.96,
+          0.85,
+          0.82
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3367,
+      "protectedCounts": {
+        "transparent": 34266,
+        "dark": 4871
+      }
+    },
+    {
+      "file": "left-2.png",
+      "before": "pre-colour-v2/left-2.png",
+      "beforeSha256": "8a9cc2da0f299bbb257c338b9c793c604f16e53e32ab0be91ea3132d50c71b97",
+      "afterSha256": "dea47af0169fffc94d969bf9c9756676c563c87c59b53ed79865618ebc13b59f",
+      "material": "deep red coat and skirt cloth",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "factors": [
+          0.92,
+          0.84,
+          0.81
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 2798,
+      "protectedCounts": {
+        "transparent": 35076,
+        "dark": 4323
+      }
+    },
+    {
+      "file": "right-1.png",
+      "before": "pre-colour-v2/right-1.png",
+      "beforeSha256": "3aa8cd685b09b889108df396aedc474b32bcb22a28e0df4304510f2a9235a790",
+      "afterSha256": "639fcd7f6fc2a492100aed3e6c4098d344ab5b57e403d3125c8591f5534c0aa4",
+      "material": "deep red coat and skirt cloth",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "factors": [
+          0.95,
+          0.94,
+          0.86
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3629,
+      "protectedCounts": {
+        "transparent": 31290,
+        "dark": 5288
+      }
+    },
+    {
+      "file": "right-2.png",
+      "before": "pre-colour-v2/right-2.png",
+      "beforeSha256": "4ece1e1727388c206069cae8e04a2f00e78c42b6c2cc6726ead85cd8984f8e22",
+      "afterSha256": "10f777d8b21a4baeda71dbb5ae3788026f042c958450c63b32b749fe5cf3ed9f",
+      "material": "deep red coat and skirt cloth",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "factors": [
+          0.93,
+          0.9,
+          0.85
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 2855,
+      "protectedCounts": {
+        "transparent": 32903,
+        "dark": 5150
+      }
+    },
+    {
+      "file": "back-1.png",
+      "before": "pre-colour-v2/back-1.png",
+      "beforeSha256": "3739492847c4fe31590919a782f6be2bb12901393c36513196a6ce1c217b4110",
+      "afterSha256": "c35af6a9ece4f68f566a9a7bf3f2717a535146b0ebba0963b8058ea0b9f9a5e1",
+      "material": "deep red coat and skirt cloth",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "factors": [
+          0.93,
+          0.87,
+          0.8
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3507,
+      "protectedCounts": {
+        "transparent": 33548,
+        "dark": 5250
+      }
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour-v2/back-2.png",
+      "beforeSha256": "ddcd4da08b52e3d7a1c8faca754b3b241a69e6499ae98608cdc1d48f83fd2266",
+      "afterSha256": "a66e80895a61e3db39d0b40b6af5364ae3943950314df0e13b16c2a02dfc0cb2",
+      "material": "deep red coat and skirt cloth",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "factors": [
+          0.94,
+          0.88,
+          0.81
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3288,
+      "protectedCounts": {
+        "transparent": 33516,
+        "dark": 5411
+      }
+    }
+  ]
+}

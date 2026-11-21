@@ -1,0 +1,47 @@
+{
+  "character": "npc-gaoqiu",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-gaoqiu-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "8ef6e957e6e1d9ecca5ba340408c6919f30999106806a4a97fd589adde7b9cb8"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "5cf7fb37b27920500b457461005299e5234b5db07cca9c60a9569ace66725194"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "b246cd5075226ad832796f6f21bf39c5e0fd5d6ceddb3297735c8ac958b97383"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "2ea214c721a0199bf2349f8d1aaafd8132ce691227ea8df2ba35efc7700ff2f5"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-gaoqiu-walking.png",
+    "sha256": "9078f8de0e6217a5d8e9113ad88a039e4300e4ba32021ebc81479dc091e74d63"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-gaoqiu-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false
+}

@@ -1,0 +1,11 @@
+{
+  "character": "pengqi",
+  "status": "review-ready",
+  "directions": {
+    "front": {"status":"native-generated","correction":"full-frame front B arm phase; slate-blue colour match"},
+    "left": {"status":"native-generated"},
+    "right": {"status":"native-generated"},
+    "back": {"status":"native-generated","correction":"slate-blue and silver colour match"}
+  },
+  "review": "Parent visual/packed and four-direction browser checks passed on 2026-10-27; native RGBA, exact-neutral and shared export audit passed."
+}

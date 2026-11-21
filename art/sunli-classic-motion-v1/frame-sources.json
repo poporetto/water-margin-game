@@ -1,0 +1,35 @@
+{
+  "front": {
+    "2": {
+      "file": "front-B-minimal-single-raw.png",
+      "generation": "front-B-minimal-single-generation.json",
+      "scaleToBase": 0.5539112050739958,
+      "originalPoseHeight": 786,
+      "sourcePoseHeight": 1419,
+      "normalization": "single shared whole-body source-resolution calibration; final sampling directly from original native only",
+      "noIntermediateRasterResize": true
+    }
+  },
+  "left": {
+    "2": {
+      "file": "left-B-minimal-single-raw.png",
+      "generation": "left-B-minimal-single-generation.json",
+      "scaleToBase": 0.5760963026655203,
+      "originalPoseHeight": 670,
+      "sourcePoseHeight": 1163,
+      "normalization": "single shared whole-body source-resolution calibration; final sampling directly from original native only",
+      "noIntermediateRasterResize": true
+    }
+  },
+  "right": {
+    "2": {
+      "file": "right-B-minimal-single-raw.png",
+      "generation": "right-B-minimal-single-generation.json",
+      "scaleToBase": 0.5913705583756346,
+      "originalPoseHeight": 699,
+      "sourcePoseHeight": 1182,
+      "normalization": "single shared whole-body source-resolution calibration; final sampling directly from original native only",
+      "noIntermediateRasterResize": true
+    }
+  }
+}

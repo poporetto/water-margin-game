@@ -1,0 +1,42 @@
+{
+  "character": "shiyong",
+  "standingPrefix": "shiyong",
+  "approved": "../../../shiyong-classic-v2",
+  "native": {
+    "front": {
+      "source": "../../../shiyong-classic-v2/shiyong-original.png",
+      "bounds": {
+        "left": 249,
+        "top": 80,
+        "width": 387,
+        "height": 777
+      }
+    },
+    "left": {
+      "source": "../../../shiyong-classic-v2/shiyong-original.png",
+      "bounds": {
+        "left": 761,
+        "top": 80,
+        "width": 246,
+        "height": 777
+      }
+    },
+    "back": {
+      "source": "../../../shiyong-classic-v2/shiyong-original.png",
+      "bounds": {
+        "left": 1139,
+        "top": 76,
+        "width": 386,
+        "height": 781
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "cca206097680c9b188dde0348832c8d044e0886713ab0b28969235278019448c",
+    "left": "9312a07e6468ab8f1b6e0815c2529c3ae8bbd148e500cb6833456c6bec16238b",
+    "back": "d60c983a32077ff96013b4f748b636055af5c7e4d1be3acca665e111fc6e0073"
+  },
+  "standingSheetSHA256": "78e6cca77c857bed79cf745690c5ee8b103b71d42cf1dd87bb175865e949114c",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

@@ -1,0 +1,42 @@
+{
+  "character": "npc-zhaoneng",
+  "standingPrefix": "zhaoneng",
+  "approved": "../../../npc-zhaoneng-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-zhaoneng-classic-v1/zhaoneng-original.png",
+      "bounds": {
+        "left": 102,
+        "top": 62,
+        "width": 345,
+        "height": 949
+      }
+    },
+    "left": {
+      "source": "../../../npc-zhaoneng-classic-v1/zhaoneng-original.png",
+      "bounds": {
+        "left": 578,
+        "top": 62,
+        "width": 282,
+        "height": 949
+      }
+    },
+    "back": {
+      "source": "../../../npc-zhaoneng-classic-v1/zhaoneng-original.png",
+      "bounds": {
+        "left": 995,
+        "top": 62,
+        "width": 352,
+        "height": 949
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "1dbefa2b79635af04c97177fc292a8758db91d5d9f563e247540473458249dd4",
+    "left": "40f130472a5cd5fcac14dee6072bf6cde51478e9cc6f3872a88bc4146ddb07be",
+    "back": "1686e401e871f1b26b8b252df8a8bb97887249683472cf618e44fff11752c3ff"
+  },
+  "standingSheetSHA256": "40541590678569dea79dff6297fffbdb619adda2aa53e6c1cb4ccbb8df60c548",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

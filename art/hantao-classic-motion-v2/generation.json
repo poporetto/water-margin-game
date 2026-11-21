@@ -1,0 +1,85 @@
+{
+  "character": "hantao",
+  "tool": "built-in imagegen",
+  "transparentBackground": true,
+  "directions": {
+    "front": {
+      "raw": "front-raw.png",
+      "sha256": "aa82605d73c7d8320701f0977ed5a9911d8b604589bc5ffc9191c64edac16907",
+      "promptFile": "front-proportion-prompt.txt",
+      "prompt": "Edit the FIRST full FRONT walking strip of Han Tao as one transparent three-slot strip: neutral, stride A, stride B. The second image is the EXACT approved neutral at packed size; the third image is the approved source-scale standing design. Correct both strides so their BLACK-HAIRED FACE and helmet/head have precisely the neutral's narrower skull, cheek width, beard length and frontal expression, while shoulders stay attached at the original width and the neck-to-belt and belt-to-ankle lengths remain the neutral's adult proportions. Current stride faces are visibly wider; reduce the HEAD ONLY as needed without shrinking the torso, coat, boots or whole figure. Preserve the existing opposite gait: stride A has image-left fist and image-right leading boot; stride B has image-right fist and image-left leading boot. Preserve red plume, bronze lion ornaments, charcoal/red armour, deep red robe, ivory trim, details and original muted colour family. Same baseline and torso anchor, only tiny natural bob. Three complete separate figures on transparent canvas, no shadows, scenery, labels, extra equipment, mirrored outfit or body redesign. Production pixel art, crisp clusters.\n",
+      "references": [
+        "front-edit.png",
+        "front-seed.png",
+        "front-raw-v1.png"
+      ]
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "sha256": "f280491d3f9c2003985034fe0c2615806202ab0b092171ddc527369ba8fd21cf",
+      "promptFile": "left-prompt.txt",
+      "prompt": "Create ONE horizontal transparent sprite strip with THREE equal slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native seed canvas; input2 a HEADLESS limb-motion guide ONLY; input3 the actual directional seed for head size, body proportions, costume and original material colours. Keep exact original head/cheek width, face angle/expression, adult body scale, intricate armour/trim and muted skin/cloth/metal values. No chibi enlargement, brighter metal, colour grading, transferred costume or redesigned features. Same stable helmet/torso x anchor and foot baseline; only small natural vertical bob. Full figures with generous margins, cape close, no shadows, text, scenery or weapons. Han Tao: original red/bronze helmet with deep RED plume, short black beard, deep RED robe and ivory edging, CHARCOAL lamellar armour with muted bronze trim, original lion shoulder and belt ornaments, black trousers/brown boots. All3 strictly screen LEFT profile. A near arm trails behind hip toward image RIGHT while near leg steps forward image LEFT; B near forearm/fist swings forward toward image LEFT at belt while near leg bends behind image RIGHT. Far limbs counter-swing. Exchange near/far boot depth.",
+      "references": [
+        "left-edit.png",
+        "gait-body-left.png",
+        "left-seed.png"
+      ]
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "sha256": "7b10bac0f9c6fbd910d58551d7c1368b1bacffd06acd23d0c645afe21f5c2286",
+      "promptFile": "right-prompt.txt",
+      "prompt": "Create ONE horizontal transparent sprite strip with THREE equal slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native seed canvas; input2 a HEADLESS limb-motion guide ONLY; input3 the actual directional seed for head size, body proportions, costume and original material colours. Keep exact original head/cheek width, face angle/expression, adult body scale, intricate armour/trim and muted skin/cloth/metal values. No chibi enlargement, brighter metal, colour grading, transferred costume or redesigned features. Same stable helmet/torso x anchor and foot baseline; only small natural vertical bob. Full figures with generous margins, cape close, no shadows, text, scenery or weapons. Han Tao: original red/bronze helmet with deep RED plume, short black beard, deep RED robe and ivory edging, CHARCOAL lamellar armour with muted bronze trim, original lion shoulder and belt ornaments, black trousers/brown boots. All3 strictly screen RIGHT profile including NEW neutral; left seed is identity only, AUTHOR right anatomy. A near arm trails toward image LEFT while near leg steps forward image RIGHT; B near forearm/fist swings forward image RIGHT at belt while near leg bends behind image LEFT. Far limbs counter-swing. Exchange near/far boot depth. Neutral stands arms down.",
+      "references": [
+        "right-edit.png",
+        "gait-body-right.png",
+        "front-seed.png"
+      ]
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "sha256": "ce6c9551279b1d7087132945f6496604266e0d3fdaf393f9989dc2a6f95069ff",
+      "promptFile": "back-prompt.txt",
+      "prompt": "Create ONE horizontal transparent sprite strip with THREE equal slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native seed canvas; input2 a HEADLESS limb-motion guide ONLY; input3 the actual directional seed for head size, body proportions, costume and original material colours. Keep exact original head/cheek width, face angle/expression, adult body scale, intricate armour/trim and muted skin/cloth/metal values. No chibi enlargement, brighter metal, colour grading, transferred costume or redesigned features. Same stable helmet/torso x anchor and foot baseline; only small natural vertical bob. Full figures with generous margins, cape close, no shadows, text, scenery or weapons. Han Tao: original red/bronze helmet with deep RED plume, short black beard, deep RED robe and ivory edging, CHARCOAL lamellar armour with muted bronze trim, original lion shoulder and belt ornaments, black trousers/brown boots. All3 strict BACK-facing, no visible face. A image RIGHT sole raised toward viewer and image LEFT foot planted, image LEFT fist back visible and image RIGHT hand hidden forward. B image LEFT sole raised and image RIGHT planted, image RIGHT fist back visible and image LEFT hidden forward. Preserve original rear armour and ornament asymmetry.",
+      "references": [
+        "back-edit.png",
+        "gait-body-back.png",
+        "back-seed.png"
+      ]
+    }
+  },
+  "revisionV2": {
+    "baseline": "../hantao-classic-motion-v1/",
+    "baselineHashManifest": "baseline-v1-hashes.json",
+    "selectedGeometrySources": [
+      {
+        "file": "front-raw.png",
+        "promptFile": "front-proportion-prompt.txt"
+      },
+      {
+        "file": "left-A-head-single-raw.png",
+        "sha256": "7d8b6a5daca151c339655955f996ba0885d809eb25616020c8bc99c9114b0e5b",
+        "promptFile": "left-A-head-prompt.txt",
+        "references": [
+          "left-1-head-edit.png",
+          "left-0.png"
+        ],
+        "sampling": "uniform 724/1254 source-canvas density, direct native RGBA"
+      },
+      {
+        "file": "left-B-head-single-raw.png",
+        "sha256": "5334d0ea067dbd2b92c48f015e53488b109d94d44ed3211f6f0cb06a28022da2",
+        "promptFile": "left-B-head-prompt.txt",
+        "references": [
+          "left-2-head-edit.png",
+          "left-0.png"
+        ],
+        "sampling": "uniform 724/1254 source-canvas density, direct native RGBA"
+      }
+    ],
+    "discardedAttempts": [
+      "left-proportion-attempt-raw.png"
+    ],
+    "toneCorrection": "colour-correction.json"
+  }
+}

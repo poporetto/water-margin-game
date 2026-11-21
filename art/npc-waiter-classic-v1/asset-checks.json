@@ -1,0 +1,55 @@
+{
+  "id": "npc-waiter",
+  "name": "Waiter",
+  "nativeSource": "waiter-original.png",
+  "nativeSha256": "b6e82197eb5cacd001a18a1be625100492ba9b082e2b2b4652bf6cebe45e67c1",
+  "promptSha256": "d1f7a2ac13aedf0e408dab940a8eb62d412c195c0090cc9d6f0cf98689ecb8f3",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "waiter-front.png",
+      "sha256": "2d1245848fa351dd4acbdefbb61d7a66b91dc019d915f55e34cb653efd2f9432",
+      "bounds": [
+        55,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 11423
+    },
+    {
+      "facing": "left",
+      "file": "waiter-left.png",
+      "sha256": "68beee2b9725175d0242141acc247e8f8d464fbf6aee31cd3d669ee10321c0ad",
+      "bounds": [
+        66,
+        39,
+        124,
+        254
+      ],
+      "visiblePixels": 8700
+    },
+    {
+      "facing": "back",
+      "file": "waiter-back.png",
+      "sha256": "72a8fd96e9cad791e1fa990993ec644e6f9a40d892cf18bb5a7cad4d0fcee7d0",
+      "bounds": [
+        55,
+        40,
+        136,
+        254
+      ],
+      "visiblePixels": 11280
+    }
+  ],
+  "sheetSha256": "5c21dc144a7c949d97446f04c34c7a999cc639a510bc97270080a63bc26c2319",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

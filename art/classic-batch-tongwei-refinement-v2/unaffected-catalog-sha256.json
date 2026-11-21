@@ -1,0 +1,500 @@
+[
+  {
+    "id": "songjiang",
+    "entry": "{id:'songjiang',name:'Song Jiang',detail:'songjiang-classic-motion-v3'}",
+    "file": "assets/sprites/songjiang.png",
+    "sha256": "79e67280d9c06c70a70b18f53cc70ecba325c75591c9adfc3d17dc3a11ffd29b"
+  },
+  {
+    "id": "linchong-official",
+    "entry": "{id:'linchong-official',name:'Lin Chong \u00b7 Imperial instructor',detail:'linchong-classic-motion-v3'}",
+    "file": "assets/sprites/linchong-official.png",
+    "sha256": "6a7b8099f64429bfddb21582b4b5c0ee05032ba00117a466bb5f1e3c0dd426e4"
+  },
+  {
+    "id": "linchong-exile",
+    "entry": "{id:'linchong-exile',name:'Lin Chong \u00b7 Exile',detail:'linchong-classic-motion-v3'}",
+    "file": "assets/sprites/linchong-exile.png",
+    "sha256": "0348a7c586918ff4d592a5d437891492098328e69029433554d3634ca7dcced7"
+  },
+  {
+    "id": "luzhishen",
+    "entry": "{id:'luzhishen',name:'Lu Zhishen',detail:'luzhishen-classic-motion-v2'}",
+    "file": "assets/sprites/luzhishen.png",
+    "sha256": "8074ebe1edcd40fa73ad0d365e76456b27332135673529022b209939bd871b06"
+  },
+  {
+    "id": "luda",
+    "entry": "{id:'luda',name:'Lu Da',detail:'luda-classic-motion-v1'}",
+    "file": "assets/sprites/luda.png",
+    "sha256": "8502f45ac2b52f4338e06003fd5e85439a75646060a414ea4555e4cb62ef6218"
+  },
+  {
+    "id": "wusong",
+    "entry": "{id:'wusong',name:'Wu Song \u00b7 Walking review',detail:'wusong-classic-motion-v2',file:'art/wusong-classic-motion-v2/wusong-walking.png'}",
+    "file": "art/wusong-classic-motion-v2/wusong-walking.png",
+    "sha256": "7dd3a3426a589015124daa66ce1e35807a898d7c1d8ef4c882e8ec661d02e170"
+  },
+  {
+    "id": "likui",
+    "entry": "{id:'likui',name:'Li Kui \u00b7 Walking review',detail:'likui-classic-motion-v3',file:'art/likui-classic-motion-v3/likui-walking.png'}",
+    "file": "art/likui-classic-motion-v3/likui-walking.png",
+    "sha256": "550b316db92d2f774f23e44c1dde88f06126fdaea9271c4fb633777ca4141ea5"
+  },
+  {
+    "id": "chaogai",
+    "entry": "{id:'chaogai',name:'Chao Gai \u00b7 Walking review',detail:'chaogai-classic-motion-v3',file:'art/chaogai-classic-motion-v3/chaogai-walking.png'}",
+    "file": "art/chaogai-classic-motion-v3/chaogai-walking.png",
+    "sha256": "1b61d027cd94fa0c26196f26cecfce43b41fe26057ea971520dc3f0e67d96b4c"
+  },
+  {
+    "id": "yangzhi",
+    "entry": "{id:'yangzhi',name:'Yang Zhi \u00b7 Walking review',detail:'yangzhi-classic-motion-v2',file:'art/yangzhi-classic-motion-v2/yangzhi-walking.png'}",
+    "file": "art/yangzhi-classic-motion-v2/yangzhi-walking.png",
+    "sha256": "7ab45093da48550dbc2ca817b6859260af9349e25084125c60db900bb950a965"
+  },
+  {
+    "id": "wuyong",
+    "entry": "{id:'wuyong',name:'Wu Yong \u00b7 Walking review',detail:'wuyong-classic-motion-v2',file:'art/wuyong-classic-motion-v2/wuyong-walking.png'}",
+    "file": "art/wuyong-classic-motion-v2/wuyong-walking.png",
+    "sha256": "4b2db3ade24f108639f19c8cfb4ec8d6e2cd3b4e65252868c3a4a33354f8857f"
+  },
+  {
+    "id": "lujunyi",
+    "entry": "{id:'lujunyi',name:'Lu Junyi \u00b7 Walking review',detail:'lujunyi-classic-motion-v1',file:'art/lujunyi-classic-motion-v1/lujunyi-walking.png'}",
+    "file": "art/lujunyi-classic-motion-v1/lujunyi-walking.png",
+    "sha256": "1ba4298ff862e628def8f65079e4ad7381acbad92918c7041e7152513453da9c"
+  },
+  {
+    "id": "gongsunsheng",
+    "entry": "{id:'gongsunsheng',name:'Gongsun Sheng \u00b7 Walking review',detail:'gongsunsheng-classic-motion-v1',file:'art/gongsunsheng-classic-motion-v1/gongsunsheng-walking.png'}",
+    "file": "art/gongsunsheng-classic-motion-v1/gongsunsheng-walking.png",
+    "sha256": "4b910321b4b92426432e25b0e23b452c1eca59faf78d22c27cc5a78f54256891"
+  },
+  {
+    "id": "huarong",
+    "entry": "{id:'huarong',name:'Hua Rong \u00b7 Walking review',detail:'huarong-classic-motion-v1',file:'art/huarong-classic-motion-v1/huarong-walking.png'}",
+    "file": "art/huarong-classic-motion-v1/huarong-walking.png",
+    "sha256": "2fadb442c25093d3e69cbebc3169f415ffa3bd714a6e05b32a83ca4221be71b6"
+  },
+  {
+    "id": "shijin",
+    "entry": "{id:'shijin',name:'Shi Jin \u00b7 Walking review',detail:'shijin-classic-motion-v1',file:'art/shijin-classic-motion-v1/shijin-walking.png'}",
+    "file": "art/shijin-classic-motion-v1/shijin-walking.png",
+    "sha256": "26bed10055682d80b50b038e8b8eb078be60c968bf0cd864dc17c0a7bbefc21e"
+  },
+  {
+    "id": "daizong",
+    "entry": "{id:'daizong',name:'Dai Zong \u00b7 Walking review',detail:'daizong-classic-motion-v2',file:'art/daizong-classic-motion-v2/daizong-walking.png'}",
+    "file": "art/daizong-classic-motion-v2/daizong-walking.png",
+    "sha256": "4cedf6c49c0f385ed742707ff7110988174a9930db3c5ee8d2373c737f4e88c1"
+  },
+  {
+    "id": "yanqing",
+    "entry": "{id:'yanqing',name:'Yan Qing \u00b7 Walking review',detail:'yanqing-classic-motion-v2',file:'art/yanqing-classic-motion-v2/yanqing-walking.png'}",
+    "file": "art/yanqing-classic-motion-v2/yanqing-walking.png",
+    "sha256": "f435b677c87eeee7b836b70d34a1420c788bc4eddb5db8dc3e2bf195a878e0dc"
+  },
+  {
+    "id": "wangjin",
+    "entry": "{id:'wangjin',name:'Wang Jin \u00b7 Walking review',detail:'wangjin-classic-motion-v2',file:'art/wangjin-classic-motion-v2/wangjin-walking.png'}",
+    "file": "art/wangjin-classic-motion-v2/wangjin-walking.png",
+    "sha256": "0be58625453e8b971975750406e251d97007e5da0a414546b4d0f858e9dcf3c9"
+  },
+  {
+    "id": "hongxin",
+    "entry": "{id:'hongxin',name:'Hong Xin \u00b7 Walking review',detail:'hongxin-classic-motion-v1',file:'art/hongxin-classic-motion-v1/hongxin-walking.png'}",
+    "file": "art/hongxin-classic-motion-v1/hongxin-walking.png",
+    "sha256": "23f34393fa59bb2aecb59e5985c0294fffb10d94391a1cd30d3057fe7cf3f09f"
+  },
+  {
+    "id": "liutang",
+    "entry": "{id:'liutang',name:'Liu Tang \u00b7 Walking review',detail:'liutang-classic-motion-v2',file:'art/liutang-classic-motion-v2/liutang-walking.png'}",
+    "file": "art/liutang-classic-motion-v2/liutang-walking.png",
+    "sha256": "b8f010e7e07a2f406d70ba856082ea12e47ad04534ae5eb0f9d8d82eedf83e2e"
+  },
+  {
+    "id": "ruanxiaoer",
+    "entry": "{id:'ruanxiaoer',name:'Ruan Xiao\u2019er \u00b7 Walking review',detail:'ruanxiaoer-classic-motion-v2',file:'art/ruanxiaoer-classic-motion-v2/ruanxiaoer-walking.png'}",
+    "file": "art/ruanxiaoer-classic-motion-v2/ruanxiaoer-walking.png",
+    "sha256": "3d57e814f9d6bacfe15424eb2a5d2283af2766cb13a62421c351f85c80c31f7d"
+  },
+  {
+    "id": "ruanxiaowu",
+    "entry": "{id:'ruanxiaowu',name:'Ruan Xiaowu \u00b7 Walking review',detail:'ruanxiaowu-classic-motion-v2',file:'art/ruanxiaowu-classic-motion-v2/ruanxiaowu-walking.png'}",
+    "file": "art/ruanxiaowu-classic-motion-v2/ruanxiaowu-walking.png",
+    "sha256": "068c0e0f757ebb9b8ff6867e7ef4131e4e269825513f58b8bfe0c95764b8b03e"
+  },
+  {
+    "id": "ruanxiaoqi",
+    "entry": "{id:'ruanxiaoqi',name:'Ruan Xiaoqi \u00b7 Walking review',detail:'ruanxiaoqi-classic-motion-v2',file:'art/ruanxiaoqi-classic-motion-v2/ruanxiaoqi-walking.png'}",
+    "file": "art/ruanxiaoqi-classic-motion-v2/ruanxiaoqi-walking.png",
+    "sha256": "bf401a961bd772f6c1b692a731d15349f4c6e6a7a27a117cfcb5abb756647e0c"
+  },
+  {
+    "id": "baisheng",
+    "entry": "{id:'baisheng',name:'Bai Sheng \u00b7 Walking review',detail:'baisheng-classic-motion-v2',file:'art/baisheng-classic-motion-v2/baisheng-walking.png'}",
+    "file": "art/baisheng-classic-motion-v2/baisheng-walking.png",
+    "sha256": "371b5244b9480eb62c0633e43f2bd52a2e2b2c8ff9be68f147820691fa528adc"
+  },
+  {
+    "id": "zhutong",
+    "entry": "{id:'zhutong',name:'Zhu Tong \u00b7 Walking review',detail:'zhutong-classic-motion-v2',file:'art/zhutong-classic-motion-v2/zhutong-walking.png'}",
+    "file": "art/zhutong-classic-motion-v2/zhutong-walking.png",
+    "sha256": "0a394fc1032a54e3fbd67e268cee2427b6e1415ca029a3e4cec7e7d126acc860"
+  },
+  {
+    "id": "leiheng",
+    "entry": "{id:'leiheng',name:'Lei Heng \u00b7 Walking review',detail:'leiheng-classic-motion-v2',file:'art/leiheng-classic-motion-v2/leiheng-walking.png'}",
+    "file": "art/leiheng-classic-motion-v2/leiheng-walking.png",
+    "sha256": "f87947d9e135cbf91ae82e187bd2cd56a1118edd977e15392ddaca325d009e85"
+  },
+  {
+    "id": "chaijin",
+    "entry": "{id:'chaijin',name:'Chai Jin \u00b7 Walking review',detail:'chaijin-classic-motion-v1',file:'art/chaijin-classic-motion-v1/chaijin-walking.png'}",
+    "file": "art/chaijin-classic-motion-v1/chaijin-walking.png",
+    "sha256": "6539bcfbec616eb127719dd55f4ee76f072b0ba6f8ef378a9a56c2dfdf92acd6"
+  },
+  {
+    "id": "zhangshun",
+    "entry": "{id:'zhangshun',name:'Zhang Shun \u00b7 Walking review',detail:'zhangshun-classic-motion-v2',file:'art/zhangshun-classic-motion-v2/zhangshun-walking.png'}",
+    "file": "art/zhangshun-classic-motion-v2/zhangshun-walking.png",
+    "sha256": "023d9289cb723730acd0f80215df60220e50b49dc92288b13cfcf0da27fa8e41"
+  },
+  {
+    "id": "lijun",
+    "entry": "{id:'lijun',name:'Li Jun \u00b7 Walking review',detail:'lijun-classic-motion-v2',file:'art/lijun-classic-motion-v2/lijun-walking.png'}",
+    "file": "art/lijun-classic-motion-v2/lijun-walking.png",
+    "sha256": "02951ad02cb71e739adf47358c1e5819ff7a0cd666c02d75347590d8b2875e1f"
+  },
+  {
+    "id": "shixiu",
+    "entry": "{id:'shixiu',name:'Shi Xiu \u00b7 Walking review',detail:'shixiu-classic-motion-v2',file:'art/shixiu-classic-motion-v2/shixiu-walking.png'}",
+    "file": "art/shixiu-classic-motion-v2/shixiu-walking.png",
+    "sha256": "19b48e6217d71ee889e7c77c223892d5d6bbdedacae95d6c643717e9cae1c03d"
+  },
+  {
+    "id": "yangxiong",
+    "entry": "{id:'yangxiong',name:'Yang Xiong \u00b7 Walking review',detail:'yangxiong-classic-motion-v2',file:'art/yangxiong-classic-motion-v2/yangxiong-walking.png'}",
+    "file": "art/yangxiong-classic-motion-v2/yangxiong-walking.png",
+    "sha256": "83e2f9b2c82a0012d50b65e2c7176c09f56ddeb8211180f0e2fa8db1cf9c0372"
+  },
+  {
+    "id": "shiqian",
+    "entry": "{id:'shiqian',name:'Shi Qian \u00b7 Walking review',detail:'shiqian-classic-motion-v2',file:'art/shiqian-classic-motion-v2/shiqian-walking.png'}",
+    "file": "art/shiqian-classic-motion-v2/shiqian-walking.png",
+    "sha256": "d35891a1156d9f80b5c4d2f55efee2297fbe97c52f04a537eb7ba0a2cf1e84a1"
+  },
+  {
+    "id": "husanniang",
+    "entry": "{id:'husanniang',name:'Hu Sanniang \u00b7 Walking review',detail:'husanniang-classic-motion-v2',file:'art/husanniang-classic-motion-v2/husanniang-walking.png'}",
+    "file": "art/husanniang-classic-motion-v2/husanniang-walking.png",
+    "sha256": "39b2a3e09b8ed0e76bf4eca75b230b15e897105f554c88bdc22e4cbaa465ecd7"
+  },
+  {
+    "id": "qinming",
+    "entry": "{id:'qinming',name:'Qin Ming \u00b7 Walking review',detail:'qinming-classic-motion-v2',file:'art/qinming-classic-motion-v2/qinming-walking.png'}",
+    "file": "art/qinming-classic-motion-v2/qinming-walking.png",
+    "sha256": "2cb7c10acb62e59cad32cab8275099cdd0e1569425a76ee1cbdb0699a580d703"
+  },
+  {
+    "id": "guansheng",
+    "entry": "{id:'guansheng',name:'Guan Sheng \u00b7 Walking review',detail:'guansheng-classic-motion-v2',file:'art/guansheng-classic-motion-v2/guansheng-walking.png'}",
+    "file": "art/guansheng-classic-motion-v2/guansheng-walking.png",
+    "sha256": "7d8d36d9eb43e4f629f06e197c5376ac171f2d18300ff88fa6eded8e1f61ddfd"
+  },
+  {
+    "id": "huyanzhuo",
+    "entry": "{id:'huyanzhuo',name:'Huyan Zhuo \u00b7 Consistency revision',detail:'huyanzhuo-classic-motion-v2',file:'art/huyanzhuo-classic-motion-v2/huyanzhuo-walking.png'}",
+    "file": "art/huyanzhuo-classic-motion-v2/huyanzhuo-walking.png",
+    "sha256": "e413d8d71096bd4235f01f7fec7de105d7732a4dcb6191145edc9ddb48fb7e3d"
+  },
+  {
+    "id": "liying",
+    "entry": "{id:'liying',name:'Li Ying \u00b7 Consistency revision',detail:'liying-classic-motion-v2',file:'art/liying-classic-motion-v2/liying-walking.png'}",
+    "file": "art/liying-classic-motion-v2/liying-walking.png",
+    "sha256": "c538d0bc72ae514faefa7baa54e091aa299e7f22c95b916b929f225473986c6a"
+  },
+  {
+    "id": "dongping",
+    "entry": "{id:'dongping',name:'Dong Ping \u00b7 Consistency revision',detail:'dongping-classic-motion-v2',file:'art/dongping-classic-motion-v2/dongping-walking.png'}",
+    "file": "art/dongping-classic-motion-v2/dongping-walking.png",
+    "sha256": "954501d95629c8cb126dfd12e84c342e1a0abebc807f4f18328104495a660b89"
+  },
+  {
+    "id": "zhangqing",
+    "entry": "{id:'zhangqing',name:'Zhang Qing \u00b7 Consistency revision',detail:'zhangqing-classic-motion-v2',file:'art/zhangqing-classic-motion-v2/zhangqing-walking.png'}",
+    "file": "art/zhangqing-classic-motion-v2/zhangqing-walking.png",
+    "sha256": "63dc89a1f2ce5c69ccc87b8227ca756796f68a4c9d11c7db229f92b2ac5dfea4"
+  },
+  {
+    "id": "xuning",
+    "entry": "{id:'xuning',name:'Xu Ning \u00b7 Consistency revision',detail:'xuning-classic-motion-v2',file:'art/xuning-classic-motion-v2/xuning-walking.png'}",
+    "file": "art/xuning-classic-motion-v2/xuning-walking.png",
+    "sha256": "b50abc3017ea6d0e155dc113c83460f66d828659ea63453dc7105a8d4d74afd9"
+  },
+  {
+    "id": "suochao",
+    "entry": "{id:'suochao',name:'Suo Chao \u00b7 Consistency revision',detail:'suochao-classic-motion-v2',file:'art/suochao-classic-motion-v2/suochao-walking.png'}",
+    "file": "art/suochao-classic-motion-v2/suochao-walking.png",
+    "sha256": "a88e0675be5ecb65bb3e1f5be5c5f0e6aa2a89a1e629ead7c479685b7b684d7e"
+  },
+  {
+    "id": "muhong",
+    "entry": "{id:'muhong',name:'Mu Hong \u00b7 Consistency revision',detail:'muhong-classic-motion-v2',file:'art/muhong-classic-motion-v2/muhong-walking.png'}",
+    "file": "art/muhong-classic-motion-v2/muhong-walking.png",
+    "sha256": "64c5ab96bd9645a14c87c448ed5e823153e075d0bcb85f201a7856983d89d772"
+  },
+  {
+    "id": "zhangheng",
+    "entry": "{id:'zhangheng',name:'Zhang Heng \u00b7 Consistency revision',detail:'zhangheng-classic-motion-v2',file:'art/zhangheng-classic-motion-v2/zhangheng-walking.png'}",
+    "file": "art/zhangheng-classic-motion-v2/zhangheng-walking.png",
+    "sha256": "bc72f365bcb80a5a950e5dd820bb0503a081d7e675ea22a544a87c724cbe33f6"
+  },
+  {
+    "id": "xiezhen",
+    "entry": "{id:'xiezhen',name:'Xie Zhen \u00b7 Consistency revision',detail:'xiezhen-classic-motion-v2',file:'art/xiezhen-classic-motion-v2/xiezhen-walking.png'}",
+    "file": "art/xiezhen-classic-motion-v2/xiezhen-walking.png",
+    "sha256": "d49a1cbdd74710cbc604a38c814c0c8fa2cb01c2ed2d1aacd5e64f3c5ed7a386"
+  },
+  {
+    "id": "xiebao",
+    "entry": "{id:'xiebao',name:'Xie Bao \u00b7 Consistency revision',detail:'xiebao-classic-motion-v2',file:'art/xiebao-classic-motion-v2/xiebao-walking.png'}",
+    "file": "art/xiebao-classic-motion-v2/xiebao-walking.png",
+    "sha256": "39f2d012f6afbaad265fd842d47e8e18e35e8c04fd85adfc34d76dbaa9756e8f"
+  },
+  {
+    "id": "zhuwu",
+    "entry": "{id:'zhuwu',name:'Zhu Wu \u00b7 Consistency revision',detail:'zhuwu-classic-motion-v2',file:'art/zhuwu-classic-motion-v2/zhuwu-walking.png'}",
+    "file": "art/zhuwu-classic-motion-v2/zhuwu-walking.png",
+    "sha256": "cd5fe2fee0c7a90e0d16ae2ad9de6c35c4c5bba85d301d6ee467e66b82710577"
+  },
+  {
+    "id": "sunli",
+    "entry": "{id:'sunli',name:'Sun Li \u00b7 Consistency revision',detail:'sunli-classic-motion-v2',file:'art/sunli-classic-motion-v2/sunli-walking.png'}",
+    "file": "art/sunli-classic-motion-v2/sunli-walking.png",
+    "sha256": "f227e900029e3d7166da72178cea6add51ca5b68b97e9b7cca94e1dafa7c0a67"
+  },
+  {
+    "id": "haosiwen",
+    "entry": "{id:'haosiwen',name:'Hao Siwen \u00b7 Consistency revision',detail:'haosiwen-classic-motion-v2',file:'art/haosiwen-classic-motion-v2/haosiwen-walking.png'}",
+    "file": "art/haosiwen-classic-motion-v2/haosiwen-walking.png",
+    "sha256": "9874b0b6fd4e4c3ab0f8dded74cf2d8d4c18a491e73e2245144cd6b8019dcb1f"
+  },
+  {
+    "id": "huangxin",
+    "entry": "{id:'huangxin',name:'Huang Xin \u00b7 Consistency revision',detail:'huangxin-classic-motion-v2',file:'art/huangxin-classic-motion-v2/huangxin-walking.png'}",
+    "file": "art/huangxin-classic-motion-v2/huangxin-walking.png",
+    "sha256": "bb3957c99d3e643316d3df87936d4b0a7a831b913cfaf3f250706c7e71049972"
+  },
+  {
+    "id": "xuanzan",
+    "entry": "{id:'xuanzan',name:'Xuan Zan \u00b7 Consistency revision',detail:'xuanzan-classic-motion-v2',file:'art/xuanzan-classic-motion-v2/xuanzan-walking.png'}",
+    "file": "art/xuanzan-classic-motion-v2/xuanzan-walking.png",
+    "sha256": "0b33e8fc83e171c605360d99967b6153ba5f87369244ad2eb2064ca9f026d9bf"
+  },
+  {
+    "id": "hantao",
+    "entry": "{id:'hantao',name:'Han Tao \u00b7 Consistency revision',detail:'hantao-classic-motion-v2',file:'art/hantao-classic-motion-v2/hantao-walking.png'}",
+    "file": "art/hantao-classic-motion-v2/hantao-walking.png",
+    "sha256": "51f17e3254ddbd531c569a6ffe5e92dd9fa4e10e2ba5a52b8d1edd0762ea20cd"
+  },
+  {
+    "id": "pengqi",
+    "entry": "{id:'pengqi',name:'Peng Qi \u00b7 Consistency revision',detail:'pengqi-classic-motion-v2',file:'art/pengqi-classic-motion-v2/pengqi-walking.png'}",
+    "file": "art/pengqi-classic-motion-v2/pengqi-walking.png",
+    "sha256": "545852b9c95173e02991097252091e33ee218af996ca84c680015692381e2a3b"
+  },
+  {
+    "id": "shantinggui",
+    "entry": "{id:'shantinggui',name:'Shan Tinggui \u00b7 Consistency revision',detail:'shantinggui-classic-motion-v2',file:'art/shantinggui-classic-motion-v2/shantinggui-walking.png'}",
+    "file": "art/shantinggui-classic-motion-v2/shantinggui-walking.png",
+    "sha256": "f38f4f3c1e8f7ac7f388b5297af8463ae3fd72e07a12db8a2038951f473e1198"
+  },
+  {
+    "id": "weidingguo",
+    "entry": "{id:'weidingguo',name:'Wei Dingguo \u00b7 Consistency revision',detail:'weidingguo-classic-motion-v2',file:'art/weidingguo-classic-motion-v2/weidingguo-walking.png'}",
+    "file": "art/weidingguo-classic-motion-v2/weidingguo-walking.png",
+    "sha256": "436d216ed9e61fdcd40b227210bbb73ed2718a86403a51939738162d1ae71a9b"
+  },
+  {
+    "id": "xiaorang",
+    "entry": "{id:'xiaorang',name:'Xiao Rang \u00b7 Consistency revision',detail:'xiaorang-classic-motion-v2',file:'art/xiaorang-classic-motion-v2/xiaorang-walking.png'}",
+    "file": "art/xiaorang-classic-motion-v2/xiaorang-walking.png",
+    "sha256": "7a8a6aef8f202cad1a4bbc2a6894cd4eabe44f2362391178c8472d59b8133ac5"
+  },
+  {
+    "id": "peixuan",
+    "entry": "{id:'peixuan',name:'Pei Xuan \u00b7 Walking review',detail:'peixuan-classic-motion-v1',file:'art/peixuan-classic-motion-v1/peixuan-walking.png'}",
+    "file": "art/peixuan-classic-motion-v1/peixuan-walking.png",
+    "sha256": "95e9e4d802d953d1371542e782b65c70fa4c94c4681a3ce07205d167dae93bff"
+  },
+  {
+    "id": "oupeng",
+    "entry": "{id:'oupeng',name:'Ou Peng \u00b7 Walking review',detail:'oupeng-classic-motion-v1',file:'art/oupeng-classic-motion-v1/oupeng-walking.png'}",
+    "file": "art/oupeng-classic-motion-v1/oupeng-walking.png",
+    "sha256": "bcb9c71046e6e6b92ed78a710655227a13ce64ba40dac1850566adf41b8c8eb4"
+  },
+  {
+    "id": "huangfuduan",
+    "entry": "{id:'huangfuduan',name:'Huangfu Duan \u00b7 Walking review',detail:'huangfuduan-classic-motion-v1',file:'art/huangfuduan-classic-motion-v1/huangfuduan-walking.png'}",
+    "file": "art/huangfuduan-classic-motion-v1/huangfuduan-walking.png",
+    "sha256": "710be2c95732c162caf62cc9942a9dfd261f3c1ac4d1fd0abf126c6c0ee07ebe"
+  },
+  {
+    "id": "wangying",
+    "entry": "{id:'wangying',name:'Wang Ying \u00b7 Walking review',detail:'wangying-classic-motion-v1',file:'art/wangying-classic-motion-v1/wangying-walking.png'}",
+    "file": "art/wangying-classic-motion-v1/wangying-walking.png",
+    "sha256": "346018bfe72a9cc9eb29b881da5f1e06723a530a065043625551248f12531243"
+  },
+  {
+    "id": "baoxu",
+    "entry": "{id:'baoxu',name:'Bao Xu \u00b7 Walking review',detail:'baoxu-classic-motion-v1',file:'art/baoxu-classic-motion-v1/baoxu-walking.png'}",
+    "file": "art/baoxu-classic-motion-v1/baoxu-walking.png",
+    "sha256": "95c9957e58384ae9e54ecf05dc0c1db69ef9d09cc0055cfc966e5aa08dfd4f8c"
+  },
+  {
+    "id": "fanrui",
+    "entry": "{id:'fanrui',name:'Fan Rui \u00b7 Walking review',detail:'fanrui-classic-motion-v1',file:'art/fanrui-classic-motion-v1/fanrui-walking.png'}",
+    "file": "art/fanrui-classic-motion-v1/fanrui-walking.png",
+    "sha256": "4ac0510ee5f3dc2f27530041f7dbb3593a8dae876df00fbca47d820c8d57e685"
+  },
+  {
+    "id": "kongming",
+    "entry": "{id:'kongming',name:'Kong Ming \u00b7 Walking review',detail:'kongming-classic-motion-v1',file:'art/kongming-classic-motion-v1/kongming-walking.png'}",
+    "file": "art/kongming-classic-motion-v1/kongming-walking.png",
+    "sha256": "4b6905025577e40bfc4d8aaf9610cd9b78725e038f3dda4c59297d4ed2554a4b"
+  },
+  {
+    "id": "kongliang",
+    "entry": "{id:'kongliang',name:'Kong Liang \u00b7 Walking review',detail:'kongliang-classic-motion-v1',file:'art/kongliang-classic-motion-v1/kongliang-walking.png'}",
+    "file": "art/kongliang-classic-motion-v1/kongliang-walking.png",
+    "sha256": "5c8013f2753f39049706a2717470c892e4945c21620b3cfcec3d87da433342c1"
+  },
+  {
+    "id": "dengfei",
+    "entry": "{id:'dengfei',name:'Deng Fei \u00b7 Walking review',detail:'dengfei-classic-motion-v1',file:'art/dengfei-classic-motion-v1/dengfei-walking.png'}",
+    "file": "art/dengfei-classic-motion-v1/dengfei-walking.png",
+    "sha256": "2f77d873e77740676609592f76af845e7190b26f5691cd1ccddc030f5dfe076b"
+  },
+  {
+    "id": "yanshun",
+    "entry": "{id:'yanshun',name:'Yan Shun \u00b7 Walking review',detail:'yanshun-classic-motion-v1',file:'art/yanshun-classic-motion-v1/yanshun-walking.png'}",
+    "file": "art/yanshun-classic-motion-v1/yanshun-walking.png",
+    "sha256": "64b3eea5c028af02180f28877fea0f0e664ddc2474ebcd1a39406a97e4fd0c2f"
+  },
+  {
+    "id": "yanglin",
+    "entry": "{id:'yanglin',name:'Yang Lin \u00b7 Walking review',detail:'yanglin-classic-motion-v1',file:'art/yanglin-classic-motion-v1/yanglin-walking.png'}",
+    "file": "art/yanglin-classic-motion-v1/yanglin-walking.png",
+    "sha256": "5db0430ef05889b43f0475f5ee0e6df4e35a7742c9b86f1e534c39dd35c75911"
+  },
+  {
+    "id": "lingzhen",
+    "entry": "{id:'lingzhen',name:'Ling Zhen \u00b7 Walking review',detail:'lingzhen-classic-motion-v1',file:'art/lingzhen-classic-motion-v1/lingzhen-walking.png'}",
+    "file": "art/lingzhen-classic-motion-v1/lingzhen-walking.png",
+    "sha256": "436ed595135698ee5c0160dc0626e010ce9ec3f5824152feecb77b6562bc328b"
+  },
+  {
+    "id": "jiangjing",
+    "entry": "{id:'jiangjing',name:'Jiang Jing \u00b7 Walking review',detail:'jiangjing-classic-motion-v1',file:'art/jiangjing-classic-motion-v1/jiangjing-walking.png'}",
+    "file": "art/jiangjing-classic-motion-v1/jiangjing-walking.png",
+    "sha256": "b04288c5c9cede4d343f0ec00646e84e10ca5ed5f1888385a83217829cb63c7a"
+  },
+  {
+    "id": "lufang",
+    "entry": "{id:'lufang',name:'L\u00fc Fang \u00b7 Walking review',detail:'lufang-classic-motion-v1',file:'art/lufang-classic-motion-v1/lufang-walking.png'}",
+    "file": "art/lufang-classic-motion-v1/lufang-walking.png",
+    "sha256": "acbc425a410e6420fa752d9c27961150f3a9ca9a25e86af824ede7ee0e7c9135"
+  },
+  {
+    "id": "guosheng",
+    "entry": "{id:'guosheng',name:'Guo Sheng \u00b7 Walking review',detail:'guosheng-classic-motion-v1',file:'art/guosheng-classic-motion-v1/guosheng-walking.png'}",
+    "file": "art/guosheng-classic-motion-v1/guosheng-walking.png",
+    "sha256": "a05eec13b3bbaaa10a6d0ada1fdaaa3ab1f925c51658025969d060b0b9f94ede"
+  },
+  {
+    "id": "andaoquan",
+    "entry": "{id:'andaoquan',name:'An Daoquan \u00b7 Walking review',detail:'andaoquan-classic-motion-v1',file:'art/andaoquan-classic-motion-v1/andaoquan-walking.png'}",
+    "file": "art/andaoquan-classic-motion-v1/andaoquan-walking.png",
+    "sha256": "eb7024e0e1de36748e4de10e14e09002d8914ac7e58756ff54783611c8ed8ee7"
+  },
+  {
+    "id": "xiangchong",
+    "entry": "{id:'xiangchong',name:'Xiang Chong \u00b7 Walking review',detail:'xiangchong-classic-motion-v1',file:'art/xiangchong-classic-motion-v1/xiangchong-walking.png'}",
+    "file": "art/xiangchong-classic-motion-v1/xiangchong-walking.png",
+    "sha256": "c3df7de84302d8594a6b212f76802b5245e6820e12726e64d931c0beeed765c4"
+  },
+  {
+    "id": "ligun",
+    "entry": "{id:'ligun',name:'Li Gun \u00b7 Walking review',detail:'ligun-classic-motion-v1',file:'art/ligun-classic-motion-v1/ligun-walking.png'}",
+    "file": "art/ligun-classic-motion-v1/ligun-walking.png",
+    "sha256": "346506482d86a6eb6718fc134fb0e4746534cf2872d4d56b3add1fc798351d89"
+  },
+  {
+    "id": "jindajian",
+    "entry": "{id:'jindajian',name:'Jin Dajian \u00b7 Walking review',detail:'jindajian-classic-motion-v1',file:'art/jindajian-classic-motion-v1/jindajian-walking.png'}",
+    "file": "art/jindajian-classic-motion-v1/jindajian-walking.png",
+    "sha256": "d2c693da0377656b10454548de19057a91b820592ebbb9cbc39f0b76e6ff1057"
+  },
+  {
+    "id": "malin",
+    "entry": "{id:'malin',name:'Ma Lin \u00b7 Walking review',detail:'malin-classic-motion-v1',file:'art/malin-classic-motion-v1/malin-walking.png'}",
+    "file": "art/malin-classic-motion-v1/malin-walking.png",
+    "sha256": "b6b9f1bab47bb332e384a3644bad1e1273bb55cd8658cc9be12e42a007191634"
+  },
+  {
+    "id": "mengkang",
+    "entry": "{id:'mengkang',name:'Meng Kang \u00b7 Walking review',detail:'mengkang-classic-motion-v1',file:'art/mengkang-classic-motion-v1/mengkang-walking.png'}",
+    "file": "art/mengkang-classic-motion-v1/mengkang-walking.png",
+    "sha256": "b9c49dbba1584e0d437d87b6ce74947ac5176b18dbb9f5368e4b4e75d8b28494"
+  },
+  {
+    "id": "yuehe",
+    "entry": "{id:'yuehe',name:'Yue He \u00b7 Walking review',detail:'yuehe-classic-motion-v1',file:'art/yuehe-classic-motion-v1/yuehe-walking.png'}",
+    "file": "art/yuehe-classic-motion-v1/yuehe-walking.png",
+    "sha256": "ab54cf41bf8e0d5fbb6a55058181b498a3e87e888527a568bd31911751bdbb8f"
+  },
+  {
+    "id": "dingdesun",
+    "entry": "{id:'dingdesun',name:'Ding Desun \u00b7 Walking review',detail:'dingdesun-classic-motion-v1',file:'art/dingdesun-classic-motion-v1/dingdesun-walking.png'}",
+    "file": "art/dingdesun-classic-motion-v1/dingdesun-walking.png",
+    "sha256": "52317d1356a058d744d4f12304a7433493916a7a2b21cedba28f9aaa70336311"
+  },
+  {
+    "id": "muchun",
+    "entry": "{id:'muchun',name:'Mu Chun \u00b7 Walking review',detail:'muchun-classic-motion-v1',file:'art/muchun-classic-motion-v1/muchun-walking.png'}",
+    "file": "art/muchun-classic-motion-v1/muchun-walking.png",
+    "sha256": "957ad3245eb6f5971dd3277fac3fe226da0faa1d075c4e7dfcf1248710bca2e2"
+  },
+  {
+    "id": "caozheng",
+    "entry": "{id:'caozheng',name:'Cao Zheng \u00b7 Walking review',detail:'caozheng-classic-motion-v1',file:'art/caozheng-classic-motion-v1/caozheng-walking.png'}",
+    "file": "art/caozheng-classic-motion-v1/caozheng-walking.png",
+    "sha256": "3fd871eec333cd3fbc48c0d837835dfd4e1c13c6de8ae870f87f24556d55da2f"
+  },
+  {
+    "id": "zhengtianshou",
+    "entry": "{id:'zhengtianshou',name:'Zheng Tianshou \u00b7 Walking review',detail:'zhengtianshou-classic-motion-v1',file:'art/zhengtianshou-classic-motion-v1/zhengtianshou-walking.png'}",
+    "file": "art/zhengtianshou-classic-motion-v1/zhengtianshou-walking.png",
+    "sha256": "c4608086c5c5a19da6ed9a458734709e3afab29293cb644aca8007e2042519ca"
+  },
+  {
+    "id": "shien",
+    "entry": "{id:'shien',name:'Shi En \u00b7 Walking review',detail:'shien-classic-motion-v1',file:'art/shien-classic-motion-v1/shien-walking.png'}",
+    "file": "art/shien-classic-motion-v1/shien-walking.png",
+    "sha256": "e774c756f0f580df653cb2e6cc9f21d38260c5d1fda3621c1b1387c53e56a9d5"
+  },
+  {
+    "id": "lizhong",
+    "entry": "{id:'lizhong',name:'Li Zhong \u00b7 Walking review',detail:'lizhong-classic-motion-v1',file:'art/lizhong-classic-motion-v1/lizhong-walking.png'}",
+    "file": "art/lizhong-classic-motion-v1/lizhong-walking.png",
+    "sha256": "4ee0d29af4c290ab5c49aa9d279e62b45fdd2216f72fec5c59657bea09e6173b"
+  },
+  {
+    "id": "zhoutong",
+    "entry": "{id:'zhoutong',name:'Zhou Tong \u00b7 Walking review',detail:'zhoutong-classic-motion-v1',file:'art/zhoutong-classic-motion-v1/zhoutong-walking.png'}",
+    "file": "art/zhoutong-classic-motion-v1/zhoutong-walking.png",
+    "sha256": "3b1bbc9a4350d6ffa61f8ed109c1082885a1fb430244518725c4486a40237bf8"
+  }
+]

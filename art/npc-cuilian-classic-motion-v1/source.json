@@ -1,0 +1,41 @@
+{
+  "character": "npc-cuilian",
+  "standingPrefix": "cuilian",
+  "approved": "../npc-cuilian-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-cuilian-classic-v1/cuilian-original.png",
+      "bounds": {
+        "left": 153,
+        "top": 82,
+        "width": 317,
+        "height": 862
+      }
+    },
+    "left": {
+      "source": "../npc-cuilian-classic-v1/cuilian-original.png",
+      "bounds": {
+        "left": 638,
+        "top": 83,
+        "width": 262,
+        "height": 861
+      }
+    },
+    "back": {
+      "source": "../npc-cuilian-classic-v1/cuilian-original.png",
+      "bounds": {
+        "left": 1066,
+        "top": 81,
+        "width": 317,
+        "height": 863
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "245b8eb79765d01a1e1112717d60ab08abd50ba1530eb77ae322611a769d74f0",
+    "left": "0311d0fe58e98a6c959ae62da4de166cf1fab68bc24209cac9e625903fbd730d",
+    "back": "74fc0d6b6fa45d928a2c21fb21016d7a5c69eb95de3a403e7dbe08dfe4b2cee0"
+  },
+  "standingSheetSHA256": "ae9810fac9425382652524c5426cae890ab7a374f2c0f127d8f4f8994ed4a219",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/cuilian-expressions.png"
+}

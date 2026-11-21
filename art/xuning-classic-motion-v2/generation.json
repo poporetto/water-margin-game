@@ -1,0 +1,9 @@
+{
+  "method": "user-authorized scripted colour-only material quantile adjustment",
+  "exactV1Baseline": "../xuning-classic-motion-v1/",
+  "script": "../classic-batch-next20-refinement-v2/correct_assigned_tones.py",
+  "sourceGeneration": "../xuning-classic-motion-v1/generation.json",
+  "preColourFrames": "pre-colour-v1/",
+  "neutralReference": "xuning-classic-v1",
+  "rightReference": "authored right neutral and exact left neutral colour distribution"
+}

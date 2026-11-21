@@ -1,0 +1,180 @@
+{
+  "character": "muhong",
+  "method": "built-in imagegen directional strips plus shoulder and rear-arm edits",
+  "approvedInputs": {
+    "character": "muhong",
+    "approved": "../muhong-classic-v1",
+    "native": {
+      "front": {
+        "source": "../muhong-classic-v1/muhong-original.png",
+        "bounds": {
+          "left": 287,
+          "top": 78,
+          "width": 337,
+          "height": 752
+        }
+      },
+      "left": {
+        "source": "../muhong-classic-v1/muhong-original.png",
+        "bounds": {
+          "left": 774,
+          "top": 78,
+          "width": 225,
+          "height": 752
+        }
+      },
+      "back": {
+        "source": "../muhong-classic-v1/muhong-original.png",
+        "bounds": {
+          "left": 1152,
+          "top": 78,
+          "width": 336,
+          "height": 752
+        }
+      }
+    }
+  },
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-59cbbaa2-1460-478d-820f-7c78cdfc04af.png",
+      "sha256": "341e190d372bcef4b2b452805903324dbbb6f2367a1f6c2e4defb782d7516d57",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../muhong-classic-v1/muhong-front.png",
+          "exactApprovedNeutral": true,
+          "prompt": "front-prompt.txt",
+          "directNativeSampling": true
+        },
+        {
+          "column": 1,
+          "source": "front-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "front-prompt.txt",
+          "directNativeSampling": true
+        },
+        {
+          "column": 2,
+          "source": "front-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "front-prompt.txt",
+          "directNativeSampling": true
+        }
+      ]
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-4215ba04-85ef-4423-aa30-50a032a79945.png",
+      "sha256": "a4a2e6ef9745552fd834bffbadd726453c36c54eaae7427604b7f2bd4d8c4d45",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../muhong-classic-v1/muhong-left.png",
+          "exactApprovedNeutral": true,
+          "prompt": "left-prompt.txt",
+          "directNativeSampling": true
+        },
+        {
+          "column": 1,
+          "source": "left-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "left-prompt.txt",
+          "directNativeSampling": true
+        },
+        {
+          "column": 2,
+          "source": "left-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "left-prompt.txt",
+          "directNativeSampling": true
+        }
+      ]
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-shoulder-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-63ed5370-7a57-4e66-b855-d1eac030bee0.png",
+      "sha256": "717f77963a24e43ec4775c4f755861c5efc783f83d84f9757dbd6451474d2953",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "right-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-shoulder-prompt.txt",
+          "directNativeSampling": true
+        },
+        {
+          "column": 1,
+          "source": "right-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-shoulder-prompt.txt",
+          "directNativeSampling": true
+        },
+        {
+          "column": 2,
+          "source": "right-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-shoulder-prompt.txt",
+          "directNativeSampling": true
+        }
+      ]
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-b5320ff4-1012-4838-9198-7bfd494640d1.png",
+      "sha256": "0cbe18b3b72fec0c76e3738f50e355ce4fe130be7b42aae352a22190535636c8",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../muhong-classic-v1/muhong-back.png",
+          "exactApprovedNeutral": true,
+          "prompt": "back-prompt.txt",
+          "directNativeSampling": true
+        },
+        {
+          "column": 1,
+          "source": "back-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "back-prompt.txt",
+          "directNativeSampling": true
+        },
+        {
+          "column": 2,
+          "source": "back-B-arm-single-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "back-B-arm-single-prompt.txt",
+          "directNativeSampling": true
+        }
+      ]
+    }
+  },
+  "corrections": [
+    {
+      "raw": "right-shoulder-raw.png",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-63ed5370-7a57-4e66-b855-d1eac030bee0.png",
+      "sha256": "717f77963a24e43ec4775c4f755861c5efc783f83d84f9757dbd6451474d2953",
+      "prompt": "right-shoulder-prompt.txt",
+      "status": "selected right strip"
+    },
+    {
+      "raw": "back-shoulder2-raw.png",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-ad9d65e9-4d15-4562-9874-c5c239dbfd30.png",
+      "sha256": "b4701e8ce640fa524a7c5eefc4a069751c7030d79732c31320442bcc05f9e027",
+      "prompt": "back-shoulder2-prompt.txt",
+      "status": "intermediate anatomy correction"
+    },
+    {
+      "raw": "back-B-arm-single-raw.png",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-23f5d708-8505-40e6-b37b-700cbe3e6ba4.png",
+      "sha256": "9cc45a615fab9a268de6d88cf01d1eaed697ee6a7298ca51bbda9179fc9792a3",
+      "prompt": "back-B-arm-single-prompt.txt",
+      "status": "selected back B"
+    }
+  ],
+  "neutralPolicy": "Exact approved front/left/back neutrals frozen; separately authored right; anatomical-left ornament only; rear B colour correction separately recorded.",
+  "packing": "Direct nearest native RGBA sample once; lossless atlas copy; no palette/premultiplication."
+}

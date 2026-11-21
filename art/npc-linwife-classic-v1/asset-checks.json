@@ -1,0 +1,55 @@
+{
+  "id": "npc-linwife",
+  "name": "Lady Zhang",
+  "nativeSource": "linwife-original.png",
+  "nativeSha256": "bbf2bbc866f14cbaa6a879702199853926b17b0afd58f38a6704559518c20815",
+  "promptSha256": "cef4ac8c15de9cc29ca16b1bf6046c1d140fedbf7e3decaf00373817033f3629",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "linwife-front.png",
+      "sha256": "86d613de13db75fc7ecb13ddabfd782a1f8a743ab4a34b9dc27dcf2a71ef54ca",
+      "bounds": [
+        54,
+        40,
+        137,
+        254
+      ],
+      "visiblePixels": 12143
+    },
+    {
+      "facing": "left",
+      "file": "linwife-left.png",
+      "sha256": "acd10e202fe96d0f12f91ee6df493c153fcad07c8297b7bbc5532704901eb327",
+      "bounds": [
+        65,
+        39,
+        125,
+        254
+      ],
+      "visiblePixels": 9694
+    },
+    {
+      "facing": "back",
+      "file": "linwife-back.png",
+      "sha256": "b19fe16b63149f53fe833ff06b451a3d1f0e4f3f476664ade5608f705f752f2b",
+      "bounds": [
+        54,
+        40,
+        136,
+        254
+      ],
+      "visiblePixels": 12114
+    }
+  ],
+  "sheetSha256": "7ef27483617513a31b82542186ba4356bdb16a7d77ef0769425b860c1a9f93e4",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

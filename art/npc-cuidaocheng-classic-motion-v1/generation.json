@@ -1,0 +1,47 @@
+{
+  "character": "npc-cuidaocheng",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-cuidaocheng-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "e24f6899b46deece10be4c95393ab144b9d0e0adc2d861fa6c872b5c79858379"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "4daedefabd86597e67340bec70efd37ceb4a22acc7a463bad799c5d03c09ad7e"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "f886bce214e7ec62bad2c3ebeb40e0b58dc33394d3513d16b2112393fb0f3f37"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "ede6023b644b2f80744b61ef66413b9a3e8ffafeaec33c15cd090d6314e85a39"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-cuidaocheng-walking.png",
+    "sha256": "a43796542ca8907c1bd0f402f6af8376c4e792e3ee3f29a422c6d385a8150a2e"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-cuidaocheng-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false
+}

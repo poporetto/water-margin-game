@@ -1,0 +1,51 @@
+{
+  "character": "xiaorang",
+  "tool": "built-in imagegen",
+  "transparentBackground": true,
+  "directions": {
+    "front": {
+      "raw": "front-raw.png",
+      "sha256": "845fa58dc3a7b85ae693ff5c77bdf748ab560d536662358b84e070eeb3fd7de4",
+      "promptFile": "front-prompt.txt",
+      "prompt": "Create ONE horizontal transparent sprite strip with THREE equal slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native seed canvas; input2 a HEADLESS limb-motion guide ONLY; input3 the actual directional seed for head size, body proportions, costume and original material colours. Keep exact original head/cheek width, face angle/expression, adult body scale, intricate armour/trim and muted skin/cloth/metal values. No chibi enlargement, brighter metal, colour grading, transferred costume or redesigned features. Same stable helmet/torso x anchor and foot baseline; only small natural vertical bob. Full figures with generous margins, cape close, no shadows, text, scenery or weapons. Xiao Rang: original narrow scholar face, black moustache and pointed goatee, navy scholar cap with original badge/hairpin, long black rear hair/ties, muted LAVENDER GRAY long robe with dark navy patterned borders, ivory inner collar/hem, black waist sash knot on original side, charcoal trousers/boots. Do not shift lavender to bright blue or purple. All3 perfectly FRONT-facing. Neutral arms down. A: image RIGHT fist forward at belt, image LEFT hand low behind hip, image LEFT boot extends toward viewer and image RIGHT boot trails. B: image LEFT fist forward at belt, image RIGHT hand low behind hip, image RIGHT boot extends toward viewer and image LEFT boot trails. Both boots and fists MUST visibly exchange sides, not repeated. Preserve diagonal details.",
+      "references": [
+        "front-edit.png",
+        "gait-body-front.png",
+        "front-seed.png"
+      ]
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "sha256": "0c99e63be44899329ea609ec6cf471146a9b651837230b4c0356672011362336",
+      "promptFile": "left-prompt.txt",
+      "prompt": "Create ONE horizontal transparent sprite strip with THREE equal slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native seed canvas; input2 a HEADLESS limb-motion guide ONLY; input3 the actual directional seed for head size, body proportions, costume and original material colours. Keep exact original head/cheek width, face angle/expression, adult body scale, intricate armour/trim and muted skin/cloth/metal values. No chibi enlargement, brighter metal, colour grading, transferred costume or redesigned features. Same stable helmet/torso x anchor and foot baseline; only small natural vertical bob. Full figures with generous margins, cape close, no shadows, text, scenery or weapons. Xiao Rang: original narrow scholar face, black moustache and pointed goatee, navy scholar cap with original badge/hairpin, long black rear hair/ties, muted LAVENDER GRAY long robe with dark navy patterned borders, ivory inner collar/hem, black waist sash knot on original side, charcoal trousers/boots. Do not shift lavender to bright blue or purple. All3 strictly screen LEFT profile. A near arm trails behind hip toward image RIGHT while near leg steps forward image LEFT; B near forearm/fist swings forward toward image LEFT at belt while near leg bends behind image RIGHT. Far limbs counter-swing. Exchange near/far boot depth.",
+      "references": [
+        "left-edit.png",
+        "gait-body-left.png",
+        "left-seed.png"
+      ]
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "sha256": "8a2d777fbf6fce2f3cf4b437990524a4d919f753352bcfcddc5612d1b57dd036",
+      "promptFile": "right-prompt.txt",
+      "prompt": "Create ONE horizontal transparent sprite strip with THREE equal slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native seed canvas; input2 a HEADLESS limb-motion guide ONLY; input3 the actual directional seed for head size, body proportions, costume and original material colours. Keep exact original head/cheek width, face angle/expression, adult body scale, intricate armour/trim and muted skin/cloth/metal values. No chibi enlargement, brighter metal, colour grading, transferred costume or redesigned features. Same stable helmet/torso x anchor and foot baseline; only small natural vertical bob. Full figures with generous margins, cape close, no shadows, text, scenery or weapons. Xiao Rang: original narrow scholar face, black moustache and pointed goatee, navy scholar cap with original badge/hairpin, long black rear hair/ties, muted LAVENDER GRAY long robe with dark navy patterned borders, ivory inner collar/hem, black waist sash knot on original side, charcoal trousers/boots. Do not shift lavender to bright blue or purple. All3 strictly screen RIGHT profile including NEW neutral; left seed is identity only, AUTHOR right anatomy. A near arm trails toward image LEFT while near leg steps forward image RIGHT; B near forearm/fist swings forward image RIGHT at belt while near leg bends behind image LEFT. Far limbs counter-swing. Exchange near/far boot depth. Neutral stands arms down.",
+      "references": [
+        "right-edit.png",
+        "gait-body-right.png",
+        "front-seed.png"
+      ]
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "sha256": "fdd083515f10c7f47f988fddc9f65e7cb3294696764e9386da8de370bb56532e",
+      "promptFile": "back-prompt.txt",
+      "prompt": "Create ONE horizontal transparent sprite strip with THREE equal slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native seed canvas; input2 a HEADLESS limb-motion guide ONLY; input3 the actual directional seed for head size, body proportions, costume and original material colours. Keep exact original head/cheek width, face angle/expression, adult body scale, intricate armour/trim and muted skin/cloth/metal values. No chibi enlargement, brighter metal, colour grading, transferred costume or redesigned features. Same stable helmet/torso x anchor and foot baseline; only small natural vertical bob. Full figures with generous margins, cape close, no shadows, text, scenery or weapons. Xiao Rang: original narrow scholar face, black moustache and pointed goatee, navy scholar cap with original badge/hairpin, long black rear hair/ties, muted LAVENDER GRAY long robe with dark navy patterned borders, ivory inner collar/hem, black waist sash knot on original side, charcoal trousers/boots. Do not shift lavender to bright blue or purple. All3 strict BACK-facing, no visible face. A image RIGHT sole raised toward viewer and image LEFT foot planted, image LEFT fist back visible and image RIGHT hand hidden forward. B image LEFT sole raised and image RIGHT planted, image RIGHT fist back visible and image LEFT hidden forward. Preserve original rear armour and ornament asymmetry.",
+      "references": [
+        "back-edit.png",
+        "gait-body-back.png",
+        "back-seed.png"
+      ]
+    }
+  }
+}

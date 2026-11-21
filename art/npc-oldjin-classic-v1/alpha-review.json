@@ -1,0 +1,41 @@
+{
+  "character": "oldjin",
+  "status": "packed-review-ready",
+  "method": "Read-only raw RGBA samples, source-tuple verification and sharp alpha composites of unchanged packed turnaround on actual assets/backgrounds/interior.png and #b8d5c2.",
+  "finding": "No visible haze or rectangles in either composite. Viewer dark rectangles were hidden RGB in transparent pixels, not a defect. Do not regenerate or strip alpha.",
+  "visualChecks": {
+    "frontStraight": true,
+    "leftTrueProfile": true,
+    "backDirect": true,
+    "identityAndCostumeConsistent": true,
+    "originalClassicAdultProportions": true,
+    "noVisibleHazeOnGameBackground": true,
+    "noVisibleHazeOnPaleBackground": true
+  },
+  "composites": [
+    "/private/tmp/oldjin-game-alpha-review.png",
+    "/private/tmp/oldjin-flat-alpha-review.png"
+  ],
+  "sourceRGBAAudit": [
+    {
+      "direction": "front",
+      "visiblePixelCount": 11405,
+      "allVisibleRGBATuplesInNative": true,
+      "sha256": "2f3e059a66f7d41e6c96ee9cbbbb1e5a623f8fdb081ba5abd6169392aaa828df"
+    },
+    {
+      "direction": "left",
+      "visiblePixelCount": 8702,
+      "allVisibleRGBATuplesInNative": true,
+      "sha256": "c8cd5612c71ae2d83cd5e0b9eda2af8b8ba680724f3bc8a216b228470924e0c2"
+    },
+    {
+      "direction": "back",
+      "visiblePixelCount": 11311,
+      "allVisibleRGBATuplesInNative": true,
+      "sha256": "5ce1336363811136295e96acbdde550ade9a6dd74ce8c3a6ff23d7cd364d723d"
+    }
+  ],
+  "preservedExistingPNGHashes": true,
+  "review": "Worker passed; pending independent parent review. Not approved or installed."
+}

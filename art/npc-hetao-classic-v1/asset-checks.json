@@ -1,0 +1,55 @@
+{
+  "id": "npc-hetao",
+  "name": "He Tao",
+  "nativeSource": "hetao-original.png",
+  "nativeSha256": "4bd57cb4d65261819a4a4d10f0034ce0648d55ced00ca485854495fac976caa5",
+  "promptSha256": "c50e34ca699c30e1a1f594f64a10e680c6fe215631b0bcc25259a4951a7fba1e",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "hetao-front.png",
+      "sha256": "fb42a2d57609ebe2552da04b49091f2f7d9a574aa2e0e26f190986e56dccd65b",
+      "bounds": [
+        54,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 11740
+    },
+    {
+      "facing": "left",
+      "file": "hetao-left.png",
+      "sha256": "b05b16ee520246f3e05b68e2e67c14a79a161ab52a20e4772aca3f6afd9d7e55",
+      "bounds": [
+        64,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 8855
+    },
+    {
+      "facing": "back",
+      "file": "hetao-back.png",
+      "sha256": "ddd4e3f83b796eb7544ad191d371ca757d924e546e9b0fce163395e105001172",
+      "bounds": [
+        54,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11715
+    }
+  ],
+  "sheetSha256": "7dbe98202b5789d28ff776baa4260f7def88dcd973311819ca27d9701c0e1c92",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

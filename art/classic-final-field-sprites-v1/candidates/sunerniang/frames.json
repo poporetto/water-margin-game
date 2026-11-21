@@ -1,0 +1,180 @@
+{
+  "frame": [
+    192,
+    256
+  ],
+  "sheet": [
+    576,
+    1024
+  ],
+  "nativeMasterFrame": [
+    768,
+    1024
+  ],
+  "artScale": 8,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "rows": [
+    "down",
+    "left",
+    "right",
+    "up"
+  ],
+  "columns": [
+    "neutral",
+    "strideA",
+    "strideB"
+  ],
+  "sequence": [
+    0,
+    1,
+    0,
+    2
+  ],
+  "fps": 5,
+  "paletteQuantization": false,
+  "reports": [
+    {
+      "facing": "front",
+      "rawSize": [
+        941,
+        419
+      ],
+      "components": [
+        {
+          "pixels": 32963,
+          "left": 110,
+          "top": 34,
+          "width": 137,
+          "height": 362
+        },
+        {
+          "pixels": 31747,
+          "left": 402,
+          "top": 35,
+          "width": 137,
+          "height": 364
+        },
+        {
+          "pixels": 31706,
+          "left": 702,
+          "top": 35,
+          "width": 136,
+          "height": 364
+        }
+      ],
+      "baseScale": 0.6298342541436464,
+      "scale": 0.6298342541436464,
+      "fitRatio": 1,
+      "approvedNeutral": true,
+      "targetHead": 90.5
+    },
+    {
+      "facing": "left",
+      "rawSize": [
+        941,
+        409
+      ],
+      "components": [
+        {
+          "pixels": 26213,
+          "left": 115,
+          "top": 22,
+          "width": 122,
+          "height": 361
+        },
+        {
+          "pixels": 30536,
+          "left": 380,
+          "top": 21,
+          "width": 163,
+          "height": 363
+        },
+        {
+          "pixels": 29811,
+          "left": 685,
+          "top": 22,
+          "width": 151,
+          "height": 360
+        }
+      ],
+      "baseScale": 0.631578947368421,
+      "scale": 0.631578947368421,
+      "fitRatio": 1,
+      "approvedNeutral": true,
+      "targetHead": 95.5
+    },
+    {
+      "facing": "right",
+      "rawSize": [
+        941,
+        413
+      ],
+      "components": [
+        {
+          "pixels": 26337,
+          "left": 108,
+          "top": 25,
+          "width": 130,
+          "height": 363
+        },
+        {
+          "pixels": 31167,
+          "left": 388,
+          "top": 25,
+          "width": 167,
+          "height": 363
+        },
+        {
+          "pixels": 30224,
+          "left": 680,
+          "top": 27,
+          "width": 159,
+          "height": 359
+        }
+      ],
+      "baseScale": 0.628099173553719,
+      "scale": 0.628099173553719,
+      "fitRatio": 1,
+      "approvedNeutral": false,
+      "targetHead": 96.5
+    },
+    {
+      "facing": "back",
+      "rawSize": [
+        941,
+        431
+      ],
+      "components": [
+        {
+          "pixels": 34203,
+          "left": 107,
+          "top": 25,
+          "width": 139,
+          "height": 372
+        },
+        {
+          "pixels": 31413,
+          "left": 393,
+          "top": 28,
+          "width": 146,
+          "height": 367
+        },
+        {
+          "pixels": 32180,
+          "left": 689,
+          "top": 26,
+          "width": 144,
+          "height": 371
+        }
+      ],
+      "baseScale": 0.6129032258064516,
+      "scale": 0.6129032258064516,
+      "fitRatio": 1,
+      "approvedNeutral": true,
+      "targetHead": 96
+    }
+  ]
+}

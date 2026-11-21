@@ -1,0 +1,14 @@
+{
+  "character": "zhutong",
+  "method": "built-in image_gen whole front strip head correction",
+  "previous": "../zhutong-classic-motion-v1/generation.json",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a158a8-0bab-75d1-a8d6-f3488a581a16/exec-00ea5c95-57a8-49d9-b50c-d131b9925e34.png",
+  "prompt": "front-canvas-head-prompt.txt",
+  "input": [
+    "front-original-neutral-edit-canvas.png"
+  ],
+  "changes": "front stride heads; original neutral and all other direction frames retained exact",
+  "status": "review-ready",
+  "sha256": "ad8e870a8690d99f2f9d8148a438c52a0f17a22b402dff9675ec8fc6377ac98a",
+  "visualReview": "Packed fronts checked against original neutral: head width and frontal orientation, material tone and existing opposing limb phases."
+}

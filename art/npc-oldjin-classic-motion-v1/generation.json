@@ -1,0 +1,51 @@
+{
+  "character": "npc-oldjin",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-oldjin-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "97610186932c28fa33f7ac63a7ca23a237e7897bcc511e7830f0e92336e0cdfb"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "6aec7f4f6582ceee61cd99d388a300b28dfdfe77582ee18aee3902164115a254"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "24067a22adfa4eaf5268fa7b0f1c3e0d80a958f6ab506b554708428516e9df0d"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "3198b0920dc04c9d5d440ecadb89dec8d221434ceacc6f556b51ac56248eaba5"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-oldjin-walking.png",
+    "sha256": "2188981fdc4c6527c6a2b20a11c71f884d591da8b439d988653111234fac8029"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-oldjin-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "backOppositePhaseCorrection": {
+    "prompt": "back-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "back-raw-before-opposite-phase.png"
+  }
+}

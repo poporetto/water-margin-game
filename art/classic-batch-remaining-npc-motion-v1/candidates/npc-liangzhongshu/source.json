@@ -1,0 +1,42 @@
+{
+  "character": "npc-liangzhongshu",
+  "standingPrefix": "liangzhongshu",
+  "approved": "../../../npc-liangzhongshu-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-liangzhongshu-classic-v1/liangzhongshu-original.png",
+      "bounds": {
+        "left": 97,
+        "top": 121,
+        "width": 356,
+        "height": 874
+      }
+    },
+    "left": {
+      "source": "../../../npc-liangzhongshu-classic-v1/liangzhongshu-original.png",
+      "bounds": {
+        "left": 601,
+        "top": 121,
+        "width": 264,
+        "height": 874
+      }
+    },
+    "back": {
+      "source": "../../../npc-liangzhongshu-classic-v1/liangzhongshu-original.png",
+      "bounds": {
+        "left": 991,
+        "top": 121,
+        "width": 359,
+        "height": 874
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "b4a9932933aa6f88ff20da07b3467d73887f00dbb5f3e91036efbde948f1d65e",
+    "left": "993776d23f7dced6bf39604e94f376c2bc169cea125a4fffca1415577dfcc766",
+    "back": "4f5c452362156bedf4de5ca5758d0a7e8fa73436e106b689cb305dbc7e17f357"
+  },
+  "standingSheetSHA256": "3cc449d1b1ab112654e13a8c9d95c041e1e823c180f351efd4aac89102356775",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

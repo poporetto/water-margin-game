@@ -1,0 +1,43 @@
+{
+  "scale": 0.3048128342245989,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "shien",
+      "source": "shien-original.png",
+      "bounds": [
+        {
+          "left": 272,
+          "top": 85,
+          "width": 311,
+          "height": 747
+        },
+        {
+          "left": 742,
+          "top": 85,
+          "width": 280,
+          "height": 747
+        },
+        {
+          "left": 1191,
+          "top": 84,
+          "width": 311,
+          "height": 748
+        }
+      ],
+      "sourceSize": [
+        1774,
+        887
+      ]
+    }
+  ]
+}

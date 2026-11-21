@@ -1,0 +1,33 @@
+{
+  "character": "xueyong",
+  "approved": "../xueyong-classic-v1",
+  "native": {
+    "front": {
+      "source": "../xueyong-classic-v1/xueyong-original.png",
+      "bounds": {
+        "left": 275,
+        "top": 79,
+        "width": 344,
+        "height": 751
+      }
+    },
+    "left": {
+      "source": "../xueyong-classic-v1/xueyong-original.png",
+      "bounds": {
+        "left": 776,
+        "top": 79,
+        "width": 220,
+        "height": 751
+      }
+    },
+    "back": {
+      "source": "../xueyong-classic-v1/xueyong-original.png",
+      "bounds": {
+        "left": 1167,
+        "top": 79,
+        "width": 353,
+        "height": 751
+      }
+    }
+  }
+}

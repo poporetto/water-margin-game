@@ -1,0 +1,42 @@
+{
+  "character": "npc-liugao",
+  "standingPrefix": "liugao",
+  "approved": "../../../npc-liugao-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-liugao-classic-v1/liugao-original.png",
+      "bounds": {
+        "left": 145,
+        "top": 94,
+        "width": 356,
+        "height": 867
+      }
+    },
+    "left": {
+      "source": "../../../npc-liugao-classic-v1/liugao-original.png",
+      "bounds": {
+        "left": 653,
+        "top": 93,
+        "width": 264,
+        "height": 868
+      }
+    },
+    "back": {
+      "source": "../../../npc-liugao-classic-v1/liugao-original.png",
+      "bounds": {
+        "left": 1038,
+        "top": 94,
+        "width": 359,
+        "height": 867
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "d0fbd5fb76cf9b440077e86d4e6693f807fd20c936bb5968524d541edb4b980e",
+    "left": "5de686807bc783f20d5b3a586ca086ba8f3f30a82e6cba50cc0a1ec3bfd3c2d4",
+    "back": "5a511313f16278eebd361251ec899f7971f1a8c4ccca486254ec8feb56bcca21"
+  },
+  "standingSheetSHA256": "c77d274f98d8ed6897eac356f024b9f0312b389e30384eccc49e1acdd1c485da",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

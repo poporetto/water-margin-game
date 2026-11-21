@@ -1,0 +1,41 @@
+{
+  "character": "npc-peddler",
+  "standingPrefix": "peddler",
+  "approved": "../npc-peddler-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-peddler-classic-v1/peddler-original.png",
+      "bounds": {
+        "left": 56,
+        "top": 106,
+        "width": 448,
+        "height": 905
+      }
+    },
+    "left": {
+      "source": "../npc-peddler-classic-v1/peddler-original.png",
+      "bounds": {
+        "left": 503,
+        "top": 103,
+        "width": 415,
+        "height": 910
+      }
+    },
+    "back": {
+      "source": "../npc-peddler-classic-v1/peddler-original.png",
+      "bounds": {
+        "left": 948,
+        "top": 104,
+        "width": 436,
+        "height": 907
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "d701e21f60e085f1b72e28fabeacee28a9f71a545b53bd72ccb4d9dd6d708db4",
+    "left": "8957a5d4cdc4359a9d8e411fe1234aedc5cc41fd73c8633aa60cb03b0f1c898a",
+    "back": "d2031cf51015c01a44874f1c2f884b99397432f17d4305c09a6056621bb6fe20"
+  },
+  "standingSheetSHA256": "d532149ead7c8dece2c9674a357e6f34f1c903013cf97c63e91cbdf33edcfde5",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/peddler-expressions.png"
+}

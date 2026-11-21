@@ -1,0 +1,47 @@
+{
+  "character": "haosiwen",
+  "approved": "../haosiwen-classic-v1",
+  "native": {
+    "front": {
+      "source": "../haosiwen-classic-v1/haosiwen-original.png",
+      "bounds": {
+        "left": 292,
+        "top": 75,
+        "width": 329,
+        "height": 773
+      }
+    },
+    "left": {
+      "source": "../haosiwen-classic-v1/haosiwen-original.png",
+      "bounds": {
+        "left": 783,
+        "top": 75,
+        "width": 234,
+        "height": 772
+      }
+    },
+    "back": {
+      "source": "../haosiwen-classic-v1/haosiwen-original.png",
+      "bounds": {
+        "left": 1155,
+        "top": 75,
+        "width": 327,
+        "height": 773
+      }
+    }
+  },
+  "frozenNeutrals": {
+    "front": {
+      "file": "../haosiwen-classic-v1/haosiwen-front.png",
+      "sha256": "7f293bcb684064eaecee85ec12cd1086ba1a8c6f39b3b7b120a5c6fd8fd579cb"
+    },
+    "left": {
+      "file": "../haosiwen-classic-v1/haosiwen-left.png",
+      "sha256": "7aff4ce489cfa171cd785f6718404faebfaafe92a4012475f234c02e9d97dd9b"
+    },
+    "back": {
+      "file": "../haosiwen-classic-v1/haosiwen-back.png",
+      "sha256": "e2b2f658c28b16a02275d65249e4440dc9c506e0cc52e0e44b60ff3071c8e548"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "character": "tanglong",
+  "tool": "built-in imagegen",
+  "selectedPrompt": "prompt-v1.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-85c604e7-0072-4afa-9818-065c0e236f1d.png",
+  "nativeSha256": "736327a3a98b8d4d0659e733c9f6c8913c070deed9fcfa6027790934d1b4e527",
+  "referenceRoles": [
+    {
+      "path": "assets/portraits/tanglong-expressions.png",
+      "role": "identity, face, hair, costume, palette"
+    },
+    {
+      "path": "art/songjiang-style-variations-v8/variant-a-original.png",
+      "role": "approved Classic pixel style and adult proportions"
+    }
+  ],
+  "designNotes": "design-notes.md",
+  "name": "Tang Long",
+  "nativeSource": "tanglong-original.png",
+  "portrait": "assets/portraits/tanglong-expressions.png",
+  "descriptionSource": "js/data/chars.js",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

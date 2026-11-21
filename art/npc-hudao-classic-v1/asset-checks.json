@@ -1,0 +1,55 @@
+{
+  "id": "npc-hudao",
+  "name": "Hu Dao",
+  "nativeSource": "hudao-original.png",
+  "nativeSha256": "6180078a653c1e83515d4091b6ec6f4ba13eb3be178a4a84157d78ffa42c2f55",
+  "promptSha256": "77f719d94e5fb50d91da462649bc177f6d6f220e12aba4dfd8a3ec6743d4a89e",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "hudao-front.png",
+      "sha256": "a5da3b542bfd7af10bbeb7ff54a86884d9169849ca1a44d90b245265d1e38e98",
+      "bounds": [
+        54,
+        40,
+        137,
+        254
+      ],
+      "visiblePixels": 12114
+    },
+    {
+      "facing": "left",
+      "file": "hudao-left.png",
+      "sha256": "d0dfb4f75dbb06193a03cabb7f0a408f6d52f102a0b589ec6a1ec62b05eb9fdc",
+      "bounds": [
+        56,
+        39,
+        134,
+        254
+      ],
+      "visiblePixels": 11094
+    },
+    {
+      "facing": "back",
+      "file": "hudao-back.png",
+      "sha256": "8a98ae7638ac9c1b801d9c78a7818790651bdaf15629192c963f4e4cf00e7cbf",
+      "bounds": [
+        54,
+        40,
+        136,
+        254
+      ],
+      "visiblePixels": 11815
+    }
+  ],
+  "sheetSha256": "149a80a0d60139ed1d73311bb53c9736ce450c6e6b2703477939e13040c93648",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

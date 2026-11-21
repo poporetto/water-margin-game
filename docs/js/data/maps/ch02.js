@@ -80,7 +80,7 @@
   w.rect(8, 29, 4, 3, '.'); w.house(8, 29, 3, 3, { roof: 'v', wall: 'R', door: false, wallRows: 1 }); w.set(9, 31, '.'); w.rect(9, 32, 3, 1, '.'); w.set(11, 31, 'j');   // (no tree in front of the wine peddler, a wine jar beside his pavilion)
   // monastery terrace
   w.rect(3, 2, 30, 20, '.');
-  w.frame(3, 2, 30, 20, 'R');
+  w.frame(3, 2, 30, 20, '▥');
   // the mountain gate: a gate hall in the wall, the two guardian kings standing in its wings, facing out
   w.rect(16, 21, 4, 1, 'G'); w.set(15, 22, 'U'); w.set(20, 22, 'U');   // the lions stand in front, so the gate hall meets the wall on both sides
   w.rect(16, 15, 4, 6, '=');
@@ -95,6 +95,7 @@
   w.set(31, 8, 'p');
   WM.defMap('wutai', {
     name: 'Mount Wutai — Manjusri Monastery', theme: 'autumn', music: 'palace', rows: w.rows(), spawn: [17, 40], battleBg: 'temple',
+    buildingArt: [{ x: 11, y: mainHall.y - 4, w: 14, h: 5, roofOverhang: 1, sheet: 'wutaiHall' }],
     exits: [{ x: 16, y: 41, w: 3, h: 1, to: 'wutai_town', tx: 16, ty: 1, dir: 'down' }]
   });
   // town north gap leads up the mountain
@@ -136,7 +137,7 @@
   // ---------------- Waguan Monastery and the red pine forest ----------------
   var g = L.grid(34, 34, 'P');
   g.rect(2, 2, 30, 16, '.');
-  g.frame(4, 3, 26, 14, 'R');
+  g.frame(4, 3, 26, 14, '▥');
   // the gate: an opening in the wall, the width of the road
   g.rect(16, 16, 3, 1, ':');
   g.house(11, 4, 12, 5, { roof: 'v', wall: 'R', door: false });  // the great hall, roof falling in
@@ -150,6 +151,7 @@
   g.rect(16, 17, 3, 17, ':');   // the road carries on through the clearing
   L.clearAround(g, ':', 'Pe', '.');
   WM.defMap('waguan', { name: 'Waguan Monastery', theme: 'autumn', music: 'dungeon', rows: g.rows(), spawn: [16, 32], battleBg: 'forest', exits: [WM.toWorld('waguan', 16, 33, 3, 1)],
+    buildingArt: [{ x: 11, y: 5, w: 12, h: 4, sheet: 'waguanHall' }],
     encounters: { rate: 0.05, troops: [['wolf', 'wolf'], ['boar'], ['bandit', 'bandit', 'banditArcher']], cond: function (S2) { return !S2.has('ch2_waguanwin'); } } });
   var gi = L.grid(20, 9, 'x');
   var gR = { kitchen: gi.room(1, 1, 8, 7), cui: gi.room(10, 1, 9, 7) };
@@ -162,9 +164,9 @@
   // ---------------- Great Xiangguo Monastery (Kaifeng) ----------------
   var x = L.grid(34, 28, '.');
   x.rect(0, 0, 34, 3, '=');                                   // the lane outside the north wall
-  x.hline(0, 33, 3, 'R'); x.vline(0, 3, 27, 'R'); x.vline(33, 3, 27, 'R'); x.hline(0, 33, 27, 'R');
+  x.frame(0, 3, 34, 25, '▥');
   x.rect(7, 27, 2, 1, 'G');                                   // the gate, at the foot of the stone avenue, as on the Kaifeng side
-  x.vline(16, 3, 20, 'R');                                    // wall between temple court and garden, open at its south end
+  x.vline(16, 3, 20, '▥');                                    // wall between temple court and garden, open at its south end
   // temple court (west)
   var zhiqing = x.house(2, 5, 12, 6, { roof: 'Z', wall: 'R', door: 6 });
   x.rect(7, 11, 2, 16, '='); x.set(5, 14, 'L'); x.set(10, 14, 'L'); x.set(5, 20, 'L'); x.set(10, 20, 'L');
@@ -177,7 +179,8 @@
   x.rect(17, 22, 16, 1, ':'); x.vline(27, 22, 22, ':');
   x.vline(17, 10, 22, ':');
   x.scatter('f', 0.06, 101, '.', [17, 4, 16, 22]);
-  WM.defMap('xiangguo', { name: 'Great Xiangguo Monastery', theme: 'spring', music: 'field', rows: x.rows(), spawn: [7, 25], battleBg: 'temple' });
+  WM.defMap('xiangguo', { name: 'Great Xiangguo Monastery', theme: 'spring', music: 'field', rows: x.rows(), spawn: [7, 25], battleBg: 'temple',
+    buildingArt: [{ x: 2, y: zhiqing.y - 4, w: 12, h: 5, roofOverhang: 1, sheet: 'xiangguoHall' }] });
   var d = WM.data.kaifengDoors.xiangguo;
   L.link({ map: 'kaifeng', x: d.x, y: d.y }, { map: 'xiangguo', x: 7, y: 27, w: 2, inside: { x: 7, y: 26, dir: 'up' } });
   var xi = L.grid(24, 10, 'x');

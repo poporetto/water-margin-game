@@ -1,0 +1,55 @@
+{
+  "id": "npc-zengnong",
+  "name": "Zeng Nong",
+  "nativeSource": "zengnong-original.png",
+  "nativeSha256": "80e664c7a59924210a4128534b5b8bfc813c53396cb5783b8e22045bd1c48d0d",
+  "promptSha256": "3b1b1338194246e20404dc51df7425029b4532a1bd1b22df6f9aeb1e1b874030",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "zengnong-front.png",
+      "sha256": "2a50ac91cdc3dcad2180d450d388003475ef9747891608893dcc1ff48817f738",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 13402
+    },
+    {
+      "facing": "left",
+      "file": "zengnong-left.png",
+      "sha256": "f282393af20de3c23d50eeb706d314dfc0f740b05e56190986fbb9e2b2ec4ecd",
+      "bounds": [
+        62,
+        39,
+        129,
+        254
+      ],
+      "visiblePixels": 10604
+    },
+    {
+      "facing": "back",
+      "file": "zengnong-back.png",
+      "sha256": "fd817873281cb1bfd8959d9bbd6ab0bf5be874cf5e9e9e2c4dd8342abef9b1de",
+      "bounds": [
+        50,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 13434
+    }
+  ],
+  "sheetSha256": "82b4ffc82c63ca3dafe47d9b269e4ab5b33a1ca65c883325cbf6614277f967aa",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

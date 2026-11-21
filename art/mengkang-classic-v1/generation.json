@@ -1,0 +1,23 @@
+{
+  "character": "mengkang",
+  "tool": "built-in imagegen",
+  "selectedPrompt": "prompt-v1.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-19587dc9-f3df-470e-acec-c399a8c0e670.png",
+  "nativeSha256": "93639d44c8764b16aecd2463111fde43676671dc4b06adf7ad2ea40d9dbd2947",
+  "referenceRoles": [
+    {
+      "path": "assets/portraits/mengkang-expressions.png",
+      "role": "identity, hair, costume, palette"
+    },
+    {
+      "path": "art/songjiang-style-variations-v8/variant-a-original.png",
+      "role": "approved Classic pixel style and adult proportions"
+    }
+  ],
+  "designNotes": "design-notes.md",
+  "name": "Meng Kang",
+  "nativeSource": "mengkang-original.png",
+  "portrait": "assets/portraits/mengkang-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

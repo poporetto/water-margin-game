@@ -33,12 +33,16 @@
   var t = L.grid(34, 28, '.');
   for (y = 18; y < 28; y++) for (x = 0; x < 34; x++) t.set(x, y, y < 20 ? '~' : 'w');   // the Qiantang River, where the tide comes in
   t.scatter('r', 0.15, 584, '~', [0, 18, 34, 2]);
-  t.frame(5, 2, 24, 14, 'R'); t.rect(15, 15, 4, 1, 'G'); t.rect(15, 16, 4, 2, ':');
+  t.frame(5, 2, 24, 14, '▥'); t.rect(15, 15, 4, 1, 'G'); t.rect(15, 16, 4, 2, ':');
   var hall = t.house(11, 3, 12, 6, { roof: 'v', wall: 'R', door: 6 });               // (its double door straight above the gate)
   t.stamp(24, 3, ['vvv', 'RRR', 'vvv', 'RRR', 'vvv', 'RdR']); t.set(23, 8, 'U'); t.set(27, 8, 'U');   // the Liuhe Pagoda, tier on tier, its lions either side of the door
   t.rect(16, 9, 2, 3, '='); t.rect(15, 12, 4, 3, '=');
   t.scatter('T', 0.08, 585, '.', [0, 0, 34, 2]); t.scatter('T', 0.06, 586, '.', [0, 2, 5, 16]); t.scatter('T', 0.06, 587, '.', [29, 2, 5, 16]);
   WM.defMap('liuhe', { name: 'The Liuhe Temple', theme: 'autumn', music: 'sad', rows: t.rows(), spawn: [16, 17], battleBg: 'palace',
+    buildingArt: [
+      { x: 11, y: hall.y - 4, w: 12, h: 5, roofOverhang: 1, sheet: 'regionalBuddhaHall' },
+      { x: 24, y: 3, w: 3, h: 6, sheet: 'liuhePagoda' }
+    ],
     exits: [WM.toWorld('liuhe', 15, 17, 4, 1)] });
   var ti = L.grid(16, 10, 'x'); var tR = ti.room(1, 1, 14, 9, { floor: 'N' });
   ti.stamp(2, 3, ['L...111...kk', '....222...kk', '...4.3.4....', '............']);   // the Buddha hall of the Liuhe Temple

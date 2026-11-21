@@ -1,0 +1,42 @@
+{
+  "character": "zhangqing2",
+  "standingPrefix": "zhangqing2",
+  "approved": "../../../zhangqing2-classic-v2",
+  "native": {
+    "front": {
+      "source": "../../../zhangqing2-classic-v2/zhangqing2-original.png",
+      "bounds": {
+        "left": 300,
+        "top": 95,
+        "width": 306,
+        "height": 719
+      }
+    },
+    "left": {
+      "source": "../../../zhangqing2-classic-v2/zhangqing2-original.png",
+      "bounds": {
+        "left": 783,
+        "top": 97,
+        "width": 228,
+        "height": 720
+      }
+    },
+    "back": {
+      "source": "../../../zhangqing2-classic-v2/zhangqing2-original.png",
+      "bounds": {
+        "left": 1166,
+        "top": 95,
+        "width": 307,
+        "height": 722
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "5bb3ca964bea916d3bc0c3b5fbb822779e448a49032935e9a8ecca9a5d3993d3",
+    "left": "0bedf6aafb2fc8e7871d2ea3d45e3c0ee512856ef6d348c198e00d782c723586",
+    "back": "3324217924ceb6d0fe0355a515622c04d690ee87ed75599a49c07eea5a71738f"
+  },
+  "standingSheetSHA256": "eac74dd4cc0b945955501c8dfdc97b6cbe6f77ab6489762a9e338f0fcf2944cd",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

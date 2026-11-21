@@ -1,0 +1,22 @@
+{
+  "front": {
+    "2": {
+      "file": "front-B-minimal-single-raw.png",
+      "generation": "front-B-minimal-single-generation.json",
+      "scaleToBase": 0.5679611650485437,
+      "originalPoseHeight": 702,
+      "sourcePoseHeight": 1236,
+      "normalization": "single shared whole-body source-resolution calibration; final sampling directly from original native only",
+      "noIntermediateRasterResize": true
+    }
+  },
+  "back": {
+    "1": {
+      "file": "back-A-minimal-single-raw.png",
+      "generation": "back-A-minimal-single-generation.json",
+      "scaleToBase": 0.5773480662983426,
+      "normalization": "uniform source canvas-density calibration 627/1086, direct native sampling",
+      "noIntermediateRasterResize": true
+    }
+  }
+}

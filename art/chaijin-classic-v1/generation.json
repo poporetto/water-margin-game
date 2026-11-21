@@ -1,0 +1,22 @@
+{
+  "character": "chaijin",
+  "name": "Chai Jin",
+  "status": "review-ready",
+  "method": "built-in imagegen",
+  "portrait": "assets/portraits/chaijin-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "nativeSource": "chaijin-original.png",
+  "selectedPrompt": "prompt-v1.txt",
+  "targetHeight": 228,
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a168c3-6dda-7072-8623-03cd1ffaae97/exec-e34297a4-b3ba-43e1-9663-745f4039f56b.png",
+  "visualQA": {
+    "nativeAndPacked": true,
+    "frontFaceForward": true,
+    "leftProfileBackChecked": true,
+    "identityCostumeBuildChecked": true,
+    "cleanAlphaNoHaze": true,
+    "asymmetry": "portrait ornaments retained",
+    "standingOnly": true,
+    "bodyScale": "228px target, body readable and proportional"
+  }
+}

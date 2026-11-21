@@ -1,0 +1,56 @@
+{
+  "character": "songwan",
+  "method": "built-in imagegen full-direction native strips; direct nearest RGBA pack, no splicing or palette reduction",
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-head-ratio-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-2da69391-51be-4393-b364-fd842bae23c0.png",
+      "sha256": "c043a4396e80255645f95fd619a833cf533ce4d431debbbbbfe56d750e6c0970"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-B-arm-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-6762163d-22bb-40c5-9a65-83e1c284a9a6.png",
+      "sha256": "77d4300dd0461fe51a2272cd4bf05ede7a4fa5a3bd5f2727ec64b1c1545a9336"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-neutral-width-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-f712f681-89a1-4178-8015-a360f6636d88.png",
+      "sha256": "68ed65b00c479ff34a90396aa6c177d9cb51ee7ca6f9a4c5aec2253511d93c0a"
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-proportion-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-527d80b8-4027-4e88-9ef6-12524b9ad929.png",
+      "sha256": "c3d2e6a3b238d3100c0cd4f62908912ac2d6953ca4b29584575d36553471dcaf"
+    }
+  },
+  "initial": {
+    "front": {
+      "raw": "front-raw-initial.png",
+      "prompt": "front-prompt.txt"
+    },
+    "left": {
+      "raw": "left-raw-initial.png",
+      "prompt": "left-prompt.txt"
+    },
+    "right": {
+      "raw": "right-raw-initial.png",
+      "prompt": "right-prompt.txt"
+    },
+    "back": {
+      "raw": "back-raw-initial.png",
+      "prompt": "back-prompt.txt"
+    }
+  },
+  "frontArmAttempt": "front-B-arm-attempt.png",
+  "approvedStanding": "../songwan-classic-v1",
+  "exactNeutrals": "neutral-hashes.json",
+  "frameSampling": "frames.json",
+  "intermediate": {
+    "front": "front-raw-intermediate.png",
+    "right": "right-raw-intermediate.png"
+  }
+}

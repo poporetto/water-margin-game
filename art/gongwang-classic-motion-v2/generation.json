@@ -1,0 +1,157 @@
+{
+  "character": "gongwang",
+  "version": 2,
+  "method": "built-in image_gen whole front directional strip; inherited approved v1 native other rows; user-authorized colour-only matching",
+  "approvedStanding": "../gongwang-classic-v1",
+  "baseline": "../gongwang-classic-motion-v1",
+  "baselineSheetSha256": "c09949e1a5cd71223235ecc924f18d77ebea43c6791eb3fe73868d61f4d7d0a6",
+  "selected": [
+    {
+      "direction": "front",
+      "prompt": "front-limb-guide-v2-prompt.txt",
+      "nativeSource": "front-raw.png",
+      "nativeSha256": "a4bf983992e8916e7d72c09de8ea4aca68bb94c80bf9acd9590ac4830fd0f85a",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-e8ac4950-c8b8-4c3f-9e92-b0e5e42077fb.png",
+      "origin": "v2 whole-strip imagegen with head and limb-guide revisions",
+      "frames": [
+        {
+          "file": "front-0.png",
+          "sha256": "925f02edbd9642d8e7b1f2464f61f42ad3d5b777c31fd029c9807f18a8e951fc",
+          "exactApprovedNeutral": true,
+          "preColour": null
+        },
+        {
+          "file": "front-1.png",
+          "sha256": "d302248f0e73ef5eb7f7d0af88830c39164930cba41b5cca391078234a0da9ae",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v2/front-1.png"
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "75cd0004f600c67d71bd6bd10796ed4c1d3e4c93cfccdad8b9bc4a8433f93f40",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v2/front-2.png"
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "prompt": "left-revision-prompt.txt",
+      "nativeSource": "left-raw.png",
+      "nativeSha256": "f96e33899c6d8635b40daaa946ab2a8cf447d7ec7ff5ecc90b88147fc57a1d16",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-5c2cb9ee-d1fa-4a0d-a146-635ae17203ef.png",
+      "origin": "unchanged v1 native copied into v2 sibling",
+      "frames": [
+        {
+          "file": "left-0.png",
+          "sha256": "f01a047cefaa336d036b804dc4bda288701d7420cc833437376fc6a84cc17e8c",
+          "exactApprovedNeutral": true,
+          "preColour": null
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "4f01b50eb5a2626488d480b48ffadd9111db2fde99c16adc0b05c886e43cc08c",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v2/left-1.png"
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "0edfe614f43a3520fb5d3e60a3a005ee2b7495b65e5db3e660f74056d91f4331",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v2/left-2.png"
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "prompt": "right-prompt.txt",
+      "nativeSource": "right-raw.png",
+      "nativeSha256": "d0938be732fcac66e3601ce985afc347710c446ea32ab90a3ae228ee6595d849",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-95fe4100-d283-4d00-a842-edfe152cbd8d.png",
+      "origin": "unchanged v1 native copied into v2 sibling",
+      "frames": [
+        {
+          "file": "right-0.png",
+          "sha256": "72a0f495f0c37e61abf6042261159750e5d51568716d203eb41a8491ff300649",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v2/right-0.png"
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "193108596d7b413823aa47a17d016d266eac452ed37fb0f043306fafa1bfe3c4",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v2/right-1.png"
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "03923366aeff1ae6bd730214aa9d09786000b42a302424ef6de3f2d4d05f7398",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v2/right-2.png"
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "prompt": "back-prompt.txt",
+      "nativeSource": "back-raw.png",
+      "nativeSha256": "3635cb7699ae396d5b38e99267ab66200c365e7487745ac5f1cd05feca0471ac",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-1fc93d7b-7f1b-4141-aac9-822be5a90b7a.png",
+      "origin": "unchanged v1 native copied into v2 sibling",
+      "frames": [
+        {
+          "file": "back-0.png",
+          "sha256": "e77d84c5f93e21da6d56a8aa851a0e38da911179b7d7d383fdbd2342311c5739",
+          "exactApprovedNeutral": true,
+          "preColour": null
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "4489b31a0f4639924d81552a2fef4fc67a4937b7627cd031b52ae908d254091e",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v2/back-1.png"
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "698949f665d45967c04643e500952185b1e3644f972e05206f72cb642e0bcb25",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v2/back-2.png"
+        }
+      ]
+    }
+  ],
+  "frontCreativeHistory": [
+    {
+      "file": "front-raw-v1.png",
+      "sha256": "6f96974b13c267325f40a3d2b5f8f3dd85d2edb300bb27266dbc285b31828551",
+      "note": "v1 source before head correction"
+    },
+    {
+      "file": "front-raw-v2-initial.png",
+      "sha256": "e197970b154c742772ba243a95c6eced007f40254ab0e82a4ace9b157e54fa3d",
+      "prompt": "front-v2-prompt.txt",
+      "note": "straight-head initial v2"
+    },
+    {
+      "file": "front-raw-v2-phase1.png",
+      "sha256": "15e571e3a61b038dde88a047ffd39495136fc141bf2207aef53e6705f5c5ab8b",
+      "prompt": "front-phase-v2-prompt.txt",
+      "note": "first phase attempt"
+    },
+    {
+      "file": "front-raw.png",
+      "sha256": "a4bf983992e8916e7d72c09de8ea4aca68bb94c80bf9acd9590ac4830fd0f85a",
+      "prompt": "front-limb-guide-v2-prompt.txt",
+      "guide": "front-opposite-limb-guide.png",
+      "note": "selected centred gaze and opposite fist/boot phase"
+    }
+  ],
+  "frozenNeutralHashes": {
+    "front": "925f02edbd9642d8e7b1f2464f61f42ad3d5b777c31fd029c9807f18a8e951fc",
+    "left": "f01a047cefaa336d036b804dc4bda288701d7420cc833437376fc6a84cc17e8c",
+    "back": "e77d84c5f93e21da6d56a8aa851a0e38da911179b7d7d383fdbd2342311c5739"
+  },
+  "packedSheetSha256": "70ed64916706ff98c52041b47e75cacb59190774ecaebd8320d8d2d7cc9091d3",
+  "nativeMasterSha256": "60346368dc0951bf49738f5ea6b2dfc55e2c17f52e37fb91b913a925e448bb04",
+  "colourCorrection": "colour-correction.json",
+  "note": "Front head and gaze straight in every phase through whole-strip native edit, not a head splice. Grey armour/olive cloth/ivory trim/brown leather and bounded front face tone matching from direct-native pre-colour-v2 frames. Exact v1 files untouched."
+}

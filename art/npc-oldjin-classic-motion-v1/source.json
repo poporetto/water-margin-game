@@ -1,0 +1,41 @@
+{
+  "character": "npc-oldjin",
+  "standingPrefix": "oldjin",
+  "approved": "../npc-oldjin-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-oldjin-classic-v1/oldjin-original.png",
+      "bounds": {
+        "left": 168,
+        "top": 42,
+        "width": 337,
+        "height": 932
+      }
+    },
+    "left": {
+      "source": "../npc-oldjin-classic-v1/oldjin-original.png",
+      "bounds": {
+        "left": 635,
+        "top": 49,
+        "width": 235,
+        "height": 925
+      }
+    },
+    "back": {
+      "source": "../npc-oldjin-classic-v1/oldjin-original.png",
+      "bounds": {
+        "left": 1032,
+        "top": 48,
+        "width": 335,
+        "height": 926
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "2f3e059a66f7d41e6c96ee9cbbbb1e5a623f8fdb081ba5abd6169392aaa828df",
+    "left": "c8cd5612c71ae2d83cd5e0b9eda2af8b8ba680724f3bc8a216b228470924e0c2",
+    "back": "5ce1336363811136295e96acbdde550ade9a6dd74ce8c3a6ff23d7cd364d723d"
+  },
+  "standingSheetSHA256": "a6d47acb8bd39102b1fa8360942cb19308c017a01da7d0a802bb46bbf92acf02",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/oldjin-expressions.png"
+}

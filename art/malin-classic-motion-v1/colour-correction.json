@@ -1,0 +1,157 @@
+{
+  "authorization": "User-authorized scripted colour-only correction for entire batch",
+  "method": "Exclusive blue-robe mask with bounded same-direction neutral median offset; no geometry, skin, cream clouds, gold, alpha, transparent RGB or dark outline edits",
+  "script": "colour-correct.py",
+  "reference": "left-0.png",
+  "referenceBlueMedian": [
+    53.0,
+    94.0,
+    112.0
+  ],
+  "frames": [
+    {
+      "file": "front-1.png",
+      "before": "pre-colour/front-1.png",
+      "beforeSha256": "5960398487ff9e217f855f91916036d233b74b7c927fc024bb64957e5f983360",
+      "afterSha256": "5960398487ff9e217f855f91916036d233b74b7c927fc024bb64957e5f983360",
+      "beforeSource": "front-raw.png",
+      "changedPixels": 0,
+      "material": "none",
+      "channelOffset": [
+        0,
+        0,
+        0
+      ],
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "front-2.png",
+      "before": "pre-colour/front-2.png",
+      "beforeSha256": "b3931f5406b6f2b6c62e15cce9abafcb552c08625d5d14e6e14edb4c39c00589",
+      "afterSha256": "b3931f5406b6f2b6c62e15cce9abafcb552c08625d5d14e6e14edb4c39c00589",
+      "beforeSource": "front-raw.png",
+      "changedPixels": 0,
+      "material": "none",
+      "channelOffset": [
+        0,
+        0,
+        0
+      ],
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "left-1.png",
+      "before": "pre-colour/left-1.png",
+      "beforeSha256": "0db1428aacac87673b5521cd8a8a42dc3deb8138b479bd889999f1b9b1348949",
+      "afterSha256": "4a491b342e1fcce4bd11198093f232ad844871c657e2535bde30689a54c7ed7b",
+      "beforeSource": "left-raw.png",
+      "changedPixels": 2208,
+      "material": "blue robe",
+      "channelOffset": [
+        -8,
+        -11,
+        -12
+      ],
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "left-2.png",
+      "before": "pre-colour/left-2.png",
+      "beforeSha256": "14ca0d4157ef3b5fa5c4deb7d9ce3e5b308c1a352a99faa8852be34c34103505",
+      "afterSha256": "faf8b193330af0888cf896a010c50460232c0fec46002e02562d01a8d6386650",
+      "beforeSource": "left-raw.png",
+      "changedPixels": 2019,
+      "material": "blue robe",
+      "channelOffset": [
+        -5,
+        -8,
+        -12
+      ],
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "right-1.png",
+      "before": "pre-colour/right-1.png",
+      "beforeSha256": "61d70f6bdfeec972e9c949e840b3454e0bc591e5ace39f10a5ddcc9627c2d475",
+      "afterSha256": "61d70f6bdfeec972e9c949e840b3454e0bc591e5ace39f10a5ddcc9627c2d475",
+      "beforeSource": "right-raw.png",
+      "changedPixels": 0,
+      "material": "none",
+      "channelOffset": [
+        0,
+        0,
+        0
+      ],
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "right-2.png",
+      "before": "pre-colour/right-2.png",
+      "beforeSha256": "2dfcd217a2bd3eb0a97366a8baf3f033044ba8184421745f6d1f9f0a673ed620",
+      "afterSha256": "2dfcd217a2bd3eb0a97366a8baf3f033044ba8184421745f6d1f9f0a673ed620",
+      "beforeSource": "right-raw.png",
+      "changedPixels": 0,
+      "material": "none",
+      "channelOffset": [
+        0,
+        0,
+        0
+      ],
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "back-1.png",
+      "before": "pre-colour/back-1.png",
+      "beforeSha256": "84dce1a41296034bbb3dab0781645e3e5001263e9240a64051fd2eb9a0c09622",
+      "afterSha256": "84dce1a41296034bbb3dab0781645e3e5001263e9240a64051fd2eb9a0c09622",
+      "beforeSource": "back-raw.png",
+      "changedPixels": 0,
+      "material": "none",
+      "channelOffset": [
+        0,
+        0,
+        0
+      ],
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour/back-2.png",
+      "beforeSha256": "ad6276b40d59a53fbf12b7612a639fc30c8ff043f09df79bec1a8a1884a40cd3",
+      "afterSha256": "ad6276b40d59a53fbf12b7612a639fc30c8ff043f09df79bec1a8a1884a40cd3",
+      "beforeSource": "back-raw.png",
+      "changedPixels": 0,
+      "material": "none",
+      "channelOffset": [
+        0,
+        0,
+        0
+      ],
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "geometryUnchanged": true
+    }
+  ]
+}

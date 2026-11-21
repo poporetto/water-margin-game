@@ -1,0 +1,33 @@
+{
+  "character": "kongming",
+  "approved": "../kongming-classic-v1",
+  "native": {
+    "front": {
+      "source": "../kongming-classic-v1/kongming-original.png",
+      "bounds": {
+        "left": 280,
+        "top": 79,
+        "width": 340,
+        "height": 767
+      }
+    },
+    "left": {
+      "source": "../kongming-classic-v1/kongming-original.png",
+      "bounds": {
+        "left": 776,
+        "top": 79,
+        "width": 231,
+        "height": 768
+      }
+    },
+    "back": {
+      "source": "../kongming-classic-v1/kongming-original.png",
+      "bounds": {
+        "left": 1162,
+        "top": 79,
+        "width": 339,
+        "height": 768
+      }
+    }
+  }
+}

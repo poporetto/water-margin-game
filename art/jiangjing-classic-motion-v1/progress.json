@@ -1,0 +1,25 @@
+{
+  "character": "jiangjing",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "packed-reviewed",
+      "source": "front-raw.png"
+    },
+    "left": {
+      "status": "packed-reviewed",
+      "source": "left-raw.png"
+    },
+    "right": {
+      "status": "packed-reviewed",
+      "source": "right-raw.png"
+    },
+    "back": {
+      "status": "packed-reviewed",
+      "source": "back-raw.png"
+    }
+  },
+  "colourOnlyAuthorization": true,
+  "validation": "validation.json",
+  "review": "Strict front/left/right/back adult proportions, exact standing neutrals; front B opposite fist/sole, left and right B near shoulder connects to forward fist, rear alternating arms/soles, right neutral corrected to true right-facing profile. Olive/cream/brown materials checked."
+}

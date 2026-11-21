@@ -1,0 +1,33 @@
+{
+  "character": "xiangchong",
+  "approved": "../xiangchong-classic-v1",
+  "native": {
+    "front": {
+      "source": "../xiangchong-classic-v1/xiangchong-original.png",
+      "bounds": {
+        "left": 276,
+        "top": 73,
+        "width": 360,
+        "height": 761
+      }
+    },
+    "left": {
+      "source": "../xiangchong-classic-v1/xiangchong-original.png",
+      "bounds": {
+        "left": 783,
+        "top": 73,
+        "width": 248,
+        "height": 761
+      }
+    },
+    "back": {
+      "source": "../xiangchong-classic-v1/xiangchong-original.png",
+      "bounds": {
+        "left": 1147,
+        "top": 73,
+        "width": 361,
+        "height": 760
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "character": "gongwang",
+  "approved": "../gongwang-classic-v1",
+  "native": {
+    "front": {
+      "source": "../gongwang-classic-v1/gongwang-original.png",
+      "bounds": {
+        "left": 230,
+        "top": 57,
+        "width": 393,
+        "height": 786
+      }
+    },
+    "left": {
+      "source": "../gongwang-classic-v1/gongwang-original.png",
+      "bounds": {
+        "left": 772,
+        "top": 64,
+        "width": 250,
+        "height": 781
+      }
+    },
+    "back": {
+      "source": "../gongwang-classic-v1/gongwang-original.png",
+      "bounds": {
+        "left": 1154,
+        "top": 58,
+        "width": 390,
+        "height": 787
+      }
+    }
+  }
+}

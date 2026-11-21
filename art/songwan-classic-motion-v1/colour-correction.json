@@ -1,0 +1,1457 @@
+{
+  "authorization": "User authorized continuous scripted colour-only tone matching for the full Tong Wei walking batch",
+  "method": "Exclusive brown-robe and cream-trim masks in fixed anatomical bands; continuous bounded RGB quantile offsets from exact same-direction neutrals (left neutral for authored right); exact skin/alpha/transparent RGB/near-dark outlines/geometry",
+  "script": "colour-correct.py",
+  "preColourSource": "native packed motion-v1 frames",
+  "frames": [
+    {
+      "file": "front-1.png",
+      "before": "pre-colour/front-1.png",
+      "beforeSha256": "5d793447463d988cb04b2fd1cec970a903983721ed3e38ce50ec2e0aacb08a32",
+      "afterSha256": "58fe452c7e8896a5cc01595d8082c582ca78540cfa0a53438d87c696e7167658",
+      "beforeSource": "front-raw.png",
+      "changedPixels": 4556,
+      "materials": {
+        "brown_robe": {
+          "pixels": 2927,
+          "referencePixels": 3986,
+          "beforeRGB10_50_90": [
+            [
+              63,
+              43,
+              32
+            ],
+            [
+              118,
+              75,
+              54
+            ],
+            [
+              142,
+              89,
+              67
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              60,
+              41,
+              28
+            ],
+            [
+              87,
+              56,
+              39
+            ],
+            [
+              121,
+              76,
+              52
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              -2.9,
+              -1.6,
+              -3.3
+            ],
+            [
+              -25.4,
+              -15.6,
+              -12.3
+            ],
+            [
+              -17.2,
+              -10.7,
+              -12.3
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              60,
+              41,
+              29
+            ],
+            [
+              93,
+              59,
+              42
+            ],
+            [
+              125,
+              78,
+              55
+            ]
+          ],
+          "status": "adjusted"
+        },
+        "cream_trim": {
+          "pixels": 1629,
+          "referencePixels": 1186,
+          "beforeRGB10_50_90": [
+            [
+              205,
+              174,
+              154
+            ],
+            [
+              248,
+              222,
+              201
+            ],
+            [
+              253,
+              232,
+              216
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              174,
+              146,
+              122
+            ],
+            [
+              215,
+              191,
+              166
+            ],
+            [
+              224,
+              202,
+              179
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              -25.4,
+              -23.0,
+              -26.0
+            ],
+            [
+              -26.0,
+              -25.4,
+              -26.0
+            ],
+            [
+              -23.8,
+              -24.6,
+              -26.0
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              180,
+              151,
+              128
+            ],
+            [
+              222,
+              197,
+              175
+            ],
+            [
+              229,
+              207,
+              190
+            ]
+          ],
+          "status": "adjusted"
+        }
+      },
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "protectedSkinPreserved": true,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "front-2.png",
+      "before": "pre-colour/front-2.png",
+      "beforeSha256": "8f07d0a73f7fb309fa58fd77173ab69256cb5a3ebf1d13162cf561375405e71c",
+      "afterSha256": "bb6776d5c2f914850a7d63dea2a3dd053bc0d21f034a4d775ca5697afa3d044b",
+      "beforeSource": "front-raw.png",
+      "changedPixels": 4888,
+      "materials": {
+        "brown_robe": {
+          "pixels": 3211,
+          "referencePixels": 3986,
+          "beforeRGB10_50_90": [
+            [
+              61,
+              42,
+              32
+            ],
+            [
+              114,
+              74,
+              53
+            ],
+            [
+              142,
+              90,
+              67
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              60,
+              41,
+              28
+            ],
+            [
+              87,
+              56,
+              39
+            ],
+            [
+              121,
+              76,
+              52
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              -1.2,
+              -0.8,
+              -3.3
+            ],
+            [
+              -22.1,
+              -14.8,
+              -11.5
+            ],
+            [
+              -17.2,
+              -11.5,
+              -12.3
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              60,
+              41,
+              29
+            ],
+            [
+              92,
+              59,
+              42
+            ],
+            [
+              125,
+              79,
+              55
+            ]
+          ],
+          "status": "adjusted"
+        },
+        "cream_trim": {
+          "pixels": 1677,
+          "referencePixels": 1186,
+          "beforeRGB10_50_90": [
+            [
+              206,
+              177,
+              156
+            ],
+            [
+              248,
+              223,
+              203
+            ],
+            [
+              253,
+              232,
+              217
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              174,
+              146,
+              122
+            ],
+            [
+              215,
+              191,
+              166
+            ],
+            [
+              224,
+              202,
+              179
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              -26.0,
+              -25.4,
+              -26.0
+            ],
+            [
+              -26.0,
+              -26.0,
+              -26.0
+            ],
+            [
+              -23.8,
+              -24.6,
+              -26.0
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              180,
+              152,
+              130
+            ],
+            [
+              222,
+              197,
+              177
+            ],
+            [
+              229,
+              207,
+              191
+            ]
+          ],
+          "status": "adjusted"
+        }
+      },
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "protectedSkinPreserved": true,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "left-1.png",
+      "before": "pre-colour/left-1.png",
+      "beforeSha256": "815ca271312532ea2935d26a75c3462dc73ff139a709e2a2d869abfd84f7ab6c",
+      "afterSha256": "ace9cd4a6e453a11a61246e1bd804c978f71885caf88d12d4afab61e4278f590",
+      "beforeSource": "left-raw.png",
+      "changedPixels": 5368,
+      "materials": {
+        "brown_robe": {
+          "pixels": 4370,
+          "referencePixels": 3239,
+          "beforeRGB10_50_90": [
+            [
+              55,
+              41,
+              30
+            ],
+            [
+              94,
+              63,
+              46
+            ],
+            [
+              124,
+              82,
+              58
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              60,
+              40,
+              28
+            ],
+            [
+              101,
+              65,
+              44
+            ],
+            [
+              120,
+              77,
+              52
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              4.1,
+              -0.8,
+              -1.6
+            ],
+            [
+              5.7,
+              1.6,
+              -1.6
+            ],
+            [
+              -3.3,
+              -4.2,
+              -4.9
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              59,
+              40,
+              28
+            ],
+            [
+              100,
+              65,
+              44
+            ],
+            [
+              121,
+              78,
+              53
+            ]
+          ],
+          "status": "adjusted"
+        },
+        "cream_trim": {
+          "pixels": 998,
+          "referencePixels": 567,
+          "beforeRGB10_50_90": [
+            [
+              166,
+              138,
+              114
+            ],
+            [
+              216,
+              189,
+              166
+            ],
+            [
+              226,
+              201,
+              181
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              153,
+              124,
+              100
+            ],
+            [
+              209,
+              183,
+              157
+            ],
+            [
+              224,
+              199,
+              176
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              -11.0,
+              -11.5,
+              -11.5
+            ],
+            [
+              -5.7,
+              -4.9,
+              -7.4
+            ],
+            [
+              -1.6,
+              -1.6,
+              -4.1
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              155,
+              127,
+              103
+            ],
+            [
+              210,
+              184,
+              159
+            ],
+            [
+              224,
+              199,
+              177
+            ]
+          ],
+          "status": "adjusted"
+        }
+      },
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "protectedSkinPreserved": true,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "left-2.png",
+      "before": "pre-colour/left-2.png",
+      "beforeSha256": "967dcd3d27ea3ee596839d2735f4e5578c28d31ffb3786790de1b6348df61cf3",
+      "afterSha256": "ffe85665a8a2cdf1b4265bbf54c75ac19a527b09da70cf88ab3d4d9e912ee461",
+      "beforeSource": "left-raw.png",
+      "changedPixels": 5205,
+      "materials": {
+        "brown_robe": {
+          "pixels": 4037,
+          "referencePixels": 3239,
+          "beforeRGB10_50_90": [
+            [
+              53,
+              41,
+              30
+            ],
+            [
+              91,
+              61,
+              44
+            ],
+            [
+              125,
+              83,
+              58
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              60,
+              40,
+              28
+            ],
+            [
+              101,
+              65,
+              44
+            ],
+            [
+              120,
+              77,
+              52
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              5.7,
+              -0.8,
+              -1.6
+            ],
+            [
+              8.2,
+              3.3,
+              0.0
+            ],
+            [
+              -4.1,
+              -4.9,
+              -4.9
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              59,
+              40,
+              28
+            ],
+            [
+              99,
+              64,
+              44
+            ],
+            [
+              121,
+              78,
+              53
+            ]
+          ],
+          "status": "adjusted"
+        },
+        "cream_trim": {
+          "pixels": 1169,
+          "referencePixels": 567,
+          "beforeRGB10_50_90": [
+            [
+              156,
+              126,
+              105
+            ],
+            [
+              215,
+              190,
+              167
+            ],
+            [
+              227,
+              204,
+              184
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              153,
+              124,
+              100
+            ],
+            [
+              209,
+              183,
+              157
+            ],
+            [
+              224,
+              199,
+              176
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              -2.8,
+              -1.5,
+              -4.1
+            ],
+            [
+              -4.9,
+              -5.7,
+              -8.2
+            ],
+            [
+              -2.5,
+              -4.1,
+              -6.6
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              153,
+              125,
+              101
+            ],
+            [
+              210,
+              184,
+              159
+            ],
+            [
+              225,
+              200,
+              177
+            ]
+          ],
+          "status": "adjusted"
+        }
+      },
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "protectedSkinPreserved": true,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "right-0.png",
+      "before": "pre-colour/right-0.png",
+      "beforeSha256": "2f0ec2c15cd245386c5a6500ef1e56dfe5e09f6eeb9108a043e7ca5008415a60",
+      "afterSha256": "03eb3dcbf2ee7df93aab3f78c2dad8027b6a193e4e06fb55507fe0200bfa90a4",
+      "beforeSource": "right-raw.png",
+      "changedPixels": 3714,
+      "materials": {
+        "brown_robe": {
+          "pixels": 3033,
+          "referencePixels": 3239,
+          "beforeRGB10_50_90": [
+            [
+              71,
+              48,
+              32
+            ],
+            [
+              123,
+              74,
+              50
+            ],
+            [
+              148,
+              90,
+              60
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              60,
+              40,
+              28
+            ],
+            [
+              101,
+              65,
+              44
+            ],
+            [
+              120,
+              77,
+              52
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              -9.0,
+              -6.6,
+              -3.3
+            ],
+            [
+              -18.0,
+              -7.4,
+              -4.9
+            ],
+            [
+              -23.0,
+              -10.7,
+              -6.6
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              62,
+              41,
+              29
+            ],
+            [
+              105,
+              67,
+              45
+            ],
+            [
+              125,
+              79,
+              53
+            ]
+          ],
+          "status": "adjusted"
+        },
+        "cream_trim": {
+          "pixels": 681,
+          "referencePixels": 567,
+          "beforeRGB10_50_90": [
+            [
+              196,
+              162,
+              143
+            ],
+            [
+              238,
+              212,
+              192
+            ],
+            [
+              244,
+              220,
+              202
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              153,
+              124,
+              100
+            ],
+            [
+              209,
+              183,
+              157
+            ],
+            [
+              224,
+              199,
+              176
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              -26.0,
+              -26.0,
+              -26.0
+            ],
+            [
+              -23.8,
+              -23.8,
+              -26.0
+            ],
+            [
+              -16.4,
+              -17.2,
+              -21.3
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              170,
+              136,
+              117
+            ],
+            [
+              214,
+              188,
+              166
+            ],
+            [
+              228,
+              203,
+              181
+            ]
+          ],
+          "status": "adjusted"
+        }
+      },
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "protectedSkinPreserved": true,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "right-1.png",
+      "before": "pre-colour/right-1.png",
+      "beforeSha256": "5d7067598e06b04684678fd480cd59364daec4540697e94dd25571f4b68b953c",
+      "afterSha256": "b6507294d3b5a388e865f3fade743134a35114ff796ab710efa0727885c0ec5c",
+      "beforeSource": "right-raw.png",
+      "changedPixels": 4849,
+      "materials": {
+        "brown_robe": {
+          "pixels": 3654,
+          "referencePixels": 3239,
+          "beforeRGB10_50_90": [
+            [
+              66,
+              46,
+              32
+            ],
+            [
+              126,
+              76,
+              52
+            ],
+            [
+              149,
+              91,
+              61
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              60,
+              40,
+              28
+            ],
+            [
+              101,
+              65,
+              44
+            ],
+            [
+              120,
+              77,
+              52
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              -4.9,
+              -4.9,
+              -3.3
+            ],
+            [
+              -20.5,
+              -9.0,
+              -6.6
+            ],
+            [
+              -23.8,
+              -11.5,
+              -7.4
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              61,
+              41,
+              29
+            ],
+            [
+              106,
+              67,
+              45
+            ],
+            [
+              125,
+              80,
+              54
+            ]
+          ],
+          "status": "adjusted"
+        },
+        "cream_trim": {
+          "pixels": 1195,
+          "referencePixels": 567,
+          "beforeRGB10_50_90": [
+            [
+              194,
+              162,
+              143
+            ],
+            [
+              238,
+              212,
+              191
+            ],
+            [
+              244,
+              221,
+              202
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              153,
+              124,
+              100
+            ],
+            [
+              209,
+              183,
+              157
+            ],
+            [
+              224,
+              199,
+              176
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              -26.0,
+              -26.0,
+              -26.0
+            ],
+            [
+              -23.8,
+              -23.8,
+              -26.0
+            ],
+            [
+              -16.4,
+              -18.0,
+              -21.3
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              168,
+              136,
+              117
+            ],
+            [
+              214,
+              188,
+              165
+            ],
+            [
+              228,
+              203,
+              181
+            ]
+          ],
+          "status": "adjusted"
+        }
+      },
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "protectedSkinPreserved": true,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "right-2.png",
+      "before": "pre-colour/right-2.png",
+      "beforeSha256": "b088902b17ce671e9edf3c5a341db0560aa84b133a31dfea9084a8459f475dd4",
+      "afterSha256": "3e01c6afb8475781bfe037ab1e44cd6c9da2909433cd5597feae11f66540108a",
+      "beforeSource": "right-raw.png",
+      "changedPixels": 4807,
+      "materials": {
+        "brown_robe": {
+          "pixels": 3504,
+          "referencePixels": 3239,
+          "beforeRGB10_50_90": [
+            [
+              64,
+              44,
+              30
+            ],
+            [
+              123,
+              74,
+              51
+            ],
+            [
+              149,
+              90,
+              60
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              60,
+              40,
+              28
+            ],
+            [
+              101,
+              65,
+              44
+            ],
+            [
+              120,
+              77,
+              52
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              -3.3,
+              -3.3,
+              -1.6
+            ],
+            [
+              -18.0,
+              -7.4,
+              -5.7
+            ],
+            [
+              -23.8,
+              -10.7,
+              -6.6
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              61,
+              41,
+              28
+            ],
+            [
+              105,
+              67,
+              45
+            ],
+            [
+              125,
+              79,
+              53
+            ]
+          ],
+          "status": "adjusted"
+        },
+        "cream_trim": {
+          "pixels": 1303,
+          "referencePixels": 567,
+          "beforeRGB10_50_90": [
+            [
+              190,
+              155,
+              137
+            ],
+            [
+              236,
+              209,
+              190
+            ],
+            [
+              243,
+              220,
+              201
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              153,
+              124,
+              100
+            ],
+            [
+              209,
+              183,
+              157
+            ],
+            [
+              224,
+              199,
+              176
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              -26.0,
+              -25.4,
+              -26.0
+            ],
+            [
+              -22.1,
+              -21.3,
+              -26.0
+            ],
+            [
+              -15.6,
+              -17.2,
+              -20.5
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              164,
+              130,
+              111
+            ],
+            [
+              214,
+              188,
+              164
+            ],
+            [
+              227,
+              203,
+              180
+            ]
+          ],
+          "status": "adjusted"
+        }
+      },
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "protectedSkinPreserved": true,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "back-1.png",
+      "before": "pre-colour/back-1.png",
+      "beforeSha256": "8241f73782b58def7f24b923f12c76ddf85ba59921c8fdc2e7c80e6548169d96",
+      "afterSha256": "319461ab31120ca54849b8a4f7630ee25e6c8d84480a41ac6a35e2c3af528a9a",
+      "beforeSource": "back-raw.png",
+      "changedPixels": 5439,
+      "materials": {
+        "brown_robe": {
+          "pixels": 4846,
+          "referencePixels": 5480,
+          "beforeRGB10_50_90": [
+            [
+              63,
+              43,
+              31
+            ],
+            [
+              98,
+              63,
+              44
+            ],
+            [
+              137,
+              86,
+              59
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              61,
+              41,
+              28
+            ],
+            [
+              87,
+              56,
+              40
+            ],
+            [
+              124,
+              78,
+              52
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              -1.6,
+              -1.6,
+              -2.5
+            ],
+            [
+              -9.0,
+              -5.7,
+              -3.3
+            ],
+            [
+              -10.7,
+              -6.6,
+              -5.7
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              61,
+              41,
+              29
+            ],
+            [
+              89,
+              57,
+              41
+            ],
+            [
+              126,
+              79,
+              53
+            ]
+          ],
+          "status": "adjusted"
+        },
+        "cream_trim": {
+          "pixels": 593,
+          "referencePixels": 334,
+          "beforeRGB10_50_90": [
+            [
+              176,
+              150,
+              129
+            ],
+            [
+              217,
+              189,
+              167
+            ],
+            [
+              229,
+              205,
+              185
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              163,
+              140,
+              115
+            ],
+            [
+              208,
+              182,
+              157
+            ],
+            [
+              219,
+              196,
+              173
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              -10.4,
+              -8.0,
+              -11.5
+            ],
+            [
+              -7.4,
+              -5.7,
+              -8.2
+            ],
+            [
+              -8.2,
+              -7.4,
+              -9.8
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              166,
+              142,
+              118
+            ],
+            [
+              210,
+              183,
+              159
+            ],
+            [
+              221,
+              198,
+              175
+            ]
+          ],
+          "status": "adjusted"
+        }
+      },
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "protectedSkinPreserved": true,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour/back-2.png",
+      "beforeSha256": "3f80d40e73acd135ae4b4512fe0d69939dc2d59b65b40ab31ad949b6ecf2bccb",
+      "afterSha256": "9585d19cdf34538b784ec1a384cb74e2d7c0f14b48aab3c4ea4b8a6ecc5c4061",
+      "beforeSource": "back-raw.png",
+      "changedPixels": 5703,
+      "materials": {
+        "brown_robe": {
+          "pixels": 5141,
+          "referencePixels": 5480,
+          "beforeRGB10_50_90": [
+            [
+              62,
+              43,
+              31
+            ],
+            [
+              97,
+              63,
+              44
+            ],
+            [
+              137,
+              85,
+              59
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              61,
+              41,
+              28
+            ],
+            [
+              87,
+              56,
+              40
+            ],
+            [
+              124,
+              78,
+              52
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              -0.8,
+              -1.6,
+              -2.5
+            ],
+            [
+              -8.2,
+              -5.7,
+              -3.3
+            ],
+            [
+              -10.7,
+              -5.7,
+              -5.7
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              61,
+              41,
+              29
+            ],
+            [
+              89,
+              57,
+              41
+            ],
+            [
+              126,
+              79,
+              53
+            ]
+          ],
+          "status": "adjusted"
+        },
+        "cream_trim": {
+          "pixels": 562,
+          "referencePixels": 334,
+          "beforeRGB10_50_90": [
+            [
+              185,
+              157,
+              135
+            ],
+            [
+              217,
+              189,
+              167
+            ],
+            [
+              227,
+              203,
+              184
+            ]
+          ],
+          "referenceRGB10_50_90": [
+            [
+              163,
+              140,
+              115
+            ],
+            [
+              208,
+              182,
+              157
+            ],
+            [
+              219,
+              196,
+              173
+            ]
+          ],
+          "appliedOffset10_50_90": [
+            [
+              -17.8,
+              -13.7,
+              -16.5
+            ],
+            [
+              -7.4,
+              -5.7,
+              -8.2
+            ],
+            [
+              -6.6,
+              -5.7,
+              -9.0
+            ]
+          ],
+          "afterRGB10_50_90": [
+            [
+              167,
+              143,
+              119
+            ],
+            [
+              210,
+              183,
+              159
+            ],
+            [
+              220,
+              197,
+              175
+            ]
+          ],
+          "status": "adjusted"
+        }
+      },
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "darkOutlinesPreserved": true,
+      "protectedSkinPreserved": true,
+      "geometryUnchanged": true
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "character": "muchun",
+  "approved": "../muchun-classic-v1",
+  "native": {
+    "front": {
+      "source": "../muchun-classic-v1/muchun-original.png",
+      "bounds": {
+        "left": 308,
+        "top": 83,
+        "width": 291,
+        "height": 735
+      }
+    },
+    "left": {
+      "source": "../muchun-classic-v1/muchun-original.png",
+      "bounds": {
+        "left": 774,
+        "top": 82,
+        "width": 236,
+        "height": 736
+      }
+    },
+    "back": {
+      "source": "../muchun-classic-v1/muchun-original.png",
+      "bounds": {
+        "left": 1175,
+        "top": 83,
+        "width": 291,
+        "height": 734
+      }
+    }
+  }
+}

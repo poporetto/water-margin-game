@@ -1,0 +1,41 @@
+{
+  "character": "zhengtu",
+  "status": "packed-review-ready",
+  "method": "Read-only raw RGBA samples, source-tuple verification and sharp alpha composites of unchanged packed turnaround on actual assets/backgrounds/interior.png and #b8d5c2.",
+  "finding": "No visible haze or rectangles in either composite. Viewer dark rectangles were hidden RGB in transparent pixels, not a defect. Do not regenerate or strip alpha.",
+  "visualChecks": {
+    "frontStraight": true,
+    "leftTrueProfile": true,
+    "backDirect": true,
+    "identityAndCostumeConsistent": true,
+    "originalClassicAdultProportions": true,
+    "noVisibleHazeOnGameBackground": true,
+    "noVisibleHazeOnPaleBackground": true
+  },
+  "composites": [
+    "/private/tmp/zhengtu-game-alpha-review.png",
+    "/private/tmp/zhengtu-flat-alpha-review.png"
+  ],
+  "sourceRGBAAudit": [
+    {
+      "direction": "front",
+      "visiblePixelCount": 17715,
+      "allVisibleRGBATuplesInNative": true,
+      "sha256": "e56baf600f3f93d432d33fabf709861b8ad3d66cffdf9530d6e21e5c0cca7555"
+    },
+    {
+      "direction": "left",
+      "visiblePixelCount": 12984,
+      "allVisibleRGBATuplesInNative": true,
+      "sha256": "2d716c000fa9e113e9b16c5841d08a4b6d219ed55f8fa04f8e903438b3d2d879"
+    },
+    {
+      "direction": "back",
+      "visiblePixelCount": 18048,
+      "allVisibleRGBATuplesInNative": true,
+      "sha256": "e474e60bc1560a4be0230c225a8eec61813c6aa69d773f31b0141b4ab1c35d90"
+    }
+  ],
+  "preservedExistingPNGHashes": true,
+  "review": "Worker passed; pending independent parent review. Not approved or installed."
+}

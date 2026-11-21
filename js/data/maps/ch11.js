@@ -43,6 +43,7 @@
   g.scatter('T', 0.04, 421, '.', [1, 1, 46, 37]);
   L.clearAround(g, ':', 'T', '.'); L.clearAround(g, '=', 'T', '.');
   WM.defMap('jizhou_n', { name: 'Jizhou', theme: 'autumn', music: 'town_jizhou', rows: g.rows(), spawn: [23, 37], battleBg: 'town',
+    buildingArt: [{ x: 30, y: temple.y - 4, w: 12, h: 5, roofOverhang: 1, sheet: 'regionalBuddhaHall' }],
     exits: [WM.toWorld('jizhou_n', 22, 39, 3, 1)] });
   var gi = L.grid(58, 11, 'x');
   var gR = { yang: gi.room(1, 1, 14, 9), tavern: gi.room(16, 1, 11, 8), temple: gi.room(28, 1, 14, 10, { floor: 'N' }), lodge: gi.room(43, 1, 9, 7), prefect: gi.room(53, 1, 4, 5, { floor: 'N' }) };

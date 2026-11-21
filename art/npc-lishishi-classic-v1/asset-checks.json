@@ -1,0 +1,55 @@
+{
+  "id": "npc-lishishi",
+  "name": "Li Shishi",
+  "nativeSource": "lishishi-original.png",
+  "nativeSha256": "05df617fca98f588e36bfb72d9d20adf9a7bef5ca197e90f47fbac97bff8cab9",
+  "promptSha256": "e6ba2d1416d82c1069f66d40bbc330255e1b51e598e38caafac05cded13d6c93",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "lishishi-front.png",
+      "sha256": "fb7fcb58be9929d4dd4e2d511a9eb4261c27d0106c33912e7f35e2a924aae33d",
+      "bounds": [
+        56,
+        39,
+        134,
+        254
+      ],
+      "visiblePixels": 11535
+    },
+    {
+      "facing": "left",
+      "file": "lishishi-left.png",
+      "sha256": "3cddb524318feabdfe2ec5023786fa6274da0167338d1d91b8f90e0739a359d1",
+      "bounds": [
+        67,
+        39,
+        124,
+        254
+      ],
+      "visiblePixels": 8941
+    },
+    {
+      "facing": "back",
+      "file": "lishishi-back.png",
+      "sha256": "120dd4cfb56bb58317c4e3aab1797f50e6acfc9ff3293a9d7372bc6eebab6c17",
+      "bounds": [
+        57,
+        39,
+        134,
+        254
+      ],
+      "visiblePixels": 11349
+    }
+  ],
+  "sheetSha256": "ea91195e0248948d5d53e05a1d7440769afa6348737fc78eefa06ee7726e8b93",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

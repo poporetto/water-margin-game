@@ -1,0 +1,357 @@
+{
+  "authorization": "User explicitly authorized colour-only correction for Tong Wei through Zhou Tong walking batch on 1 November 2026",
+  "sourceMaster": "Uncorrected direct-native exports saved in pre-colour-v1/",
+  "frames": [
+    {
+      "file": "front-1.png",
+      "before": "pre-colour-v1/front-1.png",
+      "beforeSha256": "748d4f3568d582a2862f22d0950bb24ad734298811a3a88fd71d55087393c55c",
+      "afterSha256": "fc4fd1e544863c587c009c02a6e807e89f97ae7a8de6fc16436e5406d2a6da0d",
+      "material": "warm ivory trim and muted brick red robe by direction",
+      "transform": {
+        "method": "continuous exclusive red/cream material-weighted gain and bounded woven-gold highlight gain",
+        "brown": [
+          1,
+          1,
+          1
+        ],
+        "cream": [
+          1,
+          1,
+          1
+        ],
+        "redGain": 0.92,
+        "redContrast": 0,
+        "goldHighlightGain": "0.97 to 0.89 by source luma",
+        "mask": "opaque muted brick red and warm ivory materials in y=50..198; front/back woven gold band x=68..122 y=105..198; face/hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3125,
+      "weightedPixels": {
+        "brown": 118,
+        "cream": 727,
+        "red": 1508,
+        "gold": 1026
+      },
+      "protectedCounts": {
+        "transparent": 33826,
+        "dark": 6160
+      }
+    },
+    {
+      "file": "front-2.png",
+      "before": "pre-colour-v1/front-2.png",
+      "beforeSha256": "8709a6d9b0b2bcd770e9a2180e360a2e581555051655daaa7d2575f0efcdd183",
+      "afterSha256": "35b801f0a6f1b241e44055b874e8bfdcf5d077d1dcab16f25e30c5762024b79a",
+      "material": "warm ivory trim and muted brick red robe by direction",
+      "transform": {
+        "method": "continuous exclusive red/cream material-weighted gain and bounded woven-gold highlight gain",
+        "brown": [
+          1,
+          1,
+          1
+        ],
+        "cream": [
+          1,
+          1,
+          1
+        ],
+        "redGain": 0.92,
+        "redContrast": 0,
+        "goldHighlightGain": "0.97 to 0.89 by source luma",
+        "mask": "opaque muted brick red and warm ivory materials in y=50..198; front/back woven gold band x=68..122 y=105..198; face/hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3095,
+      "weightedPixels": {
+        "brown": 129,
+        "cream": 766,
+        "red": 1460,
+        "gold": 1032
+      },
+      "protectedCounts": {
+        "transparent": 33913,
+        "dark": 5961
+      }
+    },
+    {
+      "file": "left-1.png",
+      "before": "pre-colour-v1/left-1.png",
+      "beforeSha256": "374d6b73130c1633dd1cfb326a48285eeab1ed3d38bba5dfbc46a6058fca056f",
+      "afterSha256": "b6c385983347d196f7882a54a140cfc6295538efede03ec3d06d8f555315ba95",
+      "material": "warm ivory trim and muted brick red robe by direction",
+      "transform": {
+        "method": "continuous exclusive red/cream material-weighted gain and bounded woven-gold highlight gain",
+        "brown": [
+          1,
+          1,
+          1
+        ],
+        "cream": [
+          0.95,
+          0.94,
+          0.92
+        ],
+        "redGain": 0.94,
+        "redContrast": 0,
+        "goldHighlightGain": null,
+        "mask": "opaque muted brick red and warm ivory materials in y=50..198; front/back woven gold band x=68..122 y=105..198; face/hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3544,
+      "weightedPixels": {
+        "brown": 69,
+        "cream": 661,
+        "red": 2244,
+        "gold": 0
+      },
+      "protectedCounts": {
+        "transparent": 33272,
+        "dark": 5845
+      }
+    },
+    {
+      "file": "left-2.png",
+      "before": "pre-colour-v1/left-2.png",
+      "beforeSha256": "7c5c6d8bf719de98f6da5b65258355b67029d8c1ffd32a14b361d5840972b566",
+      "afterSha256": "97870d8fb9fdac721355d08147fdc999774c9605b0233e9a71e8b762a5da9ee7",
+      "material": "warm ivory trim and muted brick red robe by direction",
+      "transform": {
+        "method": "continuous exclusive red/cream material-weighted gain and bounded woven-gold highlight gain",
+        "brown": [
+          1,
+          1,
+          1
+        ],
+        "cream": [
+          0.95,
+          0.94,
+          0.92
+        ],
+        "redGain": 0.94,
+        "redContrast": 0,
+        "goldHighlightGain": null,
+        "mask": "opaque muted brick red and warm ivory materials in y=50..198; front/back woven gold band x=68..122 y=105..198; face/hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3344,
+      "weightedPixels": {
+        "brown": 75,
+        "cream": 606,
+        "red": 2138,
+        "gold": 0
+      },
+      "protectedCounts": {
+        "transparent": 33971,
+        "dark": 5458
+      }
+    },
+    {
+      "file": "right-0.png",
+      "before": "pre-colour-v1/right-0.png",
+      "beforeSha256": "9289451f68585bfa29c7125717443c8b4c86c197fdbfed8641b21c2eabed2d25",
+      "afterSha256": "4e1936c8bd090fc04f772289bee38f922cb32f51733823369da94217c5e8406d",
+      "material": "warm ivory trim and muted brick red robe by direction",
+      "transform": {
+        "method": "continuous exclusive red/cream material-weighted gain and bounded woven-gold highlight gain",
+        "brown": [
+          1,
+          1,
+          1
+        ],
+        "cream": [
+          0.95,
+          0.92,
+          0.87
+        ],
+        "redGain": 0.97,
+        "redContrast": 0,
+        "goldHighlightGain": null,
+        "mask": "opaque muted brick red and warm ivory materials in y=50..198; front/back woven gold band x=68..122 y=105..198; face/hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 1792,
+      "weightedPixels": {
+        "brown": 62,
+        "cream": 503,
+        "red": 1090,
+        "gold": 0
+      },
+      "protectedCounts": {
+        "transparent": 36907,
+        "dark": 4635
+      }
+    },
+    {
+      "file": "right-1.png",
+      "before": "pre-colour-v1/right-1.png",
+      "beforeSha256": "8fd2cad1ea8ca73439770c2960922445486daf50faa2cc7432823a06b874123c",
+      "afterSha256": "7fdea3b9982d7e0e72487ddbf7a527637ef9807e433d090cd85731d6edca0ab0",
+      "material": "warm ivory trim and muted brick red robe by direction",
+      "transform": {
+        "method": "continuous exclusive red/cream material-weighted gain and bounded woven-gold highlight gain",
+        "brown": [
+          1,
+          1,
+          1
+        ],
+        "cream": [
+          0.95,
+          0.92,
+          0.87
+        ],
+        "redGain": 0.97,
+        "redContrast": 0,
+        "goldHighlightGain": null,
+        "mask": "opaque muted brick red and warm ivory materials in y=50..198; front/back woven gold band x=68..122 y=105..198; face/hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 2282,
+      "weightedPixels": {
+        "brown": 89,
+        "cream": 678,
+        "red": 1339,
+        "gold": 0
+      },
+      "protectedCounts": {
+        "transparent": 33284,
+        "dark": 5743
+      }
+    },
+    {
+      "file": "right-2.png",
+      "before": "pre-colour-v1/right-2.png",
+      "beforeSha256": "047e9c8c197bc456a6647caa2ab0e00ac84b1f2a080f95d6021fce08f238a659",
+      "afterSha256": "35c4e2c86736d49b6b264476b3eda72b43136ff3fd8248c4807dcfe4e53ba167",
+      "material": "warm ivory trim and muted brick red robe by direction",
+      "transform": {
+        "method": "continuous exclusive red/cream material-weighted gain and bounded woven-gold highlight gain",
+        "brown": [
+          1,
+          1,
+          1
+        ],
+        "cream": [
+          0.95,
+          0.92,
+          0.87
+        ],
+        "redGain": 0.97,
+        "redContrast": 0,
+        "goldHighlightGain": null,
+        "mask": "opaque muted brick red and warm ivory materials in y=50..198; front/back woven gold band x=68..122 y=105..198; face/hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 2311,
+      "weightedPixels": {
+        "brown": 81,
+        "cream": 696,
+        "red": 1366,
+        "gold": 0
+      },
+      "protectedCounts": {
+        "transparent": 33987,
+        "dark": 5775
+      }
+    },
+    {
+      "file": "back-1.png",
+      "before": "pre-colour-v1/back-1.png",
+      "beforeSha256": "581825cba6823c64e0583d941737f9d78f0ed2166c8f6814ed409238349742ca",
+      "afterSha256": "0028fd0365abe99afdf2137e9f62c9469ef7ec628474e77b0bd345d82c128f18",
+      "material": "warm ivory trim and muted brick red robe by direction",
+      "transform": {
+        "method": "continuous exclusive red/cream material-weighted gain and bounded woven-gold highlight gain",
+        "brown": [
+          1,
+          1,
+          1
+        ],
+        "cream": [
+          1,
+          1,
+          1
+        ],
+        "redGain": 1,
+        "redContrast": 0.3,
+        "goldHighlightGain": "0.97 to 0.89 by source luma",
+        "mask": "opaque muted brick red and warm ivory materials in y=50..198; front/back woven gold band x=68..122 y=105..198; face/hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 4764,
+      "weightedPixels": {
+        "brown": 73,
+        "cream": 497,
+        "red": 2765,
+        "gold": 1151
+      },
+      "protectedCounts": {
+        "transparent": 32784,
+        "dark": 6198
+      }
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour-v1/back-2.png",
+      "beforeSha256": "0c0496ce3889217c0bc8a212cee24e9f6e64780c55bb0c3ee6604ddca8beadb4",
+      "afterSha256": "067a10a12c1c0ef2470f25016f9b85d0a83ecbe81191d33b003f154a06dbc177",
+      "material": "warm ivory trim and muted brick red robe by direction",
+      "transform": {
+        "method": "continuous exclusive red/cream material-weighted gain and bounded woven-gold highlight gain",
+        "brown": [
+          1,
+          1,
+          1
+        ],
+        "cream": [
+          1,
+          1,
+          1
+        ],
+        "redGain": 1,
+        "redContrast": 0.3,
+        "goldHighlightGain": "0.97 to 0.89 by source luma",
+        "mask": "opaque muted brick red and warm ivory materials in y=50..198; front/back woven gold band x=68..122 y=105..198; face/hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 5051,
+      "weightedPixels": {
+        "brown": 67,
+        "cream": 529,
+        "red": 2874,
+        "gold": 1218
+      },
+      "protectedCounts": {
+        "transparent": 32773,
+        "dark": 5912
+      }
+    }
+  ]
+}

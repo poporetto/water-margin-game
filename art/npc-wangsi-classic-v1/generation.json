@@ -1,0 +1,14 @@
+{
+  "character": "npc-wangsi",
+  "name": "Wang Si",
+  "method": "built-in imagegen, whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1ca51-7ce2-79e0-a7db-9d2d38022e11/exec-f4354586-161c-4c1d-98d6-232f1feb1f84.png",
+  "nativeSource": "npc-wangsi-original.png",
+  "nativeSha256": "0383b615bdb1b5a4fbed17d7cb8bb33493d8299d247017be49aaa4bd5962b4b1",
+  "portraitReference": "assets/portraits/wangsi-expressions.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral, technically extracted to /private/tmp/songjiang-neutral-actual.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "descriptionSource": "js/data/story/ch01_ninedragons.js",
+  "status": "review candidate; no approval or production installation"
+}

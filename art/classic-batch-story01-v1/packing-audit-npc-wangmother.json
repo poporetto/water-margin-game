@@ -1,0 +1,34 @@
+{
+  "method": "One nearest-neighbour reduction from directional native PNG, RGBA byte-copy packing, no quantization",
+  "records": [
+    {
+      "id": "npc-wangmother",
+      "sourceSha256": "9c26cb946d3cf82d748d1dcd0ba444902b65f20a7831d0eb75997a05dda9e7c1",
+      "prompt": "prompt-v1.txt",
+      "promptSha256": "834eea012166eba4de6efb5a1655538002432b38b00973656266c840a98b5bb2",
+      "frames": [
+        {
+          "direction": "front",
+          "sha256": "d7b679fd11a9ef261f91bbfa7d08286ec6b36a2d14a074c8cf4f4bec4be99833",
+          "nativeSource": "npc-wangmother-original.png",
+          "nativeSHA256": "9c26cb946d3cf82d748d1dcd0ba444902b65f20a7831d0eb75997a05dda9e7c1",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "left",
+          "sha256": "5ba3ac8adff09cf276bb24af40dbed89340f4338ce646aaac809a68f786a0a86",
+          "nativeSource": "npc-wangmother-original.png",
+          "nativeSHA256": "9c26cb946d3cf82d748d1dcd0ba444902b65f20a7831d0eb75997a05dda9e7c1",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "back",
+          "sha256": "fb833a271b65032347087333b08488b38ce4472b96e1e8aab90ba2d982229990",
+          "nativeSource": "npc-wangmother-original.png",
+          "nativeSHA256": "9c26cb946d3cf82d748d1dcd0ba444902b65f20a7831d0eb75997a05dda9e7c1",
+          "allVisibleRGBAFromNative": true
+        }
+      ]
+    }
+  ]
+}

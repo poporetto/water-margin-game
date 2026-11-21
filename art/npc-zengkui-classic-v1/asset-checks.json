@@ -1,0 +1,55 @@
+{
+  "id": "npc-zengkui",
+  "name": "Zeng Kui",
+  "nativeSource": "zengkui-original.png",
+  "nativeSha256": "8ef052e196d4568881a433b6536ed4f4b0ea42f63ddd4c0e448d18ca01ea7a39",
+  "promptSha256": "e195f79a5f5f92af67a691a7cebff64d30af42f7662e45febb065c3345067366",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "zengkui-front.png",
+      "sha256": "97f95ca9a1f7ec86768d8477d5244ea5afb750e97c255329ffb09f723915a968",
+      "bounds": [
+        52,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 13145
+    },
+    {
+      "facing": "left",
+      "file": "zengkui-left.png",
+      "sha256": "dfb2ecdf669a1578d2d5a73225eac46d13f71a7f223fb3f9a9b5474cf86b4558",
+      "bounds": [
+        61,
+        39,
+        130,
+        254
+      ],
+      "visiblePixels": 11031
+    },
+    {
+      "facing": "back",
+      "file": "zengkui-back.png",
+      "sha256": "ec7408345c2af7c9610a27f5e5c18f6116c126247bd8761e4911f2ed329abb0a",
+      "bounds": [
+        54,
+        41,
+        137,
+        254
+      ],
+      "visiblePixels": 13082
+    }
+  ],
+  "sheetSha256": "5de06d03a3fc280daab75c32a45652c97395fd94773c216edb3e47b28e035a1d",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

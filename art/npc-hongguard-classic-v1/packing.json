@@ -1,0 +1,43 @@
+{
+  "scale": 0.2979310344827586,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "npc-hongguard",
+      "source": "npc-hongguard-original.png",
+      "bounds": [
+        {
+          "left": 300,
+          "top": 80,
+          "width": 286,
+          "height": 723
+        },
+        {
+          "left": 758,
+          "top": 80,
+          "width": 231,
+          "height": 724
+        },
+        {
+          "left": 1188,
+          "top": 80,
+          "width": 285,
+          "height": 725
+        }
+      ],
+      "sourceSize": [
+        1774,
+        887
+      ]
+    }
+  ]
+}

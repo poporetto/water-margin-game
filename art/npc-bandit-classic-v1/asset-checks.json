@@ -1,0 +1,55 @@
+{
+  "id": "npc-bandit",
+  "name": "Bandit",
+  "nativeSource": "bandit-original.png",
+  "nativeSha256": "09cd481cba287fd9465c9c41780723bfcee6e52f9e0d0987047473ad32f54403",
+  "promptSha256": "cdb8483c5d0b63f489d3a7447dedbeca92444482dbdf16bb19aef574a26c2213",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "bandit-front.png",
+      "sha256": "97d7dd18d63a4fe3cd02439ee4add8a0cbc0085a5f63181ba66903a698bf6176",
+      "bounds": [
+        55,
+        42,
+        136,
+        254
+      ],
+      "visiblePixels": 11454
+    },
+    {
+      "facing": "left",
+      "file": "bandit-left.png",
+      "sha256": "222c7e2a511702d7e02a66518bd187fa14f0d2411e0128b9113c0e1e692e00ab",
+      "bounds": [
+        66,
+        39,
+        124,
+        254
+      ],
+      "visiblePixels": 8780
+    },
+    {
+      "facing": "back",
+      "file": "bandit-back.png",
+      "sha256": "a8d4eefb0ad064b98ec946c2e99c6fdf00f760d158348b7245aaacfeffe03685",
+      "bounds": [
+        55,
+        40,
+        135,
+        254
+      ],
+      "visiblePixels": 11204
+    }
+  ],
+  "sheetSha256": "aadbf5916927116678088cff1d321d0c51081bf325e165d72cf8e270d971a868",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

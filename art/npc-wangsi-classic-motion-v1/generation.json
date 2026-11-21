@@ -1,0 +1,51 @@
+{
+  "character": "npc-wangsi",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-wangsi-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "a91ddf699a7b9d1c4338201b9dfef40a3a2e31806d6f187922d323f3c2bcf16a"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "f4d78871550eb76244c4e5025ad2877f030c391864e4b7478420ecdd6c48b0f5"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "bbfaaa9532c16adaba766dd93c0ac97d678acc6145c84eea094baead2278376a"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "fb8a47f8eb4c29a5048dd0ee4727d248f480ed7953cab2822ed77d410cc6c9b4"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-wangsi-walking.png",
+    "sha256": "1c91202e59f1b9f6e575e1b604038b2949e8c534fdd9a23cc1dfb62c6c285d7f"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-wangsi-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "rightNeutralCorrection": {
+    "prompt": "right-neutral-correction-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-neutral-correction.png"
+  }
+}

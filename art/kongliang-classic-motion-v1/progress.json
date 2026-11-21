@@ -1,0 +1,25 @@
+{
+  "character": "kongliang",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "packed-reviewed",
+      "source": "front-raw.png"
+    },
+    "left": {
+      "status": "packed-reviewed",
+      "source": "left-raw.png"
+    },
+    "right": {
+      "status": "packed-reviewed",
+      "source": "right-raw.png"
+    },
+    "back": {
+      "status": "packed-reviewed",
+      "source": "back-raw.png"
+    }
+  },
+  "colourOnlyAuthorization": false,
+  "validation": "validation.json",
+  "review": "Front A/B opposite arms and boots; side B near arms corrected to travel forward with alternate leg depth; rear B correct opposing sole and arm. Strict face directions and adult torso/head proportions compared with frozen standing neutrals."
+}

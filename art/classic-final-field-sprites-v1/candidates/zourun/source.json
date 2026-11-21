@@ -1,0 +1,44 @@
+{
+  "character": "zourun",
+  "standingPrefix": "zourun",
+  "approved": "../../../zourun-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../zourun-classic-v1/zourun-original.png",
+      "bounds": {
+        "left": 300,
+        "top": 79,
+        "width": 306,
+        "height": 742
+      }
+    },
+    "left": {
+      "source": "../../../zourun-classic-v1/zourun-original.png",
+      "bounds": {
+        "left": 776,
+        "top": 79,
+        "width": 220,
+        "height": 742
+      }
+    },
+    "back": {
+      "source": "../../../zourun-classic-v1/zourun-original.png",
+      "bounds": {
+        "left": 1165,
+        "top": 79,
+        "width": 309,
+        "height": 742
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "7bb8cdbc8e705a62cbc4a5ec362f60df78f23136f90cfd97c2472f27cd4d0b5d",
+    "left": "23470440a4e1f19915ad7abdda0dd014c194a77a3e00eb9524a620be5d1dc7c7",
+    "back": "027e09adda5cf129d3004ab86b72fc7c88d9f630ec00643c3657105263800a77"
+  },
+  "standingSheetSHA256": "576ccbf31778b3e24f5de8f99ab215b565a2579c6b68135e70ad89b0fdaca3e6",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-revision-original.png"
+  }
+}

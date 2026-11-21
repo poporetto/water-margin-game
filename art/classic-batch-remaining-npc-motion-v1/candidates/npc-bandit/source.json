@@ -1,0 +1,45 @@
+{
+  "character": "npc-bandit",
+  "standingPrefix": "bandit",
+  "approved": "../../../npc-bandit-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-bandit-classic-v1/bandit-original.png",
+      "bounds": {
+        "left": 136,
+        "top": 96,
+        "width": 352,
+        "height": 919
+      }
+    },
+    "left": {
+      "source": "../../../npc-bandit-classic-v1/bandit-original.png",
+      "bounds": {
+        "left": 600,
+        "top": 89,
+        "width": 251,
+        "height": 926
+      }
+    },
+    "back": {
+      "source": "../../../npc-bandit-classic-v1/bandit-original.png",
+      "bounds": {
+        "left": 962,
+        "top": 93,
+        "width": 349,
+        "height": 923
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "97d7dd18d63a4fe3cd02439ee4add8a0cbc0085a5f63181ba66903a698bf6176",
+    "left": "222c7e2a511702d7e02a66518bd187fa14f0d2411e0128b9113c0e1e692e00ab",
+    "back": "a8d4eefb0ad064b98ec946c2e99c6fdf00f760d158348b7245aaacfeffe03685"
+  },
+  "standingSheetSHA256": "aadbf5916927116678088cff1d321d0c51081bf325e165d72cf8e270d971a868",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-repair-original.png",
+    "back": "back-repair-original.png"
+  }
+}

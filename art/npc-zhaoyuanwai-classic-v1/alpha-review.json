@@ -1,0 +1,44 @@
+{
+  "character": "npc-zhaoyuanwai",
+  "status": "worker-passed-parent-review-pending",
+  "checks": {
+    "frontStraight": true,
+    "leftTrueProfile": true,
+    "backDirect": true,
+    "portraitIdentityAndCostume": true,
+    "classicAdultProportions": true,
+    "noVisibleHazeOnActualInterior": true,
+    "noVisibleHazeOnPaleBackground": true,
+    "connectedBeadsOrTowelWhereApplicable": true,
+    "nativeVisibleRGBATuplesPreserved": true,
+    "sourcePromptsPreserved": true
+  },
+  "frameAudits": [
+    {
+      "direction": "front",
+      "file": "zhaoyuanwai-front.png",
+      "sha256": "83f9bb9f5a3bcf508bc1f88bef85a851e0153404288c4f88944fb81a64cf27dc",
+      "visiblePixels": 14224,
+      "allVisibleRGBATuplesInNative": true
+    },
+    {
+      "direction": "left",
+      "file": "zhaoyuanwai-left.png",
+      "sha256": "2fc72fc0616dc9530e68823b95865018e080e546154ac46d7b5b6e1d4d5ece23",
+      "visiblePixels": 11552,
+      "allVisibleRGBATuplesInNative": true
+    },
+    {
+      "direction": "back",
+      "file": "zhaoyuanwai-back.png",
+      "sha256": "18215a1ff99b670f84552145cd143e5601c1b07dc57b0792f2d6c4f0c7cf4a1b",
+      "visiblePixels": 13972,
+      "allVisibleRGBATuplesInNative": true
+    }
+  ],
+  "visualEvidence": [
+    "alpha-game-review.png",
+    "alpha-flat-review.png"
+  ],
+  "note": "Raw-image viewer may show dark hidden RGB outside silhouettes. Alpha-aware actual interior and pale-green composites are clean."
+}

@@ -1,0 +1,34 @@
+{
+  "method": "FFmpeg RGBA decoding; visible frame tuples checked against directional native source",
+  "records": [
+    {
+      "id": "npc-hongguard",
+      "sourceSha256": "9f1da9a887b0e6552b2033fd6e5994e13c9930f04cca150e0f5f13916255dc2a",
+      "prompt": "prompt-v1.txt",
+      "promptSha256": "0f6632a9f71fb5a90fcf41ba71a82e7b67cc04a4aff13247a4335bea5dc14f68",
+      "frames": [
+        {
+          "direction": "front",
+          "sha256": "37fd0602ec2e23e7a83a20d70440ecbe2177c3988358bc106c00687b2a5b5c00",
+          "nativeSource": "npc-hongguard-original.png",
+          "nativeSHA256": "9f1da9a887b0e6552b2033fd6e5994e13c9930f04cca150e0f5f13916255dc2a",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "left",
+          "sha256": "6d6c58916829fd2e7697b098408a86f2b91a736c8e7988e4b34d6cf7c23b806f",
+          "nativeSource": "npc-hongguard-original.png",
+          "nativeSHA256": "9f1da9a887b0e6552b2033fd6e5994e13c9930f04cca150e0f5f13916255dc2a",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "back",
+          "sha256": "eef0c36ab6fb7e678fb24950dce3c1bccf7182b8cedbd03ff4f58f049455bad4",
+          "nativeSource": "npc-hongguard-original.png",
+          "nativeSHA256": "9f1da9a887b0e6552b2033fd6e5994e13c9930f04cca150e0f5f13916255dc2a",
+          "allVisibleRGBAFromNative": true
+        }
+      ]
+    }
+  ]
+}

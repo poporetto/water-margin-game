@@ -1,0 +1,42 @@
+{
+  "character": "caiqing",
+  "standingPrefix": "caiqing",
+  "approved": "../../../caiqing-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../caiqing-classic-v1/caiqing-original.png",
+      "bounds": {
+        "left": 299,
+        "top": 87,
+        "width": 311,
+        "height": 733
+      }
+    },
+    "left": {
+      "source": "../../../caiqing-classic-v1/caiqing-original.png",
+      "bounds": {
+        "left": 781,
+        "top": 87,
+        "width": 221,
+        "height": 733
+      }
+    },
+    "back": {
+      "source": "../../../caiqing-classic-v1/caiqing-original.png",
+      "bounds": {
+        "left": 1160,
+        "top": 87,
+        "width": 304,
+        "height": 733
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "ab82cd7d6072721e7d524b104ebc023136685dde197d0d1fac11fff5b85d60ec",
+    "left": "2012285909fb213e1708f1f4d9a80009d065a4e7e1e807652180e37b4234ddb5",
+    "back": "22b3e7390698382a2f6deab9bdafb754a0a264dc75bd75792b2834f059792657"
+  },
+  "standingSheetSHA256": "8648cc10702126fba8f1cd2630cbea1eb43969be716a9119762310ff7dbeba31",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

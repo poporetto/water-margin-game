@@ -1,0 +1,55 @@
+{
+  "id": "npc-yanpo",
+  "name": "Old Mother Yan",
+  "nativeSource": "yanpo-original.png",
+  "nativeSha256": "d5d44c35589159b4e44556c74d1c245d32fc0011ffe9298a06646935d9417090",
+  "promptSha256": "6c1670b7cd58486bc4517600afdf40add309a56ce2c46a3487582b9dbfec6787",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "yanpo-front.png",
+      "sha256": "70f0871bfd478d417bd359816c517857079f755d661439f9682718d80f41921b",
+      "bounds": [
+        50,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 13046
+    },
+    {
+      "facing": "left",
+      "file": "yanpo-left.png",
+      "sha256": "d8f36de8f6ca8e5eebe5845a976bc9b1942415d63fafbea133e12743f432cf68",
+      "bounds": [
+        65,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 10325
+    },
+    {
+      "facing": "back",
+      "file": "yanpo-back.png",
+      "sha256": "8cce187360e98fd5c88cbe70358ca76a40c6cce8866d76db8b5758a83253bbec",
+      "bounds": [
+        50,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 12984
+    }
+  ],
+  "sheetSha256": "74326de97f3e1e310d0810a922e499a9fe33eec8d1ecbad62ac59547cb1c64c2",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "character": "gudasao",
+  "name": "Gu Dasao",
+  "method": "built-in imagegen native whole-strip edit",
+  "selectedPrompt": "prompt-v3.txt",
+  "inputs": [
+    "gudasao-prebroad-original.png",
+    "songjiang-installed-neutral-reference.png",
+    "assets/portraits/gudasao-expressions.png"
+  ],
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1ca51-4817-7441-b32d-2a165fdbae5c/exec-df934761-2f59-4a00-b899-be041a73ca2a.png",
+  "nativeSource": "gudasao-original.png",
+  "nativeSha256": "ae13eff0ec74ee6fe533d379b369f9289aa9587142410d31b8fdb22ee3e89c9b",
+  "transparentBackground": true,
+  "status": "standing-review-candidate",
+  "intermediatePrompt": "prompt-v3-intermediate.txt",
+  "intermediateNative": "gudasao-intermediate-original.png",
+  "preBroadNative": "gudasao-prebroad-original.png",
+  "preBroadPrompt": "prompt-v3-prebroad.txt",
+  "referenceExtraction": {
+    "source": "assets/sprites/songjiang.png",
+    "bounds": {
+      "left": 0,
+      "top": 0,
+      "width": 192,
+      "height": 256
+    },
+    "method": "exact pixel crop, no resize"
+  }
+}

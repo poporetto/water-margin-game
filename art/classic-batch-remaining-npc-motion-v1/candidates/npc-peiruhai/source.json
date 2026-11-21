@@ -1,0 +1,42 @@
+{
+  "character": "npc-peiruhai",
+  "standingPrefix": "peiruhai",
+  "approved": "../../../npc-peiruhai-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-peiruhai-classic-v1/peiruhai-original.png",
+      "bounds": {
+        "left": 134,
+        "top": 137,
+        "width": 329,
+        "height": 833
+      }
+    },
+    "left": {
+      "source": "../../../npc-peiruhai-classic-v1/peiruhai-original.png",
+      "bounds": {
+        "left": 623,
+        "top": 137,
+        "width": 213,
+        "height": 833
+      }
+    },
+    "back": {
+      "source": "../../../npc-peiruhai-classic-v1/peiruhai-original.png",
+      "bounds": {
+        "left": 985,
+        "top": 137,
+        "width": 326,
+        "height": 833
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "d8c3d61775957fa7f7a78ac9f83b42df482fe9187111834f1d02176e0695905c",
+    "left": "17ebfba0cfca8ce68fb1983af4d9ebb3ec9acb568d76e5f37e42d9304a2fcd1d",
+    "back": "8469c09120bba325facc8373feaa2c41c0ccea663ab46b2c4c25a9a82a3cdfd4"
+  },
+  "standingSheetSHA256": "c224f3f3692130219ddeb2ad7e509e93a7fe356db1bb56e066c07879017c4d94",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-woman",
+  "name": "Village Woman",
+  "nativeSource": "woman-original.png",
+  "nativeSha256": "773733cb9fb4d6e1207a287df8d46cab68b4486365392fb5bb0537c9a2485097",
+  "promptSha256": "b778578769895541e9ccfdce9011424293aafc66a4a555844e47fe514311a86a",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "woman-front.png",
+      "sha256": "80337357cd3ac3402109db134652f814f788d905eabd553677d3d483bcb11dd7",
+      "bounds": [
+        55,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 12589
+    },
+    {
+      "facing": "left",
+      "file": "woman-left.png",
+      "sha256": "56a67d5bdbe4c19b53b11b33f58b3ef1f9c77359cbd3ca8501f5e543d9a452ee",
+      "bounds": [
+        63,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 10134
+    },
+    {
+      "facing": "back",
+      "file": "woman-back.png",
+      "sha256": "def4e9315007d1a5b87d6f4effc36f3c2535f8eba90788e17b78f34acba3fd3e",
+      "bounds": [
+        52,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12478
+    }
+  ],
+  "sheetSha256": "afc27fd39344cb8b41f8d2df23731db0adaef8838f6b58b6394f7b592004e39d",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

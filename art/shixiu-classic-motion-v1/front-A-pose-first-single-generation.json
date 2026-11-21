@@ -1,0 +1,32 @@
+{
+  "character": "shixiu",
+  "method": "built-in imagegen whole full-body frame correction",
+  "raw": "front-A-pose-first-single-raw.png",
+  "prompt": "front-A-pose-first-prompt.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-06efa933-dbc1-4172-b666-2cd008c4e95a.png",
+  "sha256": "702511408c064d24b4ee3916784c27fdf3e1bfc874944d9c7ef24ac8ee7d0f06",
+  "status": "selected-whole-frame",
+  "noHeadSplice": true,
+  "normalization": {
+    "method": "one uniform full-body native resolution calibration, nearest neighbour",
+    "scale": 0.5874901029295329,
+    "sourceBounds": {
+      "left": 256,
+      "top": 81,
+      "width": 607,
+      "height": 1263
+    },
+    "targetBounds": {
+      "left": 135,
+      "top": 58,
+      "width": 357,
+      "height": 742
+    },
+    "originalFrameBounds": {
+      "left": 773,
+      "top": 58,
+      "width": 335,
+      "height": 742
+    }
+  }
+}

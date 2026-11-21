@@ -1,0 +1,33 @@
+{
+  "character": "huangfuduan",
+  "approved": "../huangfuduan-classic-v1",
+  "native": {
+    "front": {
+      "source": "../huangfuduan-classic-v1/huangfuduan-original.png",
+      "bounds": {
+        "left": 299,
+        "top": 83,
+        "width": 314,
+        "height": 735
+      }
+    },
+    "left": {
+      "source": "../huangfuduan-classic-v1/huangfuduan-original.png",
+      "bounds": {
+        "left": 777,
+        "top": 83,
+        "width": 223,
+        "height": 735
+      }
+    },
+    "back": {
+      "source": "../huangfuduan-classic-v1/huangfuduan-original.png",
+      "bounds": {
+        "left": 1160,
+        "top": 83,
+        "width": 312,
+        "height": 735
+      }
+    }
+  }
+}

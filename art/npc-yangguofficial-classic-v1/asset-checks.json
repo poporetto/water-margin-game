@@ -1,0 +1,55 @@
+{
+  "id": "npc-yangguofficial",
+  "name": "Magistrate of Yanggu",
+  "nativeSource": "yangguofficial-original.png",
+  "nativeSha256": "8624cfa92da6b82ed652c113205bc50b89985758884b2785c70ff7805239293b",
+  "promptSha256": "f87fb6de46669d80078f53186fd5686655692afc227328d0f3a094a62d50055c",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "yangguofficial-front.png",
+      "sha256": "7f07c865ae48c1a28a044c464d4a1c1c8b480046c3b465eee4228252a7721eb1",
+      "bounds": [
+        52,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12857
+    },
+    {
+      "facing": "left",
+      "file": "yangguofficial-left.png",
+      "sha256": "1ff48ace37fd2312bdc37815fcee4bbe8b19357e9c9bfacd54b2f55acaaba77a",
+      "bounds": [
+        60,
+        39,
+        131,
+        254
+      ],
+      "visiblePixels": 10015
+    },
+    {
+      "facing": "back",
+      "file": "yangguofficial-back.png",
+      "sha256": "4d48361262b0d629d157b4474b27ae5f1d0d73e8ac5ea3ff196cdb304e403f49",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12928
+    }
+  ],
+  "sheetSha256": "e27d06512dd7a340ab95a6159fb5bfd72bfad86e89c8ff5ad9d9fe7b7142f408",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

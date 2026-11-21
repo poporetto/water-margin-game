@@ -1,0 +1,55 @@
+{
+  "id": "npc-jademaiden",
+  "name": "Maiden in Blue",
+  "nativeSource": "jademaiden-original.png",
+  "nativeSha256": "888a02b62cded23fbef38de1a797996bd0e2b8d311362e437ef37f5339a298a7",
+  "promptSha256": "786b38f6cca4c1541f1c121f30de14f84bea6e621affdaf3970f21753c122e41",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "jademaiden-front.png",
+      "sha256": "b10e03407ddbf7aecbe3272f15cc41d30121ff846e2355b4158570684ec97c6d",
+      "bounds": [
+        56,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 12310
+    },
+    {
+      "facing": "left",
+      "file": "jademaiden-left.png",
+      "sha256": "89c9465d3bfec9f0a370a1d719e47952ad656d7757fa53ae0ebc6730942efd97",
+      "bounds": [
+        64,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 10013
+    },
+    {
+      "facing": "back",
+      "file": "jademaiden-back.png",
+      "sha256": "cbe4976d1360598da77625a0ab031a57e87a22fa994d2507a089004bf0306029",
+      "bounds": [
+        56,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 12241
+    }
+  ],
+  "sheetSha256": "698a5039ac65a5d11cdefe4b64a4d4beaff9cea1c38cb874301f56fa8043f6cf",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

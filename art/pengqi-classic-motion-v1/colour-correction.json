@@ -1,0 +1,178 @@
+{
+  "authorization": {
+    "date": "2026-10-26",
+    "quote": "Yes—use colour-only correction for this batch",
+    "scope": "new20 walking batch"
+  },
+  "method": "continuous slate-blue and silver material-only matching; native/master retained",
+  "frames": [
+    {
+      "file": "front-2.png",
+      "before": "pre-colour/front-2.png",
+      "beforeSha256": "180c208455720bc2e398b3b1ce7c5d4b2bcf25661ce4d7fa9f983222458ea602",
+      "afterSha256": "a65c4a4b32e9786633c8ff8743f1b845429e108c6c3edcefb1e1c48cbc5fab3b",
+      "material": "slate-blue cloth and silver armour below neck; skin, pale ornaments, transparent RGB and dark outlines protected",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma and luminance weighting",
+        "blueFactors": [
+          0.82,
+          0.88,
+          0.89
+        ],
+        "silverFactors": [
+          1,
+          1,
+          1
+        ],
+        "bodyY": [
+          105,
+          215
+        ],
+        "noPaletteReduction": true
+      },
+      "metrics": {
+        "silver": {
+          "fixedSamplePixels": 855,
+          "beforeMedianRGB": [
+            96,
+            92,
+            94
+          ],
+          "afterMedianRGB": [
+            96,
+            92,
+            94
+          ],
+          "changedPixels": 0
+        },
+        "blue": {
+          "fixedSamplePixels": 1322,
+          "beforeMedianRGB": [
+            62,
+            74,
+            108
+          ],
+          "afterMedianRGB": [
+            51,
+            65,
+            97
+          ],
+          "changedPixels": 1576
+        }
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "back-1.png",
+      "before": "pre-colour/back-1.png",
+      "beforeSha256": "ab3dd22a027855eacac0175894b0f98c2e70761da33b4b2266cf57cdf077f1d8",
+      "afterSha256": "f92204581668129ac28bf576d19699f61ed7bb7d4bcc414e1b88c58ce7a12bf2",
+      "material": "slate-blue cloth and silver armour below neck; skin, pale ornaments, transparent RGB and dark outlines protected",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma and luminance weighting",
+        "blueFactors": [
+          0.92,
+          0.92,
+          0.91
+        ],
+        "silverFactors": [
+          1,
+          1,
+          1
+        ],
+        "bodyY": [
+          105,
+          215
+        ],
+        "noPaletteReduction": true
+      },
+      "metrics": {
+        "silver": {
+          "fixedSamplePixels": 1152,
+          "beforeMedianRGB": [
+            96,
+            89,
+            90
+          ],
+          "afterMedianRGB": [
+            96,
+            89,
+            90
+          ],
+          "changedPixels": 0
+        },
+        "blue": {
+          "fixedSamplePixels": 1727,
+          "beforeMedianRGB": [
+            50,
+            68,
+            106
+          ],
+          "afterMedianRGB": [
+            46,
+            63,
+            96
+          ],
+          "changedPixels": 2107
+        }
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour/back-2.png",
+      "beforeSha256": "ad7c8919dd63bce7a16b8fd5cc2415f388441fceb541694c72b94fd16897cd2a",
+      "afterSha256": "4b2e5e1adfae2e42a6d6b0ad5c759284c49b3886239e8f53eec36c83a8ed7803",
+      "material": "slate-blue cloth and silver armour below neck; skin, pale ornaments, transparent RGB and dark outlines protected",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma and luminance weighting",
+        "blueFactors": [
+          0.92,
+          0.92,
+          0.91
+        ],
+        "silverFactors": [
+          0.99,
+          0.95,
+          0.96
+        ],
+        "bodyY": [
+          105,
+          215
+        ],
+        "noPaletteReduction": true
+      },
+      "metrics": {
+        "silver": {
+          "fixedSamplePixels": 1040,
+          "beforeMedianRGB": [
+            101,
+            95,
+            98
+          ],
+          "afterMedianRGB": [
+            100,
+            90,
+            94
+          ],
+          "changedPixels": 1510
+        },
+        "blue": {
+          "fixedSamplePixels": 1850,
+          "beforeMedianRGB": [
+            51,
+            68,
+            106
+          ],
+          "afterMedianRGB": [
+            47,
+            63,
+            96
+          ],
+          "changedPixels": 2209
+        }
+      },
+      "geometryUnchanged": true
+    }
+  ]
+}

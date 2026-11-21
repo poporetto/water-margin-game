@@ -1,0 +1,55 @@
+{
+  "id": "npc-wangqing",
+  "name": "Wang Qing",
+  "nativeSource": "wangqing-original.png",
+  "nativeSha256": "b9fb6c438efbcac5c674e629ec01b679c4ab86a2d3440572689863213515845a",
+  "promptSha256": "07c83e3a82c8afaea6d50704e4ca862d21e74cd108a77e0536873079d8cbc41f",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "wangqing-front.png",
+      "sha256": "95027b2a55b2efaf5e62c013d2b4245093d6e7b4d2e6f5c8e6232b1bc9d3f72b",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12724
+    },
+    {
+      "facing": "left",
+      "file": "wangqing-left.png",
+      "sha256": "04a61d9af41319d625f96e4bbc0875dd6d5eb50497909c23138d82a3dbaf8e24",
+      "bounds": [
+        62,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 9590
+    },
+    {
+      "facing": "back",
+      "file": "wangqing-back.png",
+      "sha256": "f9368d3290f6ba41a387a4f76ac7d76e622fb63aa46ad5b6c49e378ada093c8d",
+      "bounds": [
+        51,
+        40,
+        139,
+        254
+      ],
+      "visiblePixels": 12410
+    }
+  ],
+  "sheetSha256": "253751cae95203c998705be07b98a19e7c4d7f6852e3b68b357953491aa15c0a",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

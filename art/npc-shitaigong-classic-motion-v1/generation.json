@@ -1,0 +1,51 @@
+{
+  "character": "npc-shitaigong",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-shitaigong-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "c948c687c6ef26252f787ea9ccc48437c0dcc1fa4562edea5640b28a587f39fa"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "74edeea7974919a332bc876759f9ec0fca56c0e13bc38e89d02278347f7c39e3"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "ea59cde3ae0d64c418a63e60e2ef26774a10402cc91eb9b0dee9bdc21f59ee27"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "9bc6924880bbaea04eadcf268762e13ee8bae21a0b608a6eeabf86ddeea7112d"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-shitaigong-walking.png",
+    "sha256": "3f5a044ef13e572df521d85c79ce45311a60fc5688ae73900b5daf6971252688"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-shitaigong-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "rightNeutralCorrection": {
+    "prompt": "right-neutral-correction-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-neutral-correction.png"
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "method": "whole-frame horizontal translation from stable helmet/face template; plume/cape excluded",
+  "verticalBobPreserved": true,
+  "noColourTransform": true,
+  "noGeometryWarp": true,
+  "alignment": [
+    {
+      "direction": "front",
+      "column": 1,
+      "stableLandmark": "forehead medallion, eyes and nose",
+      "referenceROI": {
+        "left": 78,
+        "top": 63,
+        "width": 35,
+        "height": 29
+      },
+      "translation": {
+        "x": 0,
+        "y": 0
+      },
+      "registration": {
+        "dx": 0,
+        "measuredDy": 1,
+        "score": 59.03448275862069
+      },
+      "residual": {
+        "dx": 0,
+        "measuredDy": 1,
+        "score": 59.03448275862069
+      },
+      "sourceMasterTranslation": {
+        "x": -21,
+        "y": 0
+      },
+      "sourceMasterROI": {
+        "left": 329,
+        "top": 338,
+        "width": 111,
+        "height": 93
+      },
+      "sourceMasterRegistration": {
+        "dx": -21,
+        "measuredDy": -1,
+        "score": 56.374019180470796
+      },
+      "visibleRGBAByteExact": true,
+      "visiblePixels": 21409
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "stableLandmark": "forehead medallion, eyes and nose",
+      "referenceROI": {
+        "left": 78,
+        "top": 63,
+        "width": 35,
+        "height": 29
+      },
+      "translation": {
+        "x": 16,
+        "y": 0
+      },
+      "registration": {
+        "dx": 16,
+        "measuredDy": 2,
+        "score": 65.36847290640394
+      },
+      "residual": {
+        "dx": 0,
+        "measuredDy": 2,
+        "score": 65.36847290640394
+      },
+      "sourceMasterTranslation": {
+        "x": 29,
+        "y": 0
+      },
+      "sourceMasterROI": {
+        "left": 329,
+        "top": 338,
+        "width": 111,
+        "height": 93
+      },
+      "sourceMasterRegistration": {
+        "dx": 29,
+        "measuredDy": 2,
+        "score": 61.26416739319965
+      },
+      "visibleRGBAByteExact": true,
+      "visiblePixels": 22126
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "stableLandmark": "helmet ear guard, eye and cheek",
+      "referenceROI": {
+        "left": 95,
+        "top": 62,
+        "width": 38,
+        "height": 31
+      },
+      "translation": {
+        "x": -3,
+        "y": 0
+      },
+      "registration": {
+        "dx": -3,
+        "measuredDy": 0,
+        "score": 52.95324675324675
+      },
+      "residual": {
+        "dx": 0,
+        "measuredDy": 0,
+        "score": 52.95324675324675
+      },
+      "sourceMasterTranslation": {
+        "x": -9,
+        "y": 0
+      },
+      "sourceMasterROI": {
+        "left": 381,
+        "top": 339,
+        "width": 120,
+        "height": 97
+      },
+      "sourceMasterRegistration": {
+        "dx": -9,
+        "measuredDy": -3,
+        "score": 52.556669236700074
+      },
+      "visibleRGBAByteExact": true,
+      "visiblePixels": 21229
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "stableLandmark": "helmet ear guard, eye and cheek",
+      "referenceROI": {
+        "left": 95,
+        "top": 62,
+        "width": 38,
+        "height": 31
+      },
+      "translation": {
+        "x": -3,
+        "y": 0
+      },
+      "registration": {
+        "dx": -3,
+        "measuredDy": 0,
+        "score": 69.05021645021645
+      },
+      "residual": {
+        "dx": 0,
+        "measuredDy": 0,
+        "score": 69.05021645021645
+      },
+      "sourceMasterTranslation": {
+        "x": -8,
+        "y": 0
+      },
+      "sourceMasterROI": {
+        "left": 381,
+        "top": 339,
+        "width": 120,
+        "height": 97
+      },
+      "sourceMasterRegistration": {
+        "dx": -8,
+        "measuredDy": -2,
+        "score": 57.79105628373169
+      },
+      "visibleRGBAByteExact": true,
+      "visiblePixels": 21655
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "stableLandmark": "central rear helmet band and plate",
+      "referenceROI": {
+        "left": 78,
+        "top": 65,
+        "width": 34,
+        "height": 27
+      },
+      "translation": {
+        "x": 1,
+        "y": 0
+      },
+      "registration": {
+        "dx": 1,
+        "measuredDy": 2,
+        "score": 53.5239651416122
+      },
+      "residual": {
+        "dx": 0,
+        "measuredDy": 2,
+        "score": 53.5239651416122
+      },
+      "sourceMasterTranslation": {
+        "x": 40,
+        "y": 0
+      },
+      "sourceMasterROI": {
+        "left": 329,
+        "top": 344,
+        "width": 107,
+        "height": 86
+      },
+      "sourceMasterRegistration": {
+        "dx": 40,
+        "measuredDy": 4,
+        "score": 47.27969348659004
+      },
+      "visibleRGBAByteExact": true,
+      "visiblePixels": 21516
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "stableLandmark": "central rear helmet band and plate",
+      "referenceROI": {
+        "left": 78,
+        "top": 65,
+        "width": 34,
+        "height": 27
+      },
+      "translation": {
+        "x": -26,
+        "y": 0
+      },
+      "registration": {
+        "dx": -26,
+        "measuredDy": 2,
+        "score": 99.83986928104575
+      },
+      "residual": {
+        "dx": 0,
+        "measuredDy": 2,
+        "score": 99.83986928104575
+      },
+      "sourceMasterTranslation": {
+        "x": -49,
+        "y": 0
+      },
+      "sourceMasterROI": {
+        "left": 329,
+        "top": 344,
+        "width": 107,
+        "height": 86
+      },
+      "sourceMasterRegistration": {
+        "dx": -49,
+        "measuredDy": 3,
+        "score": 92.02969348659003
+      },
+      "visibleRGBAByteExact": true,
+      "visiblePixels": 21654
+    }
+  ],
+  "exactLeft": [
+    {
+      "file": "left-0.png",
+      "sha256": "f862eac02cf8313693e989017452a8c2031bda9e9e6cfc1b41236eb5712e89d5",
+      "priorSha256": "f862eac02cf8313693e989017452a8c2031bda9e9e6cfc1b41236eb5712e89d5"
+    },
+    {
+      "file": "left-1.png",
+      "sha256": "f0f0759557b1d7fc93ca3d1a1b632b1b7eba6bdb505e28632f8eecf6d36b34fa",
+      "priorSha256": "f0f0759557b1d7fc93ca3d1a1b632b1b7eba6bdb505e28632f8eecf6d36b34fa"
+    },
+    {
+      "file": "left-2.png",
+      "sha256": "1c2e0c35c982ea0a836bc6886dc575d7cd7ae7f2e75a5fd10c9fbecb8fab6700",
+      "priorSha256": "1c2e0c35c982ea0a836bc6886dc575d7cd7ae7f2e75a5fd10c9fbecb8fab6700"
+    }
+  ],
+  "exactNeutrals": [
+    {
+      "file": "front-0.png",
+      "sha256": "7b4d77098b3e55c66bf4c51167524c13223438495a3784674ee138fba9309d58",
+      "priorSha256": "7b4d77098b3e55c66bf4c51167524c13223438495a3784674ee138fba9309d58"
+    },
+    {
+      "file": "back-0.png",
+      "sha256": "4dbe993ccb18b0eaac9b06cda05bbfb68d7ac6e1f6a32f9ac7f95e48fcbf176a",
+      "priorSha256": "4dbe993ccb18b0eaac9b06cda05bbfb68d7ac6e1f6a32f9ac7f95e48fcbf176a"
+    },
+    {
+      "file": "right-0.png",
+      "sha256": "35d82867c546a541089dc96a50e0ae53f090f5f11bb9b00172395a0372877f40",
+      "priorSha256": "35d82867c546a541089dc96a50e0ae53f090f5f11bb9b00172395a0372877f40"
+    }
+  ]
+}

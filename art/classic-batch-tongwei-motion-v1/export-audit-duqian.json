@@ -1,0 +1,116 @@
+{
+  "checkedAt": "2026-11-01T12:35:02.414Z",
+  "results": [
+    {
+      "id": "duqian",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "ec774bef2ad4476adf66c5a3ff488f5e8b6d5ce2737e46315b47c08a83a62104",
+          "source": "front-raw.png",
+          "visiblePixels": 17717,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "de4da42a672615aa8f380cf58105baf46ca9b6a116bc17fd5c22eb1d44a55fc5",
+          "source": "front-raw.png",
+          "visiblePixels": 17265,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "a49b75433b1e58e623d5423bfb57b898cfa1ae021257528de343591e9676f3ad",
+          "source": "left-raw.png",
+          "visiblePixels": 20114,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "f82336d460ab19561570ede962282c7a8bfccd340b1034a99d70216e891fcbd7",
+          "source": "left-raw.png",
+          "visiblePixels": 19891,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "7a0e551e15a6ebc01af60c914aaf2e1b111b16d964b56fe30c0b12617ca42977",
+          "source": "right-raw.png",
+          "visiblePixels": 15599,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/right-0.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "70bdd90be1f9f6d2257399e92b079a27bea8d9f99c22be425856a1d24d453445",
+          "source": "right-raw.png",
+          "visiblePixels": 20527,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/right-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "fe9109d01d5b04e081ef289e59cf8bfac34bff916a596989caefca65af5f9810",
+          "source": "right-raw.png",
+          "visiblePixels": 20434,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/right-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "ad7f95cc2c6a5598735ddc25814d40bd29b55386f459f21e00df3605bf5d7572",
+          "source": "back-raw.png",
+          "visiblePixels": 17357,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "0f031ab68781fbd1573b7ae7bfaea793eadd62a802a5dde9a8cd85a00b3980bf",
+          "source": "back-raw.png",
+          "visiblePixels": 17805,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        }
+      ],
+      "completeExports": true,
+      "losslessAtlasCells": 12
+    }
+  ]
+}

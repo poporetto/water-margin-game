@@ -1,0 +1,55 @@
+{
+  "id": "npc-lida",
+  "name": "Li Da",
+  "nativeSource": "lida-original.png",
+  "nativeSha256": "2e3c4476f79e58dab6c71c985d60765edd69ce0de9b138e1b36cbc2a290782a8",
+  "promptSha256": "7fbfd1190660c187663f5fc38eed0d4f36bbbd18c671f8485018a2d788b4d61f",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "lida-front.png",
+      "sha256": "840b315e095d29cf18b072cbe4aadbd7da3fff7d6717a26e841de0c775f6c726",
+      "bounds": [
+        54,
+        40,
+        137,
+        254
+      ],
+      "visiblePixels": 11905
+    },
+    {
+      "facing": "left",
+      "file": "lida-left.png",
+      "sha256": "b1dda12f8c7dd2aa0acfa7e8e5bc1638ee1e8491c6d2edf5ace0074963b5a3ce",
+      "bounds": [
+        64,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 9049
+    },
+    {
+      "facing": "back",
+      "file": "lida-back.png",
+      "sha256": "ab234f21db363c8d4f88c5382f1365289e5aa79fcfc9b822f9a5ddaa1d876ed5",
+      "bounds": [
+        54,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11757
+    }
+  ],
+  "sheetSha256": "abcda59c454816e32b1982eaf58d46287e6bc996589a725f4870e7acd7870ea4",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

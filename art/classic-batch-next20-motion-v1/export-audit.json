@@ -1,0 +1,1701 @@
+{
+  "checkedAt": "2026-10-28T02:18:32.690Z",
+  "results": [
+    {
+      "id": "huyanzhuo",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "0433ee66438a1c9c474b93ed137c2df82d728071af6ab0f2d7110433e87a33cd",
+          "source": "front-raw.png",
+          "visiblePixels": 21289,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "3b427278b3817199244aa1f08f4d652c4203a4b57666d90cfee1670e5ca78787",
+          "source": "front-poseb-cape-raw.png",
+          "visiblePixels": 20433,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "48a44d34cb0063e9d6d5e64684c2e4b9b1b8c50f5e6e301a4ed700c978b86a31",
+          "source": "left-raw.png",
+          "visiblePixels": 21493,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "199f326ae24f71669f4ebc27d45e8f90a0738c9714fa98e3988a33de680935b5",
+          "source": "left-phase-raw.png",
+          "visiblePixels": 23356,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "a502eb9cecb180e8a89acd79ade01e26b7d50d646f16cbcabb43cf707c97703a",
+          "source": "right-raw.png",
+          "visiblePixels": 19113,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "34c385aa48bb3c120e34e0dd9dea41947b3c3f839b80d070f8d84d2e79ec6383",
+          "source": "right-raw.png",
+          "visiblePixels": 21323,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "5fd8e8e33e4f5d6213fccffc5c1197cd026caa615ce920079e236ac6c68c3004",
+          "source": "right-raw.png",
+          "visiblePixels": 21634,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "651b5a4b7ce64c3fa30c9d9502bc559d5c58843b2d7ca4de941de836cb2988af",
+          "source": "back-raw.png",
+          "visiblePixels": 21441,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "915d7c5e82dac1ca9bb40f36df04de728fba13f367e1478cf92eba29f7b91834",
+          "source": "back-raw.png",
+          "visiblePixels": 21165,
+          "exactNativeRGBATuples": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "liying",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "a292c90b5e5aa230e1caa58270fedd19624226fc33ad65843998a9be1664b187",
+          "source": "front-raw.png",
+          "visiblePixels": 16222,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "13723c66f5395ffce423d086501ef937e864665c71d7940fda40f0ec04d2bfda",
+          "source": "front-proportion-raw.png",
+          "visiblePixels": 16518,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "feef1f8f80f82e92eb34ecd56dcb87215535b8fee88a5591d628d7447a4ef02c",
+          "source": "left-head-raw.png",
+          "visiblePixels": 18092,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "b6d4006c2ea5050a3a47dd398609bfb4dbfd14340cad30fd4a0ac1aba42ad4f2",
+          "source": "left-head-raw.png",
+          "visiblePixels": 17813,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "1cf36b394e0cc5e4a0a4b72f3df7c1ebad79fa74356df2fd46f41a713c1eed44",
+          "source": "right-head-raw.png",
+          "visiblePixels": 15383,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/right-0.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "6d566e48349a5a9085bf1b583b684185bd7f28ecd0acd08ecee1226cc0e2ddf9",
+          "source": "right-head-raw.png",
+          "visiblePixels": 17708,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/right-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "e019f5a00f83d052240fb57a4e9d5c06f39e8ce4a3678cab793ad22981bb2cbc",
+          "source": "right-head-raw.png",
+          "visiblePixels": 17231,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/right-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "1a8ba71d888316cc4f6b623361fcb4d5e53f1a84761b5762f1e3f3bcec99bebd",
+          "source": "back-raw.png",
+          "visiblePixels": 16025,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "854c68beab05e8b414347c74a1ed7108670c37a0830301dfc31845db4bebd12c",
+          "source": "back-phase-raw.png",
+          "visiblePixels": 16166,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "dongping",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "06b3a94d1c0a97ed14c71b18f216db01cbab6a667ea991c6280a28efcda0cef7",
+          "source": "front-raw.png",
+          "visiblePixels": 15275,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "957f41a333b21e77108562d62ec9f05a76c77d65c904da139514b97b679a5c2b",
+          "source": "front-raw.png",
+          "visiblePixels": 14890,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "a0827b49c52a8d2db7af4c6fbcf38377af73808a1d3eb85074e8ae574e05213b",
+          "source": "left-raw.png",
+          "visiblePixels": 16703,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "4fb4d03bbfa4ddb5ca077e4cefcb240db18041276a7a0eedd8b23fc38dc910e1",
+          "source": "left-raw.png",
+          "visiblePixels": 16247,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "60469103344d3ddb7da2a3f5a950a8221e549a24f202c7c7d2e1edb34c1fae27",
+          "source": "right-plume-raw.png",
+          "visiblePixels": 11779,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "742342896572dae7bcdfb57fc6cae9dd32228961bc252d32c32fbe53b5746c2e",
+          "source": "right-plume-raw.png",
+          "visiblePixels": 14792,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "d435adec28450a02d733e29a0d2e069acc574d4dd36f40f6888306999d7c5e03",
+          "source": "right-plume-raw.png",
+          "visiblePixels": 14666,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "998c7096854ae88cd7eee94592047de17237d534145a80d1f7681633b7691ad7",
+          "source": "back-raw.png",
+          "visiblePixels": 15814,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "8b28205ee58a4b9bec1616480b20b83342c8fd8be796d77ce9be3eaa4a280950",
+          "source": "back-raw.png",
+          "visiblePixels": 15441,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "zhangqing",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "354f389aba9cf2def20b1271597c3367c3ea62500d7f753e303ae6e543405847",
+          "source": "front-raw.png",
+          "visiblePixels": 15406,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "914e502e8c34fc6872fdd96c2e865c71c7201ed4a15c88e38a828893d0f3b93d",
+          "source": "front-phase-raw.png",
+          "visiblePixels": 15294,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "2d81d3f0e97be1fd4c6a89f608542e488cdfdae3c02481f5ba9f25eef4bdba20",
+          "source": "left-raw.png",
+          "visiblePixels": 16972,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "cdaca9e6edcac02387b7ae2e79f1bb7c5fa2045d741a99e8062efd243d59e92a",
+          "source": "left-raw.png",
+          "visiblePixels": 16932,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "adf1e951477de701937a6e74b21beb70c957e9950d402ef56c347e11ae5f9e2f",
+          "source": "right-raw.png",
+          "visiblePixels": 13589,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "486fb6e0cb096a292679018890e6a4de8aa1bc3549bafaa6fe277a62fb8ee08e",
+          "source": "right-raw.png",
+          "visiblePixels": 16778,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "cb0502ca5c5f800901ff2e0ead47f676ae8ce933fe15931c691a2473709b12c8",
+          "source": "right-raw.png",
+          "visiblePixels": 15879,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "6773ee41d153bc795e126dbc093d9c905a038c78297c5baf15c60937751b60b1",
+          "source": "back-raw.png",
+          "visiblePixels": 15075,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "20d7394fc33ad8dedf4b33cd23d797ec30ce25384bbb2b3209fc45d7e8b5da7a",
+          "source": "back-raw.png",
+          "visiblePixels": 15259,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "xuning",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "35d0f6230c2162f4b866c9ca3122b75f05a040ade98a6b1c8c80a609f9b7b82d",
+          "source": "front-raw.png",
+          "visiblePixels": 15532,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "4bf6fc1d485742f573882c77902806ab5fd668772051c313601f2ba52fac0903",
+          "source": "front-B-detail-single-raw.png",
+          "visiblePixels": 14863,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "5db808b655c9c91458cd87325c44d551188008b0c58aa9f7da6b680f02f271cd",
+          "source": "left-raw.png",
+          "visiblePixels": 17371,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "712863561d2bdbf92da5aad73e0d21d0deb8607113c8717d55a67e4fb212de74",
+          "source": "left-raw.png",
+          "visiblePixels": 17469,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "0dcbd64a4262e914eb347603bffd2f57a4340c94e258e3c443a452837df67094",
+          "source": "right-raw.png",
+          "visiblePixels": 13181,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "cc13b2dc2df27d68d75a32bc95d22048e2ee0e24abe6150166ddf85da617c849",
+          "source": "right-raw.png",
+          "visiblePixels": 16866,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "734c6c769987e50acfa2b8c38374c048a69a5e015847109b4f106a411da9cdff",
+          "source": "right-raw.png",
+          "visiblePixels": 16763,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "1aaa87ee1935b017eb1bbb1cc5f04705e78621eb667452f97c84c26a0e4b4510",
+          "source": "back-raw.png",
+          "visiblePixels": 16933,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "4a598e9c841952c581d52a72675cffebb24e53ab7fbfa85d9a8aa574e8a93b71",
+          "source": "back-phase2-raw.png",
+          "visiblePixels": 16198,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "suochao",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "f28403f26977bc104e2e979eaa14186cb600d7adaacbf2fff834e4d11950ace1",
+          "source": "front-raw.png",
+          "visiblePixels": 18044,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "8b705deaae76d833099bc78d4ada61d04c809f863fb5e06753ae532653bf5fb6",
+          "source": "front-B-detail-strip-raw.png",
+          "visiblePixels": 18030,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "179cc457acd3c5508d703ecefd109bb6183cf7c858c99a2eb2a764e618db828c",
+          "source": "left-raw.png",
+          "visiblePixels": 19721,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "61f186606fef9387abf46e61a52f2caba8c52b9dc9a5591fb9cef4a5ae76d2a9",
+          "source": "left-raw.png",
+          "visiblePixels": 19356,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "49a710b8aec237632a2641c60d9b638c82320183e8baabe7658b9367c836d869",
+          "source": "right-neutral-raw.png",
+          "visiblePixels": 17730,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "fbe17de3778ed560923db1fafeb8dd97f2edc3935f1507e643cd1b65e6292745",
+          "source": "right-raw.png",
+          "visiblePixels": 20591,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "62010761e57aeda9f88f7b8e943248f8b29a4254babf9351d5b0ad04f680bad0",
+          "source": "right-B-arm-single-raw.png",
+          "visiblePixels": 18327,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "81f4052dd1c86265daf33e223b48001785b3de4c02ba1b9b72b7a81741dfa7c4",
+          "source": "back-raw.png",
+          "visiblePixels": 19300,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "e64aefa585b2e99f16db9151ee0bff5b284b37e0a500a50c879e81e5a64958a2",
+          "source": "back-raw.png",
+          "visiblePixels": 19145,
+          "exactNativeRGBATuples": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "muhong",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "e2d15beaaef68108ee3ebb9323c94d99d2783e0fddab3871a22cd05365ba33f2",
+          "source": "front-raw.png",
+          "visiblePixels": 15831,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "602f09f498fe5af2b10f804c052393a626087973214f022ebfce0976d22efb2e",
+          "source": "front-raw.png",
+          "visiblePixels": 15635,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "9ecf341be94dda9e28e516d0e103556370a2530621db3f43b75ee9f772c9a8ce",
+          "source": "left-raw.png",
+          "visiblePixels": 16434,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "6259a23081f42783ec803eff2d2bd7347a30be12621eccfdf7bf3b7b1fc04bd1",
+          "source": "left-raw.png",
+          "visiblePixels": 16747,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "ed14126643ebb6636cbefb85ae6cab39c47c1ab671aa84f06a04c3eb40d23c23",
+          "source": "right-raw.png",
+          "visiblePixels": 13532,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "2782bdd1f6c444de8420b4990849bd780f4a00e315fe438f372396c25579654e",
+          "source": "right-raw.png",
+          "visiblePixels": 16670,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "6ca5f5469219982d6e25de3b9def2721f8c1665125f6b6193512296614c37bfb",
+          "source": "right-raw.png",
+          "visiblePixels": 16713,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "fb0ed894c5d16836013b5c8e6498de52fdf89ed4d1adb839f8c0b0f71fe8d3a5",
+          "source": "back-raw.png",
+          "visiblePixels": 15684,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "cfe7d250f8c76718660a89ddc9b7d422ccbce04e3f169ac5b05462f97637e21b",
+          "source": "back-B-arm-single-raw.png",
+          "visiblePixels": 16002,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "zhangheng",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "ccdfb870119fe8ba51c548ad330ab620e96ec0830583efa8a000ce4a130dddb3",
+          "source": "front-raw.png",
+          "visiblePixels": 17864,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "c25232962f531b367030fd67582a7a0e79a87611f593991ff8ca866c499e9bf2",
+          "source": "front-raw.png",
+          "visiblePixels": 18037,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "de2d20ee36b830571b683e5708ea01a41c001229e5cb0215d6ee634ffe5f103c",
+          "source": "left-raw.png",
+          "visiblePixels": 19560,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "b0540097cfad5c26aabef3751aa54c94fc56d6cfa0cd6a6f86cbdaaa50c3b19f",
+          "source": "left-raw.png",
+          "visiblePixels": 19670,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "475576b6ae587c96d55ade79488c54d6c28e8ba170d5404271b2e5f9c6a92e1f",
+          "source": "right-raw.png",
+          "visiblePixels": 15341,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "a79732c18316426859c074189c2edd3ebf12087afce94f0d4e1de9d44e5233e1",
+          "source": "right-raw.png",
+          "visiblePixels": 19597,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "60aa1f52a9ca0b66aa948527ec4eddbd66e2d1095ea457d694712d03f6b8bea9",
+          "source": "right-raw.png",
+          "visiblePixels": 19296,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "11fff958816ffd4c260e11d4c7d46ef0e4d33c52a3f4691471c37070fa103f01",
+          "source": "back-raw.png",
+          "visiblePixels": 18151,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "b30cae2a42559f2b4cdb5ae218187ccca3f6eca1fa01b3a821dfa03a0300d82c",
+          "source": "back-B-strap-single-raw.png",
+          "visiblePixels": 18438,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "xiezhen",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "520c4723b87672cb09b2fbd6ccaf7ed4759c1162c981ab541974e6ea232b0bf0",
+          "source": "front-raw.png",
+          "visiblePixels": 15161,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "f5ee71f610c3c3b734f45139e315097e8f44f87baafd6937497bee478a697f60",
+          "source": "front-B-costume-single-raw.png",
+          "visiblePixels": 14023,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "a7688e5ab491a943dcfd5e50ca66e481c6d312c1a5c65bbbd48ce469d6090caa",
+          "source": "left-raw.png",
+          "visiblePixels": 15109,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "e98cb4d63fc1e59feff82b35b63684611906f76c6ebe9e5470a9f3322efbe225",
+          "source": "left-raw.png",
+          "visiblePixels": 15265,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "323d2a31f3650e38978a8d8cd88e3f9a3690c3e62c0885d9f40b8004f2de8f71",
+          "source": "right-neutral-direction-single-raw.png",
+          "visiblePixels": 11041,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "3b722bc597d38ad5ad4d4fdbda3a4c8e72f38661de37619cef08d35f4399eade",
+          "source": "right-A-direction-single-raw.png",
+          "visiblePixels": 14806,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "7e9fbfc0887b547d81aa499fe6bb732da4ec21be675b36271497d2d82b234a5b",
+          "source": "right-raw.png",
+          "visiblePixels": 14080,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "e2e7afc6b4edcf9911d65dbf3a445b58e1beba121c817cd1508ca41caeadae61",
+          "source": "back-raw.png",
+          "visiblePixels": 14728,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "ab9dea5960c7b88c7bab56bcf7d397452095cb6cce8407901eb2d0616b148fa7",
+          "source": "back-raw.png",
+          "visiblePixels": 14614,
+          "exactNativeRGBATuples": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "xiebao",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "58e5a04af0ecbf2c58651bedbf6be789157dbadcca0c17e7bb82b211fe5523d8",
+          "source": "front-raw.png",
+          "visiblePixels": 14881,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "e26e12cc671c309a8203aa394a037fd614b59fa9472d05552385735e1cff6107",
+          "source": "front-raw.png",
+          "visiblePixels": 14698,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "66b6f8d40b03eaac261df977eafe2c9c7359c9032e21d4ce3cba95a2c3794c07",
+          "source": "left-raw.png",
+          "visiblePixels": 14739,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "d5effd83464bfd8b632f1f6023e49d983bbb3a78d1ffe941cae19c85781e7b92",
+          "source": "left-raw.png",
+          "visiblePixels": 14321,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "88545c2f247fea01c65c908d975692672c46956fe6778596410e34320c2973fb",
+          "source": "right-raw.png",
+          "visiblePixels": 11971,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "381f40fd2c11f93089f5a233a48d885d27f842241b021f5d54e49c507d97b198",
+          "source": "right-raw.png",
+          "visiblePixels": 15546,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "b9c7d9d07cb1213698f75710faf30347db493cc3efae5ea29f14f07f0afd9234",
+          "source": "right-raw.png",
+          "visiblePixels": 14154,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "8acc49f7e0ce8ea42f76ea1ec4f5d993941c9df44d2b6d47f836a6dc362b8a41",
+          "source": "back-raw.png",
+          "visiblePixels": 14623,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "6d89a6498c4f255c2a45288ffcec499c71abb28e4978918b9ba928b9633a4fc6",
+          "source": "back-B-arm-single-raw.png",
+          "visiblePixels": 14250,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "zhuwu",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "0dc0bdd5d62faa1e57b067f667f250c1c635927618b63086a384482b65f50565",
+          "source": "front-A-pose-first-single-raw.png",
+          "visiblePixels": 13055,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "baa1660e92a31fad16dc3da198e7e67edaded7eec7c58214ae4cfe65ea35ac5b",
+          "source": "front-raw.png",
+          "visiblePixels": 14545,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "2fb765616c6d6b3b496249101d540205a6cd8c42bc3fa981a97e608b80261d88",
+          "source": "left-raw.png",
+          "visiblePixels": 15071,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "859c2d9375005b53fca7d944f423a5e56db8976b79b77da72ea1bf1b7a6f4051",
+          "source": "left-raw.png",
+          "visiblePixels": 15516,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "94d62c70e78a934d64fea8719a7f8f3989461ffed42b27e77fe6ac177dfacd62",
+          "source": "right-neutral-tone-single-raw.png",
+          "visiblePixels": 11130,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "9da3f3ab6bea9bfd38a76a4f8d286865a8d2c2600332ec26a684a07c78073769",
+          "source": "right-raw.png",
+          "visiblePixels": 14090,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "de27c6dd43b644b2325a8c1e0050325b2a1c8f30c8655537d1bd54bdc6b1a3a7",
+          "source": "right-raw.png",
+          "visiblePixels": 13514,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "a4dd285962afc9b83310ce186de43c619b8e888c1d6367e8ce500a0cf031a806",
+          "source": "back-raw.png",
+          "visiblePixels": 14647,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "7607ba75911d037602c8916332d5d5ca2cf6f3a1bab5be7c0681fdf810d49aba",
+          "source": "back-raw.png",
+          "visiblePixels": 14988,
+          "exactNativeRGBATuples": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "huangxin",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "640d0390d3b5256c18f27839092c58f0ec65fbefe7673231af282d873ab68e35",
+          "source": "front-raw.png",
+          "visiblePixels": 16726,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "3e7596c2d8b67e13edc69aefce2c545248f69457d5fdd4adfcb571cb1b3977c2",
+          "source": "front-B-minimal-single-raw.png",
+          "visiblePixels": 16509,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "9f2f91ccfb15eba3ae259e38b2a07becf8ed80319d69751ecc9eb19847a477c4",
+          "source": "left-raw.png",
+          "visiblePixels": 16988,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "856a62ca6582d16b31d141f3977a90c91341c2dadc899f4306305a33b1e569e9",
+          "source": "left-B-arm-single-raw.png",
+          "visiblePixels": 17219,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "8ab1e429bdab73298f95be884cd92934b82bfc554370e0dad7fe84909c0bc1a9",
+          "source": "right-raw.png",
+          "visiblePixels": 16051,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/right-0.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "2a89aae895f1267aa0905e235a13cbaabf8dac05d77330cd6f5d8229769e7052",
+          "source": "right-raw.png",
+          "visiblePixels": 18448,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/right-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "57a0a8651e19f111017a03b8f7fa92f3891f24836625d8f23400fabe1aa1aab7",
+          "source": "right-raw.png",
+          "visiblePixels": 17467,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/right-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "75b84368c246e1a04a9ebc1fc2e6ac103000128c49f08f779dce666242defd59",
+          "source": "back-raw.png",
+          "visiblePixels": 17588,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "c603aec78822f5ca2d6f9b664603115ab8889914ef867ab4b3cdde323365e1ba",
+          "source": "back-B-asymmetry-single-raw.png",
+          "visiblePixels": 17622,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "sunli",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "426fb78c22791db54c90d157ecc7fb1d1b01b4b493508312ea6a8e7da6e10624",
+          "source": "front-raw.png",
+          "visiblePixels": 19991,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "b887f4ddcdcd8ec68f444e68b43f891921c5850e6fabc6aa1b6205864df9356f",
+          "source": "front-B-minimal-single-raw.png",
+          "visiblePixels": 18052,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "72b0432902cfd2b1a5bd18b7f1e39949ecf61a3a756d56729ee9959985d2e674",
+          "source": "left-raw.png",
+          "visiblePixels": 19189,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "77daa918bbc8a74d285a75a95e30bedaf4c1ed44e08bf74f3e98da61372926b5",
+          "source": "left-B-minimal-single-raw.png",
+          "visiblePixels": 17701,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "7a2a74e5eb3d9503aaf4d28daddcfb78bd6aef7e1e94fc37ca5c39d06836a3d2",
+          "source": "right-raw.png",
+          "visiblePixels": 16349,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "f2c2ce3faa92d0aa62edd80cff37d0e19a25bc4755dceaed9f7a5492e9057a45",
+          "source": "right-raw.png",
+          "visiblePixels": 19046,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/right-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "57117f7e7a21b9968185de11beb7c8f2c914fd0cd5326df64016166002abda80",
+          "source": "right-B-minimal-single-raw.png",
+          "visiblePixels": 18166,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/right-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "f47762b007ab784319c82e1f2a9e0f31659a1c4f42e50051ca8b16d092563156",
+          "source": "back-raw.png",
+          "visiblePixels": 20327,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "7f3eab37a4c2ab24706ba0bf05ea83bcea8aa57b394b9f8f81188febc0f83965",
+          "source": "back-raw.png",
+          "visiblePixels": 20491,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "xuanzan",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "1a0751c0d85151a86a0bdbfe6858b39679db338dad9f5943c074036ba4815bc8",
+          "source": "front-A-head-single-raw.png",
+          "visiblePixels": 16099,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "43f9324101767f049a35c6cf75ac9611ee30949d9b975c34c5f19f1e8741ae20",
+          "source": "front-B-head-single-raw.png",
+          "visiblePixels": 15291,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "3aa605fc3c85664f999515e2950b99361e81724aa6a8d0a72027274264c8770f",
+          "source": "left-raw.png",
+          "visiblePixels": 16944,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "2dc6e941c99efa5971c9ec5797d561ef39205e64b3ca767e15d5477f891c698f",
+          "source": "left-raw.png",
+          "visiblePixels": 16174,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "4193c47009e85b255d7369c8343467c50d3fa4ee902cbfde5ae9e4fbeb2be29b",
+          "source": "right-raw.png",
+          "visiblePixels": 12414,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "a3abefce956c824355c23e8d935dec78cec3c2ee46da3737d16aa62bbed58316",
+          "source": "right-raw.png",
+          "visiblePixels": 16449,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "d06dc9c5237aebe94200fd6ebe7cd1e8121fff265322d68f700e1adeb08f4cd4",
+          "source": "right-raw.png",
+          "visiblePixels": 14939,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "296be68f3c8e783445ef5ccd3a0cc47a4e9649c9c49cee58d9b73f00feac9168",
+          "source": "back-raw.png",
+          "visiblePixels": 15565,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "78141cd8fa93311c4ac631ea4de5af8e3a20ae0096cd226553942cf6d1d6bfbd",
+          "source": "back-raw.png",
+          "visiblePixels": 16054,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "haosiwen",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "4a2ff73a727106f136c5588ce14fd62f9c9753de80487b0330beec1368f2b7c5",
+          "source": "front-raw.png",
+          "visiblePixels": 15535,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "e6b890be7d078e1db1578993ba89e126addb4a6a5355f99e452245133cafa9c8",
+          "source": "front-B-minimal-single-raw.png",
+          "visiblePixels": 14819,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "84f55e570d75469aa07b02f8efd9b2a96ad8d5ace01f95fb790b579bffcb4574",
+          "source": "left-raw.png",
+          "visiblePixels": 15843,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "47439679e6c56fb7e09bf591e807c641ea837aab832ef11c93331f6b6b334f07",
+          "source": "left-raw.png",
+          "visiblePixels": 15150,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "6c52d9213997b2875087adde3340bc6a6d7a1cc3a00745c59c0cf7f107950519",
+          "source": "right-raw.png",
+          "visiblePixels": 12537,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "3e3f0d96c2dc61c955e28b608a6d9eafebea2d9ced9cdfbc2a9100c96679407d",
+          "source": "right-raw.png",
+          "visiblePixels": 16085,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "a9681c84b94e593b7463ab03ea4bf5362091c9dd030b545376b905df7c975cb2",
+          "source": "right-raw.png",
+          "visiblePixels": 14421,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "9801dce4412f634979b7b4f40a40d6096d4eed497d31c868a300a4a845855203",
+          "source": "back-A-minimal-single-raw.png",
+          "visiblePixels": 15289,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "0a582fff2ec6e52ee4e910171aa5f7a9410f0164573f2a0e59547f59a7b842b0",
+          "source": "back-raw.png",
+          "visiblePixels": 15547,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "hantao",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "aff66bb99189d192f3e6e81d08d1c52e5dfe7b9419207f67be22b498f74a190f",
+          "source": "front-raw.png",
+          "visiblePixels": 15631,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "49fe38fe8753068bfd674d4c866bbb12785d7319847675cd37e9cbb6f7a9a08f",
+          "source": "front-B-arm-single-raw.png",
+          "visiblePixels": 15647,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "0220cd3d4a69f113edef8b23ce9f78d9f02985d5f9a7ac2db55a8b42e9408e53",
+          "source": "left-raw.png",
+          "visiblePixels": 15924,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "fa5618b40598beebbddb97f39aed27be9e7d253969c5c30c5278fd7d6fd1a7d8",
+          "source": "left-raw.png",
+          "visiblePixels": 15209,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "be234c20ebbb84aff1a013663e5c84b652ebfc746fa3fd572985db9d7a00f71e",
+          "source": "right-raw.png",
+          "visiblePixels": 14450,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "3aa8cd685b09b889108df396aedc474b32bcb22a28e0df4304510f2a9235a790",
+          "source": "right-raw.png",
+          "visiblePixels": 17862,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "4ece1e1727388c206069cae8e04a2f00e78c42b6c2cc6726ead85cd8984f8e22",
+          "source": "right-raw.png",
+          "visiblePixels": 16249,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "3739492847c4fe31590919a782f6be2bb12901393c36513196a6ce1c217b4110",
+          "source": "back-raw.png",
+          "visiblePixels": 15604,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "ddcd4da08b52e3d7a1c8faca754b3b241a69e6499ae98608cdc1d48f83fd2266",
+          "source": "back-raw.png",
+          "visiblePixels": 15636,
+          "exactNativeRGBATuples": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "pengqi",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "3da9aae86fef0fcd3ce45662cbf9ccbc344752139981f6bac49a90fd637b16b9",
+          "source": "front-raw.png",
+          "visiblePixels": 13951,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "a65c4a4b32e9786633c8ff8743f1b845429e108c6c3edcefb1e1c48cbc5fab3b",
+          "source": "front-B-arm-single-raw.png",
+          "visiblePixels": 13789,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "db78ac473d5acda3d8c4c203f5ce86b78c809f70e7eec6a8fbe44799fd69da86",
+          "source": "left-raw.png",
+          "visiblePixels": 17164,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "623714e26459d2ab521fc446adae510ca100ae4262b3d6373eb69e1c5eeae083",
+          "source": "left-raw.png",
+          "visiblePixels": 17002,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "ee4e31f447b2795d7a9634ec6434d032be0475eb7c9e3a150fd781afaca0c5af",
+          "source": "right-raw.png",
+          "visiblePixels": 14159,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "df64924c369a4f95e6282161975889125e30bac2dd6b40703bd8b754390061fd",
+          "source": "right-raw.png",
+          "visiblePixels": 16510,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "388de69cbf6d8f3d3d36a4550be9455773932559779ff187e4ae9792cc6d3a6f",
+          "source": "right-raw.png",
+          "visiblePixels": 15649,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "f92204581668129ac28bf576d19699f61ed7bb7d4bcc414e1b88c58ce7a12bf2",
+          "source": "back-raw.png",
+          "visiblePixels": 14561,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "4b2e5e1adfae2e42a6d6b0ad5c759284c49b3886239e8f53eec36c83a8ed7803",
+          "source": "back-raw.png",
+          "visiblePixels": 14566,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "shantinggui",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "bdb04393b9c92d9115dec566dbac4fb875137cfdaa8a8b609ad892da1a16eaa6",
+          "source": "front-raw.png",
+          "visiblePixels": 14799,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "6091855599ddb611bfb14742569bc0feaa171bbc681b8da43b55227d384973bf",
+          "source": "front-raw.png",
+          "visiblePixels": 14855,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "e867e27cd0d1ab984b603124f1a6912078e376ccb61626c7111956b72389d329",
+          "source": "left-raw.png",
+          "visiblePixels": 16773,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "32654f8545b90bc0755caac8eb98363f766959782ec8cb83bdfb20ddc9556f70",
+          "source": "left-raw.png",
+          "visiblePixels": 15649,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "ee67a316bf29a2df2c85b07b68d4b433a6f812e4ad69e2ad695ef45833230c76",
+          "source": "right-neutral-direction-single-raw.png",
+          "visiblePixels": 11707,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "5983184706f784d5634da42bd71c0fc553de8ca2278b6dadb2e090c6bba0e7c2",
+          "source": "right-raw.png",
+          "visiblePixels": 15624,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "11bd2271a181591495ce3afdbbb4b2ce6e2cd88c1c9272dad5d371f46d3c76dc",
+          "source": "right-raw.png",
+          "visiblePixels": 14407,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "85d6d269b307b584b43d33952a8ef45242f94111541442323ef4835ab80dec14",
+          "source": "back-raw.png",
+          "visiblePixels": 15450,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "d229a6cdf34b1b7590766510ed16a9d5a5c513940acab34683d30923434a5a03",
+          "source": "back-raw.png",
+          "visiblePixels": 15311,
+          "exactNativeRGBATuples": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "weidingguo",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "edc19dd0cb4c16649be75345108e37f47ed37ff4fc41b0e970dea02338fa44a7",
+          "source": "front-raw.png",
+          "visiblePixels": 16170,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "e8cb2b690d87a14ef7e6a5a3dc9e4076231afb4259ea7b104a76ec023344f9a5",
+          "source": "front-B-phase-single-raw.png",
+          "visiblePixels": 16106,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "225b415572ce2c867cfa7596bead081ad03cb9b804ff1f45f6ccb6488190633a",
+          "source": "left-raw.png",
+          "visiblePixels": 16440,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "8a97c0cac865488a621c1d5f832aff877ea8e419841f5248f66240063d484afd",
+          "source": "left-raw.png",
+          "visiblePixels": 15280,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "e5b408c30410c55635abc74e886f4b75eea3805569182da6056881993cc4e7a2",
+          "source": "right-raw.png",
+          "visiblePixels": 13504,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "0470c904fcb09e8f1c892f44e0dae77568f861f1f431cc975c4712104e6377f4",
+          "source": "right-raw.png",
+          "visiblePixels": 16868,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "f8eeed01440bcad7018751f9472c4b6801036762a00ca0fa2080a6e65ec791ff",
+          "source": "right-raw.png",
+          "visiblePixels": 15565,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "4d47dbbfee5cbde653d4336dd9037414c80671158f2caed0dd7088c43bc079b2",
+          "source": "back-raw.png",
+          "visiblePixels": 16657,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "0141dd63c62810b4ff25ca740a3cb3858d32659f47bcb9eb7cb55e9b232ffe02",
+          "source": "back-B-arm-single-raw.png",
+          "visiblePixels": 15878,
+          "exactNativeRGBATuples": true
+        }
+      ],
+      "completeExports": true
+    },
+    {
+      "id": "xiaorang",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "b3de29332f021fb7d9faa502f0bbd969ce521f446d39e92ea00ec9cc1b39b94f",
+          "source": "front-A-arm-single-raw.png",
+          "visiblePixels": 15496,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "62dda0f7e5a1ab536147c6a4dad24ed0bc6b75d8cc664b1d4bd5802c8b6dafa4",
+          "source": "front-raw.png",
+          "visiblePixels": 15999,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "e582e9982f5b901a2b200ae3cb70663b5ea0fff75417dd45ef8480827a400eba",
+          "source": "left-raw.png",
+          "visiblePixels": 16700,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "d2728f210088a4a79313f023ebfddc563185bdd811f06f405bab0cf19a6c68e1",
+          "source": "left-raw.png",
+          "visiblePixels": 17198,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "c3dffd7b898d55525fd6693cf3d25895197da2d6ce424ca8212d53af29a9161f",
+          "source": "right-raw.png",
+          "visiblePixels": 13204,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "d1b515ca2d4dfe64a5a32149929243d131dfadec71cfdcc71b5ac784a733eb8c",
+          "source": "right-raw.png",
+          "visiblePixels": 16506,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "c5febd00e3eac9c426014862f8bca0da4e542b08ca90d52a03fb4aedb9baf758",
+          "source": "right-raw.png",
+          "visiblePixels": 14994,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "13a0b5a2edd7be53fc17eab8bb7a2bdd9ca54571f2f861c7f8f283e99dc2af1b",
+          "source": "back-raw.png",
+          "visiblePixels": 16083,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "661e7e130b9e08886e91af432995520f587b85cd16e46f702c624ae744460dae",
+          "source": "back-B-sole-single-raw.png",
+          "visiblePixels": 15566,
+          "exactNativeRGBATuples": true
+        }
+      ],
+      "completeExports": true
+    }
+  ]
+}

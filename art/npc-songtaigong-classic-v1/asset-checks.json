@@ -1,0 +1,55 @@
+{
+  "id": "npc-songtaigong",
+  "name": "Song Taigong",
+  "nativeSource": "songtaigong-original.png",
+  "nativeSha256": "e31ce8b43f4a666539cfdacc33fa7485053918a5e3befd505be3bdafcaaece74",
+  "promptSha256": "57846fa536921fe0f4c586835e0feebb2fcc974b177ccfdb17593f33534d3674",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "songtaigong-front.png",
+      "sha256": "dedd8a400d1d07da2e22bdf757c5b5e5774cd4141c7218906a9667320c72170e",
+      "bounds": [
+        50,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 13123
+    },
+    {
+      "facing": "left",
+      "file": "songtaigong-left.png",
+      "sha256": "8ea1994a945d70819be8e550fbf301e9dc5241161702693d2f462676c2136629",
+      "bounds": [
+        60,
+        39,
+        131,
+        254
+      ],
+      "visiblePixels": 10726
+    },
+    {
+      "facing": "back",
+      "file": "songtaigong-back.png",
+      "sha256": "f0b18f1005b7a097cc84a37f4d8eccba61b003fb5f06cb9c42415f976679f61d",
+      "bounds": [
+        49,
+        39,
+        142,
+        254
+      ],
+      "visiblePixels": 13359
+    }
+  ],
+  "sheetSha256": "f33cf460622916bb011ffdb6a6afcf831dea3d01761d65da06df1ea76bd06ff5",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

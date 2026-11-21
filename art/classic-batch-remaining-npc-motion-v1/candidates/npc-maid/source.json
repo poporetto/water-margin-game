@@ -1,0 +1,44 @@
+{
+  "character": "npc-maid",
+  "standingPrefix": "maid",
+  "approved": "../../../npc-maid-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-maid-classic-v1/maid-original.png",
+      "bounds": {
+        "left": 54,
+        "top": 355,
+        "width": 300,
+        "height": 790
+      }
+    },
+    "left": {
+      "source": "../../../npc-maid-classic-v1/maid-original.png",
+      "bounds": {
+        "left": 432,
+        "top": 355,
+        "width": 204,
+        "height": 790
+      }
+    },
+    "back": {
+      "source": "../../../npc-maid-classic-v1/maid-original.png",
+      "bounds": {
+        "left": 720,
+        "top": 355,
+        "width": 311,
+        "height": 790
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "5461bd2a672bbbed6c11cf0441c5a33d932eac6e544adf355cdb8301864825e1",
+    "left": "53766458c553954d19a31cc80649459dd3e0e0b30cdeb0c304e21318e2184355",
+    "back": "fc6c91b78c602a9c12786e685d9e8f47e9ab450c6e9cc1e79bf0dc7c29198638"
+  },
+  "standingSheetSHA256": "0885f41ec8a4000164991e2cd8f1408f49f1fa5967b8104715e80be5830efaf7",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-repair-original.png"
+  }
+}

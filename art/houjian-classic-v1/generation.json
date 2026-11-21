@@ -1,0 +1,23 @@
+{
+  "character": "houjian",
+  "tool": "built-in imagegen",
+  "selectedPrompt": "prompt-v1.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-57379acc-498e-4f1d-a139-fb47caa872c9.png",
+  "nativeSha256": "412f7e1ee37086ee05a8425571a4c4b7a513da3f9e9fbb23910cdaaf3d7f9e7f",
+  "referenceRoles": [
+    {
+      "path": "assets/portraits/houjian-expressions.png",
+      "role": "identity, hair, costume, palette"
+    },
+    {
+      "path": "art/songjiang-style-variations-v8/variant-a-original.png",
+      "role": "approved Classic pixel style and adult proportions"
+    }
+  ],
+  "designNotes": "design-notes.md",
+  "name": "Hou Jian",
+  "nativeSource": "houjian-original.png",
+  "portrait": "assets/portraits/houjian-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

@@ -1,0 +1,33 @@
+{
+  "character": "tongwei",
+  "approved": "../tongwei-classic-v1",
+  "native": {
+    "front": {
+      "source": "../tongwei-classic-v1/tongwei-original.png",
+      "bounds": {
+        "left": 221,
+        "top": 80,
+        "width": 351,
+        "height": 779
+      }
+    },
+    "left": {
+      "source": "../tongwei-classic-v1/tongwei-original.png",
+      "bounds": {
+        "left": 750,
+        "top": 80,
+        "width": 309,
+        "height": 779
+      }
+    },
+    "back": {
+      "source": "../tongwei-classic-v1/tongwei-original.png",
+      "bounds": {
+        "left": 1199,
+        "top": 80,
+        "width": 354,
+        "height": 779
+      }
+    }
+  }
+}

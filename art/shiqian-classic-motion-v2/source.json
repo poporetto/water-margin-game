@@ -1,0 +1,33 @@
+{
+  "character": "shiqian",
+  "approved": "../shiqian-classic-v1",
+  "native": {
+    "front": {
+      "source": "../shiqian-classic-v1/shiqian-original.png",
+      "bounds": {
+        "left": 253,
+        "top": 73,
+        "width": 332,
+        "height": 776
+      }
+    },
+    "left": {
+      "source": "../shiqian-classic-v1/shiqian-original.png",
+      "bounds": {
+        "left": 734,
+        "top": 68,
+        "width": 312,
+        "height": 781
+      }
+    },
+    "back": {
+      "source": "../shiqian-classic-v1/shiqian-original.png",
+      "bounds": {
+        "left": 1178,
+        "top": 79,
+        "width": 332,
+        "height": 769
+      }
+    }
+  }
+}

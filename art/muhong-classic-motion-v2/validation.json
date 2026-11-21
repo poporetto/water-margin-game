@@ -1,0 +1,268 @@
+{
+  "frame": [
+    192,
+    256
+  ],
+  "sheet": [
+    576,
+    1024
+  ],
+  "losslessPacking": true,
+  "checks": [
+    {
+      "direction": "front",
+      "exactApprovedNeutral": true,
+      "distinctFrames": true,
+      "noClipping": true,
+      "stats": [
+        {
+          "bounds": {
+            "left": 46,
+            "right": 145,
+            "top": 28,
+            "bottom": 253
+          },
+          "opaque": 13892,
+          "skinLuma": 91.24799999999999,
+          "darkMaterialLuma": 20.4948
+        },
+        {
+          "bounds": {
+            "left": 40,
+            "right": 146,
+            "top": 27,
+            "bottom": 252
+          },
+          "opaque": 14406,
+          "skinLuma": 109.55380000000001,
+          "darkMaterialLuma": 19.818800000000003
+        },
+        {
+          "bounds": {
+            "left": 38,
+            "right": 146,
+            "top": 26,
+            "bottom": 252
+          },
+          "opaque": 14166,
+          "skinLuma": 99.3226,
+          "darkMaterialLuma": 20.1902
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "exactApprovedNeutral": true,
+      "distinctFrames": true,
+      "noClipping": true,
+      "stats": [
+        {
+          "bounds": {
+            "left": 62,
+            "right": 129,
+            "top": 28,
+            "bottom": 253
+          },
+          "opaque": 10678,
+          "skinLuma": 93.0018,
+          "darkMaterialLuma": 20.2716
+        },
+        {
+          "bounds": {
+            "left": 33,
+            "right": 163,
+            "top": 30,
+            "bottom": 252
+          },
+          "opaque": 14735,
+          "skinLuma": 103.5514,
+          "darkMaterialLuma": 20.560399999999998
+        },
+        {
+          "bounds": {
+            "left": 26,
+            "right": 168,
+            "top": 27,
+            "bottom": 253
+          },
+          "opaque": 15511,
+          "skinLuma": 93.09839999999998,
+          "darkMaterialLuma": 20.2664
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "exactApprovedNeutral": false,
+      "distinctFrames": true,
+      "noClipping": true,
+      "stats": [
+        {
+          "bounds": {
+            "left": 51,
+            "right": 133,
+            "top": 28,
+            "bottom": 252
+          },
+          "opaque": 12608,
+          "skinLuma": 99.51219999999999,
+          "darkMaterialLuma": 17.769
+        },
+        {
+          "bounds": {
+            "left": 35,
+            "right": 160,
+            "top": 28,
+            "bottom": 252
+          },
+          "opaque": 15414,
+          "skinLuma": 92.0182,
+          "darkMaterialLuma": 16.484199999999998
+        },
+        {
+          "bounds": {
+            "left": 32,
+            "right": 160,
+            "top": 28,
+            "bottom": 252
+          },
+          "opaque": 15451,
+          "skinLuma": 91.1764,
+          "darkMaterialLuma": 16.9604
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "exactApprovedNeutral": true,
+      "distinctFrames": true,
+      "noClipping": true,
+      "stats": [
+        {
+          "bounds": {
+            "left": 46,
+            "right": 145,
+            "top": 27,
+            "bottom": 254
+          },
+          "opaque": 14013,
+          "skinLuma": 83.0988,
+          "darkMaterialLuma": 20.741400000000002
+        },
+        {
+          "bounds": {
+            "left": 41,
+            "right": 149,
+            "top": 34,
+            "bottom": 252
+          },
+          "opaque": 14065,
+          "skinLuma": 88.70259999999999,
+          "darkMaterialLuma": 20.0498
+        },
+        {
+          "bounds": {
+            "left": 46,
+            "right": 155,
+            "top": 25,
+            "bottom": 253
+          },
+          "opaque": 14953,
+          "skinLuma": 108.74680000000001,
+          "darkMaterialLuma": 23.380600000000005
+        }
+      ]
+    }
+  ],
+  "manualReview": [
+    "Four facing directions; three distinct full frames",
+    "Alternating near arm and leg depth",
+    "Native colour family retained without quantization or recolouring",
+    "Head/torso visual scale compared against approved neutral"
+  ],
+  "note": "Material medians approximate due to pose-dependent sampling. Natural small bob allowed.",
+  "v2IndependentAudit": {
+    "passed": true,
+    "auditedFrames": [
+      {
+        "file": "front-0.png",
+        "exactApprovedNeutral": true
+      },
+      {
+        "file": "front-1.png",
+        "source": "front-raw.png",
+        "nativeTuplesExactBeforeColour": true,
+        "colourOnly": true,
+        "exactAlphaAndTransparentRGB": true
+      },
+      {
+        "file": "front-2.png",
+        "source": "front-raw.png",
+        "nativeTuplesExactBeforeColour": true,
+        "colourOnly": true,
+        "exactAlphaAndTransparentRGB": true
+      },
+      {
+        "file": "left-0.png",
+        "exactApprovedNeutral": true
+      },
+      {
+        "file": "left-1.png",
+        "source": "left-raw.png",
+        "nativeTuplesExactBeforeColour": true,
+        "colourOnly": true,
+        "exactAlphaAndTransparentRGB": true
+      },
+      {
+        "file": "left-2.png",
+        "source": "left-B-head-single-raw.png",
+        "nativeTuplesExactBeforeColour": true,
+        "colourOnly": true,
+        "exactAlphaAndTransparentRGB": true
+      },
+      {
+        "file": "right-0.png",
+        "source": "right-raw.png",
+        "nativeTuplesExactBeforeColour": true,
+        "colourOnly": false,
+        "exactAlphaAndTransparentRGB": true
+      },
+      {
+        "file": "right-1.png",
+        "source": "right-raw.png",
+        "nativeTuplesExactBeforeColour": true,
+        "colourOnly": true,
+        "exactAlphaAndTransparentRGB": true
+      },
+      {
+        "file": "right-2.png",
+        "source": "right-raw.png",
+        "nativeTuplesExactBeforeColour": true,
+        "colourOnly": true,
+        "exactAlphaAndTransparentRGB": true
+      },
+      {
+        "file": "back-0.png",
+        "exactApprovedNeutral": true
+      },
+      {
+        "file": "back-1.png",
+        "source": "back-raw.png",
+        "nativeTuplesExactBeforeColour": true,
+        "colourOnly": true,
+        "exactAlphaAndTransparentRGB": true
+      },
+      {
+        "file": "back-2.png",
+        "source": "back-B-arm-single-raw.png",
+        "nativeTuplesExactBeforeColour": true,
+        "colourOnly": true,
+        "exactAlphaAndTransparentRGB": true
+      }
+    ],
+    "exclusiveSkinAndDarkProtection": true,
+    "nativeTupleProvenance": true,
+    "atlasCellsExact": true,
+    "exactApprovedFrontLeftBackNeutrals": true
+  }
+}

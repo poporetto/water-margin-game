@@ -1,0 +1,55 @@
+{
+  "id": "npc-niuer",
+  "name": "Niu Er",
+  "nativeSource": "niuer-original.png",
+  "nativeSha256": "1b1245cfb8fd72c71466e2fada0a0d274f6180fbaf79a50be42b48659374420c",
+  "promptSha256": "6add3800a4b1926698d8e9e9525ed631660dd477eeeef67d841358a3946957c9",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "niuer-front.png",
+      "sha256": "070fb949c4f1582585da31b827f093fc4b0efbc21a98badc4c18bfb7f57011ff",
+      "bounds": [
+        42,
+        40,
+        149,
+        254
+      ],
+      "visiblePixels": 16018
+    },
+    {
+      "facing": "left",
+      "file": "niuer-left.png",
+      "sha256": "9da8846f81445e694f245ccc9fead36aa1dd826722ce3c125c9054d8e9576c40",
+      "bounds": [
+        56,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 13010
+    },
+    {
+      "facing": "back",
+      "file": "niuer-back.png",
+      "sha256": "dcdd9b0b131a5762b30470f8833440b4272444a6ea3ddf48b91ee88faf26b4bf",
+      "bounds": [
+        43,
+        40,
+        148,
+        254
+      ],
+      "visiblePixels": 16084
+    }
+  ],
+  "sheetSha256": "9fa750462efa591ed6fd145de1a406cc35bf5c75343b01fef091c4fa4f19eff9",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

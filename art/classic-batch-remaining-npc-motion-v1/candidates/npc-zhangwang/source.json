@@ -1,0 +1,45 @@
+{
+  "character": "npc-zhangwang",
+  "standingPrefix": "zhangwang",
+  "approved": "../../../npc-zhangwang-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-zhangwang-classic-v1/zhangwang-original.png",
+      "bounds": {
+        "left": 106,
+        "top": 82,
+        "width": 369,
+        "height": 936
+      }
+    },
+    "left": {
+      "source": "../../../npc-zhangwang-classic-v1/zhangwang-original.png",
+      "bounds": {
+        "left": 582,
+        "top": 83,
+        "width": 285,
+        "height": 935
+      }
+    },
+    "back": {
+      "source": "../../../npc-zhangwang-classic-v1/zhangwang-original.png",
+      "bounds": {
+        "left": 984,
+        "top": 83,
+        "width": 368,
+        "height": 935
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "31b769102a7c6b420b319241c324e456afe7264c4aff770bc67f63f916fa898c",
+    "left": "8f67572f06ad2ed78b5ae304b3c36c3c59a5f69fc6bcce86d44749f21a468639",
+    "back": "fc6c62e4e1c662ad17efe6d6d49a5d7bf059605a17ee06a571af1719d3525063"
+  },
+  "standingSheetSHA256": "8b957592ec4e966941bdfca109fa24a4c4d0a6dced39fb677c71840e2a66a85b",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-repair-original.png",
+    "back": "back-repair-original.png"
+  }
+}

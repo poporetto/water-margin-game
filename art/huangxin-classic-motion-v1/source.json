@@ -1,0 +1,47 @@
+{
+  "character": "huangxin",
+  "approved": "../huangxin-classic-v1",
+  "native": {
+    "front": {
+      "source": "../huangxin-classic-v1/huangxin-original.png",
+      "bounds": {
+        "left": 264,
+        "top": 32,
+        "width": 349,
+        "height": 816
+      }
+    },
+    "left": {
+      "source": "../huangxin-classic-v1/huangxin-original.png",
+      "bounds": {
+        "left": 756,
+        "top": 32,
+        "width": 330,
+        "height": 816
+      }
+    },
+    "back": {
+      "source": "../huangxin-classic-v1/huangxin-original.png",
+      "bounds": {
+        "left": 1181,
+        "top": 32,
+        "width": 368,
+        "height": 816
+      }
+    }
+  },
+  "frozenNeutrals": {
+    "front": {
+      "file": "../huangxin-classic-v1/huangxin-front.png",
+      "sha256": "e67c2479250791eea2062676a8bc4150655559cefea5570346f43d8077b60fbc"
+    },
+    "left": {
+      "file": "../huangxin-classic-v1/huangxin-left.png",
+      "sha256": "97063819720407ed4083e14e03d792fd73b9f718e90bc69f739aa7c2617014bb"
+    },
+    "back": {
+      "file": "../huangxin-classic-v1/huangxin-back.png",
+      "sha256": "cde09905db9fd9a6e49634446d3d7592d0d34b816b103ad06484a706db60cb4a"
+    }
+  }
+}

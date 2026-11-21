@@ -1,0 +1,24 @@
+{
+  "character": "zhugui",
+  "tool": "built-in imagegen",
+  "selectedPrompt": "prompt-v1.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-73e0984f-0c69-455d-8a11-f3792b460818.png",
+  "nativeSha256": "89430d8c94c18295be6f8ab5f92733ce44c7bb67d060995726d1fc242e69c511",
+  "referenceRoles": [
+    {
+      "path": "assets/portraits/zhugui-expressions.png",
+      "role": "identity, face, hair, costume, palette"
+    },
+    {
+      "path": "art/songjiang-style-variations-v8/variant-a-original.png",
+      "role": "approved Classic pixel style and adult proportions"
+    }
+  ],
+  "designNotes": "design-notes.md",
+  "name": "Zhu Gui",
+  "nativeSource": "zhugui-original.png",
+  "portrait": "assets/portraits/zhugui-expressions.png",
+  "descriptionSource": "js/data/chars.js",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

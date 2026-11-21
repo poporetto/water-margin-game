@@ -1,0 +1,55 @@
+{
+  "id": "npc-qiaoyun",
+  "name": "Pan Qiaoyun",
+  "nativeSource": "qiaoyun-original.png",
+  "nativeSha256": "b2989d7ad901458aa51c36d2ae3079344472adeb5073ff0d84001e21a6b8add9",
+  "promptSha256": "2412da77952c173c5ccfab05d1b9acbcc516801740b83be24155e6670c414726",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "qiaoyun-front.png",
+      "sha256": "1c4e318bc55d3eac2d30faafeaf1d8cc57f4b5f4e84f91d448a096ddf0631ea3",
+      "bounds": [
+        57,
+        41,
+        133,
+        254
+      ],
+      "visiblePixels": 12351
+    },
+    {
+      "facing": "left",
+      "file": "qiaoyun-left.png",
+      "sha256": "f5e557ce5cbfff715fd3c8330f95112733bd0edd88eca8510502009fa9e42432",
+      "bounds": [
+        63,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 10518
+    },
+    {
+      "facing": "back",
+      "file": "qiaoyun-back.png",
+      "sha256": "852cbe722c81d5c003cf481f306a16f509229df7add25556873dcdebc1782a05",
+      "bounds": [
+        57,
+        41,
+        134,
+        254
+      ],
+      "visiblePixels": 12265
+    }
+  ],
+  "sheetSha256": "068efe4956258cae47602f0e7a4bdf9cd0b366c7abc7458d410701085be9ed61",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

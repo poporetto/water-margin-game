@@ -1,0 +1,55 @@
+{
+  "id": "npc-recorder",
+  "name": "Record Keeper",
+  "nativeSource": "recorder-original.png",
+  "nativeSha256": "4166fef2c7e89688950be840507be2d219642d5146376cd8508b0d69f54747e3",
+  "promptSha256": "d07a71d6584b23a1d2bf903e4f6d260076ba17829f98a930fd30f218aceed082",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "recorder-front.png",
+      "sha256": "d9c159fa26d6301aeedd09fbca8aa7a771186a614dc015137f77bfc55a40c712",
+      "bounds": [
+        56,
+        40,
+        135,
+        254
+      ],
+      "visiblePixels": 11394
+    },
+    {
+      "facing": "left",
+      "file": "recorder-left.png",
+      "sha256": "71a7a008c40e0d87b9e2728cbb6e27c265e84b901ec1d47ed6a6e1f0ba38896d",
+      "bounds": [
+        67,
+        39,
+        123,
+        254
+      ],
+      "visiblePixels": 8847
+    },
+    {
+      "facing": "back",
+      "file": "recorder-back.png",
+      "sha256": "ad614f0afaef825a00efa85bfc04549eb2c59a4ca7e76a5fef83b16e1be8d10d",
+      "bounds": [
+        55,
+        40,
+        136,
+        254
+      ],
+      "visiblePixels": 11246
+    }
+  ],
+  "sheetSha256": "71cdba4cdc8f12323d51205cb6648c20b3c42bc83a619dcdb644ef43f86d2d90",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

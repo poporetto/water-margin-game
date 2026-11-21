@@ -1,0 +1,55 @@
+{
+  "character": "npc-wutaimonk",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-wutaimonk-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "d19ba4a033919e7c82531be6c6a94f6d04422ff92ed17ef607572542085687cb"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "8c397808bfbfa3a909785b500ae67121f56992257f6f17876d317d5dc5a3da95"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "0236bdc5f652f496cab86d375123fda7e63c44d780dbd4daec0b511ba1641c5b"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "a6333a4bb919ed52598812ba2f5b8756b44c92fb2d2118f8b65c3d13b747c08d"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-wutaimonk-walking.png",
+    "sha256": "fdc7f06fe7f624acdf4a0f21e28e5d6fa71d264eb0a946af24c2f19869e5c051"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-wutaimonk-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "rightNeutralCorrection": {
+    "prompt": "right-neutral-correction-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-neutral-correction.png"
+  },
+  "backOppositePhaseCorrection": {
+    "prompt": "back-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "back-raw-before-opposite-phase.png"
+  }
+}

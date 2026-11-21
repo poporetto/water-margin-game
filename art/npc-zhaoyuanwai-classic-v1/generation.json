@@ -1,0 +1,26 @@
+{
+  "character": "npc-zhaoyuanwai",
+  "name": "Squire Zhao",
+  "method": "built-in imagegen whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "promptSha256": "e447dcfd192f6f3b0c283ebdd8b97734edf018304e99adb4ce6e48232ff44eeb",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1d1e4-acfe-7740-b7f3-519c750b9267/exec-740be3b1-1695-4cf1-ae22-49c5eabda5cb.png",
+  "nativeSource": "zhaoyuanwai-original.png",
+  "nativeSha256": "e7438c41a0641b30bcb69dab1e5c5fbf676d48124bbe1af76fe6964cf0ad6004",
+  "portraitReference": "assets/portraits/zhaoyuanwai-expressions.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral, supplied as /private/tmp/songjiang-neutral-actual.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "descriptionSource": "js/data/story/ch02_flowerymonk.js",
+  "targetHeight": 216,
+  "frame": [
+    192,
+    256
+  ],
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "status": "packed-review-ready; worker checks passed, independent parent review pending",
+  "review": "Standing candidate only; no user approval, right view, animation, battle or production installation."
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-wangpo",
+  "name": "Granny Wang",
+  "nativeSource": "wangpo-original.png",
+  "nativeSha256": "d5b1e9d040f39cd20acafdd843fda1e07b75eaa32a863ad0e79b0bd13e493e82",
+  "promptSha256": "cd662f076aac080de631940f441fa361f30fd12952e6fe5a4151b12328e0caf8",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "wangpo-front.png",
+      "sha256": "1232234fa637bbea12a381ca46e8e2bf5c81c4ceaa4c364dfd81ca501ded19b6",
+      "bounds": [
+        53,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 13371
+    },
+    {
+      "facing": "left",
+      "file": "wangpo-left.png",
+      "sha256": "08e3567bb83196b0c5e3bbcae8e7bfdcd6ad89e8a98e54e94a3c1e173be2180d",
+      "bounds": [
+        63,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 10577
+    },
+    {
+      "facing": "back",
+      "file": "wangpo-back.png",
+      "sha256": "87514975b90c18470dceb71aad8923b598c19c6bd4d258967e68bd4971304bc4",
+      "bounds": [
+        52,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 13439
+    }
+  ],
+  "sheetSha256": "e2b660d162e37f844482cd75736b58b477609b67ad8ad67d825258daa1dfa062",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

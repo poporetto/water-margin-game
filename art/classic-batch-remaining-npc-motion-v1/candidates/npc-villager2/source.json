@@ -1,0 +1,42 @@
+{
+  "character": "npc-villager2",
+  "standingPrefix": "villager2",
+  "approved": "../../../npc-villager2-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-villager2-classic-v1/villager2-original.png",
+      "bounds": {
+        "left": 131,
+        "top": 109,
+        "width": 319,
+        "height": 868
+      }
+    },
+    "left": {
+      "source": "../../../npc-villager2-classic-v1/villager2-original.png",
+      "bounds": {
+        "left": 605,
+        "top": 110,
+        "width": 230,
+        "height": 868
+      }
+    },
+    "back": {
+      "source": "../../../npc-villager2-classic-v1/villager2-original.png",
+      "bounds": {
+        "left": 998,
+        "top": 109,
+        "width": 319,
+        "height": 866
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "d63dc980ca33d46d82c9235205e990401c97b6ea925ed8c4dcd01e63d6f68741",
+    "left": "2c0a076f2c7314d07fb37a9676ce3ff09387fa7105f99f65799cc9feb78fecd7",
+    "back": "ddd8446820c92c7b9a02aab83765041e8d622450ecffc15392868d70299479a5"
+  },
+  "standingSheetSHA256": "b3b1d2298466c7f4fc88eac55cea5b1b1bcc5281b0ad812c23d3baa87fa54142",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

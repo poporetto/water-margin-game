@@ -1,0 +1,55 @@
+{
+  "id": "npc-ligui",
+  "name": "Li Gui",
+  "nativeSource": "ligui-original.png",
+  "nativeSha256": "0a29a949b8bc11fd007221c33a863e2e81677f808d3c50c1cb12d09972ba9e9c",
+  "promptSha256": "cf7d154d698c69dbcd8a02e189be415f53f00e27a361cc74eb9d367df08d2867",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "ligui-front.png",
+      "sha256": "13f6b4cb1805bc727fbd52a1f028e112a1405b90d73b2873035b829f9474b8fe",
+      "bounds": [
+        51,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 13014
+    },
+    {
+      "facing": "left",
+      "file": "ligui-left.png",
+      "sha256": "d17ea5869f41f14da17bf8fa6873b786b24cd5f28f4e980f0c0bfe8a72719a0d",
+      "bounds": [
+        58,
+        39,
+        133,
+        254
+      ],
+      "visiblePixels": 9973
+    },
+    {
+      "facing": "back",
+      "file": "ligui-back.png",
+      "sha256": "da9098d6a2947858a4bb5eb0a5376f48ef3f6107ab6a4650995d12f3b12bbb1b",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12917
+    }
+  ],
+  "sheetSha256": "cb408ca2e33abd73999dc5a07ab2d5b796c0925bd3ada4eeb41a0380903f84a1",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

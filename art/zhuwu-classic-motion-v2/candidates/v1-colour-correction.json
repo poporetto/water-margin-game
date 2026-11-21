@@ -1,0 +1,111 @@
+{
+  "authorization": {
+    "date": "2026-10-26",
+    "quote": "Yes—use colour-only correction for this batch",
+    "scope": "new20 approved walking batch, conveyed by parent from human user"
+  },
+  "method": "continuous material-aware colour-only matching; no palette reduction",
+  "sourceMaster": "Original native colours retained in source-scale master; final exported colour chain is recorded here.",
+  "frames": [
+    {
+      "file": "left-1.png",
+      "before": "pre-colour/left-1.png",
+      "beforeSha256": "6a0eb1afd6a54a737538de7320d4e2c96e9bde0cd4c9a284880de95a5647ee48",
+      "afterSha256": "5cac88dd58442ee7294f12b25d5b0b730d8ade77f87ecba6f98bd01b7d511b74",
+      "material": "olive robe fabric and olive geometric border",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma/luminance weighting",
+        "factors": [
+          0.9489795918,
+          0.9574468085,
+          0.9117647059
+        ],
+        "mask": {
+          "y": [
+            105,
+            215
+          ],
+          "family": "olive; skin, ivory, black hair/sash/outlines protected"
+        },
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "skinAndIvoryProtected": true
+      },
+      "beforeMaterial": {
+        "pixels": 1961,
+        "medianRGB": [
+          99,
+          94,
+          63
+        ]
+      },
+      "afterMaterial": {
+        "pixels": 1956,
+        "medianRGB": [
+          94,
+          90,
+          58
+        ]
+      },
+      "changedPixels": 2731,
+      "protectedCounts": {
+        "transparent": 33976,
+        "outlines": 8440,
+        "skin": 1351,
+        "ivory": 1917
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "left-2.png",
+      "before": "pre-colour/left-2.png",
+      "beforeSha256": "dbbd7695a48a9b01444a3d351d7883e498de3ce312dcf7d978ef8cfce37caa73",
+      "afterSha256": "548d38484730ceb5960e362b8e012c79cb7df7e7b517396b150e8d44aefba6ec",
+      "material": "olive robe fabric and olive geometric border",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma/luminance weighting",
+        "factors": [
+          0.9029126214,
+          0.9090909091,
+          0.8732394366
+        ],
+        "mask": {
+          "y": [
+            105,
+            215
+          ],
+          "family": "olive; skin, ivory, black hair/sash/outlines protected"
+        },
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "skinAndIvoryProtected": true
+      },
+      "beforeMaterial": {
+        "pixels": 2567,
+        "medianRGB": [
+          97,
+          92,
+          63
+        ]
+      },
+      "afterMaterial": {
+        "pixels": 2572,
+        "medianRGB": [
+          88,
+          84,
+          55
+        ]
+      },
+      "changedPixels": 3157,
+      "protectedCounts": {
+        "transparent": 33318,
+        "outlines": 8753,
+        "skin": 1381,
+        "ivory": 1875
+      },
+      "geometryUnchanged": true
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "character": "liutang",
+  "targetHeight": 250,
+  "sources": [
+    {
+      "facing": "front",
+      "source": "liutang-original.png",
+      "bounds": {
+        "left": 207,
+        "top": 42,
+        "width": 395,
+        "height": 802
+      }
+    },
+    {
+      "facing": "left",
+      "source": "liutang-sides-original.png",
+      "bounds": {
+        "left": 714,
+        "top": 49,
+        "width": 349,
+        "height": 798
+      }
+    },
+    {
+      "facing": "back",
+      "source": "liutang-sides-original.png",
+      "bounds": {
+        "left": 1166,
+        "top": 49,
+        "width": 391,
+        "height": 796
+      }
+    }
+  ]
+}

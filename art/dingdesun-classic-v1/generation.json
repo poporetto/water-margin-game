@@ -1,0 +1,16 @@
+{
+  "selectedPrompt": "prompt-v1.txt",
+  "tool": "built-in image_gen",
+  "outputPath": "art/dingdesun-classic-v1/dingdesun-original.png",
+  "outputSha256": "dd47c11da179d205a14791dcc9c6c14579966993b75abbbf339b1f5aaa2d8abd",
+  "references": [
+    "art/songjiang-style-variations-v8/variant-a-original.png",
+    "assets/portraits/dingdesun-expressions.png"
+  ],
+  "portraitDerivedNotes": "Gaunt stern tan armored warrior, green helmet and plume, dark riveted lamellar armor; cheek scars on anatomical right (screen-left in front), absent on visible left-profile cheek; fork omitted.",
+  "name": "Ding Desun",
+  "nativeSource": "dingdesun-original.png",
+  "portrait": "assets/portraits/dingdesun-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

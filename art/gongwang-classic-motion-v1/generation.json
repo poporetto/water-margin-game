@@ -1,0 +1,115 @@
+{
+  "character": "gongwang",
+  "method": "built-in image_gen whole directional three-frame strips",
+  "approvedStanding": "../gongwang-classic-v1",
+  "selected": [
+    {
+      "direction": "front",
+      "prompt": "front-revision-prompt.txt",
+      "nativeSource": "front-raw.png",
+      "nativeSha256": "6f96974b13c267325f40a3d2b5f8f3dd85d2edb300bb27266dbc285b31828551",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-d8eeb0c7-2630-427e-8b03-5df8f362cf7f.png",
+      "frames": [
+        {
+          "file": "front-0.png",
+          "sha256": "925f02edbd9642d8e7b1f2464f61f42ad3d5b777c31fd029c9807f18a8e951fc",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "front-1.png",
+          "sha256": "58200e745134e93af872269fe9ecaffbc883c4061b427905848da9351385dbed",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "e409c9630ff7d0ae5c0c8a091334a98ed2f165f509feb930c316bae7a250ac95",
+          "exactApprovedNeutral": false
+        }
+      ],
+      "initialNativeSource": "front-raw-initial.png",
+      "initialNativeSha256": "30a8e11929c3bf38e4908a8658cbb6e462afdbfd20cc793f319f3ebfb0a767c0"
+    },
+    {
+      "direction": "left",
+      "prompt": "left-revision-prompt.txt",
+      "nativeSource": "left-raw.png",
+      "nativeSha256": "f96e33899c6d8635b40daaa946ab2a8cf447d7ec7ff5ecc90b88147fc57a1d16",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-5c2cb9ee-d1fa-4a0d-a146-635ae17203ef.png",
+      "frames": [
+        {
+          "file": "left-0.png",
+          "sha256": "f01a047cefaa336d036b804dc4bda288701d7420cc833437376fc6a84cc17e8c",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "8d8359540b2b87dc76175384688cf51dad53e88d48a1c1d26183cf47a08a190c",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "49c5ff32d03856099c0cec4743ed1cd7a628e660d23150f8c5ff4d63ed42f742",
+          "exactApprovedNeutral": false
+        }
+      ],
+      "initialNativeSource": "left-raw-initial.png",
+      "initialNativeSha256": "a6a6fe221cf492e3dc4f581fd9b2e44b39068ef2c9a6f2432f3b3f6d63c53810"
+    },
+    {
+      "direction": "right",
+      "prompt": "right-prompt.txt",
+      "nativeSource": "right-raw.png",
+      "nativeSha256": "d0938be732fcac66e3601ce985afc347710c446ea32ab90a3ae228ee6595d849",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-95fe4100-d283-4d00-a842-edfe152cbd8d.png",
+      "frames": [
+        {
+          "file": "right-0.png",
+          "sha256": "a5aa52869b1f76ca92419e65b2d7c6f0ba073f4cf8abffd5c9d898fc2a5bca8c",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "98538e7c79d3c4ad3279d8f187c99b93199db21dc062159979ee36a6ba5ca94f",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "0fc3784d18896e1902550a8b0f5eae53066fa4dbf0c98ff492c0f0593a120c3d",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "prompt": "back-prompt.txt",
+      "nativeSource": "back-raw.png",
+      "nativeSha256": "3635cb7699ae396d5b38e99267ab66200c365e7487745ac5f1cd05feca0471ac",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-1fc93d7b-7f1b-4141-aac9-822be5a90b7a.png",
+      "frames": [
+        {
+          "file": "back-0.png",
+          "sha256": "e77d84c5f93e21da6d56a8aa851a0e38da911179b7d7d383fdbd2342311c5739",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "0beac938c85b06a835dd91bc5515f2e9de1b35bcef4b8c9c821755fbfa80b91e",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "7d8535974e65915d50641b5c86f08ab7c20ab99585a7febe4224178f5077d2d5",
+          "exactApprovedNeutral": false
+        }
+      ]
+    }
+  ],
+  "frozenNeutralHashes": {
+    "front": "925f02edbd9642d8e7b1f2464f61f42ad3d5b777c31fd029c9807f18a8e951fc",
+    "left": "f01a047cefaa336d036b804dc4bda288701d7420cc833437376fc6a84cc17e8c",
+    "back": "e77d84c5f93e21da6d56a8aa851a0e38da911179b7d7d383fdbd2342311c5739"
+  },
+  "packedSheetSha256": "c09949e1a5cd71223235ecc924f18d77ebea43c6791eb3fe73868d61f4d7d0a6",
+  "nativeMasterSha256": "825765b60e4c12119247787ba737d68713ff50ac4698ab50b10e404db81f8d6b",
+  "note": "Front B and left A arm phase revised via whole-strip image generation. Tiger marks remain exposed skin only. No colour transform."
+}

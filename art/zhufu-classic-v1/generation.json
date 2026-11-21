@@ -1,0 +1,24 @@
+{
+  "character": "zhufu",
+  "tool": "built-in imagegen",
+  "selectedPrompt": "prompt-v1.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-1fe39ea9-678b-4cbb-b065-fcc47d08346a.png",
+  "nativeSha256": "8eca0edb358c7d890b16e8f6cf4beebb3610acafc4fc9c94e38d7be86078593f",
+  "referenceRoles": [
+    {
+      "path": "assets/portraits/zhufu-expressions.png",
+      "role": "identity, face, hair, costume, palette"
+    },
+    {
+      "path": "art/songjiang-style-variations-v8/variant-a-original.png",
+      "role": "approved Classic pixel style and adult proportions"
+    }
+  ],
+  "designNotes": "design-notes.md",
+  "name": "Zhu Fu",
+  "nativeSource": "zhufu-original.png",
+  "portrait": "assets/portraits/zhufu-expressions.png",
+  "descriptionSource": "js/data/chars.js",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

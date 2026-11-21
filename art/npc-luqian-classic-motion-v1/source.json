@@ -1,0 +1,41 @@
+{
+  "character": "npc-luqian",
+  "standingPrefix": "luqian",
+  "approved": "../npc-luqian-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-luqian-classic-v1/luqian-original.png",
+      "bounds": {
+        "left": 103,
+        "top": 77,
+        "width": 366,
+        "height": 946
+      }
+    },
+    "left": {
+      "source": "../npc-luqian-classic-v1/luqian-original.png",
+      "bounds": {
+        "left": 578,
+        "top": 77,
+        "width": 303,
+        "height": 946
+      }
+    },
+    "back": {
+      "source": "../npc-luqian-classic-v1/luqian-original.png",
+      "bounds": {
+        "left": 979,
+        "top": 77,
+        "width": 358,
+        "height": 944
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "acbe90db69184622eda5474351d6fa1d1d69fdc3d5c5ad0f1cb5657a76279f5a",
+    "left": "4094a7acc13b061707e2119c3f51759ae422c5974f0f5db942d645d311794f59",
+    "back": "38ccdb2b8ba7de6c39220e7dd7cf22b891b90b8b51820ea29b7615e68c92fd2c"
+  },
+  "standingSheetSHA256": "eb2d964580e56f4b2c9bcc4175848fa87f443efa85df10d92d9fce4d54927e7b",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/luqian-expressions.png"
+}

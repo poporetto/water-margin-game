@@ -1,0 +1,55 @@
+{
+  "id": "npc-talismaster",
+  "name": "Incense Daoist",
+  "nativeSource": "talismaster-original.png",
+  "nativeSha256": "a7b01457d4cf1980ba9ac9b5dd32824e34216e3d0fbd79caec941f55447cdc46",
+  "promptSha256": "6648d4e079847874ef8e20a040f3b394c408cb78987b929050584b6ec041be82",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "talismaster-front.png",
+      "sha256": "7d7932ae5f2a180c86407c6f2d54e714b70eeae47c45597d831926b02afdff9c",
+      "bounds": [
+        55,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11142
+    },
+    {
+      "facing": "left",
+      "file": "talismaster-left.png",
+      "sha256": "b1ea011e31f4396f3d953524dd28f0572c10aac08b9815ef269a8c2fb80d8403",
+      "bounds": [
+        68,
+        39,
+        123,
+        254
+      ],
+      "visiblePixels": 8396
+    },
+    {
+      "facing": "back",
+      "file": "talismaster-back.png",
+      "sha256": "b5d4d8d0f9fd79a58fabc00ec41f93187e4d0d8b0a20e034f047e5345a254430",
+      "bounds": [
+        55,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11159
+    }
+  ],
+  "sheetSha256": "ffa3c8603510a4546dbb2e8446d8affdbc9354f4a943bb53806b8d39501ce802",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

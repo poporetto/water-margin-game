@@ -1,0 +1,55 @@
+{
+  "id": "npc-baixiuying",
+  "name": "Bai Xiuying",
+  "nativeSource": "baixiuying-original.png",
+  "nativeSha256": "e4802d4bc3aed496508b4d22347c2bcbd6deb001e0e6fdce1dbce498bdc88699",
+  "promptSha256": "30278e4565153a0923aec76f293cf0b44c55a84c05e3548560f090aebe7d8204",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "baixiuying-front.png",
+      "sha256": "b7f5045f5099523cde2f7298f3fc847320aa1a3aa5a812492dea910e72fa20d2",
+      "bounds": [
+        54,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 13045
+    },
+    {
+      "facing": "left",
+      "file": "baixiuying-left.png",
+      "sha256": "72553f914ba818bf3ea74fc944c16fa575124c0ba79b4772cbe606c027c07dc9",
+      "bounds": [
+        60,
+        39,
+        130,
+        254
+      ],
+      "visiblePixels": 10486
+    },
+    {
+      "facing": "back",
+      "file": "baixiuying-back.png",
+      "sha256": "8f2716fa9fa37dcc6669584c0f2c5ba5a68e75ef4bbe6b95511eb31e0c60bb4d",
+      "bounds": [
+        56,
+        39,
+        134,
+        254
+      ],
+      "visiblePixels": 12687
+    }
+  ],
+  "sheetSha256": "05bfde0015348c1aab83b2052eb671e5f6411a74ef484520d0de30b60fdb0b95",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

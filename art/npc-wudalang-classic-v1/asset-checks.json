@@ -1,0 +1,55 @@
+{
+  "id": "npc-wudalang",
+  "name": "Wu Dalang",
+  "nativeSource": "wudalang-original.png",
+  "nativeSha256": "1778c582fbc1144f7eed88376311b2b0cd5432a6bf7bf5b288fe922da91e0f44",
+  "promptSha256": "6d7cde92b6488997270d6fc7a23d819cf4486106e27f103e4fa34cbc42003134",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "wudalang-front.png",
+      "sha256": "073b02021f7b32e5bb1bbba84e1fa7c7c3045dfd9771ec6e7bcad2e4dcbc422d",
+      "bounds": [
+        58,
+        85,
+        133,
+        254
+      ],
+      "visiblePixels": 8347
+    },
+    {
+      "facing": "left",
+      "file": "wudalang-left.png",
+      "sha256": "8d3d6dbe2a8ffd3bc676203e4f940b28fb9f6ec4019bed58d79d6f7f38fd71ed",
+      "bounds": [
+        62,
+        86,
+        129,
+        254
+      ],
+      "visiblePixels": 7063
+    },
+    {
+      "facing": "back",
+      "file": "wudalang-back.png",
+      "sha256": "5152b3a8c64ffb6870976631bc705a069f5a74aa584c98123008a5e12f2126ae",
+      "bounds": [
+        57,
+        85,
+        133,
+        254
+      ],
+      "visiblePixels": 8255
+    }
+  ],
+  "sheetSha256": "5761e1578f9d57a39b5024edef1770e35bdf0cbba7d42597b6fe9093a729545a",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

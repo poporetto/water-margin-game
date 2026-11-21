@@ -1,0 +1,87 @@
+{
+  "character": "npc-daoistA",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-daoistA-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "f288a4a0dbf97088f67aa0059dc48ecd215843f063f38b51fc8ca7ecb03378ed"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "4d37889a6c3fe9d512f7c04880fbf16769ac7b3e501281cdebb15c8cf10d3ae6"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "25b4a13313f7da51a735466d0c41f8d5c9bd35ebd0c7434dda7563d506626212"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "50a890e65cbf7ce29113262695e99f37ce7d197b288ef4a9629d3ef197930058"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-daoistA-walking.png",
+    "sha256": "08736937f7da8db91d5b5dabf4cf286f04e2d598b384c3fa29418a58ef3a214b"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-daoistA-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "approvedStandingSource": "../npc-daoistA-alpha-repair-proposal-v1/proposal.json",
+  "supersedes": "../npc-daoistA-classic-motion-v1",
+  "strideCorrections": {
+    "right": {
+      "earlierStrip": "../npc-daoistA-classic-motion-v1/right-raw.png",
+      "editReference": "right-stride-b-reference.png",
+      "prompt": "right-stride-b-prompt.txt",
+      "authoredPose": "right-stride-b-raw.png",
+      "sourceBounds": {
+        "left": 66,
+        "top": 77,
+        "width": 715,
+        "height": 1604
+      },
+      "placement": {
+        "left": 1280,
+        "top": 156,
+        "width": 281,
+        "height": 631
+      }
+    },
+    "back": {
+      "earlierStrip": "../npc-daoistA-classic-motion-v1/back-raw.png",
+      "editReference": "back-stride-b-reference.png",
+      "prompt": "back-stride-b-prompt.txt",
+      "authoredPose": "back-stride-b-raw.png",
+      "sourceBounds": {
+        "left": 89,
+        "top": 49,
+        "width": 664,
+        "height": 1867
+      },
+      "placement": {
+        "left": 1035,
+        "top": 120,
+        "width": 281,
+        "height": 790
+      }
+    }
+  }
+}

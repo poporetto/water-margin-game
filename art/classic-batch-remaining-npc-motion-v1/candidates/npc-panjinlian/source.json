@@ -1,0 +1,44 @@
+{
+  "character": "npc-panjinlian",
+  "standingPrefix": "panjinlian",
+  "approved": "../../../npc-panjinlian-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-panjinlian-classic-v1/panjinlian-original.png",
+      "bounds": {
+        "left": 49,
+        "top": 279,
+        "width": 300,
+        "height": 894
+      }
+    },
+    "left": {
+      "source": "../../../npc-panjinlian-classic-v1/panjinlian-original.png",
+      "bounds": {
+        "left": 429,
+        "top": 279,
+        "width": 236,
+        "height": 893
+      }
+    },
+    "back": {
+      "source": "../../../npc-panjinlian-classic-v1/panjinlian-original.png",
+      "bounds": {
+        "left": 742,
+        "top": 280,
+        "width": 298,
+        "height": 893
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "774101ce64742a584e0fce11142e40e9f45c663d2e27d0666e5a6af02ddfd211",
+    "left": "84491376fba04ba84f2e9077e24e4b0a7d4d9853883aaffb1c10b0aabd4dea89",
+    "back": "d70a2d09298ff2b067516b37b5d31688967b5ca7583dfcb165b8c671d563fc28"
+  },
+  "standingSheetSHA256": "e4f906485bbda2f8b02e7e36765b232da6f3167849710e371d85be2d30de4f4f",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "back": "back-repair-original.png"
+  }
+}

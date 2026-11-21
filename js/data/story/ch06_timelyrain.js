@@ -107,9 +107,9 @@
       await s.say('songjiang', 'I will look after you, as long as you live. You have my word.');
       await s.say('yanpo', 'Then... then come with me now to Wang\'s shop for a coffin, before anyone wakes.');
       s.despawn('yanpo');
-      await s.warp('yuncheng', 22, 9, 'down');
+      await s.warp('yuncheng', 22, 10, 'down');   // (a step below the gate, clear of the two guards on it)
       // at the gate of the county office the old woman turns on him and seizes his collar
-      s.spawn('yanpo', 'yanpo', 22, 10, 'up'); s.spawn('tang', 'tangniuer', 28, 14, 'left');
+      s.spawn('yanpo', 'yanpo', 22, 11, 'up'); s.spawn('tang', 'tangniuer', 28, 14, 'left');
       s.face('player', 'down');
       s.jump('yanpo', 3); await s.emote('yanpo', 'anger', 0.8);
       await s.say('yanpo:angry', 'Murderer! Help! Here is the murderer! Seize him!');
@@ -117,7 +117,7 @@
       await s.narrate('At the gate of the county office the old woman seized Song Jiang\'s collar and shrieked for the constables. But the townspeople all loved Song Jiang, and no one would lay a hand on him.');
       // Tang Niu'er, who owes the clerk a kindness, comes running across the square
       await s.emote('tang', '!', 0.6);
-      await s.walkTo('tang', 23, 10, { run: true }); s.face('tang', 'left');
+      await s.walkTo('tang', 23, 11, { run: true }); s.face('tang', 'left');
       await s.say('tangniuer:angry', 'Let him go, you old hag!');
       s.sfx('hit'); s.jump('tang', 4); await s.shake(3, 0.3);
       await s.move('yanpo', 'L1 D1', { speed: 110 }); s.face('yanpo', 'right');   // knocked loose, she staggers back
@@ -129,8 +129,8 @@
       await s.say('yanpo:angry', 'He\'s getting away! Constables! Seize this one, then — he let the murderer go!');
       // the constables come out of the gate and take Tang Niu'er in his place
       // the two guards at the gate step down and seize him, one at each arm, and drag him in through the gate
-      await s.walkTo('ycg1', 22, 10, { run: true }); s.face('ycg1', 'right');
-      await s.walkTo('ycg2', 23, 11, { run: true }); s.face('ycg2', 'up');
+      await s.walkTo('ycg1', 22, 11, { run: true }); s.face('ycg1', 'right');
+      await s.walkTo('ycg2', 23, 10, { run: true }); s.face('ycg2', 'down');
       s.face('tang', 'left'); s.jump('tang', 3); await s.emote('tang', 'sweat', 0.8);
       await s.say('tangniuer:shock', 'Me? I only — let go! Let go of me!');
       await s.walkTo('ycg1', 22, 9);
@@ -160,11 +160,11 @@
     } }
   ]);
   WM.defEvents('songfarm_in', [
-    { id: 'ch6_cellar', x: 23, y: 7, w: 2, h: 1, trigger: 'touch', once: true, cond: function (S2) { return S2.has('ch6_hide'); }, run: async function (s) {
+    { id: 'ch6_cellar', x: 22, y: 7, w: 2, h: 1, trigger: 'touch', once: true, cond: function (S2) { return S2.has('ch6_hide'); }, run: async function (s) {
       await s.fadeOut(0.6);
       await s.narrate('Song Jiang lifted the board beneath the altar and climbed down into the darkness of the cellar. Above him he heard horses, and voices: the constables Zhu Tong and Lei Heng had come with the warrant, and were searching the farm.');
-      s.spawn('zhutong', 'zhutong', 21, 5, 'down');
-      s.place('player', 21, 7, 'up');
+      s.spawn('zhutong', 'zhutong', 20, 5, 'down');
+      s.place('player', 20, 7, 'up');
       await s.fadeIn(0.6);
       await s.narrate('The board lifted. A lamp shone down. It was Zhu Tong, alone.');
       await s.say('zhutong', 'Brother Song. I thought you\'d be here. Your father told me about this cellar once, after too much wine. I sent Lei Heng to search the front, and came myself.');

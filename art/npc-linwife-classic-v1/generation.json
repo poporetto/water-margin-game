@@ -1,0 +1,24 @@
+{
+  "character": "npc-linwife",
+  "name": "Lady Zhang",
+  "method": "built-in imagegen whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "promptSha256": "cef4ac8c15de9cc29ca16b1bf6046c1d140fedbf7e3decaf00373817033f3629",
+  "nativeSource": "linwife-original.png",
+  "nativeSha256": "bbf2bbc866f14cbaa6a879702199853926b17b0afd58f38a6704559518c20815",
+  "portraitReference": "assets/portraits/linwife-expressions.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral",
+  "targetHeight": 216,
+  "frame": [
+    192,
+    256
+  ],
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "status": "packed-review-ready; root visual/source/game checks passed",
+  "review": "Standing candidate only; no walking or production installation."
+}

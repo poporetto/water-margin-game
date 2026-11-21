@@ -1,0 +1,103 @@
+{
+  "animation": {
+    "characters": [
+      "lujunyi",
+      "gongsunsheng",
+      "huarong",
+      "shijin"
+    ],
+    "agent": "approved_four_motion",
+    "model": "gpt-6.1-sol",
+    "reasoning": "medium",
+    "status": "review_ready",
+    "savedSources": {
+      "lujunyi": [
+        "back-raw.png",
+        "front-raw.png",
+        "left-raw.png",
+        "right-raw.png"
+      ],
+      "gongsunsheng": [
+        "back-raw.png",
+        "front-raw.png",
+        "left-raw.png",
+        "right-raw.png"
+      ],
+      "huarong": [
+        "back-raw.png",
+        "front-raw.png",
+        "left-raw.png",
+        "right-raw.png"
+      ],
+      "shijin": [
+        "back-raw.png",
+        "front-raw.png",
+        "left-raw.png",
+        "right-raw.png"
+      ]
+    },
+    "agentOutcome": "usage_limit_after_generation",
+    "parentCompleted": true
+  },
+  "standing": {
+    "characters": [
+      "daizong",
+      "yanqing",
+      "wangjin",
+      "hongxin",
+      "liutang",
+      "ruanxiaoer",
+      "ruanxiaowu",
+      "ruanxiaoqi",
+      "baisheng",
+      "zhutong"
+    ],
+    "agent": "next_ten_standing",
+    "model": "gpt-6.1-sol",
+    "reasoning": "medium",
+    "status": "review_ready",
+    "savedSources": {
+      "daizong": [
+        "daizong-original.png"
+      ],
+      "yanqing": [
+        "yanqing-original.png"
+      ],
+      "wangjin": [
+        "wangjin-original.png"
+      ],
+      "hongxin": [
+        "hongxin-original.png"
+      ],
+      "liutang": [
+        "liutang-original.png"
+      ],
+      "ruanxiaoer": [
+        "ruanxiaoer-original.png"
+      ],
+      "ruanxiaowu": [
+        "ruanxiaowu-original.png"
+      ],
+      "ruanxiaoqi": [
+        "ruanxiaoqi-original.png"
+      ],
+      "baisheng": [
+        "baisheng-original.png"
+      ],
+      "zhutong": [
+        "zhutong-original.png"
+      ]
+    },
+    "agentOutcome": "usage_limit_after_generation",
+    "parentCompleted": true
+  },
+  "likuiTone": {
+    "status": "review_ready",
+    "folder": "../likui-classic-motion-v2",
+    "changedFrames": [
+      "back-1",
+      "back-2"
+    ],
+    "unchangedFrames": 10
+  }
+}

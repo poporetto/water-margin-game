@@ -1,0 +1,42 @@
+{
+  "character": "npc-jiangmenshen",
+  "standingPrefix": "jiangmenshen",
+  "approved": "../../../npc-jiangmenshen-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-jiangmenshen-classic-v1/jiangmenshen-original.png",
+      "bounds": {
+        "left": 105,
+        "top": 84,
+        "width": 404,
+        "height": 881
+      }
+    },
+    "left": {
+      "source": "../../../npc-jiangmenshen-classic-v1/jiangmenshen-original.png",
+      "bounds": {
+        "left": 627,
+        "top": 84,
+        "width": 282,
+        "height": 880
+      }
+    },
+    "back": {
+      "source": "../../../npc-jiangmenshen-classic-v1/jiangmenshen-original.png",
+      "bounds": {
+        "left": 1029,
+        "top": 85,
+        "width": 415,
+        "height": 879
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "d4c26ada72131bebdecc0f72f624dbb51110494a86fa84741ccd2fd0c168334f",
+    "left": "83fdc0fdd6458cb95db9cb4c0fe77d1a6dbfe9e6ebe15e70585f4669a0f050b8",
+    "back": "378aeccbfb1375473ea5078f913ac18a4c3386ec2160eaf2ad043dc66581a5be"
+  },
+  "standingSheetSHA256": "246a1779217da36110960357aea19d91912b31bc36ce101f5c4e5948ec7c1d12",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

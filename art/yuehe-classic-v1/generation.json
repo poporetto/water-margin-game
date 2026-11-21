@@ -1,0 +1,16 @@
+{
+  "selectedPrompt": "prompt-v1.txt",
+  "tool": "built-in image_gen",
+  "outputPath": "art/yuehe-classic-v1/yuehe-original.png",
+  "outputSha256": "3ba779a416163d628f922ecbc110bd015aaf4175f5de6a42fa0c5f2b84380886",
+  "references": [
+    "art/songjiang-style-variations-v8/variant-a-original.png",
+    "assets/portraits/yuehe-expressions.png"
+  ],
+  "portraitDerivedNotes": "Fair slim clean-shaven musician, dark high topknot with teal ties, patterned teal-green robe and ivory collar; flute omitted.",
+  "name": "Yue He",
+  "nativeSource": "yuehe-original.png",
+  "portrait": "assets/portraits/yuehe-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

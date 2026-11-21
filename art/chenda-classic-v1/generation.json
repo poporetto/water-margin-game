@@ -1,0 +1,23 @@
+{
+  "character": "chenda",
+  "tool": "built-in imagegen",
+  "selectedPrompt": "prompt-v1.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-9b593ce4-2b41-4810-82fe-338c674d0813.png",
+  "nativeSha256": "339ae8b9019f0a8e7f6b05a7cad76b53d050dd67a45b7702f4bf7a612861705d",
+  "referenceRoles": [
+    {
+      "path": "assets/portraits/chenda-expressions.png",
+      "role": "identity, hair, costume, palette"
+    },
+    {
+      "path": "art/songjiang-style-variations-v8/variant-a-original.png",
+      "role": "approved Classic pixel style and adult proportions"
+    }
+  ],
+  "designNotes": "design-notes.md",
+  "name": "Chen Da",
+  "nativeSource": "chenda-original.png",
+  "portrait": "assets/portraits/chenda-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

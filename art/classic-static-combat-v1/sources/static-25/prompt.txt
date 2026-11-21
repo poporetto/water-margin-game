@@ -1,0 +1,11 @@
+Water Margin Classic pixel-art browser RPG. Generate isolated full-body static game sprites on a genuinely transparent RGBA canvas. Use reference image 1 for the original Classic dark outlines, crisp irregular pixel clusters, warm shadows, readable details and original adult head proportions. Keep the subjects distinct from the reference character.
+
+Layout: two equal side-by-side cells. Place exactly one fully visible sprite in each specified cell. Leave a generous transparent outer margin and a completely empty gutter along every midpoint. No dividers, labels, UI, swatches or decorative border. Any unused cell stays fully transparent.
+
+left half: Mu Hong, facing screen-left. Northern Song Chinese combatant. Game appearance {"skin":"#c8905e","hairStyle":"topknot","beard":"short","body":"#6a4a3a","trim":"#c8b890","weapon":"spear","face":"square","eyes":"sharp"}. Hold a long wood-shafted spear in a combat-ready position. Copy only Mu Hong's identity, costume and proportions from reference image 2.
+
+right half: Li Ying, facing screen-left. Northern Song Chinese combatant. Game appearance {"skin":"#e8b48a","hairStyle":"scarf","band":"#3a3a3a","beard":"short","body":"#4a5a3a","trim":"#c8b890","weapon":"spear","face":"square","eyes":"sharp"}. Hold a long wood-shafted spear in a combat-ready position. Copy only Li Ying's identity, costume and proportions from reference image 3.
+
+Each subject has one still pose. Put grounded characters in a dynamic, physically clear stance with weight on the ground, complete feet, and readable silhouette. The whole head, tail, limbs, equipment and weapon must fit entirely inside that subject’s assigned cell. Keep all creature anatomy coherent and weapons in a natural grip. No background, cast shadow, platform, glow, motion blur, speed lines, combat effect, floating pixels, blood, scenery, text or checkerboard.
+
+Reference images in order: art/classic-batch-remaining-npcs-v1/songjiang-neutral.png; art/muhong-classic-v1/muhong-front.png; art/liying-classic-v1/liying-front.png.

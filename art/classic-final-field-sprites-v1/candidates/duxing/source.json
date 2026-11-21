@@ -1,0 +1,42 @@
+{
+  "character": "duxing",
+  "standingPrefix": "duxing",
+  "approved": "../../../duxing-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../duxing-classic-v1/duxing-original.png",
+      "bounds": {
+        "left": 281,
+        "top": 65,
+        "width": 338,
+        "height": 757
+      }
+    },
+    "left": {
+      "source": "../../../duxing-classic-v1/duxing-original.png",
+      "bounds": {
+        "left": 783,
+        "top": 67,
+        "width": 219,
+        "height": 755
+      }
+    },
+    "back": {
+      "source": "../../../duxing-classic-v1/duxing-original.png",
+      "bounds": {
+        "left": 1160,
+        "top": 65,
+        "width": 332,
+        "height": 757
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "160acc9860bfbd06d2f528b56acf12cda2037f554e02580ca863a6125f812336",
+    "left": "a55a5b746909988020ded9be079055c6db1bb31d5a72bbcf8442e8c406917493",
+    "back": "c8bb658f3773c114975b30b2a46269d179eee0e089caafb0363448c207193ffd"
+  },
+  "standingSheetSHA256": "256918fa650bd2dbdf550828a80bc28ac9719e4f575a550e234cefb3c6d960ed",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

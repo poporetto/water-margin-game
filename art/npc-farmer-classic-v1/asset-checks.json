@@ -1,0 +1,55 @@
+{
+  "id": "npc-farmer",
+  "name": "Farmer",
+  "nativeSource": "farmer-original.png",
+  "nativeSha256": "d0b5b40185f8a18b31b0ff2fc9ba115d388626734bee3ce05858d5efa43e7d6e",
+  "promptSha256": "4e0aec3ec7e938a9c39e9d762b84fb080652c21dbacc276f5cecf05a6aa5947e",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "farmer-front.png",
+      "sha256": "fc0923129cdf2310721adad162684bae1acdd28d4d9d4d7491fc079ec34fd832",
+      "bounds": [
+        52,
+        41,
+        138,
+        254
+      ],
+      "visiblePixels": 12552
+    },
+    {
+      "facing": "left",
+      "file": "farmer-left.png",
+      "sha256": "f0256d069380963ba924528dc9af5967f6824c7f2c2152ed9a761a80ea678320",
+      "bounds": [
+        57,
+        39,
+        133,
+        254
+      ],
+      "visiblePixels": 9517
+    },
+    {
+      "facing": "back",
+      "file": "farmer-back.png",
+      "sha256": "8c15b1265b20a85841535af0d199e0c7d1151f60d1689910b0a73b8b613bf0bf",
+      "bounds": [
+        52,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12665
+    }
+  ],
+  "sheetSha256": "fc28cd49aa6aa3d3f3837f825907256b6449d8997bc6df4d4056299d33c1fe97",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

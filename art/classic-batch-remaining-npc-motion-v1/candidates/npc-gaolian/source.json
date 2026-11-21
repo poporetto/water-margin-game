@@ -1,0 +1,42 @@
+{
+  "character": "npc-gaolian",
+  "standingPrefix": "gaolian",
+  "approved": "../../../npc-gaolian-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-gaolian-classic-v1/gaolian-original.png",
+      "bounds": {
+        "left": 206,
+        "top": 52,
+        "width": 335,
+        "height": 816
+      }
+    },
+    "left": {
+      "source": "../../../npc-gaolian-classic-v1/gaolian-original.png",
+      "bounds": {
+        "left": 726,
+        "top": 52,
+        "width": 250,
+        "height": 816
+      }
+    },
+    "back": {
+      "source": "../../../npc-gaolian-classic-v1/gaolian-original.png",
+      "bounds": {
+        "left": 1173,
+        "top": 52,
+        "width": 336,
+        "height": 816
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "1f7bcb06edf2cb914c4802997cef2005bbe714cc74a3bbc5494b88cd313cb910",
+    "left": "0e0477dd9c0b2e7ebadbb0319a899778d039481736a01b4212cb6e72b54c4d44",
+    "back": "a5073cca04e2c835437d8178d111e736792cb6e57ca69c61c7c90ac2e05aa587"
+  },
+  "standingSheetSHA256": "d3dd8688a21875fe3901a16deb2270472d5339f60c2267d11e1a23b8f90573c3",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

@@ -1,0 +1,59 @@
+{
+  "character": "npc-hongjiaotou",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-hongjiaotou-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "ebb0ba2e293ab0613fe6ca5d091dd7a6a5f4516ac302cf180e03e01df48a7d91"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "583402cb2383bef3547e271c518603178a31ccf5e714eeb1e72685a9947bdc68"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "44c7f2af5e2696da87c99e2c0395f10c4aa95f5ae32a110779cbb04705bd8ad6"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "f03d28f35be7451aec272cb32d4f91cd4eaa9339b124c2f51aaa2939115d5a51"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-hongjiaotou-walking.png",
+    "sha256": "55583bf5f264b84e61f9280e86fa0dba574f0446793794ae687b7b4f26aa9f32"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-hongjiaotou-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "backOppositePhaseCorrection": {
+    "prompt": "back-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "back-raw-before-opposite-phase.png"
+  },
+  "leftOppositePhaseCorrection": {
+    "prompt": "left-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "left-raw-before-opposite-phase.png"
+  },
+  "rightDirectionPhaseCorrection": {
+    "prompt": "right-direction-phase-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-right-direction-phase.png"
+  }
+}

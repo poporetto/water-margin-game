@@ -1,0 +1,55 @@
+{
+  "id": "npc-yangjian",
+  "name": "Marshal Yang",
+  "nativeSource": "yangjian-original.png",
+  "nativeSha256": "e310f9398f70720970d7016537f7f7800474df41b36c0321e1eeb12b098bb21c",
+  "promptSha256": "eae7e1598f3ac4ddb9620c8f040d289197c5a62e4a4bf4f167de632118696571",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "yangjian-front.png",
+      "sha256": "51e426a95ef7cf9ed9e023041730fbef01a265dc181c96a393d0898533868c19",
+      "bounds": [
+        54,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 11829
+    },
+    {
+      "facing": "left",
+      "file": "yangjian-left.png",
+      "sha256": "e2db397379fbe3650d5ae341164d46f42f6e5ed78dfb9dacf97143fb2785499a",
+      "bounds": [
+        64,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 8985
+    },
+    {
+      "facing": "back",
+      "file": "yangjian-back.png",
+      "sha256": "159fcc05d8ad588f4412880ce9a22bee6fbd6e624d64ae61939e006584543d45",
+      "bounds": [
+        54,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11759
+    }
+  ],
+  "sheetSha256": "44476b4ff9829a911dca2678230f5ef0e9f990646e76bac2514af320c455dc9f",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "character": "npc-xueba",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-xueba-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "7699dc1957467e9d82ffc92e46a711071cb2107575e0b87d7f0be01da7f8ee87"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "c5453446c5f7d3077bb23244c3c7525ec43f7818324f48eeed78d29002479196"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "b61049b55468319622faf33d88a00ec02d25a1a3fffb3d9e6a4e93f4682f1727"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "70f170c9bb55934136f83ce043c6a5dab615af842d4104cf646537d4ee2df797"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-xueba-walking.png",
+    "sha256": "c02988bfdbbc3c454e434989560f729045a186053c71d4cedc6f6f9a34aea58c"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-xueba-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "rightFacingPhaseCorrection": {
+    "prompt": "right-facing-phase-correction-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-facing-phase-correction.png"
+  },
+  "rejectedRightExperiments": [
+    {
+      "prompt": "right-pose-reference-correction-prompt.txt",
+      "raw": "right-raw-pose-reference-rejected.png"
+    },
+    {
+      "prompt": "right-from-neutral-regeneration-prompt.txt",
+      "raw": "right-raw-neutral-regeneration-rejected.png"
+    },
+    {
+      "prompt": "right-stride-b-single-prompt.txt",
+      "raw": "right-stride-b-single-raw.png"
+    }
+  ],
+  "rightArmBackCorrection": {
+    "prompt": "right-existing-stride-arm-edit-prompt.txt",
+    "authoredPose": "right-existing-stride-arm-edit-raw.png",
+    "preservedOriginalStrip": "right-raw-before-arm-back-composite.png",
+    "compositionScript": "compose-right-opposite.cjs",
+    "compositionReport": "right-arm-back-composite.json",
+    "preservedTrials": [
+      {
+        "prompt": "right-recovery-single-prompt.txt",
+        "raw": "right-recovery-single-raw.png"
+      },
+      {
+        "prompt": "right-arm-back-single-prompt.txt",
+        "raw": "right-arm-back-single-raw.png"
+      }
+    ]
+  }
+}

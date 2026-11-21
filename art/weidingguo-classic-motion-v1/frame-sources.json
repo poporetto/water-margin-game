@@ -1,0 +1,20 @@
+{
+  "front": {
+    "2": {
+      "file": "front-B-phase-single-raw.png",
+      "promptFile": "front-B-phase-prompt.txt",
+      "scaleToBase": 0.5773480662983426,
+      "normalization": "uniform shared 627/1086 source-canvas density; direct native sampling",
+      "noIntermediateRasterResize": true
+    }
+  },
+  "back": {
+    "2": {
+      "file": "back-B-arm-single-raw.png",
+      "promptFile": "back-B-arm-prompt.txt",
+      "scaleToBase": 0.5773480662983426,
+      "normalization": "uniform shared 627/1086 source-canvas density; direct native sampling",
+      "noIntermediateRasterResize": true
+    }
+  }
+}

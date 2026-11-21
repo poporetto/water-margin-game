@@ -1,0 +1,55 @@
+{
+  "id": "npc-zhangwang",
+  "name": "Zhang Wang",
+  "nativeSource": "zhangwang-original.png",
+  "nativeSha256": "26461b971caff9be61bddb40d99f0c6688232c1d0613163d6ff7de63b85d980d",
+  "promptSha256": "106a8155959401172bb05e6fb91919082ccb47970d480a52575e9661b9124622",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "zhangwang-front.png",
+      "sha256": "31b769102a7c6b420b319241c324e456afe7264c4aff770bc67f63f916fa898c",
+      "bounds": [
+        53,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 11787
+    },
+    {
+      "facing": "left",
+      "file": "zhangwang-left.png",
+      "sha256": "8f67572f06ad2ed78b5ae304b3c36c3c59a5f69fc6bcce86d44749f21a468639",
+      "bounds": [
+        63,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 9076
+    },
+    {
+      "facing": "back",
+      "file": "zhangwang-back.png",
+      "sha256": "fc6c62e4e1c662ad17efe6d6d49a5d7bf059605a17ee06a571af1719d3525063",
+      "bounds": [
+        53,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 11645
+    }
+  ],
+  "sheetSha256": "8b957592ec4e966941bdfca109fa24a4c4d0a6dced39fb677c71840e2a66a85b",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

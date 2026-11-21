@@ -1,0 +1,39 @@
+{
+  "back": {
+    "bounds": [
+      {
+        "left": 780,
+        "top": 92,
+        "width": 319,
+        "height": 685
+      },
+      {
+        "left": 259,
+        "top": 94,
+        "width": 329,
+        "height": 682
+      },
+      {
+        "left": 1286,
+        "top": 90,
+        "width": 331,
+        "height": 686
+      }
+    ],
+    "note": "Imagegen returned stride A, neutral, stride B. Ordered source bounding boxes map them to final neutral, A, B without changing source pixels.",
+    "sources": {
+      "2": "back-b-corrected-raw.png"
+    },
+    "singleSources": [
+      2
+    ]
+  },
+  "left": {
+    "sources": {
+      "2": "left-b-corrected-raw.png"
+    },
+    "singleSources": [
+      2
+    ]
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "frame": [
+    192,
+    256
+  ],
+  "sheet": [
+    576,
+    1024
+  ],
+  "artScale": 8,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "rows": [
+    "down",
+    "left",
+    "right",
+    "up"
+  ],
+  "columns": [
+    "neutral",
+    "strideA",
+    "strideB"
+  ],
+  "sequence": [
+    0,
+    1,
+    0,
+    2
+  ],
+  "fps": 5,
+  "sharedScalePerStrip": true,
+  "directRawRGBASampling": true,
+  "premultipliedAlpha": false,
+  "paletteQuantization": false,
+  "horizontalAnchor": "stable face/torso patch; excludes plume/cape",
+  "reports": [
+    {
+      "facing": "front",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "bounds": [
+        {
+          "left": 289,
+          "top": 10,
+          "width": 326,
+          "height": 686
+        },
+        {
+          "left": 923,
+          "top": 10,
+          "width": 319,
+          "height": 702
+        },
+        {
+          "left": 1559,
+          "top": 10,
+          "width": 319,
+          "height": 702
+        }
+      ],
+      "baseScale": 0.3294460641399417,
+      "targetHeight": 226,
+      "noWidthCap": true,
+      "noPlacementClamp": true,
+      "targetAnchorX": 95.0311986863711,
+      "frameSources": [
+        {
+          "file": "front-raw.png",
+          "sourceCalibration": 1,
+          "finalNativeToTargetScale": 0.3294460641399417
+        },
+        {
+          "file": "front-A-head-single-raw.png",
+          "sourceCalibration": 0.5773524720893142,
+          "finalNativeToTargetScale": 0.1902064995512901
+        },
+        {
+          "file": "front-B-head-single-raw.png",
+          "sourceCalibration": 0.5773524720893142,
+          "finalNativeToTargetScale": 0.1902064995512901
+        }
+      ],
+      "alignment": [
+        {
+          "column": 0,
+          "translationX": 0,
+          "translationY": 0,
+          "registration": {
+            "dx": 0,
+            "measuredDy": 0,
+            "score": 0
+          },
+          "stableROI": {
+            "left": 77,
+            "top": 69,
+            "width": 36,
+            "height": 29
+          }
+        },
+        {
+          "column": 1,
+          "translationX": 0,
+          "translationY": 0,
+          "registration": {
+            "dx": 0,
+            "measuredDy": 6,
+            "score": 90.46360153256705
+          },
+          "stableROI": {
+            "left": 77,
+            "top": 69,
+            "width": 36,
+            "height": 29
+          }
+        },
+        {
+          "column": 2,
+          "translationX": 1,
+          "translationY": 0,
+          "registration": {
+            "dx": 1,
+            "measuredDy": 4,
+            "score": 106.72701149425288
+          },
+          "stableROI": {
+            "left": 77,
+            "top": 69,
+            "width": 36,
+            "height": 29
+          }
+        }
+      ]
+    },
+    {
+      "facing": "left",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "bounds": [
+        {
+          "left": 253,
+          "top": 18,
+          "width": 221,
+          "height": 678
+        },
+        {
+          "left": 811,
+          "top": 18,
+          "width": 411,
+          "height": 677
+        },
+        {
+          "left": 1577,
+          "top": 18,
+          "width": 379,
+          "height": 675
+        }
+      ],
+      "baseScale": 0.336283185840708,
+      "targetHeight": 228,
+      "noWidthCap": true,
+      "noPlacementClamp": true,
+      "targetAnchorX": 83.25523012552301,
+      "frameSources": [
+        {
+          "file": "left-raw.png",
+          "sourceCalibration": 1,
+          "finalNativeToTargetScale": 0.336283185840708
+        },
+        {
+          "file": "left-raw.png",
+          "sourceCalibration": 1,
+          "finalNativeToTargetScale": 0.336283185840708
+        },
+        {
+          "file": "left-raw.png",
+          "sourceCalibration": 1,
+          "finalNativeToTargetScale": 0.336283185840708
+        }
+      ],
+      "alignment": [
+        {
+          "column": 0,
+          "translationX": 0,
+          "translationY": 0,
+          "registration": {
+            "dx": 0,
+            "measuredDy": 0,
+            "score": 0
+          },
+          "stableROI": {
+            "left": 65,
+            "top": 68,
+            "width": 36,
+            "height": 29
+          }
+        },
+        {
+          "column": 1,
+          "translationX": 2,
+          "translationY": 0,
+          "registration": {
+            "dx": 2,
+            "measuredDy": -3,
+            "score": 70.19937040923399
+          },
+          "stableROI": {
+            "left": 65,
+            "top": 68,
+            "width": 36,
+            "height": 29
+          }
+        },
+        {
+          "column": 2,
+          "translationX": 3,
+          "translationY": 0,
+          "registration": {
+            "dx": 3,
+            "measuredDy": -3,
+            "score": 59.370409233997904
+          },
+          "stableROI": {
+            "left": 65,
+            "top": 68,
+            "width": 36,
+            "height": 29
+          }
+        }
+      ]
+    },
+    {
+      "facing": "right",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "bounds": [
+        {
+          "left": 317,
+          "top": 10,
+          "width": 217,
+          "height": 680
+        },
+        {
+          "left": 900,
+          "top": 10,
+          "width": 369,
+          "height": 680
+        },
+        {
+          "left": 1567,
+          "top": 10,
+          "width": 320,
+          "height": 682
+        }
+      ],
+      "baseScale": 0.3352941176470588,
+      "targetHeight": 228,
+      "noWidthCap": true,
+      "noPlacementClamp": true,
+      "targetAnchorX": 108.74476987447699,
+      "frameSources": [
+        {
+          "file": "right-raw.png",
+          "sourceCalibration": 1,
+          "finalNativeToTargetScale": 0.3352941176470588
+        },
+        {
+          "file": "right-raw.png",
+          "sourceCalibration": 1,
+          "finalNativeToTargetScale": 0.3352941176470588
+        },
+        {
+          "file": "right-raw.png",
+          "sourceCalibration": 1,
+          "finalNativeToTargetScale": 0.3352941176470588
+        }
+      ],
+      "alignment": [
+        {
+          "column": 0,
+          "translationX": 0,
+          "translationY": 0,
+          "registration": {
+            "dx": 0,
+            "measuredDy": 0,
+            "score": 0
+          },
+          "stableROI": {
+            "left": 91,
+            "top": 68,
+            "width": 36,
+            "height": 29
+          }
+        },
+        {
+          "column": 1,
+          "translationX": 0,
+          "translationY": 0,
+          "registration": {
+            "dx": 0,
+            "measuredDy": 0,
+            "score": 33.97715988083416
+          },
+          "stableROI": {
+            "left": 91,
+            "top": 68,
+            "width": 36,
+            "height": 29
+          }
+        },
+        {
+          "column": 2,
+          "translationX": 0,
+          "translationY": 0,
+          "registration": {
+            "dx": 0,
+            "measuredDy": 0,
+            "score": 35.79543197616683
+          },
+          "stableROI": {
+            "left": 91,
+            "top": 68,
+            "width": 36,
+            "height": 29
+          }
+        }
+      ]
+    },
+    {
+      "facing": "back",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "bounds": [
+        {
+          "left": 370,
+          "top": 11,
+          "width": 334,
+          "height": 686
+        },
+        {
+          "left": 920,
+          "top": 11,
+          "width": 314,
+          "height": 685
+        },
+        {
+          "left": 1469,
+          "top": 11,
+          "width": 325,
+          "height": 686
+        }
+      ],
+      "baseScale": 0.3294460641399417,
+      "targetHeight": 226,
+      "noWidthCap": true,
+      "noPlacementClamp": true,
+      "targetAnchorX": 95.5,
+      "frameSources": [
+        {
+          "file": "back-raw.png",
+          "sourceCalibration": 1,
+          "finalNativeToTargetScale": 0.3294460641399417
+        },
+        {
+          "file": "back-raw.png",
+          "sourceCalibration": 1,
+          "finalNativeToTargetScale": 0.3294460641399417
+        },
+        {
+          "file": "back-raw.png",
+          "sourceCalibration": 1,
+          "finalNativeToTargetScale": 0.3294460641399417
+        }
+      ],
+      "alignment": [
+        {
+          "column": 0,
+          "translationX": 0,
+          "translationY": 0,
+          "registration": {
+            "dx": 0,
+            "measuredDy": 0,
+            "score": 0
+          },
+          "stableROI": {
+            "left": 78,
+            "top": 123,
+            "width": 36,
+            "height": 30
+          }
+        },
+        {
+          "column": 1,
+          "translationX": -4,
+          "translationY": 0,
+          "registration": {
+            "dx": -4,
+            "measuredDy": -5,
+            "score": 63.022222222222226
+          },
+          "stableROI": {
+            "left": 78,
+            "top": 123,
+            "width": 36,
+            "height": 30
+          }
+        },
+        {
+          "column": 2,
+          "translationX": 4,
+          "translationY": 0,
+          "registration": {
+            "dx": 4,
+            "measuredDy": -5,
+            "score": 73.76944444444445
+          },
+          "stableROI": {
+            "left": 78,
+            "top": 123,
+            "width": 36,
+            "height": 30
+          }
+        }
+      ]
+    }
+  ]
+}

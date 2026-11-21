@@ -1,0 +1,296 @@
+{
+  "authorization": {
+    "date": "2026-10-26",
+    "quote": "Yes—use colour-only correction for this batch",
+    "scope": "new20 approved walking batch, conveyed by parent from human user"
+  },
+  "method": "continuous material-aware colour-only matching; no palette reduction",
+  "sourceMaster": "Original native colours retained in source-scale master; final exported colour chain is recorded here.",
+  "frames": [
+    {
+      "file": "back-1.png",
+      "before": "pre-colour/back-1.png",
+      "beforeSha256": "fd8ae2ae888659001a1bc72392197743b99727d29601e20d90b72e40d0f6130d",
+      "afterSha256": "75b84368c246e1a04a9ebc1fc2e6ac103000128c49f08f779dce666242defd59",
+      "material": "olive cape/scarf only; connected material components",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma/luminance weighting",
+        "factors": [
+          0.9101123595505618,
+          0.9024390243902439,
+          0.8571428571428571
+        ],
+        "mask": {
+          "y": [
+            90,
+            235
+          ],
+          "connectedOlive": true,
+          "selectionRegion": [
+            65,
+            110,
+            132,
+            210
+          ]
+        },
+        "componentSelection": "connected olive components intersecting cape-only region, minimum40pixels/30ROIhits; dark metal separated by outline barriers",
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "skinAndIvoryProtected": true
+      },
+      "beforeMaterial": {
+        "pixels": 4460,
+        "medianRGB": [
+          84,
+          78,
+          53
+        ]
+      },
+      "afterMaterial": {
+        "pixels": 2822,
+        "medianRGB": [
+          66,
+          61,
+          40
+        ]
+      },
+      "changedPixels": 5983,
+      "protectedCounts": {
+        "transparent": 31564,
+        "outlines": 6438,
+        "skin": 3799,
+        "ivory": 878
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour/back-2.png",
+      "beforeSha256": "3e6d6936c8e4fd3817307cc28c59758672b76d91387e4c7cfcb77d074540de9b",
+      "afterSha256": "c603aec78822f5ca2d6f9b664603115ab8889914ef867ab4b3cdde323365e1ba",
+      "material": "olive cape/scarf only; connected material components",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma/luminance weighting",
+        "factors": [
+          0.7941176470588235,
+          0.8043478260869565,
+          0.7619047619047619
+        ],
+        "mask": {
+          "y": [
+            90,
+            235
+          ],
+          "connectedOlive": true,
+          "selectionRegion": [
+            65,
+            110,
+            132,
+            210
+          ]
+        },
+        "componentSelection": "connected olive components intersecting cape-only region, minimum40pixels/30ROIhits; dark metal separated by outline barriers",
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "skinAndIvoryProtected": true
+      },
+      "beforeMaterial": {
+        "pixels": 852,
+        "medianRGB": [
+          85,
+          78,
+          55
+        ]
+      },
+      "afterMaterial": {
+        "pixels": 2851,
+        "medianRGB": [
+          69,
+          64,
+          43
+        ]
+      },
+      "changedPixels": 6852,
+      "protectedCounts": {
+        "transparent": 31530,
+        "outlines": 5130,
+        "skin": 4010,
+        "ivory": 1498
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "right-0.png",
+      "before": "pre-colour/right-0.png",
+      "beforeSha256": "f86e4953c3ec9531ac8260d48c58570270be42067c1c152c016ae00ab8f2ec2c",
+      "afterSha256": "8ab1e429bdab73298f95be884cd92934b82bfc554370e0dad7fe84909c0bc1a9",
+      "material": "olive cape/scarf only; connected material components",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma/luminance weighting",
+        "factors": [
+          0.8666666666666667,
+          0.8255813953488372,
+          0.8518518518518519
+        ],
+        "mask": {
+          "y": [
+            90,
+            235
+          ],
+          "connectedOlive": true,
+          "selectionRegion": [
+            25,
+            105,
+            90,
+            218
+          ]
+        },
+        "componentSelection": "connected olive components intersecting cape-only region, minimum40pixels/30ROIhits; dark metal separated by outline barriers",
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "skinAndIvoryProtected": true
+      },
+      "beforeMaterial": {
+        "pixels": 1851,
+        "medianRGB": [
+          90,
+          86,
+          54
+        ]
+      },
+      "afterMaterial": {
+        "pixels": 498,
+        "medianRGB": [
+          61,
+          56,
+          36
+        ]
+      },
+      "changedPixels": 2154,
+      "protectedCounts": {
+        "transparent": 33101,
+        "outlines": 6444,
+        "skin": 4930,
+        "ivory": 2331
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "right-1.png",
+      "before": "pre-colour/right-1.png",
+      "beforeSha256": "6f2e954fdc3338f18f884feb95907f456e4b46f8dedd994a430b802ba38d557c",
+      "afterSha256": "2a89aae895f1267aa0905e235a13cbaabf8dac05d77330cd6f5d8229769e7052",
+      "material": "olive cape/scarf only; connected material components",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma/luminance weighting",
+        "factors": [
+          0.8571428571428571,
+          0.8160919540229885,
+          0.8363636363636363
+        ],
+        "mask": {
+          "y": [
+            90,
+            235
+          ],
+          "connectedOlive": true,
+          "selectionRegion": [
+            25,
+            105,
+            90,
+            218
+          ]
+        },
+        "componentSelection": "connected olive components intersecting cape-only region, minimum40pixels/30ROIhits; dark metal separated by outline barriers",
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "skinAndIvoryProtected": true
+      },
+      "beforeMaterial": {
+        "pixels": 1675,
+        "medianRGB": [
+          90,
+          85,
+          55
+        ]
+      },
+      "afterMaterial": {
+        "pixels": 424,
+        "medianRGB": [
+          61,
+          57,
+          37
+        ]
+      },
+      "changedPixels": 1967,
+      "protectedCounts": {
+        "transparent": 30704,
+        "outlines": 7923,
+        "skin": 5713,
+        "ivory": 2695
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "right-2.png",
+      "before": "pre-colour/right-2.png",
+      "beforeSha256": "ebe5cc9448ff199709b17a9f92911a882d86a136f139706773b0ea7bc6e6addd",
+      "afterSha256": "57a0a8651e19f111017a03b8f7fa92f3891f24836625d8f23400fabe1aa1aab7",
+      "material": "olive cape/scarf only; connected material components",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma/luminance weighting",
+        "factors": [
+          0.8571428571428571,
+          0.8255813953488372,
+          0.8518518518518519
+        ],
+        "mask": {
+          "y": [
+            90,
+            235
+          ],
+          "connectedOlive": true,
+          "selectionRegion": [
+            25,
+            105,
+            90,
+            218
+          ]
+        },
+        "componentSelection": "connected olive components intersecting cape-only region, minimum40pixels/30ROIhits; dark metal separated by outline barriers",
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "skinAndIvoryProtected": true
+      },
+      "beforeMaterial": {
+        "pixels": 1867,
+        "medianRGB": [
+          90,
+          86,
+          54
+        ]
+      },
+      "afterMaterial": {
+        "pixels": 874,
+        "medianRGB": [
+          64,
+          59,
+          39
+        ]
+      },
+      "changedPixels": 2085,
+      "protectedCounts": {
+        "transparent": 31685,
+        "outlines": 7557,
+        "skin": 5271,
+        "ivory": 2411
+      },
+      "geometryUnchanged": true
+    }
+  ]
+}

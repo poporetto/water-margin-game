@@ -1,0 +1,22 @@
+{
+  "character": "qinming",
+  "name": "Qin Ming",
+  "status": "review-ready",
+  "method": "built-in imagegen",
+  "portrait": "assets/portraits/qinming-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "nativeSource": "qinming-original.png",
+  "selectedPrompt": "prompt-v1.txt",
+  "targetHeight": 240,
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a168c3-6dda-7072-8623-03cd1ffaae97/exec-12835a33-e1df-400c-878d-a98d8a45e058.png",
+  "visualQA": {
+    "nativeAndPacked": true,
+    "frontFaceForward": true,
+    "leftProfileBackChecked": true,
+    "identityCostumeBuildChecked": true,
+    "cleanAlphaNoHaze": true,
+    "asymmetry": "portrait ornaments retained",
+    "standingOnly": true,
+    "bodyScale": "240px target, body readable and proportional"
+  }
+}

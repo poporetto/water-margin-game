@@ -1,0 +1,44 @@
+{
+  "character": "kongming",
+  "method": "built-in imagegen whole-direction strips; direct native nearest RGBA packing, no palette reduction or head splicing",
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-B-opposite-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-d2399730-ae7c-4143-a01e-52f5aeb444b2.png",
+      "sha256": "8b9e83fe730e94c1a4b1f2d30c9bf25a8175031f81b2b88a64412d7832223632"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-af375580-8356-46d6-b542-fa14d5c45a4f.png",
+      "sha256": "61d0263b529b350c2108eeb088bdc6c1580732b762523a0da5c36c4075e34cb5"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-9944fb52-c914-4491-bf45-8bd9ae025ac0.png",
+      "sha256": "7431ca1fb5b694739fa4cf3b186b7088ab18cd13123e5b4592e11d190edfeec8"
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-B-arm-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-d4aa0469-754e-46c2-9017-f7b97d630054.png",
+      "sha256": "3a78cd83e3b3186e5447f41e1802d06ddf9305aa056d97672c12bc3ed01e55dc"
+    }
+  },
+  "frontInitial": {
+    "raw": "front-raw-initial.png",
+    "prompt": "front-prompt.txt",
+    "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-9af87833-4434-4189-b52e-bc3de0dfbe1b.png"
+  },
+  "rejectedFrontOppositeAttempt": "front-opposite-attempt1.png",
+  "approvedStanding": "../kongming-classic-v1",
+  "exactNeutrals": "neutral-hashes.json",
+  "frameSampling": "frames.json",
+  "backInitial": {
+    "raw": "back-raw-initial.png",
+    "prompt": "back-prompt.txt",
+    "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-081219e9-bcbd-4ecb-a34e-7af320c07744.png"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "character": "yanqing",
+  "approved": "../yanqing-classic-v1",
+  "native": {
+    "front": {
+      "source": "../yanqing-classic-v1/yanqing-original.png",
+      "bounds": {
+        "left": 247,
+        "top": 51,
+        "width": 369,
+        "height": 802
+      }
+    },
+    "left": {
+      "source": "../yanqing-classic-v1/yanqing-original.png",
+      "bounds": {
+        "left": 736,
+        "top": 50,
+        "width": 314,
+        "height": 803
+      }
+    },
+    "back": {
+      "source": "../yanqing-classic-v1/yanqing-original.png",
+      "bounds": {
+        "left": 1175,
+        "top": 51,
+        "width": 368,
+        "height": 802
+      }
+    }
+  }
+}

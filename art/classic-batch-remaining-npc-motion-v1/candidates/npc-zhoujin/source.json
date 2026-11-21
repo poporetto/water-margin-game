@@ -1,0 +1,45 @@
+{
+  "character": "npc-zhoujin",
+  "standingPrefix": "zhoujin",
+  "approved": "../../../npc-zhoujin-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-zhoujin-classic-v1/zhoujin-original.png",
+      "bounds": {
+        "left": 135,
+        "top": 130,
+        "width": 333,
+        "height": 837
+      }
+    },
+    "left": {
+      "source": "../../../npc-zhoujin-classic-v1/zhoujin-original.png",
+      "bounds": {
+        "left": 576,
+        "top": 129,
+        "width": 283,
+        "height": 838
+      }
+    },
+    "back": {
+      "source": "../../../npc-zhoujin-classic-v1/zhoujin-original.png",
+      "bounds": {
+        "left": 973,
+        "top": 129,
+        "width": 334,
+        "height": 838
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "157504246c572dc77d4fce0180174f95484a7c08021e949abf4b1cf699b5abd5",
+    "left": "5d930ff277a6189d8fb770a3723a3628e0892e52e3a7dc7d55ed8e173f1e62ff",
+    "back": "5719f85e544e9dd4ae416aaee2187b4bd08882efb7b3e1c66a78e7a54a3e1a1c"
+  },
+  "standingSheetSHA256": "bbaadc90a3d2e1cc3183c5efe444b24f7963016ed2bcabfd78b467c70d782c8f",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-repair-original.png",
+    "back": "back-repair-original.png"
+  }
+}

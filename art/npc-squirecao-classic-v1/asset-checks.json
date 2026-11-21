@@ -1,0 +1,55 @@
+{
+  "id": "npc-squirecao",
+  "name": "Squire Cao",
+  "nativeSource": "squirecao-original.png",
+  "nativeSha256": "653954ed8fb781df5120c40b4a134f06ac434f13e1a591af8f3f1c03833ffc9c",
+  "promptSha256": "41d58240265dddc0d882653a465e620c526798deeed3ee5776f7c2b0c6c9810d",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "squirecao-front.png",
+      "sha256": "2ee3b1e6376040cbbc992c05b1d92c563f315ea1ad3f33dacb9825c5909ee46c",
+      "bounds": [
+        51,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 12646
+    },
+    {
+      "facing": "left",
+      "file": "squirecao-left.png",
+      "sha256": "d222c799ae1a4145ea45adf5b3134052060482778fa99396b87a3cfec58c920c",
+      "bounds": [
+        60,
+        39,
+        130,
+        254
+      ],
+      "visiblePixels": 10714
+    },
+    {
+      "facing": "back",
+      "file": "squirecao-back.png",
+      "sha256": "376d1d8dc6f5f658f6375c7b57ef38c47a883bfb7325632d4e9c4f4a4a9178a0",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12758
+    }
+  ],
+  "sheetSha256": "937b01ed60b113517eafff9988ab86148804e296608f0755e55d0eddfefbc37a",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

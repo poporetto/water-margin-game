@@ -1,0 +1,51 @@
+{
+  "character": "npc-dutyA",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-dutyA-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "545947874c608c979aa8f63d63bb92a66a5d687a69c67ee1bf011eb8791072ce"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "b3a270bc8f59929fcfab3a68146d3aec8bd6b881dc953b55f2e93eb53b3c2b07"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "06a7028c3460216df254cac08bdb09af582c09ea40f40d4896610e197f25590c"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "25fd9c5b05a1fb40ac4c7180fb1b2a609ebfa286f1993c40e02d31f72bb192bb"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-dutyA-walking.png",
+    "sha256": "88ac096baa54fc047190fa3bb34c5fa8faae1e0c6944450f451dd5fdd48666ca"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-dutyA-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "backOppositePhaseCorrection": {
+    "prompt": "back-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "back-raw-before-opposite-phase.png"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "scale": 0.2505800464037123,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "boatman",
+      "source": "boatman-original.png",
+      "bounds": [
+        {
+          "left": 112,
+          "top": 107,
+          "width": 333,
+          "height": 862
+        },
+        {
+          "left": 573,
+          "top": 107,
+          "width": 296,
+          "height": 862
+        },
+        {
+          "left": 1009,
+          "top": 107,
+          "width": 329,
+          "height": 862
+        }
+      ],
+      "sourceSize": [
+        1448,
+        1086
+      ]
+    }
+  ]
+}

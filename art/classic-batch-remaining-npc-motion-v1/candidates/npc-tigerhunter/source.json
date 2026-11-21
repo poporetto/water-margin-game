@@ -1,0 +1,42 @@
+{
+  "character": "npc-tigerhunter",
+  "standingPrefix": "tigerhunter",
+  "approved": "../../../npc-tigerhunter-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-tigerhunter-classic-v1/tigerhunter-original.png",
+      "bounds": {
+        "left": 182,
+        "top": 31,
+        "width": 357,
+        "height": 822
+      }
+    },
+    "left": {
+      "source": "../../../npc-tigerhunter-classic-v1/tigerhunter-original.png",
+      "bounds": {
+        "left": 700,
+        "top": 35,
+        "width": 305,
+        "height": 818
+      }
+    },
+    "back": {
+      "source": "../../../npc-tigerhunter-classic-v1/tigerhunter-original.png",
+      "bounds": {
+        "left": 1178,
+        "top": 35,
+        "width": 356,
+        "height": 818
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "e91d4b1cd9a5118724492db41ecafaeeae08d2e3222a27a9257a0047a5128b4e",
+    "left": "c3280d24ff4013dd7d330454733a84982c3972cd4b87d3cadd05113a03dcf7c2",
+    "back": "8ac3bf3a74d96c33834e5bc9bd9083e08e662f038a71e2581d6108a59eac23da"
+  },
+  "standingSheetSHA256": "d458fee5c4857070b47d2c73e5e81083738209199746d317268fed28e811be51",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

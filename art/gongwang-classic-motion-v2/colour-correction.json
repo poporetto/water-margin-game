@@ -1,0 +1,336 @@
+{
+  "authorization": "User explicitly authorized colour-only correction for Tong Wei through Zhou Tong walking batch on 1 November 2026",
+  "sourceMaster": "Uncorrected direct-native exports saved in pre-colour-v2/",
+  "frames": [
+    {
+      "file": "front-1.png",
+      "before": "pre-colour-v2/front-1.png",
+      "beforeSha256": "6dbf524310013fab3161254e2e8e931f8fc73b97731e02dbfd4cc71e959e844b",
+      "afterSha256": "d302248f0e73ef5eb7f7d0af88830c39164930cba41b5cca391078234a0da9ae",
+      "material": "grey riveted lamellar, muted olive robe, ivory trim, brown leather and front facial tan",
+      "transform": {
+        "method": "continuous exclusive material-weighted per-channel gain",
+        "settings": {
+          "file": "front-1.png",
+          "greyHigh": 0.14,
+          "oliveMid": 0.16,
+          "ivoryMid": 0,
+          "brownBase": 0.8,
+          "brownHigh": 0.9,
+          "skin": true,
+          "brownMidStrength": 0.23
+        },
+        "mask": "bounded opaque armour/robe/ivory/leather y=100..213; front face tan x=66..128 y=48..105 only; hands and near-black outlines protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3033,
+      "weightedPixels": {
+        "grey": 1853,
+        "olive": 387,
+        "ivory": 747,
+        "brown": 1059,
+        "face": 716
+      },
+      "protectedCounts": {
+        "transparent": 33453,
+        "dark": 5222,
+        "skin": 1333
+      }
+    },
+    {
+      "file": "front-2.png",
+      "before": "pre-colour-v2/front-2.png",
+      "beforeSha256": "52a26c9cc6db2308ddcb5aed2d45850f47f12cd5cf2ae04a8c968f5223ce89ae",
+      "afterSha256": "75cd0004f600c67d71bd6bd10796ed4c1d3e4c93cfccdad8b9bc4a8433f93f40",
+      "material": "grey riveted lamellar, muted olive robe, ivory trim, brown leather and front facial tan",
+      "transform": {
+        "method": "continuous exclusive material-weighted per-channel gain",
+        "settings": {
+          "file": "front-2.png",
+          "greyHigh": 0.14,
+          "oliveMid": 0.16,
+          "ivoryMid": 0,
+          "brownBase": 0.8,
+          "brownHigh": 0.9,
+          "skin": true,
+          "brownMidStrength": 0.23
+        },
+        "mask": "bounded opaque armour/robe/ivory/leather y=100..213; front face tan x=66..128 y=48..105 only; hands and near-black outlines protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3067,
+      "weightedPixels": {
+        "grey": 1935,
+        "olive": 425,
+        "ivory": 774,
+        "brown": 1010,
+        "face": 708
+      },
+      "protectedCounts": {
+        "transparent": 33189,
+        "dark": 5173,
+        "skin": 1398
+      }
+    },
+    {
+      "file": "left-1.png",
+      "before": "pre-colour-v2/left-1.png",
+      "beforeSha256": "8d8359540b2b87dc76175384688cf51dad53e88d48a1c1d26183cf47a08a190c",
+      "afterSha256": "4f01b50eb5a2626488d480b48ffadd9111db2fde99c16adc0b05c886e43cc08c",
+      "material": "grey riveted lamellar, muted olive robe, ivory trim, brown leather and front facial tan",
+      "transform": {
+        "method": "continuous exclusive material-weighted per-channel gain",
+        "settings": {
+          "file": "left-1.png",
+          "greyHigh": 0.1,
+          "oliveMid": 0.16,
+          "ivoryMid": 0.06,
+          "brownBase": 0.84,
+          "brownHigh": 0.96,
+          "brownMidStrength": 0.2
+        },
+        "mask": "bounded opaque armour/robe/ivory/leather y=100..213; front face tan x=66..128 y=48..105 only; hands and near-black outlines protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3515,
+      "weightedPixels": {
+        "grey": 1306,
+        "olive": 499,
+        "ivory": 685,
+        "brown": 1392,
+        "face": 0
+      },
+      "protectedCounts": {
+        "transparent": 32246,
+        "dark": 5793,
+        "skin": 1686
+      }
+    },
+    {
+      "file": "left-2.png",
+      "before": "pre-colour-v2/left-2.png",
+      "beforeSha256": "49c5ff32d03856099c0cec4743ed1cd7a628e660d23150f8c5ff4d63ed42f742",
+      "afterSha256": "0edfe614f43a3520fb5d3e60a3a005ee2b7495b65e5db3e660f74056d91f4331",
+      "material": "grey riveted lamellar, muted olive robe, ivory trim, brown leather and front facial tan",
+      "transform": {
+        "method": "continuous exclusive material-weighted per-channel gain",
+        "settings": {
+          "file": "left-2.png",
+          "greyHigh": 0.1,
+          "oliveMid": 0.16,
+          "ivoryMid": 0.06,
+          "brownBase": 0.84,
+          "brownHigh": 0.96,
+          "brownMidStrength": 0.2
+        },
+        "mask": "bounded opaque armour/robe/ivory/leather y=100..213; front face tan x=66..128 y=48..105 only; hands and near-black outlines protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3103,
+      "weightedPixels": {
+        "grey": 1129,
+        "olive": 372,
+        "ivory": 660,
+        "brown": 1289,
+        "face": 0
+      },
+      "protectedCounts": {
+        "transparent": 33366,
+        "dark": 5537,
+        "skin": 1619
+      }
+    },
+    {
+      "file": "right-0.png",
+      "before": "pre-colour-v2/right-0.png",
+      "beforeSha256": "a5aa52869b1f76ca92419e65b2d7c6f0ba073f4cf8abffd5c9d898fc2a5bca8c",
+      "afterSha256": "72a0f495f0c37e61abf6042261159750e5d51568716d203eb41a8491ff300649",
+      "material": "grey riveted lamellar, muted olive robe, ivory trim, brown leather and front facial tan",
+      "transform": {
+        "method": "continuous exclusive material-weighted per-channel gain",
+        "settings": {
+          "file": "right-0.png",
+          "greyHigh": 0,
+          "oliveMid": 0.04,
+          "ivoryMid": 0,
+          "brownBase": 1,
+          "brownHigh": 1
+        },
+        "mask": "bounded opaque armour/robe/ivory/leather y=100..213; front face tan x=66..128 y=48..105 only; hands and near-black outlines protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 303,
+      "weightedPixels": {
+        "grey": 787,
+        "olive": 272,
+        "ivory": 511,
+        "brown": 941,
+        "face": 0
+      },
+      "protectedCounts": {
+        "transparent": 37002,
+        "dark": 4003,
+        "skin": 983
+      }
+    },
+    {
+      "file": "right-1.png",
+      "before": "pre-colour-v2/right-1.png",
+      "beforeSha256": "98538e7c79d3c4ad3279d8f187c99b93199db21dc062159979ee36a6ba5ca94f",
+      "afterSha256": "193108596d7b413823aa47a17d016d266eac452ed37fb0f043306fafa1bfe3c4",
+      "material": "grey riveted lamellar, muted olive robe, ivory trim, brown leather and front facial tan",
+      "transform": {
+        "method": "continuous exclusive material-weighted per-channel gain",
+        "settings": {
+          "file": "right-1.png",
+          "greyHigh": 0,
+          "oliveMid": 0.04,
+          "ivoryMid": 0.06,
+          "brownBase": 1,
+          "brownHigh": 1
+        },
+        "mask": "bounded opaque armour/robe/ivory/leather y=100..213; front face tan x=66..128 y=48..105 only; hands and near-black outlines protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 1073,
+      "weightedPixels": {
+        "grey": 1070,
+        "olive": 319,
+        "ivory": 656,
+        "brown": 1181,
+        "face": 0
+      },
+      "protectedCounts": {
+        "transparent": 34289,
+        "dark": 4861,
+        "skin": 1196
+      }
+    },
+    {
+      "file": "right-2.png",
+      "before": "pre-colour-v2/right-2.png",
+      "beforeSha256": "0fc3784d18896e1902550a8b0f5eae53066fa4dbf0c98ff492c0f0593a120c3d",
+      "afterSha256": "03923366aeff1ae6bd730214aa9d09786000b42a302424ef6de3f2d4d05f7398",
+      "material": "grey riveted lamellar, muted olive robe, ivory trim, brown leather and front facial tan",
+      "transform": {
+        "method": "continuous exclusive material-weighted per-channel gain",
+        "settings": {
+          "file": "right-2.png",
+          "greyHigh": 0,
+          "oliveMid": 0.04,
+          "ivoryMid": 0,
+          "brownBase": 1,
+          "brownHigh": 1
+        },
+        "mask": "bounded opaque armour/robe/ivory/leather y=100..213; front face tan x=66..128 y=48..105 only; hands and near-black outlines protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 331,
+      "weightedPixels": {
+        "grey": 842,
+        "olive": 237,
+        "ivory": 619,
+        "brown": 1165,
+        "face": 0
+      },
+      "protectedCounts": {
+        "transparent": 34366,
+        "dark": 5191,
+        "skin": 1120
+      }
+    },
+    {
+      "file": "back-1.png",
+      "before": "pre-colour-v2/back-1.png",
+      "beforeSha256": "0beac938c85b06a835dd91bc5515f2e9de1b35bcef4b8c9c821755fbfa80b91e",
+      "afterSha256": "4489b31a0f4639924d81552a2fef4fc67a4937b7627cd031b52ae908d254091e",
+      "material": "grey riveted lamellar, muted olive robe, ivory trim, brown leather and front facial tan",
+      "transform": {
+        "method": "continuous exclusive material-weighted per-channel gain",
+        "settings": {
+          "file": "back-1.png",
+          "greyHigh": 0.07,
+          "oliveMid": 0.1,
+          "ivoryMid": 0,
+          "brownBase": 0.94,
+          "brownHigh": 1
+        },
+        "mask": "bounded opaque armour/robe/ivory/leather y=100..213; front face tan x=66..128 y=48..105 only; hands and near-black outlines protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 2870,
+      "weightedPixels": {
+        "grey": 1396,
+        "olive": 352,
+        "ivory": 533,
+        "brown": 1009,
+        "face": 0
+      },
+      "protectedCounts": {
+        "transparent": 33640,
+        "dark": 5574,
+        "skin": 895
+      }
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour-v2/back-2.png",
+      "beforeSha256": "7d8535974e65915d50641b5c86f08ab7c20ab99585a7febe4224178f5077d2d5",
+      "afterSha256": "698949f665d45967c04643e500952185b1e3644f972e05206f72cb642e0bcb25",
+      "material": "grey riveted lamellar, muted olive robe, ivory trim, brown leather and front facial tan",
+      "transform": {
+        "method": "continuous exclusive material-weighted per-channel gain",
+        "settings": {
+          "file": "back-2.png",
+          "greyHigh": 0.07,
+          "oliveMid": 0.1,
+          "ivoryMid": 0,
+          "brownBase": 0.94,
+          "brownHigh": 1
+        },
+        "mask": "bounded opaque armour/robe/ivory/leather y=100..213; front face tan x=66..128 y=48..105 only; hands and near-black outlines protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 2982,
+      "weightedPixels": {
+        "grey": 1474,
+        "olive": 429,
+        "ivory": 546,
+        "brown": 1038,
+        "face": 0
+      },
+      "protectedCounts": {
+        "transparent": 33523,
+        "dark": 5413,
+        "skin": 941
+      }
+    }
+  ]
+}

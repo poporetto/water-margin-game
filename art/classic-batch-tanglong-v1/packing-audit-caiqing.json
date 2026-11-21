@@ -1,0 +1,34 @@
+{
+  "method": "One nearest-neighbour reduction from directional native PNG, RGBA byte-copy packing, no quantization",
+  "records": [
+    {
+      "id": "caiqing",
+      "sourceSha256": "580e8fdc822e5256f4ae255eaa5878fa4ab6f9fa2c42679d05f595fe3bb18cfd",
+      "prompt": "prompt-v2-transparent.txt",
+      "promptSha256": "6700a8282cfdd84afd5d45f5a17725bc27a9b20fb83ec58f440900dd6a99cfa4",
+      "frames": [
+        {
+          "direction": "front",
+          "sha256": "ab82cd7d6072721e7d524b104ebc023136685dde197d0d1fac11fff5b85d60ec",
+          "nativeSource": "caiqing-original.png",
+          "nativeSHA256": "580e8fdc822e5256f4ae255eaa5878fa4ab6f9fa2c42679d05f595fe3bb18cfd",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "left",
+          "sha256": "2012285909fb213e1708f1f4d9a80009d065a4e7e1e807652180e37b4234ddb5",
+          "nativeSource": "caiqing-original.png",
+          "nativeSHA256": "580e8fdc822e5256f4ae255eaa5878fa4ab6f9fa2c42679d05f595fe3bb18cfd",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "back",
+          "sha256": "22b3e7390698382a2f6deab9bdafb754a0a264dc75bd75792b2834f059792657",
+          "nativeSource": "caiqing-original.png",
+          "nativeSHA256": "580e8fdc822e5256f4ae255eaa5878fa4ab6f9fa2c42679d05f595fe3bb18cfd",
+          "allVisibleRGBAFromNative": true
+        }
+      ]
+    }
+  ]
+}

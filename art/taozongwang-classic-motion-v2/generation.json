@@ -1,0 +1,135 @@
+{
+  "character": "taozongwang",
+  "version": 2,
+  "method": "built-in image_gen whole directional three-frame strips",
+  "approvedStanding": "../taozongwang-classic-v1",
+  "baseline": "../taozongwang-classic-motion-v1",
+  "baselineSheetSha256": "3ec46ee9b2a2f75cd33fdde079ff6ae7bebeb2df14855304601ac0fa91b92555",
+  "selected": [
+    {
+      "direction": "front",
+      "prompt": "front-alpha-revision-prompt.txt",
+      "nativeSource": "front-raw.png",
+      "nativeSha256": "b6daf3ae322d594bc98d3b266c9e11eb5f87cdee784f5106f977c218212d71ec",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-a576c261-5ee5-4505-9708-9a20b1844063.png",
+      "baselineNative": "front-raw-v1.png",
+      "baselineNativeSha256": "22d57aaa6eb658cca16862d0850d1ed2489b52ab863e0457b31f6eb41a4443ee",
+      "frames": [
+        {
+          "file": "front-0.png",
+          "sha256": "201297306439e225a90bd6154b04318e7689978abd7e33ba02ad4b580c1c9ceb",
+          "exactApprovedNeutral": true,
+          "preColour": null
+        },
+        {
+          "file": "front-1.png",
+          "sha256": "6fd5c7f1469cf8257fbf16cfbce59692171d7e28c46154c13a88c3d060092c04",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/front-1.png"
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "9ec927bf0d852ee94f75373af96dc821072722bc8c7b9086114b22cea0078e74",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/front-2.png"
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "prompt": "left-head-revision-prompt.txt",
+      "nativeSource": "left-raw.png",
+      "nativeSha256": "8b7d4c67b765ab8740869e2cdfe125a4f38ae87cef9e71e205cada12863b70df",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-2fbe063b-5890-457e-a6e1-f9fa1bd0c13d.png",
+      "baselineNative": "left-raw-v1.png",
+      "baselineNativeSha256": "603b5368bfd0a670dd96205ae694a4f292015445c1ddaaa62c8fd35ee1ed8591",
+      "frames": [
+        {
+          "file": "left-0.png",
+          "sha256": "b7bafed61ddfc65f2efc216d8abd716432b1734a5149912b073888dc6d9a93a2",
+          "exactApprovedNeutral": true,
+          "preColour": null
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "248b17acceef6f3dd5b9b4c8a25071b02ab2d7360bd97fe823d28a4f00759cdf",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/left-1.png"
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "e2e97873a5c874a59086239cffa4f975f6daaedd4e29ff00c49c2be271b4a55b",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/left-2.png"
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "prompt": "right-head-revision-prompt.txt",
+      "nativeSource": "right-raw.png",
+      "nativeSha256": "19ef69c57ce8d0ed2e0a4c14e1ae435b7af91d89002dcadcbd42ba3017e1308e",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-73e3f9e0-338a-4abc-b319-f405626e7b0c.png",
+      "baselineNative": "right-raw-v1.png",
+      "baselineNativeSha256": "1cc43939996846cbb70f3a2d821b76651f4836a037180ca8b2e18c3dd2ee0923",
+      "frames": [
+        {
+          "file": "right-0.png",
+          "sha256": "6eca0871e9f0f578439908b96cc405c5522e55879d8b97fb5304f1e12ccece8e",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/right-0.png"
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "3c598338b9ecd345283571f080347cbfcf4fccc852ef6df43e7015273672a3c1",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/right-1.png"
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "9ac97499639da40f8126a0982a8b46d7c51c56d259f0a2e4edfeec2c1cb99305",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/right-2.png"
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "prompt": "back-v2-prompt.txt",
+      "nativeSource": "back-raw.png",
+      "nativeSha256": "2607f6587d1f6822aa2cf3ef52392c76e2bf88c1fc84fd1eb92fad98ff4b658d",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-1be02162-0a20-4443-97d4-17b2dd4a3afd.png",
+      "baselineNative": "back-raw-v1.png",
+      "baselineNativeSha256": "7ece0958fd96490d9872c6f8f448c063b10f64505d47e80ac3baf6d126e45459",
+      "frames": [
+        {
+          "file": "back-0.png",
+          "sha256": "612b79e170f68ea39a58b970eb03ffcc6bdd73f9b928e3ae96cba37013215368",
+          "exactApprovedNeutral": true,
+          "preColour": null
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "4010ad0a523989e9910f96cdbba5c59179bec38881195655d391e9e5e7eb9ec1",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/back-1.png"
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "6b6383564038a7e92e2114282335b1eadf8135ba86afe696873f0346ac996873",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/back-2.png"
+        }
+      ]
+    }
+  ],
+  "frozenNeutralHashes": {
+    "front": "201297306439e225a90bd6154b04318e7689978abd7e33ba02ad4b580c1c9ceb",
+    "left": "b7bafed61ddfc65f2efc216d8abd716432b1734a5149912b073888dc6d9a93a2",
+    "back": "612b79e170f68ea39a58b970eb03ffcc6bdd73f9b928e3ae96cba37013215368"
+  },
+  "packedSheetSha256": "508d6a97e1ff488b22dca5a9fa36697c912fee341dfca1c84e2be6e8bdd13ec0",
+  "nativeMasterSha256": "cc2f2861a87e79b23454c029c17aaf9087b48572e9ecdb58e451c076383dd8e4",
+  "colourCorrection": "colour-correction.json",
+  "note": "Whole-native v2 revisions corrected collar-to-belt and profile skull/face proportions; separate front B phase and transparent-alpha whole-strip revisions retained. V1 raw and settings archived in sibling v2 folder. Colour script rerun from fresh direct-native pre-colour frames; no stacking. Front facial highlights and ivory trim matched from same fresh pre-colour source; source alpha/invisible/dark outlines preserved."
+}

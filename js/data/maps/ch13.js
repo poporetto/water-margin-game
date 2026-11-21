@@ -34,7 +34,7 @@
   var yamen = g.house(15, 3, 18, 6, { roof: 'Z', wall: 'R', door: 9 }); g.set(14, 8, 'L'); g.set(33, 8, 'L');   // (its double door opens straight onto the avenue)
   // the prison yard, and the old dry well in its corner
   g.frame(34, 3, 14, 12, '#'); g.rect(40, 14, 2, 1, 'G'); g.vline(40, 15, 19, ':'); g.vline(41, 15, 19, ':');
-  var jail = g.house(36, 4, 10, 5, { roof: 'v', wall: '#', door: 4 }); g.set(45, 12, 'p');
+  var jail = g.house(36, 4, 10, 5, { roof: 'v', wall: '▤', door: 4 }); g.set(45, 12, 'p');
   // Chai Huangcheng's house and the garden Yin Tianxi covets
   var chai = g.house(4, 23, 10, 5, { roof: '^', door: 5, windows: [1, 8] }); g.frame(2, 22, 14, 14, 'F'); g.rect(3, 29, 12, 6, 'f'); g.rect(8, 35, 3, 1, '.');
   g.set(5, 31, 'p'); g.set(12, 30, 'T'); g.set(4, 33, 'T');

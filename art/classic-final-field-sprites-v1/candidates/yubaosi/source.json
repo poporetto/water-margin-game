@@ -1,0 +1,44 @@
+{
+  "character": "yubaosi",
+  "standingPrefix": "yubaosi",
+  "approved": "../../../yubaosi-classic-v4",
+  "native": {
+    "front": {
+      "source": "../../../yubaosi-classic-v4/yubaosi-original.png",
+      "bounds": {
+        "left": 220,
+        "top": 14,
+        "width": 416,
+        "height": 859
+      }
+    },
+    "left": {
+      "source": "../../../yubaosi-classic-v4/yubaosi-original.png",
+      "bounds": {
+        "left": 754,
+        "top": 18,
+        "width": 272,
+        "height": 855
+      }
+    },
+    "back": {
+      "source": "../../../yubaosi-classic-v4/yubaosi-original.png",
+      "bounds": {
+        "left": 1138,
+        "top": 14,
+        "width": 425,
+        "height": 859
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "653ddfd4391d09b6ea509c7981a72b4b4eee40ab0c149ae27e6251780c75733f",
+    "left": "c083a7d550ab0022bc1fce00e1dccbfdb6f063f3e5bfe15aadbc6401534f726a",
+    "back": "e3eb4437f757ef96451d0f162d0f2ed39e2ba935b248bc0557609002255072c7"
+  },
+  "standingSheetSHA256": "85cb31e25ad18820abfcfe12e4f636cd1021102216823ae61ac66b7729ff973e",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-revision-original.png"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "character": "zhangqing",
+  "approved": "../zhangqing-classic-v1",
+  "native": {
+    "front": {
+      "source": "../zhangqing-classic-v1/zhangqing-original.png",
+      "bounds": {
+        "left": 256,
+        "top": 35,
+        "width": 353,
+        "height": 815
+      }
+    },
+    "left": {
+      "source": "../zhangqing-classic-v1/zhangqing-original.png",
+      "bounds": {
+        "left": 753,
+        "top": 35,
+        "width": 274,
+        "height": 815
+      }
+    },
+    "back": {
+      "source": "../zhangqing-classic-v1/zhangqing-original.png",
+      "bounds": {
+        "left": 1166,
+        "top": 35,
+        "width": 352,
+        "height": 815
+      }
+    }
+  }
+}

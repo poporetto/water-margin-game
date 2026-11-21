@@ -1,0 +1,14 @@
+{
+  "character": "npc-dutyA",
+  "name": "Duty Officer",
+  "method": "built-in imagegen, whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1d1e4-86c1-7350-8521-0e3ae43d1d5e/exec-56fe783b-cdbe-47fb-9a79-7b712e4633cf.png",
+  "nativeSource": "npc-dutyA-original.png",
+  "nativeSha256": "e976de3c1b663eee7ff74d6a31d8301b749d787bd76afc819a96b71b369693a5",
+  "portraitReference": "assets/portraits/dutyA-expressions.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral, extracted to /private/tmp/songjiang-neutral-actual.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "descriptionSource": "js/data/story/ch01_ninedragons.js",
+  "status": "review candidate; no approval or production installation"
+}

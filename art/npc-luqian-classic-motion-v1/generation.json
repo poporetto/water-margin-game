@@ -1,0 +1,81 @@
+{
+  "character": "npc-luqian",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-luqian-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "131bc0f4cb28b764142b04f966387aafb5f09c7bdc7e2e2131ac38397e14eeb4"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "b8d44f90f6d64e4518ae4d9ab25384d0230482bc962e1b2674dd0b236185e61f"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "ef70bc58d9a018333df58ad180c674c4fa4aca20cd95a6edbc3b19f72dd1eecc"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "df62b44890be357ec57f7070d8176d9ba5042da9e2fba5c6535b7729367c23a6"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-luqian-walking.png",
+    "sha256": "13f32a6035863f03208f3988e460fb42f9f6a6c509c5b994a6c308ee6da48062"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-luqian-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "backOppositePhaseCorrection": {
+    "prompt": "back-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "back-raw-before-opposite-phase.png"
+  },
+  "leftOppositePhaseCorrection": {
+    "prompt": "left-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "left-raw-before-opposite-phase.png"
+  },
+  "rightOppositePhaseCorrection": {
+    "prompt": "right-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-opposite-phase.png"
+  },
+  "frontOppositePhaseCorrection": {
+    "prompt": "front-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "front-raw-before-opposite-phase.png"
+  },
+  "oppositePoseCorrections": [
+    {
+      "direction": "front",
+      "prompt": "front-opposite-single-prompt.txt",
+      "authoredPose": "front-opposite-single-raw.png",
+      "preservedOriginalStrip": "front-raw-before-opposite-composite.png",
+      "compositionScript": "compose-front-opposite.cjs",
+      "compositionReport": "front-opposite-composite.json"
+    },
+    {
+      "direction": "right",
+      "prompt": "right-opposite-single-prompt.txt",
+      "authoredPose": "right-opposite-single-raw.png",
+      "preservedOriginalStrip": "right-raw-before-opposite-composite.png",
+      "compositionScript": "compose-right-opposite.cjs",
+      "compositionReport": "right-opposite-composite.json"
+    }
+  ]
+}

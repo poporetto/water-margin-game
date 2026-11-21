@@ -1,0 +1,15 @@
+{
+  "character": "qiongying",
+  "name": "Qiongying",
+  "method": "built-in imagegen native whole-strip edit",
+  "selectedPrompt": "prompt-v2.txt",
+  "inputs": [
+    "art/qiongying-classic-v1/qiongying-original.png",
+    "art/songjiang-style-variations-v8/variant-a-original.png"
+  ],
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1ca51-4817-7441-b32d-2a165fdbae5c/exec-7942406f-a35d-411e-8cf1-ba4cd3b60089.png",
+  "nativeSource": "qiongying-original.png",
+  "nativeSha256": "918f73964c81c2df96784371fc5ba7d58024fe84541bceaa606019836300ec27",
+  "transparentBackground": true,
+  "status": "standing-review-candidate"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-suyuanjing",
+  "name": "Marshal Su Yuanjing",
+  "nativeSource": "suyuanjing-original.png",
+  "nativeSha256": "db9f543fe5d5a7ee15142863abd76dc60bf4e5cabaa438d8705454ccba93c46e",
+  "promptSha256": "8bcb13e071f731deb36781879fb5ce7a4912323219a7b7be3594058bfa6a17ee",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "suyuanjing-front.png",
+      "sha256": "79fef0b48dff4959f9b1f277ac2924803ee4cd77c0da8835068aa57c54fc5dd0",
+      "bounds": [
+        55,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 12179
+    },
+    {
+      "facing": "left",
+      "file": "suyuanjing-left.png",
+      "sha256": "1b62f92fd14a76b3b570b31b849c21050571e8353c48b20c0818e61b866e394f",
+      "bounds": [
+        68,
+        39,
+        123,
+        254
+      ],
+      "visiblePixels": 9088
+    },
+    {
+      "facing": "back",
+      "file": "suyuanjing-back.png",
+      "sha256": "3bb88de21e550fda8e3e7d9f6ba3491239abeb993d366f6cb872b2607277dbe4",
+      "bounds": [
+        55,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 12062
+    }
+  ],
+  "sheetSha256": "b590d7f172b3ddf11bb95dd8da06e964e3a5f3b475aeb6f0be01d90b01528279",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

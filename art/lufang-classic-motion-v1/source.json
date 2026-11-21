@@ -1,0 +1,33 @@
+{
+  "character": "lufang",
+  "approved": "../lufang-classic-v1",
+  "native": {
+    "front": {
+      "source": "../lufang-classic-v1/lufang-original.png",
+      "bounds": {
+        "left": 105,
+        "top": 123,
+        "width": 460,
+        "height": 820
+      }
+    },
+    "left": {
+      "source": "../lufang-classic-v1/lufang-original.png",
+      "bounds": {
+        "left": 646,
+        "top": 125,
+        "width": 299,
+        "height": 818
+      }
+    },
+    "back": {
+      "source": "../lufang-classic-v1/lufang-original.png",
+      "bounds": {
+        "left": 1040,
+        "top": 124,
+        "width": 363,
+        "height": 815
+      }
+    }
+  }
+}

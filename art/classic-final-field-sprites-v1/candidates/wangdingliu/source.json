@@ -1,0 +1,42 @@
+{
+  "character": "wangdingliu",
+  "standingPrefix": "wangdingliu",
+  "approved": "../../../wangdingliu-classic-v2",
+  "native": {
+    "front": {
+      "source": "../../../wangdingliu-classic-v2/wangdingliu-original.png",
+      "bounds": {
+        "left": 320,
+        "top": 72,
+        "width": 271,
+        "height": 747
+      }
+    },
+    "left": {
+      "source": "../../../wangdingliu-classic-v2/wangdingliu-original.png",
+      "bounds": {
+        "left": 753,
+        "top": 72,
+        "width": 226,
+        "height": 747
+      }
+    },
+    "back": {
+      "source": "../../../wangdingliu-classic-v2/wangdingliu-original.png",
+      "bounds": {
+        "left": 1184,
+        "top": 72,
+        "width": 270,
+        "height": 746
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "286f4d7c19976ce98572b55104cdf1f5c3ec02a5bce8394354880aa5092f9f7e",
+    "left": "84f6c7bd0ca376bf1899d13d5d0fa8c6d15cccba4f3477b4d211bedb821ceccf",
+    "back": "2bf1c001496a7ffe0c3fe5d2e0b775f48ce156c407f6c829d0965b57d1aa6b79"
+  },
+  "standingSheetSHA256": "504f00e3293150ac3bcafafa7a30451fe4a5e0da0f83c575b514dfcbc1c4cffb",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

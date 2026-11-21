@@ -9,7 +9,7 @@
   d.frame(24, 2, 30, 30, '#'); d.rect(24, 16, 1, 3, 'G');
   d.rect(25, 16, 28, 3, '='); d.rect(37, 3, 3, 28, '=');
   var hall = d.house(26, 4, 10, 6, { roof: 'Z', wall: 'R', door: 5 }); d.rect(hall.x - 1, 10, 2, 6, '=');   // (paved the width of the double door)
-  var jail = d.house(42, 4, 10, 6, { roof: 'v', wall: '#', door: 5 }); d.vline(jail.x, 10, 15, '=');
+  var jail = d.house(42, 4, 10, 6, { roof: 'v', wall: '▤', door: 5 }); d.vline(jail.x, 10, 15, '=');
   var rui = d.house(42, 22, 9, 5, { roof: '^', door: 4, windows: [1, 3, 6, 7], windowsUpper: [2, 6] }); d.set(41, 23, 'L'); d.set(51, 23, 'L');
   d.house(26, 22, 8, 5, { roof: 'z', door: false, windows: [2, 5] });
   // the village west of the city, with its narrow lanes

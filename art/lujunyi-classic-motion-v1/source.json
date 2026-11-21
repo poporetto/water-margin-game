@@ -1,0 +1,33 @@
+{
+  "character": "lujunyi",
+  "approved": "../lujunyi-classic-v1",
+  "native": {
+    "front": {
+      "source": "../lujunyi-classic-v1/lujunyi-original.png",
+      "bounds": {
+        "left": 240,
+        "top": 81,
+        "width": 407,
+        "height": 761
+      }
+    },
+    "left": {
+      "source": "../lujunyi-classic-v1/lujunyi-original.png",
+      "bounds": {
+        "left": 774,
+        "top": 82,
+        "width": 253,
+        "height": 760
+      }
+    },
+    "back": {
+      "source": "../lujunyi-classic-v1/lujunyi-original.png",
+      "bounds": {
+        "left": 1125,
+        "top": 78,
+        "width": 409,
+        "height": 764
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-tianhu",
+  "name": "Tian Hu",
+  "nativeSource": "tianhu-original.png",
+  "nativeSha256": "4243f92597b69ec6dcd375d81276ab32d2e14bf651cca232ad3be7579dd2ace0",
+  "promptSha256": "958a94d30e604c467ac23331168764e17f84bd3e175d0ef15c343bec047d5878",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "tianhu-front.png",
+      "sha256": "63fcf207c9ad2ffa7b56b404a1bcd589444d238ae5867df49b22afd5abc02e53",
+      "bounds": [
+        47,
+        39,
+        143,
+        254
+      ],
+      "visiblePixels": 14960
+    },
+    {
+      "facing": "left",
+      "file": "tianhu-left.png",
+      "sha256": "07309e6d9768594d13e78ee4e03e249ee5ba04cd78170e63a19c78b816bedf41",
+      "bounds": [
+        58,
+        39,
+        133,
+        254
+      ],
+      "visiblePixels": 11500
+    },
+    {
+      "facing": "back",
+      "file": "tianhu-back.png",
+      "sha256": "32b938ed3f5e609d66cfc57453fa176d19225d2aa113acb13a7a4bc9e1cdd5ad",
+      "bounds": [
+        46,
+        39,
+        144,
+        254
+      ],
+      "visiblePixels": 15138
+    }
+  ],
+  "sheetSha256": "72dffe8464cdb5c24877cbf24254798f3e8a8091f61597d9576bcb0d3dbc3d26",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

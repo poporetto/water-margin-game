@@ -1,0 +1,113 @@
+{
+  "character": "yuehe",
+  "method": "built-in image_gen whole directional three-frame strips",
+  "approvedStanding": "../yuehe-classic-v1",
+  "selected": [
+    {
+      "direction": "front",
+      "prompt": "front-prompt.txt",
+      "nativeSource": "front-raw.png",
+      "nativeSha256": "53c6801aee868a177981c6d90228ba8eae55dd709cbb40670445f51e4825ac18",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-df996575-8d13-4a73-a1a1-d0bbcd823407.png",
+      "frames": [
+        {
+          "file": "front-0.png",
+          "sha256": "c5d1e2d6a431aeae281e85730773ecef9cf06c01b5afe5b064375d316d46a48c",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "front-1.png",
+          "sha256": "6489b798b478c9e1fff214fad38e3144dd52d8f46d0e2293be7e579fe535d1e3",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "b25db3eaa73793b99d1e7890d017937ebee06ab7a1cac66a4948ca67281ffc97",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "prompt": "left-prompt.txt",
+      "nativeSource": "left-raw.png",
+      "nativeSha256": "ffa77d4ec21b93f190047a32b74ce6e2f048912edb2a81689572018a069dfee6",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-0186328a-a93c-478b-b15f-9a21bd7d39cf.png",
+      "frames": [
+        {
+          "file": "left-0.png",
+          "sha256": "09d5c1a9a857c6fb6d993ad8b1ea2b4b6987181e07a014e7a28dc931a939a96d",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "a03570a240bd8bd5082d89c5454f4aa8407bf0286de641377674c97e806c1d94",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "6c0cea7116a2d7e9dcfbb8d271d2cbe81f140872f3f1d7d09f8f0ca0b8da0fa6",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "prompt": "right-revision-prompt.txt",
+      "nativeSource": "right-raw.png",
+      "nativeSha256": "bff7bda70ec4e75ae2467d5f5ba566dcf372217dd2b609163ae850f4e65988d0",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-3bf93489-3613-4eaa-808b-acfa10f92552.png",
+      "frames": [
+        {
+          "file": "right-0.png",
+          "sha256": "3977c1bf19a9c540eac73ea32f53a12adeb29c1a5b02d18b515485074a845e6b",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "385ac4c548de15dc89dbd298e035d7f0d996c9ce1f9a1569bf49d29c9031f265",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "e029e9eca27c0f336deacaae88ef5ab513bc3b33b3e4ba860d08217ca31d0282",
+          "exactApprovedNeutral": false
+        }
+      ],
+      "initialNativeSource": "right-raw-initial.png",
+      "initialNativeSha256": "75f36560725e28e7cdc651be9653cadaf83209f87b893ca9673398743988114c"
+    },
+    {
+      "direction": "back",
+      "prompt": "back-prompt.txt",
+      "nativeSource": "back-raw.png",
+      "nativeSha256": "cd2485cb5e8718ff12060037075d730195608d0df5ef5583cf76dff04d91ecf4",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-b13281a9-883d-4267-89e5-1b240294ee3b.png",
+      "frames": [
+        {
+          "file": "back-0.png",
+          "sha256": "46fdbb8848b1bd40efecc962ca3ce04aeae47b87482e8ffa62a1d5cffecf10ad",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "c6762604c8c87d5d2ade28083fce0cfd99f9c4647659ec4cdda790499f830caf",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "849950f308741e9b0361d3e0f9b0a321878ac6508d29fdb3c0001f7f3b3e9e79",
+          "exactApprovedNeutral": false
+        }
+      ]
+    }
+  ],
+  "frozenNeutralHashes": {
+    "front": "c5d1e2d6a431aeae281e85730773ecef9cf06c01b5afe5b064375d316d46a48c",
+    "left": "09d5c1a9a857c6fb6d993ad8b1ea2b4b6987181e07a014e7a28dc931a939a96d",
+    "back": "46fdbb8848b1bd40efecc962ca3ce04aeae47b87482e8ffa62a1d5cffecf10ad"
+  },
+  "packedSheetSha256": "ab54cf41bf8e0d5fbb6a55058181b498a3e87e888527a568bd31911751bdbb8f",
+  "nativeMasterSha256": "ec231beca556afd11a8787154e0037e07fe1af0211e6da30e656ef91eb340ec4",
+  "note": "Right row revised with independently authored opposite near-arm phases; generated right faces screen right. No colour transform."
+}

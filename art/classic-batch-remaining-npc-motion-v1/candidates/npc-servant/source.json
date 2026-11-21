@@ -1,0 +1,42 @@
+{
+  "character": "npc-servant",
+  "standingPrefix": "servant",
+  "approved": "../../../npc-servant-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-servant-classic-v1/servant-original.png",
+      "bounds": {
+        "left": 278,
+        "top": 78,
+        "width": 295,
+        "height": 759
+      }
+    },
+    "left": {
+      "source": "../../../npc-servant-classic-v1/servant-original.png",
+      "bounds": {
+        "left": 745,
+        "top": 79,
+        "width": 212,
+        "height": 758
+      }
+    },
+    "back": {
+      "source": "../../../npc-servant-classic-v1/servant-original.png",
+      "bounds": {
+        "left": 1145,
+        "top": 78,
+        "width": 294,
+        "height": 761
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "6368893693139deb2a68511632cb97247f65e407e32545642d70442584d99d05",
+    "left": "0a62eba31f5016cf284c7b282f1292636bbfe198851fbbd8da3fc33f982d72c2",
+    "back": "5f955f054cac1034bfe04349361e32af70884b69f481fe19b8bf78d218181a7e"
+  },
+  "standingSheetSHA256": "6915ad079e30fc7cbc599a164b9d5820f4b1ea9ccc43cf87b6bfab051ef965f0",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

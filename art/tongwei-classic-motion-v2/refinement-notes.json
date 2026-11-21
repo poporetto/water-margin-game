@@ -1,0 +1,23 @@
+{
+  "revisionBaseline": "../tongwei-classic-motion-v1",
+  "selectedRevisedDirections": [
+    "left"
+  ],
+  "retainedDirections": [
+    "front",
+    "right",
+    "back"
+  ],
+  "method": "whole directional native imagegen redraw for selected strips, lossless native RGBA packing, exact approved standing neutrals",
+  "measurements": {
+    "leftUpperFacePackedPx": {
+      "neutralVisibleUnion": 34,
+      "revisedA": 32,
+      "revisedB": 33
+    }
+  },
+  "finding": "Revised left skull/cheek-to-collar and collar-to-belt relation; original exposed arm volume retained at game scale. Other rows visually matched neutral anatomical landmarks.",
+  "parentReview": "Four direction same-world-scale comparison and independent source audit passed 5 November 2026",
+  "gait": "0-1-0-2; passed opposing arm and boot phases preserved",
+  "v1Frozen": true
+}

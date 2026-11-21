@@ -1,0 +1,46 @@
+{
+  "character": "caifu",
+  "standingPrefix": "caifu",
+  "approved": "../../../caifu-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../caifu-classic-v1/caifu-original.png",
+      "bounds": {
+        "left": 289,
+        "top": 80,
+        "width": 319,
+        "height": 746
+      }
+    },
+    "left": {
+      "source": "../../../caifu-classic-v1/caifu-original.png",
+      "bounds": {
+        "left": 764,
+        "top": 80,
+        "width": 231,
+        "height": 746
+      }
+    },
+    "back": {
+      "source": "../../../caifu-classic-v1/caifu-original.png",
+      "bounds": {
+        "left": 1166,
+        "top": 80,
+        "width": 313,
+        "height": 746
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "f6d4197ffb1d504da7b2d76c883c05ccf92f4aef4e8283b909181eb37b0fe827",
+    "left": "603fb61a974bb765e82e2d6e770ddf1d637fb15e8d4c809e2d06681b17b8e810",
+    "back": "e8919724209150638ed33316da566fd736f1858948764d9f4089237023c2b888"
+  },
+  "standingSheetSHA256": "99070d56e10382d83d0a9799c8517aa71212d21712a9e04bc6c114f398a5d678",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-revision-original.png",
+    "left": "left-revision-original.png",
+    "right": "right-revision-v2-original.png"
+  }
+}

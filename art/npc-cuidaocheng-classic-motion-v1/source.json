@@ -1,0 +1,41 @@
+{
+  "character": "npc-cuidaocheng",
+  "standingPrefix": "cuidaocheng",
+  "approved": "../npc-cuidaocheng-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-cuidaocheng-classic-v1/cuidaocheng-original.png",
+      "bounds": {
+        "left": 55,
+        "top": 124,
+        "width": 422,
+        "height": 886
+      }
+    },
+    "left": {
+      "source": "../npc-cuidaocheng-classic-v1/cuidaocheng-original.png",
+      "bounds": {
+        "left": 587,
+        "top": 124,
+        "width": 279,
+        "height": 886
+      }
+    },
+    "back": {
+      "source": "../npc-cuidaocheng-classic-v1/cuidaocheng-original.png",
+      "bounds": {
+        "left": 972,
+        "top": 124,
+        "width": 419,
+        "height": 886
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "8b11aec061171a80d85b7e22093c0fbfefe01efaa12ea85fba22e7358f46d5d3",
+    "left": "0a2507483a82e35869c883fa8b3d1a003ca207c4d35399a63b7c744c7fd9c844",
+    "back": "c95db37a298fa4e8da082b484bb6e09771dc1a151c7d6dc44b6df24de09d3bd7"
+  },
+  "standingSheetSHA256": "3e07959156a79dd40709b16e2c5d22c5e43e681e32df229ea635251a47dc6f1a",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/cuidaocheng-expressions.png"
+}

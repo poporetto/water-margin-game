@@ -1,0 +1,33 @@
+{
+  "character": "ruanxiaowu",
+  "approved": "../ruanxiaowu-classic-v1",
+  "native": {
+    "front": {
+      "source": "../ruanxiaowu-classic-v1/ruanxiaowu-original.png",
+      "bounds": {
+        "left": 216,
+        "top": 70,
+        "width": 407,
+        "height": 791
+      }
+    },
+    "left": {
+      "source": "../ruanxiaowu-classic-v1/ruanxiaowu-original.png",
+      "bounds": {
+        "left": 756,
+        "top": 69,
+        "width": 311,
+        "height": 795
+      }
+    },
+    "back": {
+      "source": "../ruanxiaowu-classic-v1/ruanxiaowu-original.png",
+      "bounds": {
+        "left": 1153,
+        "top": 69,
+        "width": 406,
+        "height": 791
+      }
+    }
+  }
+}

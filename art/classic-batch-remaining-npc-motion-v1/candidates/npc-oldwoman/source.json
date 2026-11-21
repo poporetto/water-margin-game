@@ -1,0 +1,42 @@
+{
+  "character": "npc-oldwoman",
+  "standingPrefix": "oldwoman",
+  "approved": "../../../npc-oldwoman-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-oldwoman-classic-v1/oldwoman-original.png",
+      "bounds": {
+        "left": 159,
+        "top": 119,
+        "width": 273,
+        "height": 867
+      }
+    },
+    "left": {
+      "source": "../../../npc-oldwoman-classic-v1/oldwoman-original.png",
+      "bounds": {
+        "left": 590,
+        "top": 125,
+        "width": 243,
+        "height": 862
+      }
+    },
+    "back": {
+      "source": "../../../npc-oldwoman-classic-v1/oldwoman-original.png",
+      "bounds": {
+        "left": 1017,
+        "top": 119,
+        "width": 271,
+        "height": 868
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "977e2b55ab7fa058230c4c66c3c67f84aa7a78e7f9d891c72e1475135e8ac585",
+    "left": "8623344d06de494070bde87a0cd9af87e2b010e5049ea3890b2c479945a54eb7",
+    "back": "3739b07a9a99441c7d2eba8a8617c8c638cb862b8922dac90aae19412dab735d"
+  },
+  "standingSheetSHA256": "3e48fbd9546f3f4c8f62146d94a14962ba35cba9785d7826d1fea2095d87bd27",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

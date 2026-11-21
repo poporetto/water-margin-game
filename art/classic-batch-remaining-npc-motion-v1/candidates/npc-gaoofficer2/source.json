@@ -1,0 +1,44 @@
+{
+  "character": "npc-gaoofficer2",
+  "standingPrefix": "gaoofficer2",
+  "approved": "../../../npc-gaoofficer2-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-gaoofficer2-classic-v1/gaoofficer2-original.png",
+      "bounds": {
+        "left": 115,
+        "top": 98,
+        "width": 361,
+        "height": 895
+      }
+    },
+    "left": {
+      "source": "../../../npc-gaoofficer2-classic-v1/gaoofficer2-original.png",
+      "bounds": {
+        "left": 596,
+        "top": 98,
+        "width": 248,
+        "height": 895
+      }
+    },
+    "back": {
+      "source": "../../../npc-gaoofficer2-classic-v1/gaoofficer2-original.png",
+      "bounds": {
+        "left": 967,
+        "top": 98,
+        "width": 366,
+        "height": 895
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "1a32744c68f0d6165fa0a9a9b533eddda7f147e29be946e7ccbb20cf7941c63f",
+    "left": "edd28db6e8a39ff8a67ca9d31e52d721b5d32abf29a2b3ddf702fbf2ac91d8c0",
+    "back": "7f6cec56a2a9b225eecb09652bf311585741c0733a118c9a1da894d12717b1c8"
+  },
+  "standingSheetSHA256": "f2789ef3c2b5ae631b630b7b557e9281846d9a669619488f704139b7c021b350",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-repair-original.png"
+  }
+}

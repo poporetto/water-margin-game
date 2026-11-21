@@ -1,0 +1,14 @@
+{
+  "tool": "built-in image_gen",
+  "agent": "Sol medium",
+  "source": "/Users/andriastaniwan/.codex/generated_images/01a166d7-9b38-78e2-93b2-6936410e97e5/exec-e6336b18-80ef-44e7-a583-63ee93ffdffe.png",
+  "prompt": "prompt-v1.txt",
+  "references": [
+    "assets/portraits/huarong-expressions.png",
+    "art/songjiang-style-variations-v8/variant-a-original.png"
+  ],
+  "recovery": "Native outputs and exact prompt recovered after subagent usage limit; parent completes preparation.",
+  "selectedSource": "/Users/andriastaniwan/.codex/generated_images/01a158a8-0bab-75d1-a8d6-f3488a581a16/exec-7151ffd7-8362-4051-8e32-a2851ca08f18.png",
+  "selectedPrompt": "prompt-clean.txt",
+  "note": "Parent generated clean transparent replacement after initial source and background edit retained halo. Earlier sources preserved."
+}

@@ -1,0 +1,99 @@
+{
+  "results": [
+    {
+      "id": "yangchun",
+      "scope": "tone-only",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-0.png",
+          "sha256": "918f5b20ac8737da24a1b5d3a0dfeab943edc31726da9795a62c80bfa8dd6bb0",
+          "baselineSHA256": "918f5b20ac8737da24a1b5d3a0dfeab943edc31726da9795a62c80bfa8dd6bb0",
+          "unchanged": true,
+          "colourOnly": true
+        },
+        {
+          "file": "front-1.png",
+          "sha256": "cb45a90ce935243b4d863c8bbefe11152ef7588c0a13ff31bc49df69f0444702",
+          "baselineSHA256": "42ba0a2432621cba404f07359ecb62b98f7cbd0b49b6edf8baf73a41c1cdaded",
+          "unchanged": false,
+          "colourOnly": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "183f7085b3048c6854aad1b439935cc2bff7e5bd452e1d2ab3fdad22bb83115d",
+          "baselineSHA256": "2a21a6e737a57cdfe4386b469f178e85e7b22ad6ca6f9430c04139841453e053",
+          "unchanged": false,
+          "colourOnly": true
+        },
+        {
+          "file": "left-0.png",
+          "sha256": "02cf778f8d8a9342f5d171e5926abbb63021c3baf3bf404d31b6f728711d2255",
+          "baselineSHA256": "02cf778f8d8a9342f5d171e5926abbb63021c3baf3bf404d31b6f728711d2255",
+          "unchanged": true,
+          "colourOnly": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "dad52afcde09795792461a4c69c22afceb6cd77ea320b622500b9b0743a02ddf",
+          "baselineSHA256": "5a68a280bc6c9b93ed797fdfb73e5206d0c50cbe5c0687a4493d84d3700376c8",
+          "unchanged": false,
+          "colourOnly": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "9a404af6316cac4959b267980540934352d2ebf9bde58c5ab2e04ed77e7ad2b7",
+          "baselineSHA256": "6ffe80e754669135b36b9092cb1bca7b10393c1ebf25be7663bfb60cb9d666a2",
+          "unchanged": false,
+          "colourOnly": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "3d0fac6b3dec5928c026ef038d5de88c520d7ed404f1dadcf3e72d12ad72ef8e",
+          "baselineSHA256": "7f04cf2f4af5318836e8a9fa20407905db182d0bf664e0fd90189c34ee9e7cc7",
+          "unchanged": false,
+          "colourOnly": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "1aece1d172b27300565a9bf5b07f5f9941b518babc6b76a1189f50a44e9b032a",
+          "baselineSHA256": "9905fc89d287ac0e128888548db4446c0e88cd086be991113c0fa3eaf5a1bb7d",
+          "unchanged": false,
+          "colourOnly": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "6314ec3f24de112c04cd1c114d38107e32313241ddbd978440c1a596e9578c7b",
+          "baselineSHA256": "e9d7f74ef54d9f6c6434726cf1168bc7661e4ebf36e536a693a6c610eeebc081",
+          "unchanged": false,
+          "colourOnly": true
+        },
+        {
+          "file": "back-0.png",
+          "sha256": "44f24ff6d3f03690724877f535121d00e86e2852b69e432e0376390661fb1a5d",
+          "baselineSHA256": "44f24ff6d3f03690724877f535121d00e86e2852b69e432e0376390661fb1a5d",
+          "unchanged": true,
+          "colourOnly": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "5c174d4fbd1e6b1b5de12c1f8e0c734207fe484994bfd475a90a390eeb3de678",
+          "baselineSHA256": "993babfd42006683da0d5a9832908872436145a23a3e20a651aa2ed820d3021c",
+          "unchanged": false,
+          "colourOnly": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "f319821726156a381980058173315ee220d363e487e6451697b53901be55f552",
+          "baselineSHA256": "5602befbc0c3e183f9ea1d15dad98c6493b1762fb22de78cc4d5fb24788ef50b",
+          "unchanged": false,
+          "colourOnly": true
+        }
+      ]
+    }
+  ]
+}

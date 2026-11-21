@@ -1,0 +1,20 @@
+{
+  "status": "worker-packed-review-passed",
+  "date": "2026-10-27",
+  "rows": {
+    "front": "Original exact neutral; B now lion-side/image-right fist forward opposite A, boots alternate. Head width/straight face and bronze/red cloth/skin remain close across frames.",
+    "left": "Exact approved neutral. Near lion arm trails A and leads B; face angle/head size close, olive and metal tones coherent.",
+    "right": "All poses separately face right with plain anatomical-right near shoulder. Stable helmet/torso registration and consistent body scale. Cape-only authorized continuous tone matching to approved left cloth; skin/ivory/outlines protected.",
+    "back": "Exact approved rear neutral. Opposing raised soles/arms, rear-facing helmet stable; B lion/clasp remain image-left. Cape-only authorized continuous tone match to exact rear cloth."
+  },
+  "checks": [
+    "head width and face angle",
+    "opposing arms and boots",
+    "stable torso landmark alignment",
+    "original costume asymmetry",
+    "own neutral material tones",
+    "alpha and silhouette clipping"
+  ],
+  "colourChain": "colour-correction.json",
+  "limitations": "Parent game-size review remains publication gate"
+}

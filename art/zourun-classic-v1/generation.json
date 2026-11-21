@@ -1,0 +1,24 @@
+{
+  "character": "zourun",
+  "tool": "built-in imagegen",
+  "selectedPrompt": "prompt-v1.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-3721c875-e7c5-4a55-84eb-4eddb0078d86.png",
+  "nativeSha256": "7d52e3646d98a334e165b07ff202e6ef95db018e87e048971d892eb0f0544a1b",
+  "referenceRoles": [
+    {
+      "path": "assets/portraits/zourun-expressions.png",
+      "role": "identity, face, hair, costume, palette"
+    },
+    {
+      "path": "art/songjiang-style-variations-v8/variant-a-original.png",
+      "role": "approved Classic pixel style and adult proportions"
+    }
+  ],
+  "designNotes": "design-notes.md",
+  "name": "Zou Run",
+  "nativeSource": "zourun-original.png",
+  "portrait": "assets/portraits/zourun-expressions.png",
+  "descriptionSource": "js/data/chars.js",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

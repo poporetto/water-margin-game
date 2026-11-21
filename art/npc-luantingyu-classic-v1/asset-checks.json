@@ -1,0 +1,55 @@
+{
+  "id": "npc-luantingyu",
+  "name": "Luan Tingyu",
+  "nativeSource": "luantingyu-original.png",
+  "nativeSha256": "80c20aceee9947019ed7e464509df65a68bdd99b1c7b25332fab82d82e172f32",
+  "promptSha256": "bc0e949b0f34207522ddabf3f47acbd46555b682426a1ad78ca9260d2d2fea82",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "luantingyu-front.png",
+      "sha256": "edd2b21ab2cdda2b85b3ee4f0003c9fa28ba4cb47f9a600b2724b465dc0b9389",
+      "bounds": [
+        44,
+        40,
+        146,
+        254
+      ],
+      "visiblePixels": 15416
+    },
+    {
+      "facing": "left",
+      "file": "luantingyu-left.png",
+      "sha256": "bb52f7eb3921c0f3a7a8e648a5f36eb200a842455bbd516c6fe7c4ecb94fc034",
+      "bounds": [
+        56,
+        39,
+        134,
+        254
+      ],
+      "visiblePixels": 13200
+    },
+    {
+      "facing": "back",
+      "file": "luantingyu-back.png",
+      "sha256": "78aadf809013812917e16b3546629bd399b56b5602c33f2ea8ab5ed336303d11",
+      "bounds": [
+        44,
+        39,
+        146,
+        254
+      ],
+      "visiblePixels": 15372
+    }
+  ],
+  "sheetSha256": "6630c7a8a351ff60eba733e0d82b803a2114ddd8edec52d5e8844b65ddf06990",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

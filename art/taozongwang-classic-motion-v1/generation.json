@@ -1,0 +1,119 @@
+{
+  "character": "taozongwang",
+  "method": "built-in image_gen whole directional three-frame strips",
+  "approvedStanding": "../taozongwang-classic-v1",
+  "selected": [
+    {
+      "direction": "front",
+      "prompt": "front-revision-prompt.txt",
+      "nativeSource": "front-raw.png",
+      "nativeSha256": "22d57aaa6eb658cca16862d0850d1ed2489b52ab863e0457b31f6eb41a4443ee",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-ddf5ff88-860c-4e58-b15f-515abb6df6bc.png",
+      "frames": [
+        {
+          "file": "front-0.png",
+          "sha256": "201297306439e225a90bd6154b04318e7689978abd7e33ba02ad4b580c1c9ceb",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "front-1.png",
+          "sha256": "83f54e0ec1c04ee487d437cb4b69244fe6d6f8899c133e7aa0c5b8b9735a2687",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "d692afa32acc09e7569824473df515e0655d950ef2337a224d18995439cbdb8a",
+          "exactApprovedNeutral": false
+        }
+      ],
+      "initialNativeSource": "front-raw-initial.png",
+      "initialNativeSha256": "06b2558f1321ba75b6035781b5b076f0945e9c1211fc87fc49c46f56e0f59878"
+    },
+    {
+      "direction": "left",
+      "prompt": "left-pose-guide-prompt.txt",
+      "nativeSource": "left-raw.png",
+      "nativeSha256": "603b5368bfd0a670dd96205ae694a4f292015445c1ddaaa62c8fd35ee1ed8591",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-1987a8ba-82ca-4770-8abc-49fd63641235.png",
+      "frames": [
+        {
+          "file": "left-0.png",
+          "sha256": "b7bafed61ddfc65f2efc216d8abd716432b1734a5149912b073888dc6d9a93a2",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "9d89d729b3d3606c98f8c96a91e0208c7b74e0412b7b6d9751c8252a9bfcb711",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "c62f10f201a2b0468a5844f09d1a1bd655e1727853c60bfbe4472be967380151",
+          "exactApprovedNeutral": false
+        }
+      ],
+      "initialNativeSource": "left-raw-initial.png",
+      "initialNativeSha256": "fa0a17c96fa594ea6a61cf97817fa14b7bf6ad0747d92adc80d52c1f689259c5"
+    },
+    {
+      "direction": "right",
+      "prompt": "right-proportion-prompt.txt",
+      "nativeSource": "right-raw.png",
+      "nativeSha256": "1cc43939996846cbb70f3a2d821b76651f4836a037180ca8b2e18c3dd2ee0923",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-83583bd5-8330-4085-87c3-7e63b78b8f0e.png",
+      "frames": [
+        {
+          "file": "right-0.png",
+          "sha256": "ac366868589fddb6cfa59df13c04ac84c88a807f283ae6d86dfb229ce54c8a39",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "5e9a8328e88d059c34abcb8949f2e486ef46e0f64216c57320a1b91fe8dff246",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "45a30263cdf873a211fadaba3ed3085d9e17b1c726ea3f4d37ea51194b2b518b",
+          "exactApprovedNeutral": false
+        }
+      ],
+      "initialNativeSource": "right-raw-before-proportion.png",
+      "initialNativeSha256": "dba91629c8eed21b10e570854416d661837131b62564f5c092a62349dbb9d2c6"
+    },
+    {
+      "direction": "back",
+      "prompt": "back-prompt.txt",
+      "nativeSource": "back-raw.png",
+      "nativeSha256": "7ece0958fd96490d9872c6f8f448c063b10f64505d47e80ac3baf6d126e45459",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-5f4d1160-460b-418e-bf68-be7163bf29b5.png",
+      "frames": [
+        {
+          "file": "back-0.png",
+          "sha256": "612b79e170f68ea39a58b970eb03ffcc6bdd73f9b928e3ae96cba37013215368",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "fd3a9fdb25d26ef96454a66670b961d8399bf58f20995693a9b604b5bc20a191",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "2cec7f77d5d5919e78ce406b12689caaecd6b39d0e54bc34172aa2dc27176aa4",
+          "exactApprovedNeutral": false
+        }
+      ]
+    }
+  ],
+  "frozenNeutralHashes": {
+    "front": "201297306439e225a90bd6154b04318e7689978abd7e33ba02ad4b580c1c9ceb",
+    "left": "b7bafed61ddfc65f2efc216d8abd716432b1734a5149912b073888dc6d9a93a2",
+    "back": "612b79e170f68ea39a58b970eb03ffcc6bdd73f9b928e3ae96cba37013215368"
+  },
+  "packedSheetSha256": "3ec46ee9b2a2f75cd33fdde079ff6ae7bebeb2df14855304601ac0fa91b92555",
+  "nativeMasterSha256": "991e39959665e23d8d470b7810e709e347ea510c277042c21f77081e6ee8251d",
+  "note": "Front/left native scale calibration; right whole-strip imagegen redraw with smaller skull and unchanged body stature, then user-authorized material-specific colour correction. Earlier raws and pre-colour frames retained.",
+  "colourCorrection": "colour-correction.json",
+  "scaleCalibration": "settings.json"
+}

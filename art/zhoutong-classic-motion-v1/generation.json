@@ -1,0 +1,50 @@
+{
+  "character": "zhoutong",
+  "method": "built-in imagegen whole-direction native strips; direct nearest RGBA pack, no splicing or palette reduction",
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-guided-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-bf23714a-60b5-4431-b310-c3bb5ec3cc47.png",
+      "sha256": "3d003b9a3332319b7b87b5e9ebe1663af27ff0cee28c92be28dcdad520da6005"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-clean-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-147b8cf1-7ce6-4788-8f48-095cbcc71b3a.png",
+      "sha256": "0db1929b71b2a99e7ccfac5a26e8683d99ea052b4607dc7e2fa31f2405e49405"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-0be2cf24-2580-4f5b-9dcd-dbf67ed21829.png",
+      "sha256": "0c8ae9f820371a3cf9e78c312f6be7c81681f40057a0d2e5de302fab1b47a080"
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-guided-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-960ef6a8-375b-4911-959f-13a70c4bc4f6.png",
+      "sha256": "d2d6b67660e1e944f049aab0017aaec61792dac055a669744b9b034de919704a"
+    }
+  },
+  "rejected": {
+    "left": {
+      "raw": "left-raw-rejected-white-artifact.png",
+      "prompt": "left-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-ea516036-d26a-4477-88f6-8666ee10c46e.png",
+      "reason": "opaque white corner artifact outside figure; rejected before packing"
+    }
+  },
+  "poseGuides": {
+    "front": "../duqian-classic-motion-v1/front-raw.png",
+    "back": "../duqian-classic-motion-v1/back-raw.png"
+  },
+  "approvedStanding": {
+    "front": "../zhoutong-classic-v2",
+    "left": "../zhoutong-classic-v1",
+    "back": "../zhoutong-classic-v1"
+  },
+  "exactNeutrals": "neutral-hashes.json",
+  "frameSampling": "frames.json",
+  "rightRegistration": "settings.json"
+}

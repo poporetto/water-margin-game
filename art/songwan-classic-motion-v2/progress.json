@@ -1,0 +1,28 @@
+{
+  "character": "songwan",
+  "revision": "v2",
+  "status": "review-ready",
+  "baseline": "../songwan-classic-motion-v1",
+  "directions": {
+    "front": {
+      "status": "review-ready",
+      "source": "front-raw.png"
+    },
+    "left": {
+      "status": "review-ready",
+      "source": "left-raw.png"
+    },
+    "right": {
+      "status": "review-ready",
+      "source": "right-raw.png"
+    },
+    "back": {
+      "status": "review-ready",
+      "source": "back-raw.png"
+    }
+  },
+  "colourOnlyAuthorization": true,
+  "colourCorrection": "colour-correction.json",
+  "validation": "validation.json",
+  "review": "Root all eight three-way game views and independent revision audit passed; user tone correction accepted. Frozen."
+}

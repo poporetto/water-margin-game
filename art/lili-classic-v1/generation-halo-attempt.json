@@ -1,0 +1,21 @@
+{
+  "selectedPrompt": "alpha-revision-prompt.txt",
+  "tool": "built-in image_gen",
+  "outputPath": "art/lili-classic-v1/lili-original.png",
+  "outputSha256": "c0a10f9245379ede4bac8bacf408112d7c93f2cd8395b0408ecef736b03e990d",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-626bfd48-0cf1-4ab0-a9a9-c4d65b41ad53.png",
+  "references": [
+    "assets/portraits/lili-expressions.png",
+    "art/songjiang-style-variations-v8/variant-a-original.png"
+  ],
+  "portraitDerivedNotes": "Dark tan square-faced murderous innkeeper, wild rust hair/full beard, reddish eyes, dark brown robe and stained tan apron.",
+  "name": "Li Li",
+  "nativeSource": "lili-original.png",
+  "portrait": "assets/portraits/lili-expressions.png",
+  "descriptionSource": "js/data/chars.js",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa",
+  "initialNativeSource": "lili-original-initial.png",
+  "initialNativeSha256": "c21ceefbf414ebdb85a63f6dfd0f23266b6388f85b25cd1dab272aeea3b5daad",
+  "note": "Whole-strip built-in imagegen transparency repair; initial native and original prompt retained."
+}

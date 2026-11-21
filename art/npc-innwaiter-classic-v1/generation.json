@@ -1,0 +1,26 @@
+{
+  "character": "npc-innwaiter",
+  "name": "Inn Boy",
+  "method": "built-in imagegen whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "promptSha256": "23dff07ad2aa6d857ae09183c5e657d42a0e8e4813beb36749a4c5fee9e45e4c",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1d1e4-acfe-7740-b7f3-519c750b9267/exec-3b9ac875-a58b-4a64-a1e8-6866435d49d2.png",
+  "nativeSource": "innwaiter-original.png",
+  "nativeSha256": "ebbe5f457d3dabea337354fc8b291fa9a6c879f3ea1021ae2786f4934a32170e",
+  "portraitReference": "assets/portraits/innwaiter-expressions.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral, supplied as /private/tmp/songjiang-neutral-actual.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "descriptionSource": "js/data/story/ch02_flowerymonk.js",
+  "targetHeight": 216,
+  "frame": [
+    192,
+    256
+  ],
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "status": "packed-review-ready; worker checks passed, independent parent review pending",
+  "review": "Standing candidate only; no user approval, right view, animation, battle or production installation."
+}

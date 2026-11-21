@@ -1,0 +1,14 @@
+{
+  "character": "npc-liji",
+  "name": "Li Ji the Hunter",
+  "method": "built-in imagegen, whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1ca51-7ce2-79e0-a7db-9d2d38022e11/exec-f2fcf8d0-d46e-4fe3-9627-8a6df14ed8cd.png",
+  "nativeSource": "npc-liji-original.png",
+  "nativeSha256": "67b3c882d06fd2ce5de4a657147e23702fc5f36ab19be9bf4aa22aa6e9302b49",
+  "portraitReference": "assets/portraits/liji-expressions.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral, technically extracted to /private/tmp/songjiang-neutral-actual.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "descriptionSource": "js/data/story/ch01_ninedragons.js",
+  "status": "review candidate; no approval or production installation"
+}

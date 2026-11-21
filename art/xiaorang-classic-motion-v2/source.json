@@ -1,0 +1,47 @@
+{
+  "character": "xiaorang",
+  "approved": "../xiaorang-classic-v1",
+  "native": {
+    "front": {
+      "source": "../xiaorang-classic-v1/xiaorang-original.png",
+      "bounds": {
+        "left": 282,
+        "top": 85,
+        "width": 338,
+        "height": 747
+      }
+    },
+    "left": {
+      "source": "../xiaorang-classic-v1/xiaorang-original.png",
+      "bounds": {
+        "left": 786,
+        "top": 89,
+        "width": 240,
+        "height": 743
+      }
+    },
+    "back": {
+      "source": "../xiaorang-classic-v1/xiaorang-original.png",
+      "bounds": {
+        "left": 1155,
+        "top": 85,
+        "width": 336,
+        "height": 747
+      }
+    }
+  },
+  "frozenNeutrals": {
+    "front": {
+      "file": "../xiaorang-classic-v1/xiaorang-front.png",
+      "sha256": "e335b005e4aea1e61a59251194e93de4bef52e9cb33eac876bafc04954c9db14"
+    },
+    "left": {
+      "file": "../xiaorang-classic-v1/xiaorang-left.png",
+      "sha256": "90f8cbd3841da3b606bf87042123b322ef01b6e8639b816170ca8a276fc81937"
+    },
+    "back": {
+      "file": "../xiaorang-classic-v1/xiaorang-back.png",
+      "sha256": "324ad9fda4f8be54a984f2cbf39b79baf49c92eb3d9f89f5b8bacb7210ebabcc"
+    }
+  }
+}

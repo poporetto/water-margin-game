@@ -1,0 +1,16 @@
+{
+  "character": "gudasao",
+  "name": "Gu Dasao",
+  "method": "built-in imagegen native whole-strip edit",
+  "selectedPrompt": "prompt-v2.txt",
+  "inputs": [
+    "art/gudasao-classic-v1/gudasao-original.png",
+    "art/songjiang-style-variations-v8/variant-a-original.png",
+    "assets/portraits/gudasao-expressions.png"
+  ],
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1ca51-4817-7441-b32d-2a165fdbae5c/exec-e22744ea-9a34-46f8-86cc-5dcdf68c67f6.png",
+  "nativeSource": "gudasao-original.png",
+  "nativeSha256": "1621b79a3b00139d0985397f7c03f7e50416d4c0c8e1d98d307f2f75c441fc77",
+  "transparentBackground": true,
+  "status": "standing-review-candidate"
+}

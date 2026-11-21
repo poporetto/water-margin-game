@@ -1,0 +1,33 @@
+{
+  "character": "fanrui",
+  "approved": "../fanrui-classic-v1",
+  "native": {
+    "front": {
+      "source": "../fanrui-classic-v1/fanrui-original.png",
+      "bounds": {
+        "left": 273,
+        "top": 73,
+        "width": 347,
+        "height": 750
+      }
+    },
+    "left": {
+      "source": "../fanrui-classic-v1/fanrui-original.png",
+      "bounds": {
+        "left": 773,
+        "top": 67,
+        "width": 256,
+        "height": 756
+      }
+    },
+    "back": {
+      "source": "../fanrui-classic-v1/fanrui-original.png",
+      "bounds": {
+        "left": 1159,
+        "top": 73,
+        "width": 344,
+        "height": 749
+      }
+    }
+  }
+}

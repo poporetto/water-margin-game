@@ -1,0 +1,55 @@
+{
+  "id": "npc-panjinlian",
+  "name": "Pan Jinlian",
+  "nativeSource": "panjinlian-original.png",
+  "nativeSha256": "d22382b5ec1d6eb71103f5a82b90bf7a4528b91ec60403e32a117e07eacbe945",
+  "promptSha256": "1f5580efd29bc218f254f994c2467dc8b2e9fe0b1178f178c7132286312092ab",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "panjinlian-front.png",
+      "sha256": "774101ce64742a584e0fce11142e40e9f45c663d2e27d0666e5a6af02ddfd211",
+      "bounds": [
+        60,
+        39,
+        131,
+        254
+      ],
+      "visiblePixels": 11499
+    },
+    {
+      "facing": "left",
+      "file": "panjinlian-left.png",
+      "sha256": "84491376fba04ba84f2e9077e24e4b0a7d4d9853883aaffb1c10b0aabd4dea89",
+      "bounds": [
+        67,
+        40,
+        123,
+        254
+      ],
+      "visiblePixels": 9368
+    },
+    {
+      "facing": "back",
+      "file": "panjinlian-back.png",
+      "sha256": "d70a2d09298ff2b067516b37b5d31688967b5ca7583dfcb165b8c671d563fc28",
+      "bounds": [
+        60,
+        39,
+        131,
+        254
+      ],
+      "visiblePixels": 11484
+    }
+  ],
+  "sheetSha256": "e4f906485bbda2f8b02e7e36765b232da6f3167849710e371d85be2d30de4f4f",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

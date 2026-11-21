@@ -1,0 +1,145 @@
+{
+  "character": "zhangqing",
+  "method": "built-in imagegen complete directional strips plus whole-strip phase/plume edits",
+  "approvedInputs": {
+    "character": "zhangqing",
+    "approved": "../zhangqing-classic-v1",
+    "native": {
+      "front": {
+        "source": "../zhangqing-classic-v1/zhangqing-original.png",
+        "bounds": {
+          "left": 256,
+          "top": 35,
+          "width": 353,
+          "height": 815
+        }
+      },
+      "left": {
+        "source": "../zhangqing-classic-v1/zhangqing-original.png",
+        "bounds": {
+          "left": 753,
+          "top": 35,
+          "width": 274,
+          "height": 815
+        }
+      },
+      "back": {
+        "source": "../zhangqing-classic-v1/zhangqing-original.png",
+        "bounds": {
+          "left": 1166,
+          "top": 35,
+          "width": 352,
+          "height": 815
+        }
+      }
+    }
+  },
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a171e8-bcd9-72b2-beaa-c80ed99935cd/exec-edb8d02e-c10c-406c-9e1a-ef3a807a53d8.png",
+      "sha256": "044a911f8580171a3ae8755d1dcb056eb11f514b78868adcf52e1c827f702795",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../zhangqing-classic-v1/zhangqing-front.png",
+          "exactApprovedNeutral": true,
+          "prompt": "front-prompt.txt"
+        },
+        {
+          "column": 1,
+          "source": "front-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "front-prompt.txt"
+        },
+        {
+          "column": 2,
+          "source": "front-phase-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "front-phase-prompt.txt"
+        }
+      ]
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a171e8-bcd9-72b2-beaa-c80ed99935cd/exec-7b472672-79bb-4543-a980-31d1cc636264.png",
+      "sha256": "059500c9f8e85428f09b1572b3ff20e426697222ab22b088bf9dc70be332680f",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../zhangqing-classic-v1/zhangqing-left.png",
+          "exactApprovedNeutral": true,
+          "prompt": "left-plume-prompt.txt"
+        },
+        {
+          "column": 1,
+          "source": "left-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "left-plume-prompt.txt"
+        },
+        {
+          "column": 2,
+          "source": "left-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "left-plume-prompt.txt"
+        }
+      ]
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a171e8-bcd9-72b2-beaa-c80ed99935cd/exec-fc249538-039e-4864-9aeb-f54a22f02112.png",
+      "sha256": "20368c8b88eb190fc6886f336192bbaf80b5a003955c61b000c550276630bc25",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "right-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-prompt.txt"
+        },
+        {
+          "column": 1,
+          "source": "right-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-prompt.txt"
+        },
+        {
+          "column": 2,
+          "source": "right-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-prompt.txt"
+        }
+      ]
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a171e8-bcd9-72b2-beaa-c80ed99935cd/exec-3145e6a0-9c1d-4be2-b4d8-5056e8fa14d0.png",
+      "sha256": "0d2b60bbaff182ff02aca5f26d2a6de72e68c4a3b2503ae8e08d951139ca1159",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../zhangqing-classic-v1/zhangqing-back.png",
+          "exactApprovedNeutral": true,
+          "prompt": "back-prompt.txt"
+        },
+        {
+          "column": 1,
+          "source": "back-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "back-prompt.txt"
+        },
+        {
+          "column": 2,
+          "source": "back-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "back-prompt.txt"
+        }
+      ]
+    }
+  },
+  "neutralPolicy": "Exact approved front/left/back PNGs frozen; separately authored right; no head/body splicing; six explicitly authorized colour-only stride corrections recorded separately.",
+  "packing": "Direct nearest raw RGBA tuple sampling once; lossless atlas copy."
+}

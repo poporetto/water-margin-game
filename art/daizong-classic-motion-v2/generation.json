@@ -1,0 +1,14 @@
+{
+  "character": "daizong",
+  "method": "built-in image_gen whole front strip head correction",
+  "previous": "../daizong-classic-motion-v1/generation.json",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a158a8-0bab-75d1-a8d6-f3488a581a16/exec-17c757ac-1cd6-447f-8d39-f9b7d1ba2c75.png",
+  "prompt": "front-canvas-head-prompt.txt",
+  "input": [
+    "front-original-neutral-edit-canvas.png"
+  ],
+  "changes": "front stride heads; original neutral and all other direction frames retained exact",
+  "status": "review-ready",
+  "sha256": "48d718bc39573442cbbc828ae98090b6cb07084c9a2d1583495d9ad1270693e5",
+  "visualReview": "Packed fronts checked against original neutral: head width and frontal orientation, material tone and existing opposing limb phases."
+}

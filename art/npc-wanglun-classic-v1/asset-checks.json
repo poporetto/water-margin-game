@@ -1,0 +1,55 @@
+{
+  "id": "npc-wanglun",
+  "name": "Wang Lun",
+  "nativeSource": "wanglun-original.png",
+  "nativeSha256": "885b16aedd69969b946af049cb582fc55e0b522b6694242bd8bafffaf1a28acc",
+  "promptSha256": "e277a678a93589a4c48568f5dee4ec762688317a4b910d2097a871c7d3071155",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "wanglun-front.png",
+      "sha256": "b08238e46efa6065882b8a4de70f78ea736f6aabbb4b834f10609bd6c317e0dc",
+      "bounds": [
+        53,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12685
+    },
+    {
+      "facing": "left",
+      "file": "wanglun-left.png",
+      "sha256": "fb4c79b65f9d0367eab1c28b8bf27b894cea47dda7401946ddcfb1604a4c96c7",
+      "bounds": [
+        65,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 9356
+    },
+    {
+      "facing": "back",
+      "file": "wanglun-back.png",
+      "sha256": "254c385e1ad3f61065d6190cecb93b9437f5066391ee0c1a5382f4d09cda090b",
+      "bounds": [
+        53,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 12227
+    }
+  ],
+  "sheetSha256": "077bf03761390ac3cc1b50a97bc8ad6462496f8ff820ba703d208e88c6a6fec6",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

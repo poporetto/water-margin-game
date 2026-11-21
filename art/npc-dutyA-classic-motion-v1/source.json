@@ -1,0 +1,41 @@
+{
+  "character": "npc-dutyA",
+  "standingPrefix": "npc-dutyA",
+  "approved": "../npc-dutyA-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-dutyA-classic-v1/npc-dutyA-original.png",
+      "bounds": {
+        "left": 303,
+        "top": 88,
+        "width": 308,
+        "height": 738
+      }
+    },
+    "left": {
+      "source": "../npc-dutyA-classic-v1/npc-dutyA-original.png",
+      "bounds": {
+        "left": 785,
+        "top": 88,
+        "width": 207,
+        "height": 738
+      }
+    },
+    "back": {
+      "source": "../npc-dutyA-classic-v1/npc-dutyA-original.png",
+      "bounds": {
+        "left": 1163,
+        "top": 88,
+        "width": 310,
+        "height": 738
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "c38e399f130989246c01e90d5a92bc88da79dbc6e1afdecc8070c6601250c4c8",
+    "left": "c56b06455670f2fe8accf4be09b0c9dc35fa6383e4caacb5df47ca244e1b8dd1",
+    "back": "b006518475e294840f7b67388e0dd178c5017f30d338390a32a7fecf27cf74e8"
+  },
+  "standingSheetSHA256": "b9509009907ba0a7823b055b8f059a5bcd2ad236865eae066f36d0b1a3eba0d3",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/dutyA-expressions.png"
+}

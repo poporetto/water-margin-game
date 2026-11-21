@@ -1,0 +1,55 @@
+{
+  "id": "npc-cangzhouboy",
+  "name": "The Little Master",
+  "nativeSource": "cangzhouboy-original.png",
+  "nativeSha256": "ce13e72880bf97a085ded437cb1d155a2fc8a7b4c181222acf97b02082a5cda2",
+  "promptSha256": "1e317dbda82b8ecd52e39e7cf7e1e9da28c823dada88b5d56ee7344a83fdab54",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "cangzhouboy-front.png",
+      "sha256": "5eb423dd1818a6b8513cf663e7cff280938ffe278b2e7466a2f3eff84352d7cb",
+      "bounds": [
+        66,
+        85,
+        124,
+        254
+      ],
+      "visiblePixels": 6776
+    },
+    {
+      "facing": "left",
+      "file": "cangzhouboy-left.png",
+      "sha256": "3f3a1836c566cd64abb2462a365e2e42c8411c22455d3696b37f9d65040084d2",
+      "bounds": [
+        68,
+        85,
+        122,
+        254
+      ],
+      "visiblePixels": 6043
+    },
+    {
+      "facing": "back",
+      "file": "cangzhouboy-back.png",
+      "sha256": "e4fa88f41125cda3c148af1d71308f007b8ea9c9cbb9e339ada81c919eb3dab0",
+      "bounds": [
+        68,
+        85,
+        123,
+        254
+      ],
+      "visiblePixels": 6754
+    }
+  ],
+  "sheetSha256": "09909bb1da467bd9ab5aff167fa4bff45d7ff8de552bdde67157c2b0765ac6ba",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

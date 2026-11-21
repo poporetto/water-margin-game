@@ -1,0 +1,42 @@
+{
+  "character": "npc-lixiaoer",
+  "standingPrefix": "lixiaoer",
+  "approved": "../../../npc-lixiaoer-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-lixiaoer-classic-v1/lixiaoer-original.png",
+      "bounds": {
+        "left": 282,
+        "top": 94,
+        "width": 306,
+        "height": 760
+      }
+    },
+    "left": {
+      "source": "../../../npc-lixiaoer-classic-v1/lixiaoer-original.png",
+      "bounds": {
+        "left": 739,
+        "top": 94,
+        "width": 237,
+        "height": 760
+      }
+    },
+    "back": {
+      "source": "../../../npc-lixiaoer-classic-v1/lixiaoer-original.png",
+      "bounds": {
+        "left": 1133,
+        "top": 94,
+        "width": 302,
+        "height": 760
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "7286c782812943e9236071488bed07c4628e75c5ddfd5067583bfab85172e0dd",
+    "left": "db474150250791b19041a597575625ce925094e4d771db4fa8ee1eb9a026c5d0",
+    "back": "9501e38c2d068957a2cdc59ccace91689e2553983dc203442d03dddc6782597e"
+  },
+  "standingSheetSHA256": "dce7b715a9c03ba03d7e891930d9c7f47588ba859123e8d3dae279791bd557bc",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

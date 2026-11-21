@@ -1,0 +1,47 @@
+{
+  "character": "sunli",
+  "approved": "../sunli-classic-v1",
+  "native": {
+    "front": {
+      "source": "../sunli-classic-v1/sunli-original.png",
+      "bounds": {
+        "left": 259,
+        "top": 71,
+        "width": 363,
+        "height": 753
+      }
+    },
+    "left": {
+      "source": "../sunli-classic-v1/sunli-original.png",
+      "bounds": {
+        "left": 788,
+        "top": 71,
+        "width": 259,
+        "height": 753
+      }
+    },
+    "back": {
+      "source": "../sunli-classic-v1/sunli-original.png",
+      "bounds": {
+        "left": 1154,
+        "top": 71,
+        "width": 362,
+        "height": 753
+      }
+    }
+  },
+  "frozenNeutrals": {
+    "front": {
+      "file": "../sunli-classic-v1/sunli-front.png",
+      "sha256": "0c07984ca093130c2a0c49c932664a2d5d18568b8ec9afc150ad87eb8e60a157"
+    },
+    "left": {
+      "file": "../sunli-classic-v1/sunli-left.png",
+      "sha256": "10e4a8b374d68e0a90a3f7c4729fc13913b60eaece0187d5a4baa5c2bbf08275"
+    },
+    "back": {
+      "file": "../sunli-classic-v1/sunli-back.png",
+      "sha256": "72a9a02c69da6b3ed73506cb0dc1d9a130831fb280a22a5991f0aa9c3b326dac"
+    }
+  }
+}

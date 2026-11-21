@@ -1,0 +1,158 @@
+{
+  "frames": [
+    {
+      "file": "front-1.png",
+      "material": "olive robe fabric",
+      "factors": [
+        0.9310344827586207,
+        0.92,
+        0.86
+      ],
+      "mask": {
+        "y": [
+          100,
+          220
+        ],
+        "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+      },
+      "referenceFile": "front-0.png"
+    },
+    {
+      "file": "front-2.png",
+      "material": "olive robe fabric",
+      "factors": [
+        0.9204545454545454,
+        0.9078947368421053,
+        0.86
+      ],
+      "mask": {
+        "y": [
+          100,
+          220
+        ],
+        "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+      },
+      "referenceFile": "front-0.png"
+    },
+    {
+      "file": "left-1.png",
+      "material": "olive robe fabric",
+      "factors": [
+        0.8842105263157894,
+        0.8888888888888888,
+        0.7719298245614035
+      ],
+      "mask": {
+        "y": [
+          100,
+          220
+        ],
+        "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+      },
+      "referenceFile": "left-0.png"
+    },
+    {
+      "file": "left-2.png",
+      "material": "olive robe fabric",
+      "factors": [
+        0.9130434782608695,
+        0.9113924050632911,
+        0.7857142857142857
+      ],
+      "mask": {
+        "y": [
+          100,
+          220
+        ],
+        "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+      },
+      "referenceFile": "left-0.png"
+    },
+    {
+      "file": "right-0.png",
+      "material": "olive robe fabric",
+      "factors": [
+        0.875,
+        0.8674698795180723,
+        0.7719298245614035
+      ],
+      "mask": {
+        "y": [
+          100,
+          220
+        ],
+        "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+      },
+      "referenceFile": "left-0.png"
+    },
+    {
+      "file": "right-1.png",
+      "material": "olive robe fabric",
+      "factors": [
+        0.9130434782608695,
+        0.9113924050632911,
+        0.8148148148148148
+      ],
+      "mask": {
+        "y": [
+          100,
+          220
+        ],
+        "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+      },
+      "referenceFile": "left-0.png"
+    },
+    {
+      "file": "right-2.png",
+      "material": "olive robe fabric",
+      "factors": [
+        0.9032258064516129,
+        0.9,
+        0.8
+      ],
+      "mask": {
+        "y": [
+          100,
+          220
+        ],
+        "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+      },
+      "referenceFile": "left-0.png"
+    },
+    {
+      "file": "back-1.png",
+      "material": "olive robe fabric",
+      "factors": [
+        0.826530612244898,
+        0.813953488372093,
+        0.7543859649122807
+      ],
+      "mask": {
+        "y": [
+          100,
+          220
+        ],
+        "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+      },
+      "referenceFile": "back-0.png"
+    },
+    {
+      "file": "back-2.png",
+      "material": "olive robe fabric",
+      "factors": [
+        0.7941176470588235,
+        0.7954545454545454,
+        0.7049180327868853
+      ],
+      "mask": {
+        "y": [
+          100,
+          220
+        ],
+        "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+      },
+      "referenceFile": "back-0.png"
+    }
+  ],
+  "reference": "Each exact own standing direction; authored right uses exact left olive values. Cream differences4\u20139RGB and brown pose-coverage changes recorded separately; only clear olive brightness drift corrected."
+}

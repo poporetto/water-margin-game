@@ -1,0 +1,44 @@
+{
+  "character": "npc-tangniuer",
+  "standingPrefix": "tangniuer",
+  "approved": "../../../npc-tangniuer-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-tangniuer-classic-v1/tangniuer-original.png",
+      "bounds": {
+        "left": 163,
+        "top": 103,
+        "width": 342,
+        "height": 838
+      }
+    },
+    "left": {
+      "source": "../../../npc-tangniuer-classic-v1/tangniuer-original.png",
+      "bounds": {
+        "left": 636,
+        "top": 100,
+        "width": 266,
+        "height": 841
+      }
+    },
+    "back": {
+      "source": "../../../npc-tangniuer-classic-v1/tangniuer-original.png",
+      "bounds": {
+        "left": 1031,
+        "top": 103,
+        "width": 346,
+        "height": 838
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "150d14a0a90f7d6204ce101e659918a0de1a35cf7cd2bbad50896f02e84598fb",
+    "left": "618cb7ca1df15469383d46b34befa318f13414d511f2c6b3296f5fe44f87fc44",
+    "back": "95a4c0cdae2728b9ca2799b6e391145faedb1ab6c89bc4ea3a8a2aadbc28f440"
+  },
+  "standingSheetSHA256": "4fddc98c1152bb41fee0f8ff08ff848f9db2e06efbe2130aef17a4b3cdb0c9f1",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-repair-original.png"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "character": "npc-constable",
+  "standingPrefix": "constable",
+  "approved": "../../../npc-constable-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-constable-classic-v1/constable-original.png",
+      "bounds": {
+        "left": 134,
+        "top": 97,
+        "width": 338,
+        "height": 910
+      }
+    },
+    "left": {
+      "source": "../../../npc-constable-classic-v1/constable-original.png",
+      "bounds": {
+        "left": 601,
+        "top": 97,
+        "width": 283,
+        "height": 910
+      }
+    },
+    "back": {
+      "source": "../../../npc-constable-classic-v1/constable-original.png",
+      "bounds": {
+        "left": 985,
+        "top": 97,
+        "width": 335,
+        "height": 910
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "0954775c6775032b5aae8e369504f2bf84db8442462aad99a70f82c4cc483fb5",
+    "left": "407185deff94d2c3231f04b8cd04d74ff16273ccc92157c5a93af31bf83b40b8",
+    "back": "115a3c6d9eeb977f3ab674eaca660c6c434bd967ec1b66cd06e2f5aea8ba07a9"
+  },
+  "standingSheetSHA256": "adb5829d8fc19e748cd760166a04dcd50a5396eac7e2719e37d0e0c6029c96e9",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "back": "back-repair-original.png"
+  }
+}

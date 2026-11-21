@@ -1,0 +1,42 @@
+{
+  "character": "npc-fangla",
+  "standingPrefix": "fangla",
+  "approved": "../../../npc-fangla-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-fangla-classic-v1/fangla-original.png",
+      "bounds": {
+        "left": 33,
+        "top": 356,
+        "width": 320,
+        "height": 772
+      }
+    },
+    "left": {
+      "source": "../../../npc-fangla-classic-v1/fangla-original.png",
+      "bounds": {
+        "left": 431,
+        "top": 356,
+        "width": 218,
+        "height": 772
+      }
+    },
+    "back": {
+      "source": "../../../npc-fangla-classic-v1/fangla-original.png",
+      "bounds": {
+        "left": 732,
+        "top": 356,
+        "width": 321,
+        "height": 772
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "99b2ab2c9d32605c0b2d2597ccd00697dd76e8944a4dcaab80f3bdd90f23f013",
+    "left": "25841ab1d8e5765a5d9af43e9bc781ba8a5fc871aeaf38e0678622559f160433",
+    "back": "16fa2905d74fd45f1981417f2683dcb2fa5a3def70d52946a563ec4bc22dd781"
+  },
+  "standingSheetSHA256": "9e9945887213b260657151e8fd273edb6b5c5f495ae96e72f13761cd6f5df1dd",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

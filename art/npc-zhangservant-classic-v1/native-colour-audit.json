@@ -1,0 +1,20 @@
+{
+  "method": "Visible RGBA tuple audit against original native strip",
+  "frames": [
+    {
+      "direction": "front",
+      "allVisibleRGBAFromNative": true,
+      "changedPixels": 0
+    },
+    {
+      "direction": "left",
+      "allVisibleRGBAFromNative": true,
+      "changedPixels": 0
+    },
+    {
+      "direction": "back",
+      "allVisibleRGBAFromNative": true,
+      "changedPixels": 0
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Water Margin Classic pixel-art browser RPG. Generate isolated full-body static game sprites on a genuinely transparent RGBA canvas. Use reference image 1 for the original Classic dark outlines, crisp irregular pixel clusters, warm shadows, readable details and original adult head proportions. Keep the subjects distinct from the reference character.
+
+Layout: two equal side-by-side cells. Place exactly one fully visible sprite in each specified cell. Leave a generous transparent outer margin and a completely empty gutter along every midpoint. No dividers, labels, UI, swatches or decorative border. Any unused cell stays fully transparent.
+
+left half: Li Gui, facing screen-left. Northern Song Chinese combatant. Game appearance {"skin":"#5a4a3a","hairStyle":"wild","hair":"#0e0a08","body":"#2a2a2a","trim":"#5a3a2a","weapon":"axes","face":"square","eyes":"narrow"}. Hold a matching pair of short axes in a combat-ready position. Copy only Li Gui's identity, costume and proportions from reference image 2.
+
+right half: Zhang Bao, facing screen-left. Northern Song Chinese combatant. Game appearance {"skin":"#c8905e","hairStyle":"headband","band":"#5a2a1a","body":"#5a4a2a","trim":"#2a1a0a","beard":"stubble","build":"big","face":"square","eyes":"narrow"}. Fight unarmed, with bare fists. Copy only Zhang Bao's identity, costume and proportions from reference image 3.
+
+Each subject has one still pose. Put grounded characters in a dynamic, physically clear stance with weight on the ground, complete feet, and readable silhouette. The whole head, tail, limbs, equipment and weapon must fit entirely inside that subject’s assigned cell. Keep all creature anatomy coherent and weapons in a natural grip. No background, cast shadow, platform, glow, motion blur, speed lines, combat effect, floating pixels, blood, scenery, text or checkerboard.
+
+Reference images in order: art/classic-batch-remaining-npcs-v1/songjiang-neutral.png; art/npc-ligui-classic-v1/ligui-front.png; art/npc-zhangbao-classic-v1/zhangbao-front.png.

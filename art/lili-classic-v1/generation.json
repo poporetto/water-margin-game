@@ -1,0 +1,23 @@
+{
+  "selectedPrompt": "prompt-v4-clean-cutout.txt",
+  "tool": "built-in image_gen",
+  "outputPath": "art/lili-classic-v1/lili-original.png",
+  "outputSha256": "b7f0d5008cf012ca1eca6eab36313a5127a1bb5c3c9b243d3d5517aa7d9558cb",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1ca51-b329-78b0-80bc-e45941e71702/exec-3ef40649-6000-41b9-9be2-d93c0ff25347.png",
+  "references": [
+    "assets/portraits/lili-expressions.png",
+    "art/lili-classic-v1/lili-original-halo-attempt.png",
+    "art/caiqing-classic-v1/caiqing-original.png"
+  ],
+  "portraitDerivedNotes": "Dark tan square-faced murderous innkeeper, wild rust hair/full beard, reddish eyes, dark brown robe and stained tan apron.",
+  "name": "Li Li",
+  "nativeSource": "lili-original.png",
+  "portrait": "assets/portraits/lili-expressions.png",
+  "descriptionSource": "js/data/chars.js",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa",
+  "initialNativeSource": "lili-original-initial.png",
+  "initialNativeSha256": "c21ceefbf414ebdb85a63f6dfd0f23266b6388f85b25cd1dab272aeea3b5daad",
+  "note": "Whole-native clean transparent cutout; previous tinted matte attempts retained. Root recovered provenance by matching exact generated-file SHA256.",
+  "previousAlphaAttempt": "lili-original-halo-attempt.png"
+}

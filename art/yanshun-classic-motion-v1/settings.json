@@ -1,0 +1,28 @@
+{
+  "front": {
+    "sources": {
+      "2": "front-revision-raw.png"
+    }
+  },
+  "left": {
+    "sources": {
+      "2": "left-revision-raw.png"
+    }
+  },
+  "right": {
+    "sources": {
+      "2": "right-b-corrected-raw.png"
+    },
+    "singleSources": [
+      2
+    ]
+  },
+  "back": {
+    "sources": {
+      "2": "back-b-corrected-raw.png"
+    },
+    "singleSources": [
+      2
+    ]
+  }
+}

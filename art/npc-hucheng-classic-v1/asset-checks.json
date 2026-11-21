@@ -1,0 +1,55 @@
+{
+  "id": "npc-hucheng",
+  "name": "Hu Cheng",
+  "nativeSource": "hucheng-original.png",
+  "nativeSha256": "4b20dc4b33a0c32a6e1e43e98e84ee66a8e8c9c80b2212c3438d065adbfa10aa",
+  "promptSha256": "f43b833931fc87907ab47368d6e3b5585e116540351a8366af93737adf103abe",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "hucheng-front.png",
+      "sha256": "20358cf41f70188564fbf59af95725eac8eac68e8dfbe92062a5e2fb350ac246",
+      "bounds": [
+        51,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 12799
+    },
+    {
+      "facing": "left",
+      "file": "hucheng-left.png",
+      "sha256": "5337709c0ee4f1f225cdbcecfb001dddfacafe5af174883622f73bc6a79a685e",
+      "bounds": [
+        65,
+        39,
+        125,
+        254
+      ],
+      "visiblePixels": 10062
+    },
+    {
+      "facing": "back",
+      "file": "hucheng-back.png",
+      "sha256": "30a0041a60c073e25fc78376fb50c0a3ab1a5f466026832d8abf112b93aeb2f6",
+      "bounds": [
+        51,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 12798
+    }
+  ],
+  "sheetSha256": "474abbd9c11e88b03672a6550e02674d4fd776befb770287bdc1419309a94b6c",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

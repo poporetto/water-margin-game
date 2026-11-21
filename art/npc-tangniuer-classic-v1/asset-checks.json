@@ -1,0 +1,55 @@
+{
+  "id": "npc-tangniuer",
+  "name": "Tang Niu'er",
+  "nativeSource": "tangniuer-original.png",
+  "nativeSha256": "eaf40c3c86bf0e8269e77ac7ae7d583bfc2d519c7f91f04bd7e524e909bce09a",
+  "promptSha256": "8ddde007ea07faf46088e29ed53503c724fc9f564cf8eb8135e12e427689afce",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "tangniuer-front.png",
+      "sha256": "150d14a0a90f7d6204ce101e659918a0de1a35cf7cd2bbad50896f02e84598fb",
+      "bounds": [
+        52,
+        40,
+        139,
+        254
+      ],
+      "visiblePixels": 12914
+    },
+    {
+      "facing": "left",
+      "file": "tangniuer-left.png",
+      "sha256": "618cb7ca1df15469383d46b34befa318f13414d511f2c6b3296f5fe44f87fc44",
+      "bounds": [
+        62,
+        39,
+        129,
+        254
+      ],
+      "visiblePixels": 9825
+    },
+    {
+      "facing": "back",
+      "file": "tangniuer-back.png",
+      "sha256": "95a4c0cdae2728b9ca2799b6e391145faedb1ab6c89bc4ea3a8a2aadbc28f440",
+      "bounds": [
+        51,
+        40,
+        139,
+        254
+      ],
+      "visiblePixels": 12845
+    }
+  ],
+  "sheetSha256": "4fddc98c1152bb41fee0f8ff08ff848f9db2e06efbe2130aef17a4b3cdb0c9f1",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

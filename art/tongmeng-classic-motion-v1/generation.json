@@ -1,0 +1,184 @@
+{
+  "character": "tongmeng",
+  "method": "built-in imagegen complete directional strips plus whole-frame phase edits",
+  "approvedInputs": {
+    "character": "tongmeng",
+    "approved": "../tongmeng-classic-v1",
+    "native": {
+      "front": {
+        "source": "../tongmeng-classic-v1/tongmeng-original.png",
+        "bounds": {
+          "left": 200,
+          "top": 33,
+          "width": 391,
+          "height": 822
+        }
+      },
+      "left": {
+        "source": "../tongmeng-classic-v1/tongmeng-original.png",
+        "bounds": {
+          "left": 763,
+          "top": 37,
+          "width": 309,
+          "height": 818
+        }
+      },
+      "back": {
+        "source": "../tongmeng-classic-v1/tongmeng-original.png",
+        "bounds": {
+          "left": 1189,
+          "top": 33,
+          "width": 381,
+          "height": 822
+        }
+      }
+    }
+  },
+  "selected": [
+    {
+      "direction": "front",
+      "frames": [
+        {
+          "column": 0,
+          "file": "front-0.png",
+          "sha256": "032fb65a013ea20f262870b90b24374834d0fcc41416aaeb192d48492b19a007",
+          "nativeSource": "front-raw.png",
+          "exactApprovedNeutral": true,
+          "source": "../tongmeng-classic-v1/tongmeng-front.png",
+          "nativeMasterSource": "front-seed.png"
+        },
+        {
+          "column": 1,
+          "file": "front-1.png",
+          "sha256": "9e99d8ea5b1f209a48a53be2c5daac95477f65ba910f2394f7acc9caab0581a6",
+          "nativeSource": "front-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "front-phase-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-796ac1ca-78b3-4910-9e27-02bb84b6d143.png",
+          "nativeSha256": "529e3c3d298d4839048c90ee324203467ce3e030025e250dff8d1d88890ead74"
+        },
+        {
+          "column": 2,
+          "file": "front-2.png",
+          "sha256": "0c1f77bee7bcfc070ad61491c56f0944843250024eb807eb1a0091b5041c64e0",
+          "nativeSource": "front-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "front-phase-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-796ac1ca-78b3-4910-9e27-02bb84b6d143.png",
+          "nativeSha256": "529e3c3d298d4839048c90ee324203467ce3e030025e250dff8d1d88890ead74"
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "frames": [
+        {
+          "column": 0,
+          "file": "left-0.png",
+          "sha256": "1b4b2b62f3ccda40aded8d88cf9b8d01e28422ffd395e481e9e736b5dd1ae0b1",
+          "nativeSource": "left-raw.png",
+          "exactApprovedNeutral": true,
+          "source": "../tongmeng-classic-v1/tongmeng-left.png",
+          "nativeMasterSource": "left-seed.png"
+        },
+        {
+          "column": 1,
+          "file": "left-1.png",
+          "sha256": "dd662c5c06e626e0d73905501c1732ab6d76e72935d10260e47b968995f2e8e3",
+          "nativeSource": "left-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "left-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-f6efb75b-cfbc-4bb0-8f4b-6dca1cdd82ac.png",
+          "nativeSha256": "ad13ad0ceb7d9ec38e2dd06ce56228c6cba3f34eaafc06435fd28d383da65788"
+        },
+        {
+          "column": 2,
+          "file": "left-2.png",
+          "sha256": "1af7f2cd48b0cb2159983ddf0e53dcb0ba1a001a65c8ae6b58efa7a72d503f61",
+          "nativeSource": "left-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "left-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-f6efb75b-cfbc-4bb0-8f4b-6dca1cdd82ac.png",
+          "nativeSha256": "ad13ad0ceb7d9ec38e2dd06ce56228c6cba3f34eaafc06435fd28d383da65788"
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "frames": [
+        {
+          "column": 0,
+          "file": "right-0.png",
+          "sha256": "b7ab0f3dab86545783b7aa40919733869fb8e998ec78a39ab432029c1b895aee",
+          "nativeSource": "right-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-9a63023d-0d9a-4eee-8e43-28b547df8dbd.png",
+          "nativeSha256": "6d5b51e020d24fc3d8ca14811c6815423fc4b2978c8db698f6e0d59512b4de9d"
+        },
+        {
+          "column": 1,
+          "file": "right-1.png",
+          "sha256": "0e30dfa667bcdaba87578c1b3022313609c08007685c1b0e853659fec536598c",
+          "nativeSource": "right-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-9a63023d-0d9a-4eee-8e43-28b547df8dbd.png",
+          "nativeSha256": "6d5b51e020d24fc3d8ca14811c6815423fc4b2978c8db698f6e0d59512b4de9d"
+        },
+        {
+          "column": 2,
+          "file": "right-2.png",
+          "sha256": "20800d57462e2e24aa693c2c66b2ea184f8ec2b0d302a88e26d55e63f419ee3a",
+          "nativeSource": "right-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-9a63023d-0d9a-4eee-8e43-28b547df8dbd.png",
+          "nativeSha256": "6d5b51e020d24fc3d8ca14811c6815423fc4b2978c8db698f6e0d59512b4de9d"
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "frames": [
+        {
+          "column": 0,
+          "file": "back-0.png",
+          "sha256": "a2f9288c5d4ff390f150b51cc10438efe0cbbf6f4fac9dfdb5948c7727eb7279",
+          "nativeSource": "back-raw.png",
+          "exactApprovedNeutral": true,
+          "source": "../tongmeng-classic-v1/tongmeng-back.png",
+          "nativeMasterSource": "back-seed.png"
+        },
+        {
+          "column": 1,
+          "file": "back-1.png",
+          "sha256": "730c1acc8678b3c46202c7e8813a3fd6c35aaf6f27b3aee96436341820af4ce9",
+          "nativeSource": "back-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "back-leg-final-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-90cf8fe6-3c85-4edc-adb3-8d138cfae638.png",
+          "nativeSha256": "508f3eb59544d3798f73d29093db98541ffb29598a44ee887b65dc4255b63d42"
+        },
+        {
+          "column": 2,
+          "file": "back-2.png",
+          "sha256": "d5ecf5e2045eeceb1887883217563e4808b25a8cacbe0834220d7a1dc49c9474",
+          "nativeSource": "back-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "back-leg-final-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-90cf8fe6-3c85-4edc-adb3-8d138cfae638.png",
+          "nativeSha256": "508f3eb59544d3798f73d29093db98541ffb29598a44ee887b65dc4255b63d42"
+        }
+      ]
+    }
+  ],
+  "neutralPolicy": "Exact approved front/left/back PNGs frozen; separately authored right; no head/body splicing; any explicitly authorized colour-only final corrections recorded separately.",
+  "packing": "Direct nearest raw RGBA tuple sampling; byte-copy atlas; stable face/helmet registration; no plume anchoring or width cap.",
+  "selectedNativeSourceSHA256": {
+    "front": "529e3c3d298d4839048c90ee324203467ce3e030025e250dff8d1d88890ead74",
+    "left": "ad13ad0ceb7d9ec38e2dd06ce56228c6cba3f34eaafc06435fd28d383da65788",
+    "right": "6d5b51e020d24fc3d8ca14811c6815423fc4b2978c8db698f6e0d59512b4de9d",
+    "back": "508f3eb59544d3798f73d29093db98541ffb29598a44ee887b65dc4255b63d42"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "character": "yangxiong",
+  "status": "review-ready",
+  "directions": {
+    "left": {
+      "status": "reviewed",
+      "sha256": "4952b8e2b93144e9f2230386a4376bfdaecc2dcb6f4ecf23a6ff817a9b9d3bf6"
+    },
+    "front": {
+      "status": "reviewed",
+      "sha256": "5dadc4693b2f4f03c54e5efef2f07183ffea2b45a01936624f0edfd2a056e6b9"
+    },
+    "right": {
+      "status": "reviewed",
+      "sha256": "f762947867ec686f69868470faf6699b3b9883d2034f7d6aaa740e1b9876bbaa"
+    },
+    "back": {
+      "status": "reviewed",
+      "sha256": "ad5e679baf92b221d35eaceea5bab8a292f6b99b06b9b5448f3e54a3cfe48c0f"
+    }
+  },
+  "visualQA": {
+    "native": true,
+    "packed": true,
+    "directions": [
+      "front",
+      "left",
+      "right",
+      "back"
+    ],
+    "checks": [
+      "opposing arm and leg phases",
+      "same identity and head/body proportions",
+      "original material hue and luminance family",
+      "visible alpha clean and silhouettes unclipped",
+      "exact original front/left/back neutral PNGs"
+    ]
+  }
+}

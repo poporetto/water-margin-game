@@ -1,0 +1,55 @@
+{
+  "id": "npc-ligu",
+  "name": "Li Gu",
+  "nativeSource": "ligu-original.png",
+  "nativeSha256": "fa480949c8183ab49f10f313f7b0c17b83367862636a43dfd3a3ab3d87d6410f",
+  "promptSha256": "ec44828130dee32a04f0799297f57748ed438b1c443d6063b7e16adde423fbbb",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "ligu-front.png",
+      "sha256": "0973c46d0ed4dd6e02d8b939359feeeffad23e20e68de4eb1fb0fe7dae3cc412",
+      "bounds": [
+        54,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 12122
+    },
+    {
+      "facing": "left",
+      "file": "ligu-left.png",
+      "sha256": "54fde3aec2985b6b64f3b525b4065ac82d4f70915bb17c07339e583b468534a5",
+      "bounds": [
+        65,
+        39,
+        125,
+        254
+      ],
+      "visiblePixels": 9764
+    },
+    {
+      "facing": "back",
+      "file": "ligu-back.png",
+      "sha256": "2a35768b3a841197a00307b9a9af0341c8049da02c31fda602bece0a5774c698",
+      "bounds": [
+        54,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11970
+    }
+  ],
+  "sheetSha256": "83c348cd3652049731fabd9ba82883ccf87dcb0b253fcfd929e90c9664efa4f2",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "scale": 0.2938775510204082,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "npc-gaoqiu",
+      "source": "npc-gaoqiu-original.png",
+      "bounds": [
+        {
+          "left": 290,
+          "top": 82,
+          "width": 304,
+          "height": 733
+        },
+        {
+          "left": 784,
+          "top": 84,
+          "width": 222,
+          "height": 733
+        },
+        {
+          "left": 1181,
+          "top": 82,
+          "width": 301,
+          "height": 735
+        }
+      ],
+      "sourceSize": [
+        1774,
+        887
+      ]
+    }
+  ]
+}

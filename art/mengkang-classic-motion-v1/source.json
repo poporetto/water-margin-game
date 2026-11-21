@@ -1,0 +1,33 @@
+{
+  "character": "mengkang",
+  "approved": "../mengkang-classic-v1",
+  "native": {
+    "front": {
+      "source": "../mengkang-classic-v1/mengkang-original.png",
+      "bounds": {
+        "left": 259,
+        "top": 56,
+        "width": 356,
+        "height": 793
+      }
+    },
+    "left": {
+      "source": "../mengkang-classic-v1/mengkang-original.png",
+      "bounds": {
+        "left": 760,
+        "top": 57,
+        "width": 295,
+        "height": 794
+      }
+    },
+    "back": {
+      "source": "../mengkang-classic-v1/mengkang-original.png",
+      "bounds": {
+        "left": 1159,
+        "top": 56,
+        "width": 357,
+        "height": 794
+      }
+    }
+  }
+}

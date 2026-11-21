@@ -1,0 +1,24 @@
+{
+  "character": "npc-liutaigong",
+  "name": "Liu Taigong",
+  "method": "built-in imagegen whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "promptSha256": "fe157ec71edc4200b827003cf4e2a8e05bcd61644847790608ab97cf54e562ba",
+  "nativeSource": "liutaigong-original.png",
+  "nativeSha256": "59cc162e6d017b0152e771841f59fdafd31d9dd5a3444982d92ca276cdca40db",
+  "portraitReference": "assets/portraits/liutaigong-expressions.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral",
+  "targetHeight": 216,
+  "frame": [
+    192,
+    256
+  ],
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "status": "packed-review-ready; root visual/source/game checks passed",
+  "review": "Standing candidate only; no walking or production installation."
+}

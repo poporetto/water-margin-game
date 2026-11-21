@@ -1,0 +1,55 @@
+{
+  "id": "npc-pangong",
+  "name": "Old Pan",
+  "nativeSource": "pangong-original.png",
+  "nativeSha256": "d44ae4445243668a36be143b3280c79beb8860186c6c34d8768b04c4775ff5d1",
+  "promptSha256": "8be420134d5375aa344162702cdb7e241630b6c069d6c88ff4d91f3830fc5350",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "pangong-front.png",
+      "sha256": "badb03208bf76672349560b8feefa898a14b6d7be0f96013b828b89f20df047b",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12949
+    },
+    {
+      "facing": "left",
+      "file": "pangong-left.png",
+      "sha256": "996813fccc088d3224ae0b760aeb894b343b6932f771b606d8d7141f19caed64",
+      "bounds": [
+        60,
+        39,
+        130,
+        254
+      ],
+      "visiblePixels": 10258
+    },
+    {
+      "facing": "back",
+      "file": "pangong-back.png",
+      "sha256": "255eef31fd63aed6d678ae6585efe3660e4ad70d33d3f39e5ef3e1a6b640306f",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12890
+    }
+  ],
+  "sheetSha256": "f48c497bd83f192178de9f03794ff238f82c42195015973783ed361153df7258",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

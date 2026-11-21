@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "checkedAt": "2026-11-12T03:24:44.226535+00:00",
+  "revisedCharacters": {
+    "shiyong": "shiyong-classic-v2",
+    "gudasao": "gudasao-classic-v3",
+    "yubaosi": "yubaosi-classic-v4",
+    "duanjingzhu": "duanjingzhu-classic-v4",
+    "qiongying": "qiongying-classic-v3"
+  },
+  "standingViews": 15,
+  "baselineFilesPreserved": true,
+  "unaffected109SheetsAndEntriesPreserved": true,
+  "nativeRGBAAudit": "packing-audit.json",
+  "visualReview": "parent-review.json",
+  "gameBrowserCheck": "../classic-batch-tanglong-v1/browser-checks.json",
+  "allCharacterSelectorCount": 114,
+  "browserErrors": [],
+  "userApprovalPending": true,
+  "walkingApproved": false,
+  "productionInstalled": false
+}

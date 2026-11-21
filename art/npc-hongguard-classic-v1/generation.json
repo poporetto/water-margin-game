@@ -1,0 +1,34 @@
+{
+  "character": "npc-hongguard",
+  "method": "built-in imagegen",
+  "status": "packed-review-ready",
+  "promptFile": "prompt-v1.txt",
+  "request": {
+    "prompt": "Use case: stylized-concept. Create ONE transparent native PNG with exactly THREE separate complete full-body neutral standing pixel-art views arranged left to right: directly FRONT with symmetric eyes and cheeks, true profile facing SCREEN LEFT, BACK. Same character, same scale and baseline. Match original approved Classic Song Jiang sprite anatomy and detailed dark-outlined pixel clusters from reference images 1 and 2. Adult face forehead-to-chin about 36px when figure is packed at 216px tall; head must not balloon or body become tall/thin. Keep balanced torso, clear belt, legs and shoes. Crisp restrained colour clusters, no painterly illustration. True transparent alpha outside figures, no floor, shadow, scenery, labels, border, text, grid, other people. Generous separation and outer margin. No portrait exists. Exact story look: adult East Asian imperial escort, tan skin, bronze-ochre helmet with small red tassel, dark maroon tunic/light lamellar guard armour, muted gold trim, brown belt, charcoal trousers and boots. One slim upright spear held by his side (never overlapping face), remain neutral standing. Not a hero or ornate general.",
+    "referenced_image_paths": [
+      "/Users/andriastaniwan/Documents/github/water-margin-game/art/songjiang-style-variations-v8/variant-a-original.png",
+      "/Users/andriastaniwan/Documents/github/water-margin-game/art/npc-abbot-classic-v1/songjiang-installed-neutral-reference.png"
+    ],
+    "transparent_background": true
+  },
+  "attempted": true,
+  "targetHeight": 216,
+  "priorQuotaError": {
+    "checkedAt": "2026-11-13T02:30:35.477334+00:00",
+    "type": "usage_limit_reached",
+    "plan_type": "plus",
+    "resets_at": 1794613357,
+    "resets_in_seconds": 76338,
+    "limit_window_minutes": 1440,
+    "attemptedCharacter": "npc-workman"
+  },
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1d1e4-6f8a-7770-985f-59f3e73fa235/exec-8ad71d73-9825-4ba1-b817-40411c3848e7.png",
+  "nativeSource": "npc-hongguard-original.png",
+  "nativeSha256": "9f1da9a887b0e6552b2033fd6e5994e13c9930f04cca150e0f5f13916255dc2a",
+  "visualReview": {
+    "nativeDirections": "Front straight-on, true screen-left profile, back",
+    "identityAndCostume": "Matches portrait where available or exact story look; own identity retained",
+    "proportions": "Original Classic adult anatomy; face remains proportional",
+    "reviewScope": "Native artwork and packed turnaround; shared game-background review remains parent integration responsibility"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-innkeep",
+  "name": "Innkeeper",
+  "nativeSource": "innkeep-original.png",
+  "nativeSha256": "f932f3b1f09beaa3882f967aa0ebd72ccace10e373722430545a96fc27ba0519",
+  "promptSha256": "0a4f97d0a07871982a00be787d376f1294c6f5f99643bda12162b6e22804f459",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "innkeep-front.png",
+      "sha256": "0407e99068deabc19844cdfbe825c98bd6037528626462dc088d7d23695b990a",
+      "bounds": [
+        40,
+        29,
+        150,
+        254
+      ],
+      "visiblePixels": 16043
+    },
+    {
+      "facing": "left",
+      "file": "innkeep-left.png",
+      "sha256": "b49c1ba710dfcba42864aa1390767843ce290252d469e53ed32798e9d9c875ff",
+      "bounds": [
+        62,
+        29,
+        129,
+        254
+      ],
+      "visiblePixels": 11874
+    },
+    {
+      "facing": "back",
+      "file": "innkeep-back.png",
+      "sha256": "6c0ddac69cdf098d880c2dd698aecf4668808b87c8db74a22bd1939d27b09033",
+      "bounds": [
+        41,
+        29,
+        150,
+        254
+      ],
+      "visiblePixels": 15847
+    }
+  ],
+  "sheetSha256": "e8ad6dc2a3dc3f3a1120e9c29023b280c5812552ac120f8fe9641cae7e88e3a7",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

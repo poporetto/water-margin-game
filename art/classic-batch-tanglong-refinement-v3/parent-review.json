@@ -1,0 +1,57 @@
+{
+  "shiyong": {
+    "status": "passed",
+    "nativeSHA256": "bcadb3220cd3b3167bb0fa4615a4cffb4c0b422ed6094deef555d8e0fbba900d",
+    "frameSHA256": {
+      "shiyong-front.png": "cca206097680c9b188dde0348832c8d044e0886713ab0b28969235278019448c",
+      "shiyong-left.png": "9312a07e6468ab8f1b6e0815c2529c3ae8bbd148e500cb6833456c6bec16238b",
+      "shiyong-back.png": "d60c983a32077ff96013b4f748b636055af5c7e4d1be3acca665e111fc6e0073"
+    },
+    "notes": "Shorter torso, robe and leg spans retain broad shoulders and rugged adult face. Root reviewed front/left/back at equal game scale beside actual Classic Song Jiang neutral and prior version. Native RGBA audit, transparency, clipping and atlas checks passed. User approval pending.",
+    "checkedAt": "2026-11-12T03:23:36.480494+00:00"
+  },
+  "gudasao": {
+    "status": "passed",
+    "nativeSHA256": "ae13eff0ec74ee6fe533d379b369f9289aa9587142410d31b8fdb22ee3e89c9b",
+    "frameSHA256": {
+      "gudasao-front.png": "bc67e514b1a1d4b9af0325dfe81d5544f8509de4fa05a70f14ea50e877b26785",
+      "gudasao-left.png": "10cffdd2a72ba8dd1fce973ae142b04101e222adb461cacdc0dca90fc5a1652a",
+      "gudasao-back.png": "baf44019ebf7010036ec7c09b66fe9b8a6b041eba593d72d8669c8cd1d310755"
+    },
+    "notes": "Reduced hair/face dominance, broad adult chest and hips, longer visible lower legs. Root reviewed front/left/back at equal game scale beside actual Classic Song Jiang neutral and prior version. Native RGBA audit, transparency, clipping and atlas checks passed. User approval pending.",
+    "checkedAt": "2026-11-12T03:23:36.480494+00:00"
+  },
+  "yubaosi": {
+    "status": "passed",
+    "nativeSHA256": "914616b199e55e135fe404b82a166f365ac2a20c6a4a1c625544fac2a4fca671",
+    "frameSHA256": {
+      "yubaosi-front.png": "653ddfd4391d09b6ea509c7981a72b4b4eee40ab0c149ae27e6251780c75733f",
+      "yubaosi-left.png": "c083a7d550ab0022bc1fce00e1dccbfdb6f063f3e5bfe15aadbc6401534f726a",
+      "yubaosi-back.png": "e3eb4437f757ef96451d0f162d0f2ed39e2ba935b248bc0557609002255072c7"
+    },
+    "notes": "Reduced head/upper armour mass, restored leg length, broad chest and hips retained. Root reviewed front/left/back at equal game scale beside actual Classic Song Jiang neutral and prior version. Native RGBA audit, transparency, clipping and atlas checks passed. User approval pending.",
+    "checkedAt": "2026-11-12T03:23:36.480494+00:00"
+  },
+  "duanjingzhu": {
+    "status": "passed",
+    "nativeSHA256": "55ae6c0b4d1f7f6a8820cb5075e97b43a1a4e4cbc64750442209b31ce822d016",
+    "frameSHA256": {
+      "duanjingzhu-front.png": "13256ac6834adb3cb3a6c7d9f99d93080fac7c6f9d23882e99f69db774b85285",
+      "duanjingzhu-left.png": "f7ce3808acd14cea34a4f8792327a5ac9387edc2c1eef3f07b8d9a4e2c7885d4",
+      "duanjingzhu-back.png": "9b16a5b4f959aa26ca6f593c8f51534614e77f1ae9a4328caa71b580c32a2192"
+    },
+    "notes": "Smaller headwrap/face, longer leg allocation, fuller sleeves/hips/boots than first v3. Retains wiry adult build. Root reviewed front/left/back at equal game scale beside actual Classic Song Jiang neutral and prior version. Native RGBA audit, transparency, clipping and atlas checks passed. User approval pending.",
+    "checkedAt": "2026-11-12T03:23:36.480494+00:00"
+  },
+  "qiongying": {
+    "status": "passed",
+    "nativeSHA256": "9337ef74caeea3af1d17efb4cfac6c9430e372b16fa429c6ee128b864c605282",
+    "frameSHA256": {
+      "qiongying-front.png": "f3e48cbd0632f916cbf105d058f06b5fe34f8680573192955b875926015da1c1",
+      "qiongying-left.png": "69b4629fcc4d764c40d94160350d19db6294f66259815b398008e25016e05199",
+      "qiongying-back.png": "37458a74de57813648925a114310b5b42e8706bcff8fd654f5f30989f1b8862a"
+    },
+    "notes": "Smaller face and hair mass, adult shoulder balance and longer visible lower legs; retains slim build. Root reviewed front/left/back at equal game scale beside actual Classic Song Jiang neutral and prior version. Native RGBA audit, transparency, clipping and atlas checks passed. User approval pending.",
+    "checkedAt": "2026-11-12T03:23:36.480494+00:00"
+  }
+}

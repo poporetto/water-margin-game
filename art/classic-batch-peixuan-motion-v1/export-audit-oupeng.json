@@ -1,0 +1,96 @@
+{
+  "checkedAt": "2026-10-30T20:21:47.039Z",
+  "results": [
+    {
+      "id": "oupeng",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "b6210a5febbfd4d5acdcbc4069cbd9fbf1aca720b2725304819b9a1174d418dd",
+          "source": "front-raw.png",
+          "visiblePixels": 16276,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "b044753dd6998ad7b4d68008716ae3a911326c8dd40fa12e3770f652d3c18a00",
+          "source": "front-b-corrected-raw.png",
+          "visiblePixels": 15557,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour-v1/front-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "2a8dc47af3acf321af7eede518e7e78e63183c1d6b303891ed92d7f9ebbc7785",
+          "source": "left-raw.png",
+          "visiblePixels": 19738,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "e6ecffc6fa7627470657bf29df8de276c78aa83287b90e82c2b6466f06b70479",
+          "source": "left-b-corrected-raw.png",
+          "visiblePixels": 17902,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour-v1/left-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "a54a2ed2585677411c3ec9d9fea75e36a04be92eefc6e659f26717b37230ae81",
+          "source": "right-raw.png",
+          "visiblePixels": 14960,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "97d6b5efeb0cb067b988288900eb48bec1b06a90de3f767b3faea8f1dbcd63c8",
+          "source": "right-raw.png",
+          "visiblePixels": 17782,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "a10321b2b483df5ec77cb17717f9efb69823a8d413983e2e460446fbd56d6651",
+          "source": "right-b-corrected-raw.png",
+          "visiblePixels": 17160,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour-v1/right-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "7df6c071abb42726b64efde93342fab755c9b2eb62b77613b9a666c8fe4e237e",
+          "source": "back-raw.png",
+          "visiblePixels": 16207,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "79653460a5dca6652eef91f3d54128b6e8126926e14fcf3031993c0f614296aa",
+          "source": "back-b-corrected-raw.png",
+          "visiblePixels": 14822,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour-v1/back-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        }
+      ],
+      "completeExports": true,
+      "losslessAtlasCells": 12
+    }
+  ]
+}

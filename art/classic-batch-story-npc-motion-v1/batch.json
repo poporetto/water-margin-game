@@ -1,0 +1,801 @@
+[
+  {
+    "id": "npc-abbot",
+    "name": "Abbot of Shangqing",
+    "folder": "npc-abbot-classic-v1",
+    "evidence": [
+      {
+        "file": "ch00_prologue.js",
+        "line": 174,
+        "action": "move",
+        "alias": "abbotT"
+      },
+      {
+        "file": "ch00_prologue.js",
+        "line": 188,
+        "action": "move",
+        "alias": "abbotT"
+      }
+    ],
+    "standingPrefix": "npc-abbot",
+    "standingSHA256": {
+      "front": "b383f57c2ac9dbcd9c41d253a5b2496b45e08d3e639392c0495de0b8f73172f0",
+      "left": "3b867508df67ac62014f119dced18e8e0cfce875419c38fad1560c4421e121a0",
+      "back": "a87054af797d8df1f8af4da92a7f0018666a6d07667bbe137419cd9b0be2d427"
+    },
+    "standingSheetSHA256": "f8df4fd78c8d97dc55e49424896799b8ab1c18607cbb0e68c0b9ccd882e66ae0"
+  },
+  {
+    "id": "npc-daoistA",
+    "name": "Daoist",
+    "folder": "npc-daoistA-classic-v1",
+    "evidence": [
+      {
+        "file": "ch00_prologue.js",
+        "line": 169,
+        "action": "wander"
+      }
+    ],
+    "standingPrefix": "npc-daoistA",
+    "standingSHA256": {
+      "front": "6819e9c630159aa7b1e91e25386d7cdf90bbd483da03a5dc3a01a9e7ce4c68d6",
+      "left": "f5a7eff16114cc53937faf41aaaf1f68991e98162dd66e365608f7e95a4e6154",
+      "back": "dc71a16e4a2377f3f75fb5b495d302e14ea73c8679b42f513a2451bce9f722b5"
+    },
+    "standingSheetSHA256": "d299d8ff34a3393484ea62ea4d1eb44df1ca8c758225c0ab57a567668071376c"
+  },
+  {
+    "id": "npc-workman",
+    "name": "Workman",
+    "folder": "npc-workman-classic-v1",
+    "evidence": [
+      {
+        "file": "ch11_cuiping.js",
+        "line": 508,
+        "action": "move",
+        "alias": "hn1"
+      }
+    ],
+    "standingPrefix": "npc-workman",
+    "standingSHA256": {
+      "front": "f1ce2a13f1871b24e745b9a272512e97c8b8e51bec9a306331b1850266b28f6d",
+      "left": "e9dd30d1f753158e629473204413894ecdb118a37475856df4aeb94364ee4ea7",
+      "back": "529f2d2a60c7f64c6d8db2034a18ee3240daf5df1dc8a98b055a6b32dfec6f00"
+    },
+    "standingSheetSHA256": "0e964df6997d52cad6c90d020d4fec944f0e766681c981b85b1228816de1fefd"
+  },
+  {
+    "id": "npc-gaoqiu",
+    "name": "Gao Qiu",
+    "folder": "npc-gaoqiu-classic-v1",
+    "evidence": [
+      {
+        "file": "ch20_amnesty.js",
+        "line": 319,
+        "action": "move",
+        "alias": "gq"
+      },
+      {
+        "file": "ch20_amnesty.js",
+        "line": 324,
+        "action": "move",
+        "alias": "gq"
+      },
+      {
+        "file": "ch20_amnesty.js",
+        "line": 331,
+        "action": "leave",
+        "alias": "gq"
+      }
+    ],
+    "standingPrefix": "npc-gaoqiu",
+    "standingSHA256": {
+      "front": "2fbdf2e7df0701adb4d90bb6dc50298c2d2925709392536089530bf0b80ab49a",
+      "left": "9c3407211e293a555b1bbd5c9014da188140ea25155c8e2a84a6878531e88178",
+      "back": "b1bafc1d5859b9a361e902ab0b44aa10b2dd3d275fcdc96eaff55e5e82c20662"
+    },
+    "standingSheetSHA256": "354b2f0c52f1fb1099444fd44cfc3003becdb1d7141b72182df43ea433f27905"
+  },
+  {
+    "id": "npc-wangmother",
+    "name": "Wang Jin's Mother",
+    "folder": "npc-wangmother-classic-v1",
+    "evidence": [
+      {
+        "file": "ch01_ninedragons.js",
+        "line": 171,
+        "action": "leave",
+        "alias": "mother"
+      },
+      {
+        "file": "ch01_ninedragons.js",
+        "line": 219,
+        "action": "move",
+        "alias": "mother"
+      },
+      {
+        "file": "ch01_ninedragons.js",
+        "line": 220,
+        "action": "leave",
+        "alias": "mother"
+      }
+    ],
+    "standingPrefix": "npc-wangmother",
+    "standingSHA256": {
+      "front": "d7b679fd11a9ef261f91bbfa7d08286ec6b36a2d14a074c8cf4f4bec4be99833",
+      "left": "5ba3ac8adff09cf276bb24af40dbed89340f4338ce646aaac809a68f786a0a86",
+      "back": "fb833a271b65032347087333b08488b38ce4472b96e1e8aab90ba2d982229990"
+    },
+    "standingSheetSHA256": "ed0f5121acc5b85a021cacc64a843fca3288d413291dbd71e01ba4e798cd045f"
+  },
+  {
+    "id": "npc-shitaigong",
+    "name": "Shi Taigong",
+    "folder": "npc-shitaigong-classic-v1",
+    "evidence": [
+      {
+        "file": "ch01_ninedragons.js",
+        "line": 171,
+        "action": "leave",
+        "alias": "taigong"
+      },
+      {
+        "file": "ch01_ninedragons.js",
+        "line": 182,
+        "action": "move",
+        "alias": "taigong"
+      },
+      {
+        "file": "ch01_ninedragons.js",
+        "line": 200,
+        "action": "leave",
+        "alias": "taigong"
+      },
+      {
+        "file": "ch01_ninedragons.js",
+        "line": 223,
+        "action": "leave",
+        "alias": "taigong"
+      }
+    ],
+    "standingPrefix": "npc-shitaigong",
+    "standingSHA256": {
+      "front": "190f17808789122788f2df6ab5c1cb54909818563be781cb8e758e9fd3d16b85",
+      "left": "d37f1c60501fcd843df2db096a48f384434a555907f27a1095384b01e495acae",
+      "back": "6c41628320f1526a431fca2b68f7eff85d8889b577d4ace272f0c6f6c35341e7"
+    },
+    "standingSheetSHA256": "21d213a2eb1d64e3535b23872cb6f04bcc71179fd6f60cf69da61d8ccb3c7a75"
+  },
+  {
+    "id": "npc-wangsi",
+    "name": "Wang Si",
+    "folder": "npc-wangsi-classic-v1",
+    "evidence": [
+      {
+        "file": "ch01_ninedragons.js",
+        "line": 294,
+        "action": "move",
+        "alias": "ws"
+      },
+      {
+        "file": "ch01_ninedragons.js",
+        "line": 296,
+        "action": "move",
+        "alias": "ws"
+      },
+      {
+        "file": "ch01_ninedragons.js",
+        "line": 336,
+        "action": "move",
+        "alias": "wangsi"
+      }
+    ],
+    "standingPrefix": "npc-wangsi",
+    "standingSHA256": {
+      "front": "0936f4850c103f485111cbb7a0b96efe44bdc9b909fd1ba8c91e30e75f3e40f9",
+      "left": "5394d70bf83dc787424a7b15dacd51c4a2641aa25f94f14f45f1e8d41a07c174",
+      "back": "5bf4147cf8b6c0c48fd3b0309e18e1201dac449ee6ef0846551f07b24c2439f3"
+    },
+    "standingSheetSHA256": "02a4eaa7a6f30e68816213acc4919d244dec4ce8010d8a4fd20bf5c997d9e331"
+  },
+  {
+    "id": "npc-liji",
+    "name": "Li Ji the Hunter",
+    "folder": "npc-liji-classic-v1",
+    "evidence": [
+      {
+        "file": "ch01_ninedragons.js",
+        "line": 300,
+        "action": "move",
+        "alias": "lj"
+      },
+      {
+        "file": "ch01_ninedragons.js",
+        "line": 304,
+        "action": "leave",
+        "alias": "lj"
+      }
+    ],
+    "standingPrefix": "npc-liji",
+    "standingSHA256": {
+      "front": "ad46b3b85a3d358c93fa676389c91df69349e1b8d1204da28f894980912f2934",
+      "left": "d06970581f426687d1c4f2cad8531822990364fccac1e88600ea41cf87dae2ba",
+      "back": "3a050f70d37a2cd8d6c68c7a818da5a125d415d8248cee346647a6a20c7b4bd3"
+    },
+    "standingSheetSHA256": "661ee7c3f525fabe828dcf9f786e658aba3a43a11aa6779e7ceb88f8dd980c32"
+  },
+  {
+    "id": "npc-dutyA",
+    "name": "Duty Officer",
+    "folder": "npc-dutyA-classic-v1",
+    "evidence": [
+      {
+        "file": "ch01_ninedragons.js",
+        "line": 370,
+        "action": "leave",
+        "alias": "d2"
+      },
+      {
+        "file": "ch01_ninedragons.js",
+        "line": 370,
+        "action": "leave",
+        "alias": "d1"
+      }
+    ],
+    "standingPrefix": "npc-dutyA",
+    "standingSHA256": {
+      "front": "c38e399f130989246c01e90d5a92bc88da79dbc6e1afdecc8070c6601250c4c8",
+      "left": "c56b06455670f2fe8accf4be09b0c9dc35fa6383e4caacb5df47ca244e1b8dd1",
+      "back": "b006518475e294840f7b67388e0dd178c5017f30d338390a32a7fecf27cf74e8"
+    },
+    "standingSheetSHA256": "b9509009907ba0a7823b055b8f059a5bcd2ad236865eae066f36d0b1a3eba0d3"
+  },
+  {
+    "id": "npc-gaoofficer",
+    "name": "Guard Officer",
+    "folder": "npc-gaoofficer-classic-v1",
+    "evidence": [
+      {
+        "file": "ch01_ninedragons.js",
+        "line": 107,
+        "action": "leave",
+        "alias": "o1"
+      },
+      {
+        "file": "ch01_ninedragons.js",
+        "line": 107,
+        "action": "leave",
+        "alias": "o2"
+      }
+    ],
+    "standingPrefix": "npc-gaoofficer",
+    "standingSHA256": {
+      "front": "1266f38e76d60560ff43ec205ff83bd17987856d79be723150150934b5b2e71d",
+      "left": "dafa183ef73f12d308407f296d554107208aa7d4ccd1e380cc55317326dc9c59",
+      "back": "a5a2148bfc1dfaeee69013667039321cfa29fd9b8814c870b17e9097e674fb34"
+    },
+    "standingSheetSHA256": "745ebad363f9ec54d6fd83cefe318774743e95cc1de4247bddbf2156c48d7e18"
+  },
+  {
+    "id": "npc-oldjin",
+    "name": "Old Jin",
+    "folder": "npc-oldjin-classic-v1",
+    "evidence": [
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 101,
+        "action": "move",
+        "alias": "oldjin"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 134,
+        "action": "move",
+        "alias": "oldjin"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 135,
+        "action": "leave",
+        "alias": "oldjin"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 198,
+        "action": "move",
+        "alias": "oldjin"
+      }
+    ],
+    "standingPrefix": "oldjin",
+    "standingSHA256": {
+      "front": "2f3e059a66f7d41e6c96ee9cbbbb1e5a623f8fdb081ba5abd6169392aaa828df",
+      "left": "c8cd5612c71ae2d83cd5e0b9eda2af8b8ba680724f3bc8a216b228470924e0c2",
+      "back": "5ce1336363811136295e96acbdde550ade9a6dd74ce8c3a6ff23d7cd364d723d"
+    },
+    "standingSheetSHA256": "a6d47acb8bd39102b1fa8360942cb19308c017a01da7d0a802bb46bbf92acf02"
+  },
+  {
+    "id": "npc-cuilian",
+    "name": "Jin Cuilian",
+    "folder": "npc-cuilian-classic-v1",
+    "evidence": [
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 101,
+        "action": "move",
+        "alias": "cuilian"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 134,
+        "action": "move",
+        "alias": "cuilian"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 135,
+        "action": "leave",
+        "alias": "cuilian"
+      }
+    ],
+    "standingPrefix": "cuilian",
+    "standingSHA256": {
+      "front": "245b8eb79765d01a1e1112717d60ab08abd50ba1530eb77ae322611a769d74f0",
+      "left": "0311d0fe58e98a6c959ae62da4de166cf1fab68bc24209cac9e625903fbd730d",
+      "back": "74fc0d6b6fa45d928a2c21fb21016d7a5c69eb95de3a403e7dbe08dfe4b2cee0"
+    },
+    "standingSheetSHA256": "ae9810fac9425382652524c5426cae890ab7a374f2c0f127d8f4f8994ed4a219"
+  },
+  {
+    "id": "npc-innwaiter",
+    "name": "Inn Boy",
+    "folder": "npc-innwaiter-classic-v1",
+    "evidence": [
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 132,
+        "action": "leave",
+        "alias": "innboy"
+      }
+    ],
+    "standingPrefix": "innwaiter",
+    "standingSHA256": {
+      "front": "f3ded66795bdc2294d5c3630ab07916b920414fbca65daea7f7c08a48f5b1ae9",
+      "left": "db85d7f729ef27f8c7a7fad6e98f1939f68be6572d58e8e5db0695035bff323a",
+      "back": "b37e03197da06d3967deac2e14f5a270c76f19337c845a0112143d0b82050df8"
+    },
+    "standingSheetSHA256": "330bca4a9045ad9241f7e82a5c6bfd4ca1ba65a6791d8f9d1ada3396f9acb3a0"
+  },
+  {
+    "id": "npc-zhaoyuanwai",
+    "name": "Squire Zhao",
+    "folder": "npc-zhaoyuanwai-classic-v1",
+    "evidence": [
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 211,
+        "action": "move",
+        "alias": "zhao"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 222,
+        "action": "leave",
+        "alias": "zhao"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 258,
+        "action": "leave",
+        "alias": "zhao"
+      }
+    ],
+    "standingPrefix": "zhaoyuanwai",
+    "standingSHA256": {
+      "front": "83f9bb9f5a3bcf508bc1f88bef85a851e0153404288c4f88944fb81a64cf27dc",
+      "left": "2fc72fc0616dc9530e68823b95865018e080e546154ac46d7b5b6e1d4d5ece23",
+      "back": "18215a1ff99b670f84552145cd143e5601c1b07dc57b0792f2d6c4f0c7cf4a1b"
+    },
+    "standingSheetSHA256": "4f496fb7fa61fbcd62b6ac6d145aa52ddf9cf1bba014db2dc3485386a6c70d19"
+  },
+  {
+    "id": "npc-zhizhen",
+    "name": "Abbot Zhizhen",
+    "folder": "npc-zhizhen-classic-v1",
+    "evidence": [
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 292,
+        "action": "move",
+        "alias": "zhizhen"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 297,
+        "action": "leave",
+        "alias": "zhizhen"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 423,
+        "action": "move",
+        "alias": "zhizhen"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 431,
+        "action": "leave",
+        "alias": "zhizhen"
+      }
+    ],
+    "standingPrefix": "zhizhen",
+    "standingSHA256": {
+      "front": "f2bd095679978b73ce316eb28fab66075321efc168b3fe3cd41dcbff81acc2de",
+      "left": "9000985836ae6a05ce6ed255dcf4e48e22942c72037c6928a58874a965579f3f",
+      "back": "91f254877eb6c228574a53ed2a185d4d53199a88844feb83076265464e96d7ed"
+    },
+    "standingSheetSHA256": "2c3a6bd688cc3a1b0de20030ff792280bc0350851addc41c95f9becb0a470695"
+  },
+  {
+    "id": "npc-wutaimonk",
+    "name": "Monk of Wutai",
+    "folder": "npc-wutaimonk-classic-v1",
+    "evidence": [
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 288,
+        "action": "leave",
+        "alias": "m1"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 405,
+        "action": "move",
+        "alias": "m1"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 416,
+        "action": "move",
+        "alias": "m1"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 421,
+        "action": "leave",
+        "alias": "m1"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 421,
+        "action": "leave",
+        "alias": "m3"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 288,
+        "action": "leave",
+        "alias": "m2"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 405,
+        "action": "move",
+        "alias": "m2"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 416,
+        "action": "move",
+        "alias": "m2"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 421,
+        "action": "leave",
+        "alias": "m2"
+      }
+    ],
+    "standingPrefix": "wutaimonk",
+    "standingSHA256": {
+      "front": "72b20bab8b15b80ffc8a8caea76641780a7819a38c66fca323d10b4cbd191163",
+      "left": "0c8de99be2653c2306d3dacf25f4e214f1bd961f644716a4c4c39927a3622d68",
+      "back": "d23b5bdd2e80b6bebd8d23fd27de2da136ff2fc342cb576b6d488c3891021d60"
+    },
+    "standingSheetSHA256": "3468a61cf69817da83116cfdabbf7269231373eed54350e5fd83e062c9709de8"
+  },
+  {
+    "id": "npc-peddler",
+    "name": "Wine Peddler",
+    "folder": "npc-peddler-classic-v1",
+    "evidence": [
+      {
+        "file": "ch11_cuiping.js",
+        "line": 407,
+        "action": "move",
+        "alias": "pc"
+      },
+      {
+        "file": "ch17_qilin.js",
+        "line": 914,
+        "action": "move",
+        "alias": "f4"
+      },
+      {
+        "file": "ch17_qilin.js",
+        "line": 948,
+        "action": "move",
+        "alias": "f4"
+      }
+    ],
+    "standingPrefix": "peddler",
+    "standingSHA256": {
+      "front": "d701e21f60e085f1b72e28fabeacee28a9f71a545b53bd72ccb4d9dd6d708db4",
+      "left": "8957a5d4cdc4359a9d8e411fe1234aedc5cc41fd73c8633aa60cb03b0f1c898a",
+      "back": "d2031cf51015c01a44874f1c2f884b99397432f17d4305c09a6056621bb6fe20"
+    },
+    "standingSheetSHA256": "d532149ead7c8dece2c9674a357e6f34f1c903013cf97c63e91cbdf33edcfde5"
+  },
+  {
+    "id": "npc-liutaigong",
+    "name": "Liu Taigong",
+    "folder": "npc-liutaigong-classic-v1",
+    "evidence": [
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 449,
+        "action": "move",
+        "alias": "liu"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 489,
+        "action": "leave",
+        "alias": "liu"
+      }
+    ],
+    "standingPrefix": "liutaigong",
+    "standingSHA256": {
+      "front": "803257e8f543041a55fa9db497ae4fa150edcfa85f5180a2ce2ea60dec95c27f",
+      "left": "616e15a34bd05775af440dd4f7fb33ae602e847474e6bafeb5d2b97305c2dae5",
+      "back": "62dcaa4464c962c6ced973d2c523e1c795a65050e3e8a230884225b3ceff755e"
+    },
+    "standingSheetSHA256": "5b15a6c4c387d209ea7741fa1c5948199849ec497485fd172b3c1f4fa8c0d409"
+  },
+  {
+    "id": "npc-cuidaocheng",
+    "name": "Cui Daocheng",
+    "folder": "npc-cuidaocheng-classic-v1",
+    "evidence": [
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 553,
+        "action": "move",
+        "alias": "cui"
+      }
+    ],
+    "standingPrefix": "cuidaocheng",
+    "standingSHA256": {
+      "front": "8b11aec061171a80d85b7e22093c0fbfefe01efaa12ea85fba22e7358f46d5d3",
+      "left": "0a2507483a82e35869c883fa8b3d1a003ca207c4d35399a63b7c744c7fd9c844",
+      "back": "c95db37a298fa4e8da082b484bb6e09771dc1a151c7d6dc44b6df24de09d3bd7"
+    },
+    "standingSheetSHA256": "3e07959156a79dd40709b16e2c5d22c5e43e681e32df229ea635251a47dc6f1a"
+  },
+  {
+    "id": "npc-qiuxiaoyi",
+    "name": "Qiu Xiaoyi",
+    "folder": "npc-qiuxiaoyi-classic-v1",
+    "evidence": [
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 553,
+        "action": "move",
+        "alias": "qiu"
+      }
+    ],
+    "standingPrefix": "qiuxiaoyi",
+    "standingSHA256": {
+      "front": "6025349ac9dba8201dffe3a78a8f06be1ae79fb509f3ed9481cee20436b450dd",
+      "left": "7fb38ae73bba9142f87533547870eb12176f40fb6066e444781e4bcd6ae305e9",
+      "back": "b5a71e33836ab40336c825bb2a5ffd27114e71e23461c8c2331dd84a0778a5dd"
+    },
+    "standingSheetSHA256": "e3b06679179b1bbe5c6b8a1a192777b1f2772eb9e766af05d34c1078ce27b945"
+  },
+  {
+    "id": "npc-zhangsan",
+    "name": "Zhang San",
+    "folder": "npc-zhangsan-classic-v1",
+    "evidence": [
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 630,
+        "action": "move",
+        "alias": "zhangsan"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 639,
+        "action": "move",
+        "alias": "zhangsan"
+      }
+    ],
+    "standingPrefix": "zhangsan",
+    "standingSHA256": {
+      "front": "5a7426d215d7f5e71b99ecf73d62add9c33b85bdc2f7811562f292fb7cc3ecd5",
+      "left": "973ecf708c2241151ace6bdf4c0ceb97c46d1fbceba0caeebbabfe6da2bcd2f1",
+      "back": "1e4fd10a31b10430e1a2f708ad6d233051288109bd7dda29db1e0e805622771f"
+    },
+    "standingSheetSHA256": "a7a7802b74caee745f35b7dc24361c5aced0518ef35916e698a5d3a242637cd1"
+  },
+  {
+    "id": "npc-lisi",
+    "name": "Li Si",
+    "folder": "npc-lisi-classic-v1",
+    "evidence": [
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 630,
+        "action": "move",
+        "alias": "lisi"
+      },
+      {
+        "file": "ch02_flowerymonk.js",
+        "line": 639,
+        "action": "move",
+        "alias": "lisi"
+      }
+    ],
+    "standingPrefix": "lisi",
+    "standingSHA256": {
+      "front": "9b77b0f1d0e1149528988833eae2235abfc0e024642226b7a5878c8df5863f13",
+      "left": "f514ef826f3179712ba428c8baa34bb20965d3273249f556ce7baa51f1964fb4",
+      "back": "ccb4483d24ae327f3c5ed55e370fe9a7d969943f95d89cc082a80d3520d56954"
+    },
+    "standingSheetSHA256": "57c77d407b7e2127f32d462d756f346ade3db8beee9ae73a5ae646a63857990c"
+  },
+  {
+    "id": "npc-gaoyanei",
+    "name": "Gao Yanei",
+    "folder": "npc-gaoyanei-classic-v1",
+    "evidence": [
+      {
+        "file": "ch03_pantherhead.js",
+        "line": 79,
+        "action": "leave",
+        "alias": "gaoyanei"
+      }
+    ],
+    "standingPrefix": "gaoyanei",
+    "standingSHA256": {
+      "front": "fac9dc33da2ddd261880f47d51a9c05f35a1ae60a1b7fbc297bbb8ff1f022aa6",
+      "left": "853714ab5d682c33deefa9d0d841473e48d530ab2c4e35ffa50c24625dac80f5",
+      "back": "c4376795ba47c30b312bbed8918148778f6cd8b821c72b3635231bbaefb6cc64"
+    },
+    "standingSheetSHA256": "cecd98900c57095bc443bfdfd5a9c041bdaacc91ee7e0497cae5537c03c6b45d"
+  },
+  {
+    "id": "npc-linwife",
+    "name": "Lady Zhang",
+    "folder": "npc-linwife-classic-v1",
+    "evidence": [
+      {
+        "file": "ch03_pantherhead.js",
+        "line": 202,
+        "action": "leave",
+        "alias": "wife"
+      }
+    ],
+    "standingPrefix": "linwife",
+    "standingSHA256": {
+      "front": "86d613de13db75fc7ecb13ddabfd782a1f8a743ab4a34b9dc27dcf2a71ef54ca",
+      "left": "acd10e202fe96d0f12f91ee6df493c153fcad07c8297b7bbc5532704901eb327",
+      "back": "b19fe16b63149f53fe833ff06b451a3d1f0e4f3f476664ade5608f705f752f2b"
+    },
+    "standingSheetSHA256": "7ef27483617513a31b82542186ba4356bdb16a7d77ef0769425b860c1a9f93e4"
+  },
+  {
+    "id": "npc-zhangjiaotou",
+    "name": "Instructor Zhang",
+    "folder": "npc-zhangjiaotou-classic-v1",
+    "evidence": [
+      {
+        "file": "ch03_pantherhead.js",
+        "line": 202,
+        "action": "leave",
+        "alias": "zhang"
+      }
+    ],
+    "standingPrefix": "zhangjiaotou",
+    "standingSHA256": {
+      "front": "eed037331aea2e3689f31faca7b768fb2118bdf9ccbe0cadf6d5dc5ebd4f2ce7",
+      "left": "0720c8d9346692d517ede6d82542518cc1023140737a5d917ad70b712b2aa047",
+      "back": "e6aba318b1dd042409df494d36e61d50032f4d5c12e6163e3bda997cac575091"
+    },
+    "standingSheetSHA256": "eff908a6c2e158c46ea74b296c1f96cc232b09219d7e64c045e4eab6fb89aab7"
+  },
+  {
+    "id": "npc-luqian",
+    "name": "Lu Qian",
+    "folder": "npc-luqian-classic-v1",
+    "evidence": [
+      {
+        "file": "ch03_pantherhead.js",
+        "line": 213,
+        "action": "move",
+        "alias": "lq"
+      },
+      {
+        "file": "ch03_pantherhead.js",
+        "line": 100,
+        "action": "leave",
+        "alias": "luqian"
+      },
+      {
+        "file": "ch03_pantherhead.js",
+        "line": 112,
+        "action": "leave",
+        "alias": "luqian"
+      }
+    ],
+    "standingPrefix": "luqian",
+    "standingSHA256": {
+      "front": "acbe90db69184622eda5474351d6fa1d1d69fdc3d5c5ad0f1cb5657a76279f5a",
+      "left": "4094a7acc13b061707e2119c3f51759ae422c5974f0f5db942d645d311794f59",
+      "back": "38ccdb2b8ba7de6c39220e7dd7cf22b891b90b8b51820ea29b7615e68c92fd2c"
+    },
+    "standingSheetSHA256": "eb2d964580e56f4b2c9bcc4175848fa87f443efa85df10d92d9fce4d54927e7b"
+  },
+  {
+    "id": "npc-xueba",
+    "name": "Xue Ba",
+    "folder": "npc-xueba-classic-v1",
+    "evidence": [
+      {
+        "file": "ch03_pantherhead.js",
+        "line": 252,
+        "action": "move",
+        "alias": "xue"
+      },
+      {
+        "file": "ch03_pantherhead.js",
+        "line": 226,
+        "action": "move",
+        "alias": "xb2"
+      }
+    ],
+    "standingPrefix": "xueba",
+    "standingSHA256": {
+      "front": "377966691091b546359f47d336a13a2876a871907635a9839901b06f28737831",
+      "left": "ea0515ff91589c7aae9005c3e609c5c757236db890a413b9f2b416387892a85c",
+      "back": "ecb63e2817ce300b607413060a4525df0c0f5d80d158766d9505413a7a259af4"
+    },
+    "standingSheetSHA256": "2eded842b2dac19f57223e8b6b523ebf50daf7b28c4bf0ba42b3250b2becf4ff"
+  },
+  {
+    "id": "npc-hongjiaotou",
+    "name": "Instructor Hong",
+    "folder": "npc-hongjiaotou-classic-v1",
+    "evidence": [
+      {
+        "file": "ch03_pantherhead.js",
+        "line": 307,
+        "action": "leave",
+        "alias": "hong"
+      },
+      {
+        "file": "ch03_pantherhead.js",
+        "line": 312,
+        "action": "leave",
+        "alias": "hong"
+      }
+    ],
+    "standingPrefix": "hongjiaotou",
+    "standingSHA256": {
+      "front": "077b8aa36b44e2ba1d6710f34656b14adaea6550fb8f459814034eef9abd567e",
+      "left": "bb2dcc55ed69f6f4716740e13b5ee2fdd537536ba2a2bc40611b96cb399bc9b2",
+      "back": "7082c357ab06ed7676a90da3c67339f958cbaa62613be5f1a2a657e26d233de7"
+    },
+    "standingSheetSHA256": "f15f25ce88614213c49f697d41d7852e4d02fc88856805b3e75c8ff3cb38974a"
+  }
+]

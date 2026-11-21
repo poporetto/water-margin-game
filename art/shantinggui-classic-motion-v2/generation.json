@@ -1,0 +1,65 @@
+{
+  "character": "shantinggui",
+  "tool": "built-in imagegen",
+  "transparentBackground": true,
+  "directions": {
+    "front": {
+      "raw": "front-raw.png",
+      "sha256": "ecf944c074118d457df3ff4e3b99efba6a3ae8bbe3a84b40ba104bf283afbbf1",
+      "promptFile": "front-proportion-prompt.txt",
+      "prompt": "Edit the FIRST full FRONT walking strip of Shan Tinggui as one transparent three-slot strip: neutral, stride A, stride B. The second image is the EXACT approved neutral at packed size; the third image is the approved source-scale standing design. Correct both strides to the neutral's ORIGINAL HEAD-TO-BODY PROPORTIONS: neutral helmet/head is visibly narrower while its shoulders are broader than the current strides. Match the neutral skull, cheek, helmet widths, frontal face, neck-to-belt, shoulder attachment width, and belt-to-ankle length; do not scale down the whole figure or make narrow shoulders. Keep exact original adult stature and dense armour detail. Preserve opposite walking phases: A image-left fist/image-right leading boot, B image-right fist/image-left leading boot. Preserve charcoal helmet, navy plume, deep navy armour and robe, silver plates, blue rivets and ivory trim, with original dark muted tone. Same baseline/torso anchor, only tiny bob. Three separate complete figures on transparent canvas, no shadows, scenery, labels, weapons, costume transfer, mirroring or redesign. Crisp production pixel art.\n",
+      "references": [
+        "front-edit.png",
+        "front-seed.png",
+        "front-raw-v1.png"
+      ]
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "sha256": "4809382fd845254e7937cf76daa844946e9d722674016f7a2c428a1dc83d6e67",
+      "promptFile": "left-prompt.txt",
+      "prompt": "Create ONE horizontal transparent sprite strip with THREE equal slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native seed canvas; input2 a HEADLESS limb-motion guide ONLY; input3 the actual directional seed for head size, body proportions, costume and original material colours. Keep exact original head/cheek width, face angle/expression, adult body scale, intricate armour/trim and muted skin/cloth/metal values. No chibi enlargement, brighter metal, colour grading, transferred costume or redesigned features. Same stable helmet/torso x anchor and foot baseline; only small natural vertical bob. Full figures with generous margins, cape close, no shadows, text, scenery or weapons. Shan Tinggui: original dark gunmetal helmet with BLUE plume, black moustache/goatee, muted BLUE sleeves/robe/sash, dark GRAY silver lamellar armour tied with blue lacing, ivory edging, black boots. Keep cool dark original material values, never brighten to cobalt or gold. All3 strictly screen LEFT profile. A near arm trails behind hip toward image RIGHT while near leg steps forward image LEFT; B near forearm/fist swings forward toward image LEFT at belt while near leg bends behind image RIGHT. Far limbs counter-swing. Exchange near/far boot depth.",
+      "references": [
+        "left-edit.png",
+        "gait-body-left.png",
+        "left-seed.png"
+      ]
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "sha256": "b9e6748622decffed3908e4a3703f9f7061c1de2e4466f87cc369b9b5420af63",
+      "promptFile": "right-prompt.txt",
+      "prompt": "Create ONE horizontal transparent sprite strip with THREE equal slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native seed canvas; input2 a HEADLESS limb-motion guide ONLY; input3 the actual directional seed for head size, body proportions, costume and original material colours. Keep exact original head/cheek width, face angle/expression, adult body scale, intricate armour/trim and muted skin/cloth/metal values. No chibi enlargement, brighter metal, colour grading, transferred costume or redesigned features. Same stable helmet/torso x anchor and foot baseline; only small natural vertical bob. Full figures with generous margins, cape close, no shadows, text, scenery or weapons. Shan Tinggui: original dark gunmetal helmet with BLUE plume, black moustache/goatee, muted BLUE sleeves/robe/sash, dark GRAY silver lamellar armour tied with blue lacing, ivory edging, black boots. Keep cool dark original material values, never brighten to cobalt or gold. All3 strictly screen RIGHT profile including NEW neutral; left seed is identity only, AUTHOR right anatomy. A near arm trails toward image LEFT while near leg steps forward image RIGHT; B near forearm/fist swings forward image RIGHT at belt while near leg bends behind image LEFT. Far limbs counter-swing. Exchange near/far boot depth. Neutral stands arms down.",
+      "references": [
+        "right-edit.png",
+        "gait-body-right.png",
+        "front-seed.png"
+      ]
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "sha256": "d042036dd1ffd85f7baff5dc66c12b09805d6ac74918d2b2b1cad352d4bba110",
+      "promptFile": "back-prompt.txt",
+      "prompt": "Create ONE horizontal transparent sprite strip with THREE equal slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native seed canvas; input2 a HEADLESS limb-motion guide ONLY; input3 the actual directional seed for head size, body proportions, costume and original material colours. Keep exact original head/cheek width, face angle/expression, adult body scale, intricate armour/trim and muted skin/cloth/metal values. No chibi enlargement, brighter metal, colour grading, transferred costume or redesigned features. Same stable helmet/torso x anchor and foot baseline; only small natural vertical bob. Full figures with generous margins, cape close, no shadows, text, scenery or weapons. Shan Tinggui: original dark gunmetal helmet with BLUE plume, black moustache/goatee, muted BLUE sleeves/robe/sash, dark GRAY silver lamellar armour tied with blue lacing, ivory edging, black boots. Keep cool dark original material values, never brighten to cobalt or gold. All3 strict BACK-facing, no visible face. A image RIGHT sole raised toward viewer and image LEFT foot planted, image LEFT fist back visible and image RIGHT hand hidden forward. B image LEFT sole raised and image RIGHT planted, image RIGHT fist back visible and image LEFT hidden forward. Preserve original rear armour and ornament asymmetry.",
+      "references": [
+        "back-edit.png",
+        "gait-body-back.png",
+        "back-seed.png"
+      ]
+    }
+  },
+  "revisionV2": {
+    "baseline": "../shantinggui-classic-motion-v1/",
+    "baselineHashManifest": "baseline-v1-hashes.json",
+    "selectedGeometrySources": [
+      {
+        "file": "front-raw.png",
+        "promptFile": "front-proportion-prompt.txt"
+      }
+    ],
+    "discardedAttempts": [
+      "left-proportion-attempt-raw.png"
+    ],
+    "toneCorrection": "colour-correction.json"
+  }
+}

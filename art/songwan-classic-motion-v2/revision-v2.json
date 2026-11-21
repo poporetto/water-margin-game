@@ -1,0 +1,19 @@
+{
+  "character": "songwan",
+  "revision": "v2",
+  "baseline": "../songwan-classic-motion-v1",
+  "baselineAtlasSHA256": "840647dac34198f74f3cb30ed88c35e154b1be550ca7b72b8f548b248a34bd3b",
+  "revisedAtlasSHA256": "de8ee61effda2b343883ba58546f8b517c3b6d193830815ffcb446f3ad02c080",
+  "method": "region-tone-v2.py direct from untouched pre-colour frames, source CIELAB L*<=8 preserved",
+  "materialRegions": [
+    "brown_robe_upper",
+    "brown_robe_lower",
+    "cream_trim_upper",
+    "cream_trim_lower",
+    "skin_face",
+    "skin_hands"
+  ],
+  "geometryChanged": false,
+  "neutralChanged": false,
+  "review": "Root all eight three-way game views and independent revision audit passed; frozen"
+}

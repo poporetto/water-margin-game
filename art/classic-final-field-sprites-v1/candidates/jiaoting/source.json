@@ -1,0 +1,44 @@
+{
+  "character": "jiaoting",
+  "standingPrefix": "jiaoting",
+  "approved": "../../../jiaoting-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../jiaoting-classic-v1/jiaoting-original.png",
+      "bounds": {
+        "left": 270,
+        "top": 60,
+        "width": 354,
+        "height": 783
+      }
+    },
+    "left": {
+      "source": "../../../jiaoting-classic-v1/jiaoting-original.png",
+      "bounds": {
+        "left": 756,
+        "top": 60,
+        "width": 250,
+        "height": 783
+      }
+    },
+    "back": {
+      "source": "../../../jiaoting-classic-v1/jiaoting-original.png",
+      "bounds": {
+        "left": 1151,
+        "top": 60,
+        "width": 354,
+        "height": 783
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "ceefb4bcaa4b5e85eda0e7715ef02bde7b3367a0d87f93fcbc127348e4606a22",
+    "left": "7950e5d421ff608692e0e2b9ca355e302f9d960dfaae753241f8456c1d3bc534",
+    "back": "246b22922068517a79dafe3212838c301424f22b59377ba508159d5cd17e4a20"
+  },
+  "standingSheetSHA256": "5e9f1fb7f493d5fdb6a452e7c2a27daa14d2ff4522bd3e0a5c7e044c575da99d",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-revision-original.png"
+  }
+}

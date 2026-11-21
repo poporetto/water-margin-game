@@ -1,0 +1,55 @@
+{
+  "id": "npc-huangwenbing",
+  "name": "Huang Wenbing",
+  "nativeSource": "huangwenbing-original.png",
+  "nativeSha256": "f0fc830ae073a604165db1cb1bfd9d892a5ace24f26419235deba07b02bcaac9",
+  "promptSha256": "57fa85f1e9255607a8c83cafe4133a9b6505e4cbae91da7a27822f21fb89f167",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "huangwenbing-front.png",
+      "sha256": "1bfcc85f93b7d6f8646b63b9dbe7db471e00cb7068b8614346694802cc05f918",
+      "bounds": [
+        55,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11948
+    },
+    {
+      "facing": "left",
+      "file": "huangwenbing-left.png",
+      "sha256": "0fbae8f67752affbadc20e8213d0360596da0f43c5886856f398813f7797657e",
+      "bounds": [
+        61,
+        39,
+        129,
+        254
+      ],
+      "visiblePixels": 9963
+    },
+    {
+      "facing": "back",
+      "file": "huangwenbing-back.png",
+      "sha256": "54c876efca5c920ffa9bf21eb91a8d42602adfbab424ad86cbe0eadbd917c223",
+      "bounds": [
+        54,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 12190
+    }
+  ],
+  "sheetSha256": "2ba4bca0a8929829eb54e6ee635c9bbe8eb4d5764a658641434ed6195030e38e",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "character": "npc-maotaigong",
+  "standingPrefix": "maotaigong",
+  "approved": "../../../npc-maotaigong-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-maotaigong-classic-v1/maotaigong-original.png",
+      "bounds": {
+        "left": 139,
+        "top": 118,
+        "width": 331,
+        "height": 815
+      }
+    },
+    "left": {
+      "source": "../../../npc-maotaigong-classic-v1/maotaigong-original.png",
+      "bounds": {
+        "left": 610,
+        "top": 118,
+        "width": 256,
+        "height": 815
+      }
+    },
+    "back": {
+      "source": "../../../npc-maotaigong-classic-v1/maotaigong-original.png",
+      "bounds": {
+        "left": 1031,
+        "top": 118,
+        "width": 323,
+        "height": 815
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "d2f0aedc91032ff47e967830c96934c2e78d365acda430d851f5ad4b7ed95684",
+    "left": "caee9268ee455069583852fd2061355f7c977876187ee25b7e910dd0025537a8",
+    "back": "8b5ecfabf1e8ba2247b117f2126942568c577865bd06183f6aea2bbb43fba649"
+  },
+  "standingSheetSHA256": "1155ef5e3c9499ed6e312234c32b76429c0292a3a863bbb2099a02e560c7b5fc",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-rationclerk",
+  "name": "Ration Clerk",
+  "nativeSource": "rationclerk-original.png",
+  "nativeSha256": "348da89ec3a702f1192d892c527464b439737c11e4ef9a646aeb5c1640fed6d7",
+  "promptSha256": "b1e4691385111082f4db5a5c0050ec6fc7d0fd2a14735e2081f17841a36518ff",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "rationclerk-front.png",
+      "sha256": "b6720578da4132351ed34caa2ec3c9e203b12e121b466956ea82203e2cd02ce3",
+      "bounds": [
+        56,
+        40,
+        135,
+        254
+      ],
+      "visiblePixels": 11514
+    },
+    {
+      "facing": "left",
+      "file": "rationclerk-left.png",
+      "sha256": "6f395579ab24fbf62c15c1f7cc3a95aaee0518eff7dc53277d48d6140892887a",
+      "bounds": [
+        65,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 9123
+    },
+    {
+      "facing": "back",
+      "file": "rationclerk-back.png",
+      "sha256": "a04ce93c4ce3bccbe9e117a2e718a9337bcfbffa825959ed85cf23f50309fa17",
+      "bounds": [
+        55,
+        40,
+        136,
+        254
+      ],
+      "visiblePixels": 11708
+    }
+  ],
+  "sheetSha256": "4a61f46fef6c755b7036e95b985085e2b479fa942b3d0c9960b4caf8cb3b2dff",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

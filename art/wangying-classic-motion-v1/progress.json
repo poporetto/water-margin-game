@@ -1,0 +1,25 @@
+{
+  "character": "wangying",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "packed-reviewed",
+      "source": "front-raw.png"
+    },
+    "left": {
+      "status": "packed-reviewed",
+      "source": "left-raw.png"
+    },
+    "right": {
+      "status": "packed-reviewed",
+      "source": "right-raw.png"
+    },
+    "back": {
+      "status": "packed-reviewed",
+      "source": "back-raw.png"
+    }
+  },
+  "colourOnlyAuthorization": true,
+  "validation": "validation.json",
+  "review": "Short adult stature and russet/gold detail retained. Front opposing limbs already passed; corrected both side B near shoulder-to-forward fists and rear B low screen-right arm, while retaining natural near/far leg overlap. Parent packed/game and native/atlas audit passed."
+}

@@ -1,0 +1,42 @@
+{
+  "character": "npc-maozhong",
+  "standingPrefix": "maozhong",
+  "approved": "../../../npc-maozhong-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-maozhong-classic-v1/maozhong-original.png",
+      "bounds": {
+        "left": 135,
+        "top": 100,
+        "width": 329,
+        "height": 838
+      }
+    },
+    "left": {
+      "source": "../../../npc-maozhong-classic-v1/maozhong-original.png",
+      "bounds": {
+        "left": 645,
+        "top": 99,
+        "width": 262,
+        "height": 839
+      }
+    },
+    "back": {
+      "source": "../../../npc-maozhong-classic-v1/maozhong-original.png",
+      "bounds": {
+        "left": 1070,
+        "top": 100,
+        "width": 330,
+        "height": 838
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "fef0bf2c6d2404def6aaa5b3c0d17f50788fe36ecd6b250322bfa25e107ef152",
+    "left": "c4b7a54c3b2c307b7a0db170da202f592e56bf5e4bc504be5ae72bb5b8a14259",
+    "back": "2e12bdc37a8fc02492548df8d4394eff80126a2c654208642f88fff527cb24a8"
+  },
+  "standingSheetSHA256": "01ff70447eeac36cae687df2d4da0106b63a5ad15996d808aac2041eb3aef171",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

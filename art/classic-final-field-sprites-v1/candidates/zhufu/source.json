@@ -1,0 +1,42 @@
+{
+  "character": "zhufu",
+  "standingPrefix": "zhufu",
+  "approved": "../../../zhufu-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../zhufu-classic-v1/zhufu-original.png",
+      "bounds": {
+        "left": 299,
+        "top": 87,
+        "width": 301,
+        "height": 729
+      }
+    },
+    "left": {
+      "source": "../../../zhufu-classic-v1/zhufu-original.png",
+      "bounds": {
+        "left": 775,
+        "top": 90,
+        "width": 221,
+        "height": 727
+      }
+    },
+    "back": {
+      "source": "../../../zhufu-classic-v1/zhufu-original.png",
+      "bounds": {
+        "left": 1174,
+        "top": 89,
+        "width": 299,
+        "height": 728
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "c988e4a37917db8dbbc50f09f467c7981e60431573da2d0f70ed29067a636944",
+    "left": "981c97ddeac41fdc6e9e8da559394622017667f3441c7c4b55d470a48ce8f640",
+    "back": "371744e665aec7b91a2949da4822d19f2f19ee92a14dc5cc1982b508c08bcd71"
+  },
+  "standingSheetSHA256": "c3cac2318a3e33568b5b3dc25c0e53ea8c93d77e34f9b7733f0ac86b34d6bc47",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

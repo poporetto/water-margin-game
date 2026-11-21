@@ -1,0 +1,34 @@
+{
+  "method": "FFmpeg RGBA decoding; visible frame tuples checked against directional native source",
+  "records": [
+    {
+      "id": "npc-dutyA",
+      "sourceSha256": "e976de3c1b663eee7ff74d6a31d8301b749d787bd76afc819a96b71b369693a5",
+      "prompt": "prompt-v1.txt",
+      "promptSha256": "fe8eb94e5758f3413b56a351aa1edb4a74441ed443c0e3a29920cdf97136e363",
+      "frames": [
+        {
+          "direction": "front",
+          "sha256": "c38e399f130989246c01e90d5a92bc88da79dbc6e1afdecc8070c6601250c4c8",
+          "nativeSource": "npc-dutyA-original.png",
+          "nativeSHA256": "e976de3c1b663eee7ff74d6a31d8301b749d787bd76afc819a96b71b369693a5",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "left",
+          "sha256": "c56b06455670f2fe8accf4be09b0c9dc35fa6383e4caacb5df47ca244e1b8dd1",
+          "nativeSource": "npc-dutyA-original.png",
+          "nativeSHA256": "e976de3c1b663eee7ff74d6a31d8301b749d787bd76afc819a96b71b369693a5",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "back",
+          "sha256": "b006518475e294840f7b67388e0dd178c5017f30d338390a32a7fecf27cf74e8",
+          "nativeSource": "npc-dutyA-original.png",
+          "nativeSHA256": "e976de3c1b663eee7ff74d6a31d8301b749d787bd76afc819a96b71b369693a5",
+          "allVisibleRGBAFromNative": true
+        }
+      ]
+    }
+  ]
+}

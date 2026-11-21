@@ -1,0 +1,45 @@
+{
+  "frames": [
+    {
+      "file": "front-1.png",
+      "referenceFile": "front-0.png",
+      "material": "silver armor only",
+      "factors": [
+        0.9444444444444444,
+        0.9444444444444444,
+        0.9411764705882353
+      ]
+    },
+    {
+      "file": "front-2.png",
+      "referenceFile": "front-0.png",
+      "material": "silver armor only",
+      "factors": [
+        0.9497206703910615,
+        0.9386503067484663,
+        0.935064935064935
+      ]
+    },
+    {
+      "file": "back-1.png",
+      "referenceFile": "back-0.png",
+      "material": "silver armor only",
+      "factors": [
+        0.9602272727272727,
+        0.9622641509433962,
+        0.9664429530201343
+      ]
+    },
+    {
+      "file": "back-2.png",
+      "referenceFile": "back-0.png",
+      "material": "silver armor only",
+      "factors": [
+        0.9441340782122905,
+        0.9444444444444444,
+        0.9536423841059603
+      ]
+    }
+  ],
+  "notes": "Only front/back silver medians6\u201310RGB above frozenneutral corrected. Blue differences1\u20135RGB and side silver variationleft unchanged as coherent."
+}

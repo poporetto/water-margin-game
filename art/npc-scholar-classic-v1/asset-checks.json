@@ -1,0 +1,55 @@
+{
+  "id": "npc-scholar",
+  "name": "Scholar",
+  "nativeSource": "scholar-original.png",
+  "nativeSha256": "3f6440115a09b87c97bc5024aac17e810ff27cebd2546b0afcccde102b4c5252",
+  "promptSha256": "b0223c857fc85e7dbe0a77410bc32f0b9f12b223ccd47192c6d9aaddadef47bd",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "scholar-front.png",
+      "sha256": "4bacdf3000a9c57a3a69865fe9bf8cd92a2bfe77a3804327ee07fa7a8cbfdd1e",
+      "bounds": [
+        55,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11484
+    },
+    {
+      "facing": "left",
+      "file": "scholar-left.png",
+      "sha256": "93c0f47efeff29c715f8567bde7eede61780578c5b2d6962d2f6404334c74ec6",
+      "bounds": [
+        65,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 8782
+    },
+    {
+      "facing": "back",
+      "file": "scholar-back.png",
+      "sha256": "9bdb3cc0cfd1347d5e829760eabf10834e41e450ecc20c561f27b52b271f7087",
+      "bounds": [
+        56,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11408
+    }
+  ],
+  "sheetSha256": "36b6ce6362488cc8b67513d96f81734700d1b27121beafc4267484d7327488c3",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

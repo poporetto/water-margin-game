@@ -1,0 +1,260 @@
+{
+  "authorization": "art/classic-batch-tongwei-motion-v1/colour-authorization.json",
+  "material": "slate-blue robe only; skin, hair, ivory, ochre rope, leather, alpha and outlines protected",
+  "method": "continuous per-channel gain weighted by blue cloth hue and luminance; no palette reduction",
+  "sourceMaster": "Native source colours retained in source-scale master",
+  "frames": [
+    {
+      "file": "front-1.png",
+      "before": "pre-colour/front-1.png",
+      "beforeSha256": "eeefdeed0c1b50fcec90eaf5491351b40f3fd016aa6e4120c842c90e1521d729",
+      "afterSha256": "17ccc060889539a060cd09ede0f2f2b9d2ae3b57f49860f6697de78d14f53005",
+      "reference": "front-0.png",
+      "referenceMaterial": {
+        "pixels": 3727,
+        "medianRGB": [
+          75,
+          78,
+          101
+        ]
+      },
+      "beforeMaterial": {
+        "pixels": 3033,
+        "medianRGB": [
+          77,
+          83,
+          106
+        ]
+      },
+      "afterMaterial": {
+        "pixels": 2965,
+        "medianRGB": [
+          76,
+          78,
+          102
+        ]
+      },
+      "gains": [
+        0.974025974025974,
+        0.9397590361445783,
+        0.9528301886792453
+      ],
+      "changedPixels": 3183,
+      "protectedCount": 45827,
+      "geometryUnchanged": true,
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "nearBlackPreserved": true
+    },
+    {
+      "file": "front-2.png",
+      "before": "pre-colour/front-2.png",
+      "beforeSha256": "2e865b3262170c3d0a1a37c248a36ea4cf9f309c8960cdb91ec59deef59a2f7e",
+      "afterSha256": "2c807b30a465d5a3cc5accd31f87bf7af01bdda5e8d8988ae6eef6db41365c19",
+      "reference": "front-0.png",
+      "referenceMaterial": {
+        "pixels": 3727,
+        "medianRGB": [
+          75,
+          78,
+          101
+        ]
+      },
+      "beforeMaterial": {
+        "pixels": 2981,
+        "medianRGB": [
+          78,
+          83,
+          107
+        ]
+      },
+      "afterMaterial": {
+        "pixels": 2885,
+        "medianRGB": [
+          75,
+          79,
+          102
+        ]
+      },
+      "gains": [
+        0.9615384615384616,
+        0.9397590361445783,
+        0.9439252336448598
+      ],
+      "changedPixels": 3159,
+      "protectedCount": 45840,
+      "geometryUnchanged": true,
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "nearBlackPreserved": true
+    },
+    {
+      "file": "left-1.png",
+      "before": "pre-colour/left-1.png",
+      "beforeSha256": "6b7b520cd0cc1c1f45995778dddd1736e1b01ae049b5349577e8bbfc469081f1",
+      "afterSha256": "05f3e7989841fd39236cefb4ac4c758e1d2a52dfe0c6e1dd34804ccb350790f4",
+      "reference": "left-0.png",
+      "referenceMaterial": {
+        "pixels": 2638,
+        "medianRGB": [
+          74,
+          77,
+          99
+        ]
+      },
+      "beforeMaterial": {
+        "pixels": 3046,
+        "medianRGB": [
+          77,
+          82,
+          109
+        ]
+      },
+      "afterMaterial": {
+        "pixels": 2911,
+        "medianRGB": [
+          75,
+          78,
+          100
+        ]
+      },
+      "gains": [
+        0.961038961038961,
+        0.9390243902439024,
+        0.908256880733945
+      ],
+      "changedPixels": 3289,
+      "protectedCount": 45726,
+      "geometryUnchanged": true,
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "nearBlackPreserved": true
+    },
+    {
+      "file": "left-2.png",
+      "before": "pre-colour/left-2.png",
+      "beforeSha256": "3de98866fd900456dc6354eb18330a5d81d431c880cbd39a9b6fb2b571ca12b0",
+      "afterSha256": "1c4cc32aab7178b8fa95e0eef61867e4d35a145b372f64bb7350ba70a45053ec",
+      "reference": "left-0.png",
+      "referenceMaterial": {
+        "pixels": 2638,
+        "medianRGB": [
+          74,
+          77,
+          99
+        ]
+      },
+      "beforeMaterial": {
+        "pixels": 3297,
+        "medianRGB": [
+          76,
+          81,
+          109
+        ]
+      },
+      "afterMaterial": {
+        "pixels": 3195,
+        "medianRGB": [
+          75,
+          78,
+          99
+        ]
+      },
+      "gains": [
+        0.9736842105263158,
+        0.9506172839506173,
+        0.908256880733945
+      ],
+      "changedPixels": 3575,
+      "protectedCount": 45406,
+      "geometryUnchanged": true,
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "nearBlackPreserved": true
+    },
+    {
+      "file": "back-1.png",
+      "before": "pre-colour/back-1.png",
+      "beforeSha256": "0e788d6b52ddf5a879899d2df36fb0dee0c4e65cc3a36222cd13a0400efb2006",
+      "afterSha256": "f32b7560438d35f17ecb2bcc8b324d9d082012905928ae29d67cb31bbf29f5bd",
+      "reference": "back-0.png",
+      "referenceMaterial": {
+        "pixels": 3606,
+        "medianRGB": [
+          74,
+          77,
+          100
+        ]
+      },
+      "beforeMaterial": {
+        "pixels": 3757,
+        "medianRGB": [
+          77,
+          81,
+          112
+        ]
+      },
+      "afterMaterial": {
+        "pixels": 3692,
+        "medianRGB": [
+          76,
+          79,
+          102
+        ]
+      },
+      "gains": [
+        0.961038961038961,
+        0.9506172839506173,
+        0.8928571428571429
+      ],
+      "changedPixels": 4055,
+      "protectedCount": 44997,
+      "geometryUnchanged": true,
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "nearBlackPreserved": true
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour/back-2.png",
+      "beforeSha256": "5b925d90037c1fd52b7a7687359d35e004b716bcb9c3612d510e451f0cdb5391",
+      "afterSha256": "71de698b3901c096addc0369e8796fe33521f495e8e96af63e362620f7592752",
+      "reference": "back-0.png",
+      "referenceMaterial": {
+        "pixels": 3606,
+        "medianRGB": [
+          74,
+          77,
+          100
+        ]
+      },
+      "beforeMaterial": {
+        "pixels": 3733,
+        "medianRGB": [
+          79,
+          84,
+          115
+        ]
+      },
+      "afterMaterial": {
+        "pixels": 3623,
+        "medianRGB": [
+          76,
+          79,
+          102
+        ]
+      },
+      "gains": [
+        0.9367088607594937,
+        0.9166666666666666,
+        0.8695652173913043
+      ],
+      "changedPixels": 4004,
+      "protectedCount": 45044,
+      "geometryUnchanged": true,
+      "alphaPreserved": true,
+      "transparentRGBPreserved": true,
+      "nearBlackPreserved": true
+    }
+  ]
+}

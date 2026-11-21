@@ -1,0 +1,25 @@
+{
+  "character": "tongwei",
+  "tool": "built-in imagegen",
+  "selectedPrompt": "prompt-v2.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-4c9e0157-79ab-488a-b8dc-f2eb5ce15858.png",
+  "nativeSha256": "835ff7383c765e67e41d73be6e40bfe0d81d810f70a8f3b710c67c2844993162",
+  "referenceRoles": [
+    {
+      "path": "assets/portraits/tongwei-expressions.png",
+      "role": "identity, hair, costume, palette"
+    },
+    {
+      "path": "art/songjiang-style-variations-v8/variant-a-original.png",
+      "role": "approved Classic pixel style and adult proportions"
+    }
+  ],
+  "designNotes": "design-notes.md",
+  "name": "Tong Wei",
+  "nativeSource": "tongwei-original.png",
+  "portrait": "assets/portraits/tongwei-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa",
+  "priorCandidate": "prior-candidate/",
+  "revision": "Full native redraw for approved Classic compact head/body ratio; anatomy and costume retained."
+}

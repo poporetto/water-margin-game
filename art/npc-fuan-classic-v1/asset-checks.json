@@ -1,0 +1,55 @@
+{
+  "id": "npc-fuan",
+  "name": "Fu An",
+  "nativeSource": "fuan-original.png",
+  "nativeSha256": "fb3ecf27f347b715624fdfa958ccfc06c298b40c316e0f4d8c5d5738c1eb099a",
+  "promptSha256": "aa57ac8825a8c0d7f158c8755b9ce4f4d796bf68e3f8aa685c611ff5ad44e2c1",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "fuan-front.png",
+      "sha256": "73837acf9d50ba0f6b5d11b07bdf4114a1938b3347be2e1dd33653b0fce2836b",
+      "bounds": [
+        51,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 12846
+    },
+    {
+      "facing": "left",
+      "file": "fuan-left.png",
+      "sha256": "715b4fe972c7aece9549b88b20b31c22b9637b14e4a68d5b486b4ef32792cef6",
+      "bounds": [
+        63,
+        40,
+        128,
+        254
+      ],
+      "visiblePixels": 9746
+    },
+    {
+      "facing": "back",
+      "file": "fuan-back.png",
+      "sha256": "83abc55e186c60d283ec9d99795fdb0421b7dbd0563f4bae92094de2b5d0d964",
+      "bounds": [
+        52,
+        40,
+        139,
+        254
+      ],
+      "visiblePixels": 12608
+    }
+  ],
+  "sheetSha256": "944c080b0de4b49e1efe500b5c317a3d75e9bb5594b383760c4386ae038743c1",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

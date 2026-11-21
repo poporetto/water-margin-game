@@ -1,0 +1,55 @@
+{
+  "id": "npc-cuidaocheng",
+  "name": "Cui Daocheng",
+  "nativeSource": "cuidaocheng-original.png",
+  "nativeSha256": "c4d9a60c9b4b5f375f928730d4975fb76ec5919b599c85ed43de3ef525975f12",
+  "promptSha256": "67635e79728446999a4ff09ee128a3912d936d4d3601476328ccc053599fe490",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "cuidaocheng-front.png",
+      "sha256": "8b11aec061171a80d85b7e22093c0fbfefe01efaa12ea85fba22e7358f46d5d3",
+      "bounds": [
+        44,
+        39,
+        146,
+        254
+      ],
+      "visiblePixels": 14807
+    },
+    {
+      "facing": "left",
+      "file": "cuidaocheng-left.png",
+      "sha256": "0a2507483a82e35869c883fa8b3d1a003ca207c4d35399a63b7c744c7fd9c844",
+      "bounds": [
+        63,
+        39,
+        129,
+        254
+      ],
+      "visiblePixels": 10827
+    },
+    {
+      "facing": "back",
+      "file": "cuidaocheng-back.png",
+      "sha256": "c95db37a298fa4e8da082b484bb6e09771dc1a151c7d6dc44b6df24de09d3bd7",
+      "bounds": [
+        45,
+        39,
+        146,
+        254
+      ],
+      "visiblePixels": 14769
+    }
+  ],
+  "sheetSha256": "3e07959156a79dd40709b16e2c5d22c5e43e681e32df229ea635251a47dc6f1a",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

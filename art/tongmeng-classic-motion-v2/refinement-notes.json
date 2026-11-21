@@ -1,0 +1,30 @@
+{
+  "revisionBaseline": "../tongmeng-classic-motion-v1",
+  "selectedRevisedDirections": [
+    "front",
+    "left",
+    "back"
+  ],
+  "retainedDirections": [
+    "right"
+  ],
+  "method": "whole directional native imagegen redraw for selected strips, lossless native RGBA packing, exact approved standing neutrals",
+  "measurements": {
+    "leftUpperFacePackedPx": {
+      "neutral": 34,
+      "baselineA": 36,
+      "baselineB": 36,
+      "revisedA": 34,
+      "revisedB": 35
+    },
+    "frontUpperFacePackedPx": {
+      "neutral": 33,
+      "revisedA": 34,
+      "revisedB": 31
+    }
+  },
+  "finding": "Left cranial/hair mass and torso balance corrected; front/back upper-body breadth rebalanced to neutral. Right profile retained after landmark comparison.",
+  "parentReview": "Four direction same-world-scale comparison and independent source audit passed 5 November 2026",
+  "gait": "0-1-0-2; passed opposing arm and boot phases preserved",
+  "v1Frozen": true
+}

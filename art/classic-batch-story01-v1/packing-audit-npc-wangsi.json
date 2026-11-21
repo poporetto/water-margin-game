@@ -1,0 +1,34 @@
+{
+  "method": "One nearest-neighbour reduction from directional native PNG, RGBA byte-copy packing, no quantization",
+  "records": [
+    {
+      "id": "npc-wangsi",
+      "sourceSha256": "0383b615bdb1b5a4fbed17d7cb8bb33493d8299d247017be49aaa4bd5962b4b1",
+      "prompt": "prompt-v1.txt",
+      "promptSha256": "6e30b033869eb08b5513ac86128883bc0cc3ec20188dcb9c51cee6104cca7e72",
+      "frames": [
+        {
+          "direction": "front",
+          "sha256": "0936f4850c103f485111cbb7a0b96efe44bdc9b909fd1ba8c91e30e75f3e40f9",
+          "nativeSource": "npc-wangsi-original.png",
+          "nativeSHA256": "0383b615bdb1b5a4fbed17d7cb8bb33493d8299d247017be49aaa4bd5962b4b1",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "left",
+          "sha256": "5394d70bf83dc787424a7b15dacd51c4a2641aa25f94f14f45f1e8d41a07c174",
+          "nativeSource": "npc-wangsi-original.png",
+          "nativeSHA256": "0383b615bdb1b5a4fbed17d7cb8bb33493d8299d247017be49aaa4bd5962b4b1",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "back",
+          "sha256": "5bf4147cf8b6c0c48fd3b0309e18e1201dac449ee6ef0846551f07b24c2439f3",
+          "nativeSource": "npc-wangsi-original.png",
+          "nativeSHA256": "0383b615bdb1b5a4fbed17d7cb8bb33493d8299d247017be49aaa4bd5962b4b1",
+          "allVisibleRGBAFromNative": true
+        }
+      ]
+    }
+  ]
+}

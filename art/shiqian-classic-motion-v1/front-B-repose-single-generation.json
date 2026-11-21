@@ -1,0 +1,32 @@
+{
+  "character": "shiqian",
+  "method": "built-in imagegen whole full-body frame correction",
+  "raw": "front-B-repose-single-raw.png",
+  "prompt": "front-B-repose-prompt.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-e3a1ddd7-b53b-464b-b686-10cd24a3636a.png",
+  "sha256": "240c4cc80a8089929e05de97d9d37d59c4f32ff51b56d364a427e47ba48d4a2b",
+  "status": "selected-whole-frame",
+  "noHeadSplice": true,
+  "normalization": {
+    "method": "one uniform full-body native resolution calibration, nearest neighbour",
+    "scale": 0.578408195429472,
+    "sourceBounds": {
+      "left": 308,
+      "top": 96,
+      "width": 525,
+      "height": 1269
+    },
+    "targetBounds": {
+      "left": 178,
+      "top": 36,
+      "width": 304,
+      "height": 734
+    },
+    "originalFrameBounds": {
+      "left": 1348,
+      "top": 36,
+      "width": 301,
+      "height": 734
+    }
+  }
+}

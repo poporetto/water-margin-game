@@ -1,0 +1,33 @@
+{
+  "character": "liying",
+  "approved": "../liying-classic-v1",
+  "native": {
+    "front": {
+      "source": "../liying-classic-v1/liying-original.png",
+      "bounds": {
+        "left": 297,
+        "top": 82,
+        "width": 320,
+        "height": 747
+      }
+    },
+    "left": {
+      "source": "../liying-classic-v1/liying-original.png",
+      "bounds": {
+        "left": 774,
+        "top": 82,
+        "width": 242,
+        "height": 748
+      }
+    },
+    "back": {
+      "source": "../liying-classic-v1/liying-original.png",
+      "bounds": {
+        "left": 1157,
+        "top": 82,
+        "width": 320,
+        "height": 748
+      }
+    }
+  }
+}

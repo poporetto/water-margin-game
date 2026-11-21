@@ -1,0 +1,41 @@
+{
+  "character": "npc-workman",
+  "standingPrefix": "npc-workman",
+  "approved": "../npc-workman-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-workman-classic-v1/npc-workman-original.png",
+      "bounds": {
+        "left": 313,
+        "top": 77,
+        "width": 282,
+        "height": 735
+      }
+    },
+    "left": {
+      "source": "../npc-workman-classic-v1/npc-workman-original.png",
+      "bounds": {
+        "left": 775,
+        "top": 77,
+        "width": 223,
+        "height": 735
+      }
+    },
+    "back": {
+      "source": "../npc-workman-classic-v1/npc-workman-original.png",
+      "bounds": {
+        "left": 1180,
+        "top": 77,
+        "width": 281,
+        "height": 735
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "f1ce2a13f1871b24e745b9a272512e97c8b8e51bec9a306331b1850266b28f6d",
+    "left": "e9dd30d1f753158e629473204413894ecdb118a37475856df4aeb94364ee4ea7",
+    "back": "529f2d2a60c7f64c6d8db2034a18ee3240daf5df1dc8a98b055a6b32dfec6f00"
+  },
+  "standingSheetSHA256": "0e964df6997d52cad6c90d020d4fec944f0e766681c981b85b1228816de1fefd",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/workman-expressions.png"
+}

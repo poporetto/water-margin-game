@@ -1,0 +1,55 @@
+{
+  "id": "npc-zhiqing",
+  "name": "Abbot Zhiqing",
+  "nativeSource": "zhiqing-original.png",
+  "nativeSha256": "db22fb68daea4b875d85c967f9f04f0a7bce2566dca39a1efff4bc84b9847c05",
+  "promptSha256": "cde72e275e661c3d44109afbd620a359db5bfb88ac5f07503f43b20ae438b89c",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "zhiqing-front.png",
+      "sha256": "de69c2edd249fafb1380ead34c6f1015bb2f8a1c13c4d73bd556e2d215fb1e2d",
+      "bounds": [
+        44,
+        39,
+        147,
+        254
+      ],
+      "visiblePixels": 14226
+    },
+    {
+      "facing": "left",
+      "file": "zhiqing-left.png",
+      "sha256": "6dcb31b4751eba0c9c7888f65d93e17411483d5104f857bb87be9025287eca41",
+      "bounds": [
+        65,
+        39,
+        125,
+        254
+      ],
+      "visiblePixels": 10376
+    },
+    {
+      "facing": "back",
+      "file": "zhiqing-back.png",
+      "sha256": "290493ff230a7e0fda3e04450c3f2065a4492f997240ff48553b2f41905063d8",
+      "bounds": [
+        44,
+        39,
+        147,
+        254
+      ],
+      "visiblePixels": 14201
+    }
+  ],
+  "sheetSha256": "d254a85ebd4899b75f7889a40935ed27bbddecccac2c1d58ac0711637d5888d9",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -23,7 +23,7 @@
     charge: 'Charge: +25% attack after moving.',
     guard: 'Shield Wall: +25% defence.',
     arrows: 'Hundred-Pace Archery: +2 range for archers.',
-    thunder: 'Five Thunders: ranged sorcery (3), strong vs cavalry.',
+    thunder: 'Thunder Rites: ranged sorcery (3), strong vs cavalry.',
     sorcery: 'Sorcery: ranged magic (3).',
     fire: 'Holy Fire: ranged fire (2).',
     water: 'Sacred Water: ranged water (2).',
@@ -62,7 +62,7 @@
     // an order they can give once in a battle (kind: strike, a sure loss; ruse, confusion; thunder, both; range: squares)
     goldenaxe: { hero: 'suochao', name: 'Golden Axe', active: true, kind: 'strike', range: 1, fx: 'clash', sfx: 'crit', words: '{who}\'s golden axe splits the front rank of {t}!', desc: 'Golden Axe: once per battle, the Impatient Vanguard hews into an adjacent enemy unit — a sure loss.' },
     ruse: { hero: 'wuyong', name: 'Clever Ruse', active: true, kind: 'ruse', range: 3, fx: 'smoke', sfx: 'miss', words: '{who}\'s false orders reach {t} — the unit is thrown into confusion!', desc: 'Clever Ruse: once per battle, false orders throw an enemy unit within 3 into confusion — it cannot move or attack in its next turn.' },
-    fivethunders: { hero: 'gongsunsheng', name: 'Five Thunders', active: true, kind: 'thunder', range: 4, fx: 'thunder', sfx: 'thunder', words: '{who} calls down the Five Thunders on {t}!', desc: 'Five Thunders: once per battle, thunder falls on an enemy unit within 4 — a sure loss, and the unit is thrown into confusion.' },
+    fivethunders: { hero: 'gongsunsheng', name: 'Five Thunders', active: true, desc: 'Five Thunders: once per battle, five thunderbolts fall on five units anywhere on the field, chosen by Heaven — each will most likely cost the unit men, and throws it into confusion. One bolt in five falls on our own side.' },
     wrestler: { hero: 'yanqing', name: 'Wrestler of the Capital', active: true, kind: 'ruse', leaderless: true, range: 1, fx: 'clash', sfx: 'hit', words: '{who} throws an officer of {t} to the ground — the unit stands leaderless!', desc: 'Wrestler of the Capital: once per battle, Yan Qing throws an officer of an adjacent enemy unit — it cannot move or attack in its next turn.' }
   };
   W.SIG = SIG;
@@ -235,6 +235,8 @@
       wr.units.forEach(function (u) { if (u.side === 'enemy') { u.shaken = false; if (u.confusedUntil <= wr.phaseId) u.confused = false; } });
       res = checkEnd(wr); if (res) return await endWar(wr, res);
       wr.turn++;
+      await burnTurn(wr);
+      res = checkEnd(wr); if (res) return await endWar(wr, res);
       await turnEvents(wr);
       res = checkEnd(wr); if (res) return await endWar(wr, res);
       if (d.turns && wr.turn > d.turns) return await endWar(wr, d.goal && d.goal.survive ? 'win' : 'lose');
@@ -248,6 +250,29 @@
     if (wr.phaseOpen && wr.phase === u.side) n = wr.phaseId + 2;   // (its own turn is under way: the next one)
     while (n % 2 !== own) n++;
     u.confused = how || true; u.confusedUntil = Math.max(u.confusedUntil || 0, n);
+  }
+  // ---------- fire ----------
+  // Squares set alight by a war event burn for so many turns (the turn they are lit counts as the first). Each turn
+  // the fire burns, a unit standing in it loses men, and one beside it may (either side alike); the enemy keeps clear.
+  function burning(x, y) { return (W.cur.fires || []).some(function (f) { return f.x === x && f.y === y; }); }
+  function byFire(x, y) { return (W.cur.fires || []).some(function (f) { return Math.abs(f.x - x) + Math.abs(f.y - y) <= 1; }); }
+  async function burnTick(wr) {
+    var hurt = active('player').concat(active('enemy')).filter(function (u) { return byFire(u.x, u.y); });
+    for (var i = 0; i < hurt.length; i++) {
+      var u = hurt[i], inIt = burning(u.x, u.y);
+      wr.cursor = { x: u.x, y: u.y }; fxAt(wr, u, 'boom'); WM.audio.sfx('fire');
+      if (inIt || Math.random() < 0.5) {
+        u.losses++; animate(u, 'hit', null, 0.1); fallFx(wr, u, u.losses - 1); G.shake = 2;
+        if (u.losses >= 2 && u.side === 'player') u.wounded = [u.leader].concat(u.supports);
+        await banner(wr, u.name + '\'s unit is caught by the flames' + (u.losses >= 2 ? ' and routed!' : ' and loses men!'), 1);
+      } else await banner(wr, u.name + '\'s unit beats back the flames.', 0.8);
+    }
+  }
+  async function burnTurn(wr) {
+    if (!wr.fires || !wr.fires.length) return;
+    wr.fires = wr.fires.filter(function (f) { return f.until >= wr.turn; });
+    if (!wr.fires.length) { await banner(wr, 'The fires burn out.', 0.9); return; }
+    await burnTick(wr);
   }
   // A war's events, each run once a battle (kept on the battle, so a second attempt at the war plays them again):
   //   turn: n — at the start of that turn; enter: function (unit, terrain) — when a unit ends its move where it says.
@@ -276,6 +301,15 @@
       confuse: function (who) { wr.units.forEach(function (u) { if (u.losses < 2 && (u.side === who || u.name === who || u.leader === who)) confuseUnit(u); }); },
       weaken: function (side, f) { wr.units.forEach(function (u) { if (u.side === side) { u.def = Math.round(u.def * f); u.atk = Math.round(u.atk * f); } }); },
       unit: function (name) { return wr.units.filter(function (u) { return u.name === name || u.leader === name; })[0]; },
+      // set squares alight for so many turns: where is a list of [x, y] or a test function (x, y, terrain); the fire
+      // hurts whoever stands in or beside it now, and again at the start of each turn it still burns
+      burn: async function (where, turns) {
+        var cells = [];
+        if (typeof where === 'function') { for (var yy = 0; yy < ROWS; yy++) for (var xx = 0; xx < COLS; xx++) if (where(xx, yy, terr(xx, yy))) cells.push([xx, yy]); }
+        else cells = where;
+        wr.fires = (wr.fires || []).concat(cells.map(function (c) { return { x: c[0], y: c[1], until: wr.turn + (turns || 1) - 1 }; }));
+        await burnTick(wr);
+      },
       // march a unit (by name or leader) to the free square nearest (x, y), and watch it go there
       moveTo: async function (name, x, y) {
         var u = wr.units.filter(function (o) { return (o.name === name || o.leader === name) && o.losses < 2; })[0]; if (!u) return;
@@ -426,7 +460,7 @@
       }
       if (v.indexOf('sig:') === 0) {
         var sid = v.slice(4);
-        if (sid === 'uproot' || sid === 'timelyrain') { wr.busy = true; wr.mode = 'busy'; sigOrder(wr, u, sid).then(function () { wr.busy = false; finishUnit(wr, w); }); return; }
+        if (sid === 'uproot' || sid === 'timelyrain' || sid === 'fivethunders') { wr.busy = true; wr.mode = 'busy'; sigOrder(wr, u, sid).then(function () { wr.busy = false; finishUnit(wr, w); }); return; }
         wr.targets = sigTargets(u, sid); wr.tIdx = 0; wr.pendingAct = v; wr.mode = 'target'; return;
       }
       if (v === 'heal') {
@@ -454,6 +488,7 @@
     if (id === 'bore') return foes.filter(function (e) { var t = terr(e.x, e.y); return dist(u, e) <= 1 && (e.naval || (t && t.water)); });
     if (id === 'panther' || id === 'tiger' || id === 'lasso' || id === 'uproot') return foes.filter(function (e) { return dist(u, e) <= 1; });
     if (id === 'timelyrain') return active(u.side).filter(function (o) { return o.losses > 0 && dist(o, u) <= 2; });
+    if (id === 'fivethunders') return foes;
     if (SIG[id].kind) return foes.filter(function (e) { return dist(u, e) <= SIG[id].range; });
     return [];
   }
@@ -572,6 +607,27 @@
       for (var i = 0; i < near.length; i++) if (near[i].losses < 2) await clash(wr, a, near[i], false, { noCounter: true });
       return;
     }
+    if (id === 'fivethunders') {
+      // five bolts on five different units, at random: one in five on our own side (never his own unit)
+      await banner(wr, who + ' raises his sword and calls down the Five Thunders!', 1.1);
+      var struck = [];
+      for (var b = 0; b < 5; b++) {
+        var foes = active(a.side === 'player' ? 'enemy' : 'player').filter(function (o) { return struck.indexOf(o) < 0; });
+        var friends = active(a.side).filter(function (o) { return o !== a && struck.indexOf(o) < 0; });
+        var pool = (Math.random() < 0.2 && friends.length) || !foes.length ? friends : foes;
+        if (!pool.length) break;
+        var t = pool[Math.floor(Math.random() * pool.length)], ours = t.side === a.side;
+        struck.push(t); wr.cursor = { x: t.x, y: t.y };
+        WM.audio.sfx('thunder'); fxAt(wr, t, 'thunder'); animate(t, 'hit', null, 0.1); G.shake = 3;
+        await WM.wait(0.35);
+        var lost = Math.random() < 0.65;
+        if (lost) { t.losses++; fallFx(wr, t, t.losses - 1); if (t.losses >= 2 && t.side === 'player') t.wounded = [t.leader].concat(t.supports); }
+        if (t.losses < 2) confuseUnit(t);
+        await banner(wr, (ours ? 'The thunder falls on our own — ' : 'Thunder strikes ') + t.name + '\'s unit' + (t.losses >= 2 ? ', and it is routed!' : lost ? ': it loses men, and is thrown into confusion!' : ': it is thrown into confusion!'), 1.1);
+        if (checkEnd(wr)) return;
+      }
+      return;
+    }
     if (id === 'timelyrain') {
       var hurt = active(a.side).filter(function (o) { return o.losses > 0 && dist(o, a) <= 2; });
       hurt.forEach(function (o) { o.losses--; fxAt(wr, o, 'heal'); });
@@ -658,7 +714,7 @@
     for (var k in R) {
       var p = k.split(','), x = +p[0], y = +p[1];
       e.x = x; e.y = y; e.moved = x !== ox || y !== oy;
-      var td = terr(x, y).def;
+      var td = terr(x, y).def - (byFire(x, y) ? 6 : 0);   // (a square in or beside the fire is worth nothing)
       var near = null, nd = 1e9;
       foes.forEach(function (t) {
         var dd = dist(e, t);
@@ -807,6 +863,7 @@
       c.fillStyle = ang === 'rear' ? 'rgba(255,200,40,0.45)' : ang === 'flank' ? 'rgba(255,140,40,0.38)' : t2.side === wr.sel.side ? 'rgba(80,255,120,0.3)' : 'rgba(255,80,60,0.3)';
       c.fillRect(OX + t2.x * CELL + 2, OY + t2.y * CELL + 2, CELL - 4, CELL - 4);
     });
+    drawFires(wr);
     // units
     wr.units.forEach(function (u) { if (u.losses < 2) drawUnit(u, wr); });
     // fx
@@ -857,10 +914,10 @@
       if (st.length) G.text(st.join(' · '), x0, 686, { size: 16, color: '#ff9080' });
       preview(wr, hu);
       if (hu.sig && hu.sig.length) G.text(hu.sig.map(function (id) { return '\u2605 ' + SIG[id].name + (!SIG[id].active ? ' (always on)' : hu.usedSig[id] ? ' (used)' : ''); }).join('   '), x0, 664, { size: 18, color: '#ffd070' });
-      var tt = terr(cp.x, cp.y); if (tt) G.text(tt.name + (tt.def ? ' (+' + Math.round(tt.def * 100) + '% def)' : ''), 920, 548, { size: 18, align: 'right', color: G.COL.dim });
+      var tt = terr(cp.x, cp.y); if (tt) G.text((burning(cp.x, cp.y) ? 'Burning! ' : byFire(cp.x, cp.y) ? 'By the fire! ' : '') + tt.name + (tt.def ? ' (+' + Math.round(tt.def * 100) + '% def)' : ''), 920, 548, { size: 18, align: 'right', color: G.COL.dim });
     } else {
       var tt2 = terr(cp.x, cp.y);
-      G.text(tt2 ? tt2.name : '', 40, 548, { size: 22, color: G.COL.dim });
+      G.text(tt2 ? (burning(cp.x, cp.y) ? 'Burning! ' : byFire(cp.x, cp.y) ? 'By the fire! ' : '') + tt2.name : '', 40, 548, { size: 22, color: burning(cp.x, cp.y) || byFire(cp.x, cp.y) ? '#ff9060' : G.COL.dim });
       G.text('Z: select unit / menu    X: cancel    C: end turn menu', 40, 590, { size: 18, color: G.COL.dim });
       G.text('Strike from the flank +25%, from behind +50% and no counter. The arrow on a unit shows its front.', 40, 620, { size: 18, color: G.COL.dim });
     }
@@ -872,6 +929,39 @@
     }
   };
 
+  // The fire on burning squares, in hard 4-pixel blocks: tongues of flame flickering up from a red bed, sparks
+  // rising off them, and a red glow on the squares beside (where a unit may still be burned).
+  function drawFires(wr) {
+    if (!wr.fires || !wr.fires.length) return;
+    var c = G.ctx, B = 4, T = WM.time || 0, seen = {};
+    c.save(); c.beginPath(); c.rect(OX, OY, COLS * CELL, ROWS * CELL); c.clip();   // (sparks stay on the board)
+    wr.fires.forEach(function (f) {
+      [[1, 0], [-1, 0], [0, 1], [0, -1]].forEach(function (d) {
+        var nx = f.x + d[0], ny = f.y + d[1], k = nx + ',' + ny;
+        if (seen[k] || burning(nx, ny) || nx < 0 || ny < 0 || nx >= COLS || ny >= ROWS) return; seen[k] = 1;
+        c.fillStyle = 'rgba(255,90,20,' + (0.16 + Math.sin(T * 5 + nx + ny) * 0.04).toFixed(3) + ')'; c.fillRect(OX + nx * CELL + 1, OY + ny * CELL + 1, CELL - 2, CELL - 2);
+      });
+    });
+    wr.fires.forEach(function (f) {
+      var px = OX + f.x * CELL, py = OY + f.y * CELL;
+      c.fillStyle = 'rgba(60,10,0,0.35)'; c.fillRect(px, py, CELL, CELL);
+      for (var col = 0; col < CELL / B; col++) {
+        var ph = Math.sin(T * 9 + col * 1.7 + f.x * 3.1 + f.y * 5.3) + Math.sin(T * 13 + col * 0.9 + f.y);
+        var hgt = Math.max(2, Math.round((9 + ph * 3.5) * (0.6 + 0.4 * Math.sin(col / (CELL / B) * Math.PI))));
+        for (var r = 0; r < hgt; r++) {
+          var q = r / hgt;
+          c.fillStyle = q < 0.35 ? '#a8200c' : q < 0.65 ? '#e8601a' : q < 0.88 ? '#ffb030' : '#fff0a0';
+          c.fillRect(px + col * B, py + CELL - (r + 1) * B, B, B);
+        }
+      }
+      for (var sp = 0; sp < 5; sp++) {   // sparks
+        var life = (T * 0.9 + sp * 0.37 + f.x * 0.13 + f.y * 0.29) % 1, sx = px + 8 + ((sp * 13 + f.y * 7) % (CELL - 16)) + Math.round(Math.sin(T * 6 + sp) * 3);
+        c.fillStyle = life < 0.6 ? '#ffd060' : '#ff7a30';
+        c.fillRect(Math.round(sx / B) * B, Math.round((py + CELL - 40 - life * 50) / B) * B, B, B);
+      }
+    });
+    c.restore();
+  }
   // A hero's face in a small gold ring (a support general, beside the leader's portrait).
   function roundPortrait(id, cx, cy, r) {
     var c = G.ctx, img = WM.portraits.get(id, 'normal'); if (!img) return;

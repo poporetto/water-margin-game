@@ -1,0 +1,55 @@
+{
+  "id": "npc-daoist",
+  "name": "Daoist",
+  "nativeSource": "daoist-original.png",
+  "nativeSha256": "5c79c8b28cd7868d79efc4196c89d7d54183c1d186eed7ee744c5049867ef227",
+  "promptSha256": "33eb3e110e62622892911ac2a2566ccb937a713bf28f0c5708712c6df7e95e42",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "daoist-front.png",
+      "sha256": "937abd512f04f6a7403199296b6f67bfad26762a7f61f550efb5f79c7810c11d",
+      "bounds": [
+        52,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 11588
+    },
+    {
+      "facing": "left",
+      "file": "daoist-left.png",
+      "sha256": "b0179ce58e4b567af093ed7a4e6f7bc0783879e63cb404fbeb3ec2783ef08a0f",
+      "bounds": [
+        68,
+        39,
+        123,
+        254
+      ],
+      "visiblePixels": 8516
+    },
+    {
+      "facing": "back",
+      "file": "daoist-back.png",
+      "sha256": "8f109a58d9258e056bdd5fed97bad3a33b4df99d243e8c4539b0458735750d63",
+      "bounds": [
+        53,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 11593
+    }
+  ],
+  "sheetSha256": "9fbfed440e182cf7dfdc37ab5addb46e96266583e95d86218f21d560637b7d16",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": "held",
+  "activeCandidate": "front-raw.png",
+  "trial": {
+    "prompt": "front-left-leg-single-prompt.txt",
+    "identitySource": "front-native-neutral-source.png",
+    "poseGuide": "front-pose-b-guide.png",
+    "generatedPose": "front-left-leg-single-raw.png",
+    "compositionMethod": "compose-front-opposite.cjs",
+    "composedStrip": "front-raw-left-leg-composite-hold.png",
+    "compositionReport": "front-left-leg-composite.json",
+    "result": "The single generated pose planted the opposite front boot and passed native RGBA and exact-neutral checks after lossless composition. Its helmet and face were visibly smaller than the first two poses at game size, and the side-direction strides still repeat their leading leg. It was retained as a trial and not published."
+  }
+}

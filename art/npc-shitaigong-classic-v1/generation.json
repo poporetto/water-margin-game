@@ -1,0 +1,14 @@
+{
+  "character": "npc-shitaigong",
+  "name": "Shi Taigong",
+  "method": "built-in imagegen, whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1ca51-7ce2-79e0-a7db-9d2d38022e11/exec-5ac4306d-e8b3-44fd-8bff-846dd0d0f717.png",
+  "nativeSource": "npc-shitaigong-original.png",
+  "nativeSha256": "f6687084f66e2b64a3e1cf0573ba74710b779adbc69f6c4bf11a324e45ad3e34",
+  "portraitReference": "assets/portraits/shitaigong-expressions.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral, technically extracted to /private/tmp/songjiang-neutral-actual.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "descriptionSource": "js/data/story/ch01_ninedragons.js",
+  "status": "review candidate; no approval or production installation"
+}

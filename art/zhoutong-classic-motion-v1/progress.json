@@ -1,0 +1,25 @@
+{
+  "character": "zhoutong",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "review-ready",
+      "source": "front-raw.png"
+    },
+    "left": {
+      "status": "review-ready",
+      "source": "left-raw.png"
+    },
+    "right": {
+      "status": "review-ready",
+      "source": "right-raw.png"
+    },
+    "back": {
+      "status": "review-ready",
+      "source": "back-raw.png"
+    }
+  },
+  "colourOnlyAuthorization": true,
+  "validation": "validation.json",
+  "review": "Root packed and all eight game strides passed; corrected v2 frontal face, mixed v2/v1 exact neutrals, opposite arms/boots, right-facing profile and unclipped zero-dx placement accepted. Independent source/neutral/atlas audit passed. Frozen."
+}

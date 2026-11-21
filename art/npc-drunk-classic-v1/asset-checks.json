@@ -1,0 +1,55 @@
+{
+  "id": "npc-drunk",
+  "name": "Drunkard",
+  "nativeSource": "drunk-original.png",
+  "nativeSha256": "a6aee56fc63dd26fbeb894f728380e7e467c465ee1d406af9bed560c914e2b07",
+  "promptSha256": "6a7535878b12ac827ddd6a409d8a8b125cbbf80da284766877b7a4a5a4200fc3",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "drunk-front.png",
+      "sha256": "4906fdb756361c8eddd4c43276995cd22f40c1c62f2cb6afb38c13d884613114",
+      "bounds": [
+        51,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 12683
+    },
+    {
+      "facing": "left",
+      "file": "drunk-left.png",
+      "sha256": "8c9df67c236160228bff88c82e7d82910b3317b645b44c9bb0444e0e59544f3a",
+      "bounds": [
+        60,
+        39,
+        131,
+        254
+      ],
+      "visiblePixels": 9798
+    },
+    {
+      "facing": "back",
+      "file": "drunk-back.png",
+      "sha256": "4046259ef8ef6b87c824cb1d5925d72f696256ddd897876dffbc3ba328ce4ed1",
+      "bounds": [
+        51,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 12726
+    }
+  ],
+  "sheetSha256": "d6c947ae64d4c291c97e657a71d8895fa3a02f2f7f54a2d841c94810049b5a34",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "scale": 0.24324324324324326,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "guard",
+      "source": "guard-original.png",
+      "bounds": [
+        {
+          "left": 167,
+          "top": 74,
+          "width": 332,
+          "height": 887
+        },
+        {
+          "left": 641,
+          "top": 73,
+          "width": 281,
+          "height": 888
+        },
+        {
+          "left": 1050,
+          "top": 75,
+          "width": 335,
+          "height": 886
+        }
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    }
+  ]
+}

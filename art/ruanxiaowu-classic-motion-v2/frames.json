@@ -1,0 +1,179 @@
+{
+  "frame": [
+    192,
+    256
+  ],
+  "sheet": [
+    576,
+    1024
+  ],
+  "artScale": 8,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "footBaseline": 255,
+  "sharedScalePerStrip": true,
+  "rows": [
+    "down",
+    "left",
+    "right",
+    "up"
+  ],
+  "columns": [
+    "neutral",
+    "strideA",
+    "strideB"
+  ],
+  "sequence": [
+    0,
+    1,
+    0,
+    2
+  ],
+  "fps": 5,
+  "headLock": false,
+  "paletteQuantization": false,
+  "reports": [
+    {
+      "facing": "front",
+      "sourceSize": [
+        1882,
+        836
+      ],
+      "bounds": [
+        {
+          "left": 178,
+          "top": 63,
+          "width": 379,
+          "height": 696
+        },
+        {
+          "left": 753,
+          "top": 63,
+          "width": 362,
+          "height": 700
+        },
+        {
+          "left": 1322,
+          "top": 63,
+          "width": 368,
+          "height": 696
+        }
+      ],
+      "baseScale": 0.3261494252873563,
+      "adjustments": [
+        1,
+        1,
+        1
+      ],
+      "approvedNeutral": true,
+      "targetHead": 94
+    },
+    {
+      "facing": "left",
+      "sourceSize": [
+        1881,
+        836
+      ],
+      "bounds": [
+        {
+          "left": 219,
+          "top": 102,
+          "width": 286,
+          "height": 673
+        },
+        {
+          "left": 694,
+          "top": 102,
+          "width": 379,
+          "height": 675
+        },
+        {
+          "left": 1299,
+          "top": 102,
+          "width": 396,
+          "height": 673
+        }
+      ],
+      "baseScale": 0.33580980683506684,
+      "adjustments": [
+        1,
+        1,
+        1
+      ],
+      "approvedNeutral": true,
+      "targetHead": 91
+    },
+    {
+      "facing": "right",
+      "sourceSize": [
+        1882,
+        836
+      ],
+      "bounds": [
+        {
+          "left": 184,
+          "top": 104,
+          "width": 266,
+          "height": 667
+        },
+        {
+          "left": 734,
+          "top": 104,
+          "width": 413,
+          "height": 667
+        },
+        {
+          "left": 1311,
+          "top": 102,
+          "width": 484,
+          "height": 669
+        }
+      ],
+      "baseScale": 0.33883058470764615,
+      "adjustments": [
+        1,
+        1,
+        1
+      ],
+      "approvedNeutral": false,
+      "targetHead": 101
+    },
+    {
+      "facing": "back",
+      "sourceSize": [
+        1882,
+        836
+      ],
+      "bounds": [
+        {
+          "left": 169,
+          "top": 105,
+          "width": 344,
+          "height": 662
+        },
+        {
+          "left": 767,
+          "top": 105,
+          "width": 340,
+          "height": 663
+        },
+        {
+          "left": 1390,
+          "top": 105,
+          "width": 335,
+          "height": 662
+        }
+      ],
+      "baseScale": 0.33987915407854985,
+      "adjustments": [
+        1,
+        1,
+        1
+      ],
+      "approvedNeutral": true,
+      "targetHead": 97.5
+    }
+  ]
+}

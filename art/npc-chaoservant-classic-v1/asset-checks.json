@@ -1,0 +1,55 @@
+{
+  "id": "npc-chaoservant",
+  "name": "Chao Gai's Servant",
+  "nativeSource": "chaoservant-original.png",
+  "nativeSha256": "8537b7a3f554bf12ee2fcf9b5dc61a1775934e8bcf6a8fb4c1df93bedd54641b",
+  "promptSha256": "07dcf788ffb6feb247da8dcae76780c8ee08c99b8a295711ea38e3b1dc988f66",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "chaoservant-front.png",
+      "sha256": "e86c698ff1a2c9ad19ea831cdb05cf1553f3353eb90eb9a3eeb346c06883bfe1",
+      "bounds": [
+        53,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12074
+    },
+    {
+      "facing": "left",
+      "file": "chaoservant-left.png",
+      "sha256": "073be642b395c4c7ab783f867841195e5bbbd960c517c7d0e3f765102cd61c46",
+      "bounds": [
+        64,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 9434
+    },
+    {
+      "facing": "back",
+      "file": "chaoservant-back.png",
+      "sha256": "4039b52a05ba88424def7bcf0a2d39bc84e5fd0cbcd530edff70f33b8f41edd6",
+      "bounds": [
+        53,
+        40,
+        138,
+        254
+      ],
+      "visiblePixels": 11784
+    }
+  ],
+  "sheetSha256": "869bbb2c13352cbf233e4becc849d5c25c89eb9225b3657badbe3f742720c895",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

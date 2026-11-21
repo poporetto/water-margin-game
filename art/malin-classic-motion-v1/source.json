@@ -1,0 +1,33 @@
+{
+  "character": "malin",
+  "approved": "../malin-classic-v1",
+  "native": {
+    "front": {
+      "source": "../malin-classic-v1/malin-original.png",
+      "bounds": {
+        "left": 285,
+        "top": 78,
+        "width": 331,
+        "height": 769
+      }
+    },
+    "left": {
+      "source": "../malin-classic-v1/malin-original.png",
+      "bounds": {
+        "left": 759,
+        "top": 77,
+        "width": 299,
+        "height": 770
+      }
+    },
+    "back": {
+      "source": "../malin-classic-v1/malin-original.png",
+      "bounds": {
+        "left": 1157,
+        "top": 78,
+        "width": 333,
+        "height": 770
+      }
+    }
+  }
+}

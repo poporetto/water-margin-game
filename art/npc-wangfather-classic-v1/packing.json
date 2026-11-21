@@ -1,0 +1,43 @@
+{
+  "scale": 0.2571428571428571,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "wangfather",
+      "source": "wangfather-original.png",
+      "bounds": [
+        {
+          "left": 150,
+          "top": 110,
+          "width": 346,
+          "height": 840
+        },
+        {
+          "left": 640,
+          "top": 110,
+          "width": 256,
+          "height": 840
+        },
+        {
+          "left": 1037,
+          "top": 110,
+          "width": 341,
+          "height": 840
+        }
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    }
+  ]
+}

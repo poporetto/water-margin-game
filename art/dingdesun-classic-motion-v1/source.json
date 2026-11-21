@@ -1,0 +1,33 @@
+{
+  "character": "dingdesun",
+  "approved": "../dingdesun-classic-v1",
+  "native": {
+    "front": {
+      "source": "../dingdesun-classic-v1/dingdesun-original.png",
+      "bounds": {
+        "left": 311,
+        "top": 85,
+        "width": 304,
+        "height": 742
+      }
+    },
+    "left": {
+      "source": "../dingdesun-classic-v1/dingdesun-original.png",
+      "bounds": {
+        "left": 776,
+        "top": 85,
+        "width": 232,
+        "height": 742
+      }
+    },
+    "back": {
+      "source": "../dingdesun-classic-v1/dingdesun-original.png",
+      "bounds": {
+        "left": 1158,
+        "top": 85,
+        "width": 305,
+        "height": 742
+      }
+    }
+  }
+}

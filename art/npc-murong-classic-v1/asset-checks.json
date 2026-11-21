@@ -1,0 +1,55 @@
+{
+  "id": "npc-murong",
+  "name": "Prefect Murong",
+  "nativeSource": "murong-original.png",
+  "nativeSha256": "a8455f0b8828d7c5fa7da04f506bad3ef0023f14f4b3d71bc5f23ba2903ef594",
+  "promptSha256": "f13ffb0d13a6262a43eacc2269a49c92af718e104b53f9d590e13abadb173a50",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "murong-front.png",
+      "sha256": "2a70a105a4b3818c9f04ac2be82559a88b140825de9777e64b19e77115680cd1",
+      "bounds": [
+        50,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 13022
+    },
+    {
+      "facing": "left",
+      "file": "murong-left.png",
+      "sha256": "4b0057bcb3854209e8ef67f21185c8d46304238274a6376f2c35abc5fd9c6bb0",
+      "bounds": [
+        67,
+        39,
+        124,
+        254
+      ],
+      "visiblePixels": 9281
+    },
+    {
+      "facing": "back",
+      "file": "murong-back.png",
+      "sha256": "550d4e030b9e7631bf4255d5f774b6dc1d2649aa38b47dcf8aa060d49960b1f5",
+      "bounds": [
+        51,
+        40,
+        140,
+        254
+      ],
+      "visiblePixels": 13083
+    }
+  ],
+  "sheetSha256": "b4c5d902b9ddd697588e34fbc0378bfc889cbda0f9e04c76625c85f958d342bc",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-oldmonk",
+  "name": "Old Monk",
+  "nativeSource": "oldmonk-original.png",
+  "nativeSha256": "33d1c7eb932c40050f7fe4e8f9a089bdb14375d5754fb17565584c8a569c44b7",
+  "promptSha256": "72e84996ef08d7fce1958a421494039db306926b605e806649067368de84c570",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "oldmonk-front.png",
+      "sha256": "6017b4db9adf02bf3be1b696b605bb2b1e98744d2d7fcd6b99c9336c364feb35",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12419
+    },
+    {
+      "facing": "left",
+      "file": "oldmonk-left.png",
+      "sha256": "d692cd3b3b99ddf4341280e0270849e9369ee33d40fe7ac9502c1a389bb5e4ab",
+      "bounds": [
+        67,
+        39,
+        123,
+        254
+      ],
+      "visiblePixels": 9232
+    },
+    {
+      "facing": "back",
+      "file": "oldmonk-back.png",
+      "sha256": "97d12b077be9f39c2f142c757774da7bd68357f8c47d78bf449d0198d8aeaf98",
+      "bounds": [
+        52,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12266
+    }
+  ],
+  "sheetSha256": "584e5b7c3e1786a2febb217dbaaad4817c33470c4f633787340d89a1857c845c",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

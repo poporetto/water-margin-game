@@ -1,0 +1,55 @@
+{
+  "id": "npc-yunge",
+  "name": "Yun Ge",
+  "nativeSource": "yunge-original.png",
+  "nativeSha256": "90135f4cbbcc533c9eb26e041c20ef1f2ec420b59660e1943a846446844ce9d7",
+  "promptSha256": "77e9f9539f60b7963b8b485db0fbbfd7d1e78dd4507b0aedfb7ebb0c77e00dd1",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "yunge-front.png",
+      "sha256": "1ea9008484784f12ab390fc4e3ddb04da2d17298b4f1c61f858c40d3985a26b2",
+      "bounds": [
+        66,
+        85,
+        125,
+        254
+      ],
+      "visiblePixels": 7076
+    },
+    {
+      "facing": "left",
+      "file": "yunge-left.png",
+      "sha256": "17bc0079d4d6847f620ad4e46b2645067c3405cc74c4c51a9b5de619e5f8dae8",
+      "bounds": [
+        66,
+        85,
+        124,
+        254
+      ],
+      "visiblePixels": 6214
+    },
+    {
+      "facing": "back",
+      "file": "yunge-back.png",
+      "sha256": "f6d3cadc1504613de1ef4d4ea197abf4a51f2ebf28f416bd4a87aee2a50a3d7c",
+      "bounds": [
+        64,
+        85,
+        126,
+        254
+      ],
+      "visiblePixels": 6950
+    }
+  ],
+  "sheetSha256": "d10fd3565f8095b770b3e072b8d79ebf2f1add9cc6c37e9b802a0d1ff32eef8c",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

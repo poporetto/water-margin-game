@@ -1,0 +1,43 @@
+{
+  "scale": 0.2930800542740841,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "npc-zhangservant",
+      "source": "npc-zhangservant-original.png",
+      "bounds": [
+        {
+          "left": 312,
+          "top": 77,
+          "width": 285,
+          "height": 737
+        },
+        {
+          "left": 796,
+          "top": 79,
+          "width": 182,
+          "height": 735
+        },
+        {
+          "left": 1185,
+          "top": 77,
+          "width": 282,
+          "height": 737
+        }
+      ],
+      "sourceSize": [
+        1774,
+        887
+      ]
+    }
+  ]
+}

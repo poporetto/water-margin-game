@@ -1,0 +1,42 @@
+{
+  "character": "npc-ligu",
+  "standingPrefix": "ligu",
+  "approved": "../../../npc-ligu-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-ligu-classic-v1/ligu-original.png",
+      "bounds": {
+        "left": 50,
+        "top": 338,
+        "width": 317,
+        "height": 814
+      }
+    },
+    "left": {
+      "source": "../../../npc-ligu-classic-v1/ligu-original.png",
+      "bounds": {
+        "left": 424,
+        "top": 338,
+        "width": 228,
+        "height": 814
+      }
+    },
+    "back": {
+      "source": "../../../npc-ligu-classic-v1/ligu-original.png",
+      "bounds": {
+        "left": 718,
+        "top": 338,
+        "width": 313,
+        "height": 814
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "0973c46d0ed4dd6e02d8b939359feeeffad23e20e68de4eb1fb0fe7dae3cc412",
+    "left": "54fde3aec2985b6b64f3b525b4065ac82d4f70915bb17c07339e583b468534a5",
+    "back": "2a35768b3a841197a00307b9a9af0341c8049da02c31fda602bece0a5774c698"
+  },
+  "standingSheetSHA256": "83c348cd3652049731fabd9ba82883ccf87dcb0b253fcfd929e90c9664efa4f2",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

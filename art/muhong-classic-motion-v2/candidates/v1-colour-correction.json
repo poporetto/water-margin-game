@@ -1,0 +1,36 @@
+{
+  "authorization": "User authorized colour-only correction for entire next20 walking batch, 2026-10-26",
+  "method": "continuous material-specific RGB gains on only rear B; no palette or premultiplication",
+  "sourceMaster": "Native source and walking-master retain pre-colour tuples",
+  "frames": [
+    {
+      "file": "back-2.png",
+      "before": "pre-colour/back-2.png",
+      "beforeSha256": "5fe6ff19fbe96f5072fc2014d2133a22d66a9874a4efdfe871160bdf89780a81",
+      "afterSha256": "cfe7d250f8c76718660a89ddc9b7d422ccbce04e3f169ac5b05462f97637e21b",
+      "beforeSource": "back-B-arm-single-raw.png",
+      "changedPixels": 6263,
+      "transform": {
+        "material": "red robe and gold embroidery/armor",
+        "goldFactors": [
+          0.84,
+          0.85,
+          1.1
+        ],
+        "redFactors": [
+          0.75,
+          0.87,
+          0.75
+        ],
+        "roiY": [
+          95,
+          210
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "nearBlackMaxPreserved": 50,
+        "geometryUnchanged": true
+      }
+    }
+  ]
+}

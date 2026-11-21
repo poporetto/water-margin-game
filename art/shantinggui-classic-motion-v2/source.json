@@ -1,0 +1,47 @@
+{
+  "character": "shantinggui",
+  "approved": "../shantinggui-classic-v1",
+  "native": {
+    "front": {
+      "source": "../shantinggui-classic-v1/shantinggui-original.png",
+      "bounds": {
+        "left": 285,
+        "top": 78,
+        "width": 317,
+        "height": 776
+      }
+    },
+    "left": {
+      "source": "../shantinggui-classic-v1/shantinggui-original.png",
+      "bounds": {
+        "left": 782,
+        "top": 78,
+        "width": 240,
+        "height": 776
+      }
+    },
+    "back": {
+      "source": "../shantinggui-classic-v1/shantinggui-original.png",
+      "bounds": {
+        "left": 1170,
+        "top": 78,
+        "width": 317,
+        "height": 776
+      }
+    }
+  },
+  "frozenNeutrals": {
+    "front": {
+      "file": "../shantinggui-classic-v1/shantinggui-front.png",
+      "sha256": "535af704d3ee9442995043916e02d34551bf43e4ebad03c34ffb5a253c106c61"
+    },
+    "left": {
+      "file": "../shantinggui-classic-v1/shantinggui-left.png",
+      "sha256": "edcf25a86c4c1ae292806888cddebaaa2fab87456caec4ddc7fa87a3575dfa40"
+    },
+    "back": {
+      "file": "../shantinggui-classic-v1/shantinggui-back.png",
+      "sha256": "459db7c79aa88be0672fcb6565913a7daa2fd3136df079015d497fde389f7004"
+    }
+  }
+}

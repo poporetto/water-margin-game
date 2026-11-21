@@ -1,0 +1,66 @@
+{
+  "character": "npc-zhangjiaotou",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-zhangjiaotou-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "f384df0bc9e62b7712440cce4e66376c3429654970c746caed9681912b1065d6"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "bc753ad56e3c1a2b57a12851e6a5bab2e484e5494bf358922f4f3f260f5bede6"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "381a19d8d770a0ede509a733144cea77aa8da2d1acc5b661ef8134a94a0c3f59"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "207ee0d78b32fa48e277893b122bd1602f64ff101e5f0c3ea3b70180df099950"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-zhangjiaotou-walking.png",
+    "sha256": "554cb1836acb12cf1963d361aa6478c70036b9fa5010f5aa3be474e800e8ba74"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-zhangjiaotou-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "backOppositePhaseCorrection": {
+    "prompt": "back-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "back-raw-before-opposite-phase.png"
+  },
+  "rightOppositePhaseCorrection": {
+    "prompt": "right-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-opposite-phase.png"
+  },
+  "backAlphaCleanup": {
+    "prompt": "back-alpha-cleanup-prompt.txt",
+    "preservedPriorRaw": "back-raw-before-alpha-cleanup.png"
+  },
+  "rightRearHeelCorrection": {
+    "prompt": "right-rear-heel-single-prompt.txt",
+    "finalAuthoredPose": "right-rear-heel-single-raw.png",
+    "preservedOriginalStrip": "right-raw-before-rear-heel-composite.png",
+    "compositionScript": "compose-right-opposite.cjs",
+    "compositionReport": "right-rear-heel-composite.json"
+  }
+}

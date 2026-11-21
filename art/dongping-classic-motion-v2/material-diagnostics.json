@@ -1,0 +1,3005 @@
+{
+  "rows": {
+    "front": {
+      "decision": "material correction",
+      "adjustedMaterials": [
+        "head/brown_leather",
+        "head/silver_ivory",
+        "lower/blue",
+        "lower/brown_leather",
+        "lower/dark_neutral",
+        "lower/silver_ivory",
+        "torso/brown_leather",
+        "torso/dark_neutral"
+      ],
+      "reference": "exact directional neutral"
+    },
+    "left": {
+      "decision": "material correction",
+      "adjustedMaterials": [
+        "head/blue",
+        "head/brown_leather",
+        "head/silver_ivory",
+        "lower/blue",
+        "lower/brown_leather",
+        "lower/dark_neutral",
+        "lower/silver_ivory",
+        "torso/brown_leather",
+        "torso/dark_neutral"
+      ],
+      "reference": "exact directional neutral"
+    },
+    "right": {
+      "decision": "material correction",
+      "adjustedMaterials": [
+        "head/blue",
+        "head/brown_leather",
+        "lower/brown_leather",
+        "lower/dark_neutral",
+        "torso/brown_leather"
+      ],
+      "reference": "authored right and exact left neutrals"
+    },
+    "back": {
+      "decision": "material correction",
+      "adjustedMaterials": [
+        "head/blue",
+        "head/dark_neutral",
+        "head/silver_ivory",
+        "lower/blue",
+        "lower/brown_leather",
+        "lower/dark_neutral",
+        "lower/silver_ivory",
+        "torso/brown_leather"
+      ],
+      "reference": "exact directional neutral"
+    }
+  },
+  "frames": {
+    "front-1.png": {
+      "changedPixels": 2416,
+      "materials": {
+        "head/blue": {
+          "pixels": 157,
+          "referencePixels": 105,
+          "beforeL10_50_90": [
+            9.38,
+            15.09,
+            25.0
+          ],
+          "referenceL10_50_90": [
+            10.03,
+            14.87,
+            23.69
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            9.38,
+            15.09,
+            25.0
+          ]
+        },
+        "head/brown_leather": {
+          "pixels": 189,
+          "referencePixels": 149,
+          "beforeL10_50_90": [
+            16.92,
+            52.27,
+            65.67
+          ],
+          "referenceL10_50_90": [
+            25.0,
+            52.68,
+            63.26
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            4.45,
+            0.23,
+            -1.32
+          ],
+          "appliedChromaOffsetAB": [
+            -0.5,
+            -1.31
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            21.37,
+            52.51,
+            64.35
+          ]
+        },
+        "head/dark_neutral": {
+          "pixels": 567,
+          "referencePixels": 582,
+          "beforeL10_50_90": [
+            15.66,
+            36.95,
+            52.64
+          ],
+          "referenceL10_50_90": [
+            14.49,
+            36.2,
+            51.92
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            15.66,
+            36.95,
+            52.64
+          ]
+        },
+        "head/silver_ivory": {
+          "pixels": 1000,
+          "referencePixels": 786,
+          "beforeL10_50_90": [
+            62.4,
+            79.03,
+            93.05
+          ],
+          "referenceL10_50_90": [
+            62.22,
+            75.84,
+            90.39
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            62.4,
+            79.03,
+            93.05
+          ]
+        },
+        "lower/blue": {
+          "pixels": 484,
+          "referencePixels": 544,
+          "beforeL10_50_90": [
+            10.36,
+            24.87,
+            33.01
+          ],
+          "referenceL10_50_90": [
+            10.27,
+            20.53,
+            30.86
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.05,
+            -2.39,
+            -1.18
+          ],
+          "appliedChromaOffsetAB": [
+            -0.02,
+            1.12
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            10.4,
+            22.59,
+            31.79
+          ]
+        },
+        "lower/brown_leather": {
+          "pixels": 104,
+          "referencePixels": 169,
+          "beforeL10_50_90": [
+            20.07,
+            27.62,
+            52.56
+          ],
+          "referenceL10_50_90": [
+            17.38,
+            26.57,
+            54.45
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            20.07,
+            27.62,
+            52.56
+          ]
+        },
+        "lower/dark_neutral": {
+          "pixels": 1300,
+          "referencePixels": 1190,
+          "beforeL10_50_90": [
+            10.03,
+            18.75,
+            38.98
+          ],
+          "referenceL10_50_90": [
+            10.1,
+            18.64,
+            42.75
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0.03,
+            -0.06,
+            2.07
+          ],
+          "appliedChromaOffsetAB": [
+            -0.58,
+            0.16
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            10.03,
+            18.63,
+            40.95
+          ]
+        },
+        "lower/silver_ivory": {
+          "pixels": 641,
+          "referencePixels": 709,
+          "beforeL10_50_90": [
+            65.32,
+            89.87,
+            95.55
+          ],
+          "referenceL10_50_90": [
+            63.0,
+            84.67,
+            91.89
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -1.28,
+            -2.86,
+            -2.01
+          ],
+          "appliedChromaOffsetAB": [
+            0.23,
+            0.7
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            63.87,
+            87.09,
+            93.51
+          ]
+        },
+        "torso/blue": {
+          "pixels": 1638,
+          "referencePixels": 1631,
+          "beforeL10_50_90": [
+            11.09,
+            20.23,
+            30.41
+          ],
+          "referenceL10_50_90": [
+            10.47,
+            19.33,
+            30.29
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            11.09,
+            20.23,
+            30.41
+          ]
+        },
+        "torso/brown_leather": {
+          "pixels": 234,
+          "referencePixels": 191,
+          "beforeL10_50_90": [
+            27.38,
+            56.3,
+            68.41
+          ],
+          "referenceL10_50_90": [
+            22.38,
+            51.7,
+            61.38
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -2.75,
+            -2.53,
+            -3.87
+          ],
+          "appliedChromaOffsetAB": [
+            -2.72,
+            -4.0
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            24.62,
+            53.71,
+            64.5
+          ]
+        },
+        "torso/dark_neutral": {
+          "pixels": 1107,
+          "referencePixels": 1073,
+          "beforeL10_50_90": [
+            15.55,
+            35.43,
+            50.7
+          ],
+          "referenceL10_50_90": [
+            13.97,
+            33.57,
+            50.15
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            15.55,
+            35.43,
+            50.7
+          ]
+        },
+        "torso/silver_ivory": {
+          "pixels": 1483,
+          "referencePixels": 1331,
+          "beforeL10_50_90": [
+            61.82,
+            75.51,
+            94.61
+          ],
+          "referenceL10_50_90": [
+            62.32,
+            76.69,
+            91.99
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            61.82,
+            75.51,
+            94.61
+          ]
+        }
+      },
+      "maskSanity": {
+        "protectedSkinPixels": 770,
+        "exclusiveMaterialLabels": [
+          "blue",
+          "brown_leather",
+          "dark_neutral",
+          "gold_metal",
+          "olive",
+          "protected_skin",
+          "silver_ivory",
+          "unclassified"
+        ],
+        "materialPixelCounts": {
+          "blue": 2279,
+          "brown_leather": 527,
+          "dark_neutral": 2974,
+          "gold_metal": 40,
+          "olive": 25,
+          "protected_skin": 770,
+          "silver_ivory": 3124,
+          "unclassified": 4139
+        },
+        "overlapPixels": 0,
+        "regionDefinition": "fixed canvas y: head 0-95, torso 96-175, lower 176-255"
+      },
+      "baselineSHA256": "06b3a94d1c0a97ed14c71b18f216db01cbab6a667ea991c6280a28efcda0cef7",
+      "outputSHA256": "f25be775a93f198792df3e4ade12e4cd81f88d0aee736e272dc0783e4e74b16c"
+    },
+    "front-2.png": {
+      "changedPixels": 3672,
+      "materials": {
+        "head/blue": {
+          "pixels": 155,
+          "referencePixels": 105,
+          "beforeL10_50_90": [
+            9.24,
+            13.91,
+            25.22
+          ],
+          "referenceL10_50_90": [
+            10.03,
+            14.87,
+            23.69
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            9.24,
+            13.91,
+            25.22
+          ]
+        },
+        "head/brown_leather": {
+          "pixels": 190,
+          "referencePixels": 149,
+          "beforeL10_50_90": [
+            15.8,
+            52.16,
+            64.51
+          ],
+          "referenceL10_50_90": [
+            25.0,
+            52.68,
+            63.26
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            5.06,
+            0.29,
+            -0.69
+          ],
+          "appliedChromaOffsetAB": [
+            -0.54,
+            -0.34
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            20.75,
+            52.38,
+            63.89
+          ]
+        },
+        "head/dark_neutral": {
+          "pixels": 559,
+          "referencePixels": 582,
+          "beforeL10_50_90": [
+            15.37,
+            37.89,
+            52.02
+          ],
+          "referenceL10_50_90": [
+            14.49,
+            36.2,
+            51.92
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            15.37,
+            37.89,
+            52.02
+          ]
+        },
+        "head/silver_ivory": {
+          "pixels": 975,
+          "referencePixels": 786,
+          "beforeL10_50_90": [
+            62.68,
+            79.71,
+            93.37
+          ],
+          "referenceL10_50_90": [
+            62.22,
+            75.84,
+            90.39
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.25,
+            -2.13,
+            -1.64
+          ],
+          "appliedChromaOffsetAB": [
+            0.06,
+            0.33
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            62.39,
+            77.54,
+            91.7
+          ]
+        },
+        "lower/blue": {
+          "pixels": 510,
+          "referencePixels": 544,
+          "beforeL10_50_90": [
+            10.54,
+            25.57,
+            32.64
+          ],
+          "referenceL10_50_90": [
+            10.27,
+            20.53,
+            30.86
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.15,
+            -2.77,
+            -0.98
+          ],
+          "appliedChromaOffsetAB": [
+            0.19,
+            0.3
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            10.54,
+            22.91,
+            31.76
+          ]
+        },
+        "lower/brown_leather": {
+          "pixels": 120,
+          "referencePixels": 169,
+          "beforeL10_50_90": [
+            21.04,
+            26.52,
+            49.99
+          ],
+          "referenceL10_50_90": [
+            17.38,
+            26.57,
+            54.45
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -2.02,
+            0.02,
+            2.45
+          ],
+          "appliedChromaOffsetAB": [
+            0.8,
+            1.51
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            19.01,
+            26.73,
+            52.6
+          ]
+        },
+        "lower/dark_neutral": {
+          "pixels": 1199,
+          "referencePixels": 1190,
+          "beforeL10_50_90": [
+            9.63,
+            18.47,
+            40.35
+          ],
+          "referenceL10_50_90": [
+            10.1,
+            18.64,
+            42.75
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            9.63,
+            18.47,
+            40.35
+          ]
+        },
+        "lower/silver_ivory": {
+          "pixels": 669,
+          "referencePixels": 709,
+          "beforeL10_50_90": [
+            64.77,
+            90.79,
+            95.41
+          ],
+          "referenceL10_50_90": [
+            63.0,
+            84.67,
+            91.89
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.97,
+            -3.37,
+            -1.93
+          ],
+          "appliedChromaOffsetAB": [
+            0.12,
+            0.69
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            63.71,
+            87.32,
+            93.37
+          ]
+        },
+        "torso/blue": {
+          "pixels": 1601,
+          "referencePixels": 1631,
+          "beforeL10_50_90": [
+            10.99,
+            19.37,
+            30.49
+          ],
+          "referenceL10_50_90": [
+            10.47,
+            19.33,
+            30.29
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            10.99,
+            19.37,
+            30.49
+          ]
+        },
+        "torso/brown_leather": {
+          "pixels": 231,
+          "referencePixels": 191,
+          "beforeL10_50_90": [
+            31.45,
+            56.12,
+            68.32
+          ],
+          "referenceL10_50_90": [
+            22.38,
+            51.7,
+            61.38
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -4.99,
+            -2.43,
+            -3.82
+          ],
+          "appliedChromaOffsetAB": [
+            -2.63,
+            -4.0
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            26.6,
+            53.62,
+            64.5
+          ]
+        },
+        "torso/dark_neutral": {
+          "pixels": 1069,
+          "referencePixels": 1073,
+          "beforeL10_50_90": [
+            16.58,
+            37.39,
+            51.87
+          ],
+          "referenceL10_50_90": [
+            13.97,
+            33.57,
+            50.15
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -1.44,
+            -2.1,
+            -0.95
+          ],
+          "appliedChromaOffsetAB": [
+            -0.44,
+            0.1
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            15.04,
+            35.18,
+            50.96
+          ]
+        },
+        "torso/silver_ivory": {
+          "pixels": 1495,
+          "referencePixels": 1331,
+          "beforeL10_50_90": [
+            62.5,
+            75.4,
+            94.95
+          ],
+          "referenceL10_50_90": [
+            62.32,
+            76.69,
+            91.99
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            62.5,
+            75.4,
+            94.95
+          ]
+        }
+      },
+      "maskSanity": {
+        "protectedSkinPixels": 827,
+        "exclusiveMaterialLabels": [
+          "blue",
+          "brown_leather",
+          "dark_neutral",
+          "gold_metal",
+          "olive",
+          "protected_skin",
+          "silver_ivory",
+          "unclassified"
+        ],
+        "materialPixelCounts": {
+          "blue": 2266,
+          "brown_leather": 541,
+          "dark_neutral": 2827,
+          "gold_metal": 30,
+          "olive": 35,
+          "protected_skin": 827,
+          "silver_ivory": 3139,
+          "unclassified": 3965
+        },
+        "overlapPixels": 0,
+        "regionDefinition": "fixed canvas y: head 0-95, torso 96-175, lower 176-255"
+      },
+      "baselineSHA256": "957f41a333b21e77108562d62ec9f05a76c77d65c904da139514b97b679a5c2b",
+      "outputSHA256": "8e9256c4606b8b76f1a7b6d3f88dbf608fc1b70335639166eaa48439ec100033"
+    },
+    "left-1.png": {
+      "changedPixels": 4545,
+      "materials": {
+        "head/blue": {
+          "pixels": 107,
+          "referencePixels": 123,
+          "beforeL10_50_90": [
+            11.43,
+            15.87,
+            22.77
+          ],
+          "referenceL10_50_90": [
+            10.03,
+            17.26,
+            28.29
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.77,
+            0.76,
+            3.04
+          ],
+          "appliedChromaOffsetAB": [
+            0.38,
+            0.17
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            11.03,
+            16.45,
+            25.62
+          ]
+        },
+        "head/brown_leather": {
+          "pixels": 133,
+          "referencePixels": 138,
+          "beforeL10_50_90": [
+            19.4,
+            53.76,
+            65.92
+          ],
+          "referenceL10_50_90": [
+            18.44,
+            49.82,
+            63.34
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.53,
+            -2.17,
+            -1.42
+          ],
+          "appliedChromaOffsetAB": [
+            -0.17,
+            -2.6
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            18.86,
+            51.61,
+            64.41
+          ]
+        },
+        "head/dark_neutral": {
+          "pixels": 665,
+          "referencePixels": 730,
+          "beforeL10_50_90": [
+            17.02,
+            40.09,
+            54.88
+          ],
+          "referenceL10_50_90": [
+            17.72,
+            42.24,
+            54.94
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            17.02,
+            40.09,
+            54.88
+          ]
+        },
+        "head/silver_ivory": {
+          "pixels": 1618,
+          "referencePixels": 1255,
+          "beforeL10_50_90": [
+            62.68,
+            80.57,
+            93.54
+          ],
+          "referenceL10_50_90": [
+            61.62,
+            77.95,
+            89.94
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            62.68,
+            80.57,
+            93.54
+          ]
+        },
+        "lower/blue": {
+          "pixels": 593,
+          "referencePixels": 292,
+          "beforeL10_50_90": [
+            8.94,
+            14.84,
+            29.21
+          ],
+          "referenceL10_50_90": [
+            8.84,
+            14.2,
+            25.03
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.05,
+            -0.35,
+            -2.3
+          ],
+          "appliedChromaOffsetAB": [
+            0.52,
+            -0.69
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            8.94,
+            14.46,
+            26.99
+          ]
+        },
+        "lower/brown_leather": {
+          "pixels": 62,
+          "referencePixels": 132,
+          "beforeL10_50_90": [
+            39.2,
+            47.25,
+            55.65
+          ],
+          "referenceL10_50_90": [
+            18.43,
+            27.1,
+            51.91
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -6.5,
+            -5.5,
+            -2.06
+          ],
+          "appliedChromaOffsetAB": [
+            0.79,
+            0.33
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            32.64,
+            41.71,
+            53.53
+          ]
+        },
+        "lower/dark_neutral": {
+          "pixels": 2117,
+          "referencePixels": 1070,
+          "beforeL10_50_90": [
+            10.47,
+            17.37,
+            35.91
+          ],
+          "referenceL10_50_90": [
+            9.86,
+            19.69,
+            44.63
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.33,
+            1.27,
+            4.79
+          ],
+          "appliedChromaOffsetAB": [
+            -0.64,
+            1.26
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            10.43,
+            18.71,
+            40.83
+          ]
+        },
+        "lower/silver_ivory": {
+          "pixels": 894,
+          "referencePixels": 517,
+          "beforeL10_50_90": [
+            61.44,
+            81.1,
+            96.65
+          ],
+          "referenceL10_50_90": [
+            61.78,
+            78.51,
+            92.59
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0.19,
+            -1.42,
+            -2.23
+          ],
+          "appliedChromaOffsetAB": [
+            -0.34,
+            0.71
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            61.68,
+            79.63,
+            94.44
+          ]
+        },
+        "torso/blue": {
+          "pixels": 1395,
+          "referencePixels": 958,
+          "beforeL10_50_90": [
+            10.81,
+            19.01,
+            29.99
+          ],
+          "referenceL10_50_90": [
+            10.34,
+            18.95,
+            30.13
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            10.81,
+            19.01,
+            29.99
+          ]
+        },
+        "torso/brown_leather": {
+          "pixels": 188,
+          "referencePixels": 144,
+          "beforeL10_50_90": [
+            17.01,
+            51.54,
+            64.41
+          ],
+          "referenceL10_50_90": [
+            25.84,
+            55.02,
+            68.33
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            4.85,
+            1.92,
+            2.16
+          ],
+          "appliedChromaOffsetAB": [
+            -4.0,
+            -4.0
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            21.92,
+            53.44,
+            66.58
+          ]
+        },
+        "torso/dark_neutral": {
+          "pixels": 946,
+          "referencePixels": 699,
+          "beforeL10_50_90": [
+            14.27,
+            36.56,
+            51.91
+          ],
+          "referenceL10_50_90": [
+            14.54,
+            32.3,
+            50.45
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0.14,
+            -2.34,
+            -0.8
+          ],
+          "appliedChromaOffsetAB": [
+            -0.32,
+            0.61
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            14.27,
+            34.3,
+            51.1
+          ]
+        },
+        "torso/silver_ivory": {
+          "pixels": 1270,
+          "referencePixels": 796,
+          "beforeL10_50_90": [
+            61.06,
+            78.68,
+            95.9
+          ],
+          "referenceL10_50_90": [
+            61.02,
+            75.3,
+            93.07
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            61.06,
+            78.68,
+            95.9
+          ]
+        }
+      },
+      "maskSanity": {
+        "protectedSkinPixels": 678,
+        "exclusiveMaterialLabels": [
+          "blue",
+          "brown_leather",
+          "dark_neutral",
+          "olive",
+          "protected_skin",
+          "silver_ivory",
+          "unclassified"
+        ],
+        "materialPixelCounts": {
+          "blue": 2095,
+          "brown_leather": 383,
+          "dark_neutral": 3728,
+          "olive": 51,
+          "protected_skin": 678,
+          "silver_ivory": 3782,
+          "unclassified": 4095
+        },
+        "overlapPixels": 0,
+        "regionDefinition": "fixed canvas y: head 0-95, torso 96-175, lower 176-255"
+      },
+      "baselineSHA256": "a0827b49c52a8d2db7af4c6fbcf38377af73808a1d3eb85074e8ae574e05213b",
+      "outputSHA256": "05e6b961dd2c2e615b8d6106624706a16f0530ff6fda1479785317d3317ea463"
+    },
+    "left-2.png": {
+      "changedPixels": 6231,
+      "materials": {
+        "head/blue": {
+          "pixels": 105,
+          "referencePixels": 123,
+          "beforeL10_50_90": [
+            11.6,
+            17.15,
+            23.88
+          ],
+          "referenceL10_50_90": [
+            10.03,
+            17.26,
+            28.29
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.87,
+            0.06,
+            2.43
+          ],
+          "appliedChromaOffsetAB": [
+            -0.14,
+            -0.02
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            11.12,
+            17.15,
+            26.15
+          ]
+        },
+        "head/brown_leather": {
+          "pixels": 142,
+          "referencePixels": 138,
+          "beforeL10_50_90": [
+            20.41,
+            53.88,
+            66.09
+          ],
+          "referenceL10_50_90": [
+            18.44,
+            49.82,
+            63.34
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -1.08,
+            -2.23,
+            -1.51
+          ],
+          "appliedChromaOffsetAB": [
+            0.54,
+            -1.0
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            19.27,
+            51.72,
+            64.67
+          ]
+        },
+        "head/dark_neutral": {
+          "pixels": 694,
+          "referencePixels": 730,
+          "beforeL10_50_90": [
+            18.35,
+            41.38,
+            55.09
+          ],
+          "referenceL10_50_90": [
+            17.72,
+            42.24,
+            54.94
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            18.35,
+            41.38,
+            55.09
+          ]
+        },
+        "head/silver_ivory": {
+          "pixels": 1571,
+          "referencePixels": 1255,
+          "beforeL10_50_90": [
+            63.72,
+            81.59,
+            93.87
+          ],
+          "referenceL10_50_90": [
+            61.62,
+            77.95,
+            89.94
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -1.15,
+            -2.0,
+            -2.16
+          ],
+          "appliedChromaOffsetAB": [
+            -0.25,
+            -0.03
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            62.49,
+            79.7,
+            91.69
+          ]
+        },
+        "lower/blue": {
+          "pixels": 612,
+          "referencePixels": 292,
+          "beforeL10_50_90": [
+            9.01,
+            15.92,
+            30.29
+          ],
+          "referenceL10_50_90": [
+            8.84,
+            14.2,
+            25.03
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.09,
+            -0.94,
+            -2.89
+          ],
+          "appliedChromaOffsetAB": [
+            0.41,
+            -0.25
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            9.01,
+            15.0,
+            27.29
+          ]
+        },
+        "lower/dark_neutral": {
+          "pixels": 2034,
+          "referencePixels": 1070,
+          "beforeL10_50_90": [
+            10.56,
+            17.4,
+            40.85
+          ],
+          "referenceL10_50_90": [
+            9.86,
+            19.69,
+            44.63
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.38,
+            1.26,
+            2.08
+          ],
+          "appliedChromaOffsetAB": [
+            -0.83,
+            1.2
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            10.52,
+            18.61,
+            42.84
+          ]
+        },
+        "lower/silver_ivory": {
+          "pixels": 961,
+          "referencePixels": 517,
+          "beforeL10_50_90": [
+            62.18,
+            81.73,
+            96.3
+          ],
+          "referenceL10_50_90": [
+            61.78,
+            78.51,
+            92.59
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.22,
+            -1.77,
+            -2.04
+          ],
+          "appliedChromaOffsetAB": [
+            -0.34,
+            0.44
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            62.06,
+            79.91,
+            94.18
+          ]
+        },
+        "torso/blue": {
+          "pixels": 1213,
+          "referencePixels": 958,
+          "beforeL10_50_90": [
+            10.81,
+            19.9,
+            30.86
+          ],
+          "referenceL10_50_90": [
+            10.34,
+            18.95,
+            30.13
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            10.81,
+            19.9,
+            30.86
+          ]
+        },
+        "torso/brown_leather": {
+          "pixels": 176,
+          "referencePixels": 144,
+          "beforeL10_50_90": [
+            21.81,
+            56.18,
+            64.94
+          ],
+          "referenceL10_50_90": [
+            25.84,
+            55.02,
+            68.33
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            2.22,
+            -0.64,
+            1.87
+          ],
+          "appliedChromaOffsetAB": [
+            -4.0,
+            -4.0
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            23.95,
+            55.63,
+            66.75
+          ]
+        },
+        "torso/dark_neutral": {
+          "pixels": 965,
+          "referencePixels": 699,
+          "beforeL10_50_90": [
+            18.06,
+            37.76,
+            52.97
+          ],
+          "referenceL10_50_90": [
+            14.54,
+            32.3,
+            50.45
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -1.94,
+            -3.0,
+            -1.39
+          ],
+          "appliedChromaOffsetAB": [
+            -0.39,
+            0.58
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            16.14,
+            34.78,
+            51.67
+          ]
+        },
+        "torso/silver_ivory": {
+          "pixels": 1086,
+          "referencePixels": 796,
+          "beforeL10_50_90": [
+            60.95,
+            76.97,
+            95.53
+          ],
+          "referenceL10_50_90": [
+            61.02,
+            75.3,
+            93.07
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            60.95,
+            76.97,
+            95.53
+          ]
+        }
+      },
+      "maskSanity": {
+        "protectedSkinPixels": 711,
+        "exclusiveMaterialLabels": [
+          "blue",
+          "brown_leather",
+          "dark_neutral",
+          "olive",
+          "protected_skin",
+          "silver_ivory",
+          "unclassified"
+        ],
+        "materialPixelCounts": {
+          "blue": 1930,
+          "brown_leather": 369,
+          "dark_neutral": 3693,
+          "olive": 60,
+          "protected_skin": 711,
+          "silver_ivory": 3618,
+          "unclassified": 3982
+        },
+        "overlapPixels": 0,
+        "regionDefinition": "fixed canvas y: head 0-95, torso 96-175, lower 176-255"
+      },
+      "baselineSHA256": "4fb4d03bbfa4ddb5ca077e4cefcb240db18041276a7a0eedd8b23fc38dc910e1",
+      "outputSHA256": "9d6bf0360e0d0fb4eff8245251047fe2b93ab2e2da108dc23673dc815832d36d"
+    },
+    "right-1.png": {
+      "changedPixels": 1692,
+      "materials": {
+        "head/blue": {
+          "pixels": 78,
+          "referencePixels": 196,
+          "beforeL10_50_90": [
+            10.56,
+            17.62,
+            26.68
+          ],
+          "referenceL10_50_90": [
+            9.92,
+            17.6,
+            28.37
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            10.56,
+            17.62,
+            26.68
+          ]
+        },
+        "head/brown_leather": {
+          "pixels": 136,
+          "referencePixels": 274,
+          "beforeL10_50_90": [
+            16.91,
+            50.61,
+            64.8
+          ],
+          "referenceL10_50_90": [
+            18.16,
+            49.37,
+            62.04
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            16.91,
+            50.61,
+            64.8
+          ]
+        },
+        "head/dark_neutral": {
+          "pixels": 627,
+          "referencePixels": 1341,
+          "beforeL10_50_90": [
+            17.34,
+            39.96,
+            53.37
+          ],
+          "referenceL10_50_90": [
+            17.2,
+            40.11,
+            54.7
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            17.34,
+            39.96,
+            53.37
+          ]
+        },
+        "head/silver_ivory": {
+          "pixels": 1463,
+          "referencePixels": 2613,
+          "beforeL10_50_90": [
+            62.48,
+            78.86,
+            89.4
+          ],
+          "referenceL10_50_90": [
+            61.91,
+            78.73,
+            89.78
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            62.48,
+            78.86,
+            89.4
+          ]
+        },
+        "lower/blue": {
+          "pixels": 415,
+          "referencePixels": 627,
+          "beforeL10_50_90": [
+            9.44,
+            14.88,
+            27.91
+          ],
+          "referenceL10_50_90": [
+            9.1,
+            14.42,
+            26.68
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            9.44,
+            14.88,
+            27.91
+          ]
+        },
+        "lower/brown_leather": {
+          "pixels": 121,
+          "referencePixels": 246,
+          "beforeL10_50_90": [
+            20.04,
+            23.56,
+            28.72
+          ],
+          "referenceL10_50_90": [
+            19.31,
+            27.3,
+            56.03
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.4,
+            2.06,
+            6.5
+          ],
+          "appliedChromaOffsetAB": [
+            0.19,
+            0.47
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            19.55,
+            25.46,
+            35.31
+          ]
+        },
+        "lower/dark_neutral": {
+          "pixels": 1936,
+          "referencePixels": 2324,
+          "beforeL10_50_90": [
+            10.72,
+            17.59,
+            40.76
+          ],
+          "referenceL10_50_90": [
+            10.18,
+            19.09,
+            44.68
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.3,
+            0.83,
+            2.15
+          ],
+          "appliedChromaOffsetAB": [
+            -0.05,
+            0.32
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            10.72,
+            18.49,
+            42.81
+          ]
+        },
+        "lower/silver_ivory": {
+          "pixels": 943,
+          "referencePixels": 1147,
+          "beforeL10_50_90": [
+            61.67,
+            77.99,
+            93.58
+          ],
+          "referenceL10_50_90": [
+            62.04,
+            77.05,
+            93.18
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            61.67,
+            77.99,
+            93.58
+          ]
+        },
+        "torso/blue": {
+          "pixels": 1187,
+          "referencePixels": 1973,
+          "beforeL10_50_90": [
+            11.09,
+            19.34,
+            29.28
+          ],
+          "referenceL10_50_90": [
+            10.82,
+            19.45,
+            29.74
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            11.09,
+            19.34,
+            29.28
+          ]
+        },
+        "torso/brown_leather": {
+          "pixels": 176,
+          "referencePixels": 322,
+          "beforeL10_50_90": [
+            19.74,
+            52.78,
+            62.59
+          ],
+          "referenceL10_50_90": [
+            28.39,
+            58.73,
+            81.13
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            4.76,
+            3.27,
+            6.5
+          ],
+          "appliedChromaOffsetAB": [
+            -4.0,
+            -2.94
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            24.42,
+            56.06,
+            69.01
+          ]
+        },
+        "torso/dark_neutral": {
+          "pixels": 982,
+          "referencePixels": 1480,
+          "beforeL10_50_90": [
+            15.47,
+            33.82,
+            51.94
+          ],
+          "referenceL10_50_90": [
+            16.18,
+            34.05,
+            51.64
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            15.47,
+            33.82,
+            51.94
+          ]
+        },
+        "torso/silver_ivory": {
+          "pixels": 1105,
+          "referencePixels": 1725,
+          "beforeL10_50_90": [
+            61.38,
+            73.88,
+            91.81
+          ],
+          "referenceL10_50_90": [
+            60.87,
+            74.7,
+            92.64
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            61.38,
+            73.88,
+            91.81
+          ]
+        }
+      },
+      "maskSanity": {
+        "protectedSkinPixels": 510,
+        "exclusiveMaterialLabels": [
+          "blue",
+          "brown_leather",
+          "dark_neutral",
+          "gold_metal",
+          "olive",
+          "protected_skin",
+          "silver_ivory",
+          "unclassified"
+        ],
+        "materialPixelCounts": {
+          "blue": 1680,
+          "brown_leather": 433,
+          "dark_neutral": 3545,
+          "gold_metal": 1,
+          "olive": 29,
+          "protected_skin": 510,
+          "silver_ivory": 3511,
+          "unclassified": 3681
+        },
+        "overlapPixels": 0,
+        "regionDefinition": "fixed canvas y: head 0-95, torso 96-175, lower 176-255"
+      },
+      "baselineSHA256": "742342896572dae7bcdfb57fc6cae9dd32228961bc252d32c32fbe53b5746c2e",
+      "outputSHA256": "d4d8f54faec7f5ac2626f7d7425f3379e34c21a5ac8ab01e832b87b5e0acedec"
+    },
+    "right-2.png": {
+      "changedPixels": 2064,
+      "materials": {
+        "head/blue": {
+          "pixels": 68,
+          "referencePixels": 196,
+          "beforeL10_50_90": [
+            11.7,
+            17.3,
+            24.52
+          ],
+          "referenceL10_50_90": [
+            9.92,
+            17.6,
+            28.37
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.98,
+            0.17,
+            2.12
+          ],
+          "appliedChromaOffsetAB": [
+            0.38,
+            -0.71
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            11.23,
+            17.35,
+            26.56
+          ]
+        },
+        "head/brown_leather": {
+          "pixels": 154,
+          "referencePixels": 274,
+          "beforeL10_50_90": [
+            25.81,
+            52.74,
+            65.83
+          ],
+          "referenceL10_50_90": [
+            18.16,
+            49.37,
+            62.04
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -4.21,
+            -1.85,
+            -2.09
+          ],
+          "appliedChromaOffsetAB": [
+            0.04,
+            -2.3
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            21.68,
+            50.78,
+            63.81
+          ]
+        },
+        "head/dark_neutral": {
+          "pixels": 647,
+          "referencePixels": 1341,
+          "beforeL10_50_90": [
+            15.12,
+            40.58,
+            54.83
+          ],
+          "referenceL10_50_90": [
+            17.2,
+            40.11,
+            54.7
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            15.12,
+            40.58,
+            54.83
+          ]
+        },
+        "head/silver_ivory": {
+          "pixels": 1445,
+          "referencePixels": 2613,
+          "beforeL10_50_90": [
+            63.3,
+            79.97,
+            89.78
+          ],
+          "referenceL10_50_90": [
+            61.91,
+            78.73,
+            89.78
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            63.3,
+            79.97,
+            89.78
+          ]
+        },
+        "lower/blue": {
+          "pixels": 415,
+          "referencePixels": 627,
+          "beforeL10_50_90": [
+            9.36,
+            15.34,
+            28.24
+          ],
+          "referenceL10_50_90": [
+            9.1,
+            14.42,
+            26.68
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            9.36,
+            15.34,
+            28.24
+          ]
+        },
+        "lower/brown_leather": {
+          "pixels": 136,
+          "referencePixels": 246,
+          "beforeL10_50_90": [
+            19.42,
+            23.84,
+            52.09
+          ],
+          "referenceL10_50_90": [
+            19.31,
+            27.3,
+            56.03
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.06,
+            1.91,
+            2.17
+          ],
+          "appliedChromaOffsetAB": [
+            0.21,
+            0.63
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            19.39,
+            25.71,
+            54.12
+          ]
+        },
+        "lower/dark_neutral": {
+          "pixels": 2026,
+          "referencePixels": 2324,
+          "beforeL10_50_90": [
+            10.65,
+            17.24,
+            38.93
+          ],
+          "referenceL10_50_90": [
+            10.18,
+            19.09,
+            44.68
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.25,
+            1.02,
+            3.16
+          ],
+          "appliedChromaOffsetAB": [
+            -0.03,
+            0.48
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            10.65,
+            18.14,
+            42.2
+          ]
+        },
+        "lower/silver_ivory": {
+          "pixels": 799,
+          "referencePixels": 1147,
+          "beforeL10_50_90": [
+            62.77,
+            77.69,
+            93.86
+          ],
+          "referenceL10_50_90": [
+            62.04,
+            77.05,
+            93.18
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            62.77,
+            77.69,
+            93.86
+          ]
+        },
+        "torso/blue": {
+          "pixels": 1176,
+          "referencePixels": 1973,
+          "beforeL10_50_90": [
+            10.48,
+            18.75,
+            29.52
+          ],
+          "referenceL10_50_90": [
+            10.82,
+            19.45,
+            29.74
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            10.48,
+            18.75,
+            29.52
+          ]
+        },
+        "torso/brown_leather": {
+          "pixels": 191,
+          "referencePixels": 322,
+          "beforeL10_50_90": [
+            22.72,
+            52.23,
+            61.76
+          ],
+          "referenceL10_50_90": [
+            28.39,
+            58.73,
+            81.13
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            3.12,
+            3.58,
+            6.5
+          ],
+          "appliedChromaOffsetAB": [
+            -4.0,
+            -1.79
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            25.78,
+            55.87,
+            68.26
+          ]
+        },
+        "torso/dark_neutral": {
+          "pixels": 1007,
+          "referencePixels": 1480,
+          "beforeL10_50_90": [
+            16.53,
+            35.03,
+            52.29
+          ],
+          "referenceL10_50_90": [
+            16.18,
+            34.05,
+            51.64
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            16.53,
+            35.03,
+            52.29
+          ]
+        },
+        "torso/silver_ivory": {
+          "pixels": 1024,
+          "referencePixels": 1725,
+          "beforeL10_50_90": [
+            60.45,
+            73.89,
+            92.31
+          ],
+          "referenceL10_50_90": [
+            60.87,
+            74.7,
+            92.64
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            60.45,
+            73.89,
+            92.31
+          ]
+        }
+      },
+      "maskSanity": {
+        "protectedSkinPixels": 480,
+        "exclusiveMaterialLabels": [
+          "blue",
+          "brown_leather",
+          "dark_neutral",
+          "olive",
+          "protected_skin",
+          "silver_ivory",
+          "unclassified"
+        ],
+        "materialPixelCounts": {
+          "blue": 1659,
+          "brown_leather": 481,
+          "dark_neutral": 3680,
+          "olive": 24,
+          "protected_skin": 480,
+          "silver_ivory": 3268,
+          "unclassified": 3788
+        },
+        "overlapPixels": 0,
+        "regionDefinition": "fixed canvas y: head 0-95, torso 96-175, lower 176-255"
+      },
+      "baselineSHA256": "d435adec28450a02d733e29a0d2e069acc574d4dd36f40f6888306999d7c5e03",
+      "outputSHA256": "93662362aa706d08f8eb8eca9e4cf66ad798900864bf423754647b672485424a"
+    },
+    "back-1.png": {
+      "changedPixels": 3416,
+      "materials": {
+        "head/blue": {
+          "pixels": 176,
+          "referencePixels": 103,
+          "beforeL10_50_90": [
+            14.06,
+            22.38,
+            33.0
+          ],
+          "referenceL10_50_90": [
+            11.71,
+            19.29,
+            28.39
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -1.29,
+            -1.7,
+            -2.54
+          ],
+          "appliedChromaOffsetAB": [
+            -2.04,
+            4.0
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            13.04,
+            20.73,
+            30.51
+          ]
+        },
+        "head/dark_neutral": {
+          "pixels": 506,
+          "referencePixels": 582,
+          "beforeL10_50_90": [
+            15.99,
+            41.83,
+            54.87
+          ],
+          "referenceL10_50_90": [
+            25.02,
+            44.38,
+            54.24
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            4.97,
+            1.4,
+            -0.34
+          ],
+          "appliedChromaOffsetAB": [
+            -0.41,
+            0.6
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            21.04,
+            43.31,
+            54.45
+          ]
+        },
+        "head/silver_ivory": {
+          "pixels": 1717,
+          "referencePixels": 1552,
+          "beforeL10_50_90": [
+            66.27,
+            86.58,
+            92.01
+          ],
+          "referenceL10_50_90": [
+            65.08,
+            83.18,
+            90.22
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            66.27,
+            86.58,
+            92.01
+          ]
+        },
+        "lower/blue": {
+          "pixels": 570,
+          "referencePixels": 582,
+          "beforeL10_50_90": [
+            12.48,
+            25.63,
+            34.07
+          ],
+          "referenceL10_50_90": [
+            11.03,
+            19.73,
+            31.21
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.8,
+            -3.25,
+            -1.57
+          ],
+          "appliedChromaOffsetAB": [
+            0.01,
+            2.01
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            12.03,
+            22.51,
+            32.51
+          ]
+        },
+        "lower/brown_leather": {
+          "pixels": 139,
+          "referencePixels": 154,
+          "beforeL10_50_90": [
+            18.74,
+            23.64,
+            32.95
+          ],
+          "referenceL10_50_90": [
+            19.9,
+            25.99,
+            53.92
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0.64,
+            1.29,
+            6.5
+          ],
+          "appliedChromaOffsetAB": [
+            0.88,
+            0.99
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            19.45,
+            24.9,
+            38.98
+          ]
+        },
+        "lower/dark_neutral": {
+          "pixels": 1505,
+          "referencePixels": 1174,
+          "beforeL10_50_90": [
+            9.71,
+            17.14,
+            35.14
+          ],
+          "referenceL10_50_90": [
+            10.03,
+            19.66,
+            42.78
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0.17,
+            1.39,
+            4.2
+          ],
+          "appliedChromaOffsetAB": [
+            -0.31,
+            0.11
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            9.71,
+            18.54,
+            39.33
+          ]
+        },
+        "lower/silver_ivory": {
+          "pixels": 706,
+          "referencePixels": 749,
+          "beforeL10_50_90": [
+            63.84,
+            91.58,
+            95.63
+          ],
+          "referenceL10_50_90": [
+            62.61,
+            83.0,
+            92.24
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.68,
+            -4.72,
+            -1.86
+          ],
+          "appliedChromaOffsetAB": [
+            0.31,
+            -0.13
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            63.17,
+            86.99,
+            93.64
+          ]
+        },
+        "torso/blue": {
+          "pixels": 1604,
+          "referencePixels": 1394,
+          "beforeL10_50_90": [
+            11.32,
+            19.92,
+            32.63
+          ],
+          "referenceL10_50_90": [
+            10.78,
+            19.62,
+            30.67
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            11.32,
+            19.92,
+            32.63
+          ]
+        },
+        "torso/brown_leather": {
+          "pixels": 148,
+          "referencePixels": 196,
+          "beforeL10_50_90": [
+            22.45,
+            55.01,
+            66.64
+          ],
+          "referenceL10_50_90": [
+            25.46,
+            55.06,
+            63.19
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            1.66,
+            0.03,
+            -1.9
+          ],
+          "appliedChromaOffsetAB": [
+            -1.98,
+            -4.0
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            24.09,
+            54.92,
+            64.85
+          ]
+        },
+        "torso/dark_neutral": {
+          "pixels": 1260,
+          "referencePixels": 1160,
+          "beforeL10_50_90": [
+            17.78,
+            37.1,
+            52.59
+          ],
+          "referenceL10_50_90": [
+            15.22,
+            34.49,
+            52.82
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            17.78,
+            37.1,
+            52.59
+          ]
+        },
+        "torso/silver_ivory": {
+          "pixels": 1880,
+          "referencePixels": 1508,
+          "beforeL10_50_90": [
+            61.4,
+            77.0,
+            93.02
+          ],
+          "referenceL10_50_90": [
+            61.1,
+            73.72,
+            89.85
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            61.4,
+            77.0,
+            93.02
+          ]
+        }
+      },
+      "maskSanity": {
+        "protectedSkinPixels": 212,
+        "exclusiveMaterialLabels": [
+          "blue",
+          "brown_leather",
+          "dark_neutral",
+          "olive",
+          "protected_skin",
+          "silver_ivory",
+          "unclassified"
+        ],
+        "materialPixelCounts": {
+          "blue": 2350,
+          "brown_leather": 304,
+          "dark_neutral": 3271,
+          "olive": 92,
+          "protected_skin": 212,
+          "silver_ivory": 4303,
+          "unclassified": 3637
+        },
+        "overlapPixels": 0,
+        "regionDefinition": "fixed canvas y: head 0-95, torso 96-175, lower 176-255"
+      },
+      "baselineSHA256": "998c7096854ae88cd7eee94592047de17237d534145a80d1f7681633b7691ad7",
+      "outputSHA256": "356533b401bd50a70b374bb7c3885a316c4993dd060b1274b4e65062a3297691"
+    },
+    "back-2.png": {
+      "changedPixels": 4916,
+      "materials": {
+        "head/blue": {
+          "pixels": 159,
+          "referencePixels": 103,
+          "beforeL10_50_90": [
+            11.99,
+            21.64,
+            32.57
+          ],
+          "referenceL10_50_90": [
+            11.71,
+            19.29,
+            28.39
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.15,
+            -1.29,
+            -2.3
+          ],
+          "appliedChromaOffsetAB": [
+            -1.69,
+            4.0
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            11.88,
+            20.5,
+            30.17
+          ]
+        },
+        "head/dark_neutral": {
+          "pixels": 518,
+          "referencePixels": 582,
+          "beforeL10_50_90": [
+            20.7,
+            42.81,
+            55.09
+          ],
+          "referenceL10_50_90": [
+            25.02,
+            44.38,
+            54.24
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            2.38,
+            0.86,
+            -0.47
+          ],
+          "appliedChromaOffsetAB": [
+            -0.39,
+            0.4
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            22.98,
+            43.6,
+            54.58
+          ]
+        },
+        "head/silver_ivory": {
+          "pixels": 1588,
+          "referencePixels": 1552,
+          "beforeL10_50_90": [
+            68.22,
+            87.47,
+            91.82
+          ],
+          "referenceL10_50_90": [
+            65.08,
+            83.18,
+            90.22
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -1.73,
+            -2.36,
+            -0.88
+          ],
+          "appliedChromaOffsetAB": [
+            -0.01,
+            -0.31
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            66.37,
+            85.01,
+            91.04
+          ]
+        },
+        "lower/blue": {
+          "pixels": 559,
+          "referencePixels": 582,
+          "beforeL10_50_90": [
+            12.02,
+            24.1,
+            33.65
+          ],
+          "referenceL10_50_90": [
+            11.03,
+            19.73,
+            31.21
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -0.54,
+            -2.4,
+            -1.34
+          ],
+          "appliedChromaOffsetAB": [
+            -0.16,
+            1.98
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            11.62,
+            21.83,
+            32.37
+          ]
+        },
+        "lower/brown_leather": {
+          "pixels": 125,
+          "referencePixels": 154,
+          "beforeL10_50_90": [
+            18.2,
+            22.77,
+            40.92
+          ],
+          "referenceL10_50_90": [
+            19.9,
+            25.99,
+            53.92
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0.93,
+            1.77,
+            6.5
+          ],
+          "appliedChromaOffsetAB": [
+            1.04,
+            1.11
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            19.05,
+            24.48,
+            47.37
+          ]
+        },
+        "lower/dark_neutral": {
+          "pixels": 1480,
+          "referencePixels": 1174,
+          "beforeL10_50_90": [
+            9.81,
+            17.19,
+            37.98
+          ],
+          "referenceL10_50_90": [
+            10.03,
+            19.66,
+            42.78
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0.12,
+            1.36,
+            2.64
+          ],
+          "appliedChromaOffsetAB": [
+            -0.33,
+            0.25
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            9.81,
+            18.56,
+            40.49
+          ]
+        },
+        "lower/silver_ivory": {
+          "pixels": 707,
+          "referencePixels": 749,
+          "beforeL10_50_90": [
+            64.53,
+            90.34,
+            95.18
+          ],
+          "referenceL10_50_90": [
+            62.61,
+            83.0,
+            92.24
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -1.06,
+            -4.04,
+            -1.62
+          ],
+          "appliedChromaOffsetAB": [
+            0.31,
+            0.05
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            63.49,
+            86.19,
+            93.51
+          ]
+        },
+        "torso/blue": {
+          "pixels": 1584,
+          "referencePixels": 1394,
+          "beforeL10_50_90": [
+            11.1,
+            19.41,
+            31.81
+          ],
+          "referenceL10_50_90": [
+            10.78,
+            19.62,
+            30.67
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            11.1,
+            19.41,
+            31.81
+          ]
+        },
+        "torso/brown_leather": {
+          "pixels": 177,
+          "referencePixels": 196,
+          "beforeL10_50_90": [
+            31.95,
+            56.11,
+            67.68
+          ],
+          "referenceL10_50_90": [
+            25.46,
+            55.06,
+            63.19
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            -3.57,
+            -0.57,
+            -2.47
+          ],
+          "appliedChromaOffsetAB": [
+            -1.92,
+            -4.0
+          ],
+          "status": "adjusted",
+          "afterL10_50_90": [
+            28.34,
+            55.52,
+            65.19
+          ]
+        },
+        "torso/dark_neutral": {
+          "pixels": 1327,
+          "referencePixels": 1160,
+          "beforeL10_50_90": [
+            16.52,
+            36.7,
+            52.43
+          ],
+          "referenceL10_50_90": [
+            15.22,
+            34.49,
+            52.82
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            16.52,
+            36.7,
+            52.43
+          ]
+        },
+        "torso/silver_ivory": {
+          "pixels": 1762,
+          "referencePixels": 1508,
+          "beforeL10_50_90": [
+            62.32,
+            74.8,
+            92.26
+          ],
+          "referenceL10_50_90": [
+            61.1,
+            73.72,
+            89.85
+          ],
+          "appliedLightnessOffsets10_50_90": [
+            0,
+            0,
+            0
+          ],
+          "appliedChromaOffsetAB": [
+            0,
+            0
+          ],
+          "status": "already matched",
+          "afterL10_50_90": [
+            62.32,
+            74.8,
+            92.26
+          ]
+        }
+      },
+      "maskSanity": {
+        "protectedSkinPixels": 223,
+        "exclusiveMaterialLabels": [
+          "blue",
+          "brown_leather",
+          "dark_neutral",
+          "gold_metal",
+          "olive",
+          "protected_skin",
+          "silver_ivory",
+          "unclassified"
+        ],
+        "materialPixelCounts": {
+          "blue": 2302,
+          "brown_leather": 321,
+          "dark_neutral": 3325,
+          "gold_metal": 2,
+          "olive": 113,
+          "protected_skin": 223,
+          "silver_ivory": 4057,
+          "unclassified": 3614
+        },
+        "overlapPixels": 0,
+        "regionDefinition": "fixed canvas y: head 0-95, torso 96-175, lower 176-255"
+      },
+      "baselineSHA256": "8b28205ee58a4b9bec1616480b20b83342c8fd8be796d77ce9be3eaa4a280950",
+      "outputSHA256": "31987d69395d43d3586c03185eecac13234f4fba73bb0f14bbe23ad920766924"
+    }
+  }
+}

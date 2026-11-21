@@ -1,0 +1,39 @@
+{
+  "character": "shixiu",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "reviewed",
+      "sha256": "7f5daca3e1c14015e812c54401568f23a473488534bb077b2a7c705748910ddd"
+    },
+    "left": {
+      "status": "reviewed",
+      "sha256": "9f4bca47b5a554bf2cbdbf364effdce4a5bede6b5b3db9eaba086f278b13a738"
+    },
+    "right": {
+      "status": "reviewed",
+      "sha256": "7d0c2fae6165ac0b7f9298287a8ba3ae13208c52125ff921ca8f85052657ab6e"
+    },
+    "back": {
+      "status": "reviewed",
+      "sha256": "a2545c1a2f9d862df4e1586cf59365f159cc706eef4959c15b9f4a7ae7d1fc16"
+    }
+  },
+  "visualQA": {
+    "native": true,
+    "packed": true,
+    "directions": [
+      "front",
+      "left",
+      "right",
+      "back"
+    ],
+    "checks": [
+      "opposing arm and leg phases",
+      "same identity and head/body proportions",
+      "original material hue and luminance family",
+      "visible alpha clean and silhouettes unclipped",
+      "exact original front/left/back neutral PNGs"
+    ]
+  }
+}

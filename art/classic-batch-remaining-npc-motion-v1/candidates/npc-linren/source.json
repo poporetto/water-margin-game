@@ -1,0 +1,42 @@
+{
+  "character": "npc-linren",
+  "standingPrefix": "linren",
+  "approved": "../../../npc-linren-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-linren-classic-v1/linren-original.png",
+      "bounds": {
+        "left": 78,
+        "top": 92,
+        "width": 395,
+        "height": 921
+      }
+    },
+    "left": {
+      "source": "../../../npc-linren-classic-v1/linren-original.png",
+      "bounds": {
+        "left": 592,
+        "top": 94,
+        "width": 261,
+        "height": 919
+      }
+    },
+    "back": {
+      "source": "../../../npc-linren-classic-v1/linren-original.png",
+      "bounds": {
+        "left": 977,
+        "top": 94,
+        "width": 392,
+        "height": 919
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "386f565da606c4b915612df08915ca461ca8273b0d5b053fbf6ae920d6fb8192",
+    "left": "96d7d4e2d2bab809776cf3653792d950140f5924881c00448b92943f7f662cd7",
+    "back": "4561816afbb8e0e8d2076caac1ce80dff68282de38b9b294575b1379dde56e01"
+  },
+  "standingSheetSHA256": "8588b2275a5cd67cd67b52db86c4988cc4dcbe16b037617aeb5c0264813c73c5",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

@@ -1,0 +1,23 @@
+{
+  "character": "xiebao",
+  "method": "built-in imagegen",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a171e8-bcd9-72b2-beaa-c80ed99935cd/exec-98b26955-f360-49f7-a989-7b1e95f55771.png",
+  "status": "review-ready",
+  "standingOnly": true,
+  "name": "Xie Bao",
+  "nativeSource": "xiebao-original.png",
+  "selectedPrompt": "prompt-v1.txt",
+  "portrait": "assets/portraits/xiebao-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "visualQA": {
+    "nativeAndPacked": true,
+    "frontFaceForward": true,
+    "leftProfileBackChecked": true,
+    "identityCostumeBuildChecked": true,
+    "originalHeadProportionsChecked": true,
+    "cleanAlphaNoHaze": true,
+    "standingOnly": true,
+    "parentPackedAndGameBackgroundPassed": true
+  },
+  "packing": "One native nearest sampling of coordinate indices, then byte-exact source RGBA copying; no palette reduction"
+}

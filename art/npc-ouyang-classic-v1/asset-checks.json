@@ -1,0 +1,55 @@
+{
+  "id": "npc-ouyang",
+  "name": "Ouyang, Envoy of Liao",
+  "nativeSource": "ouyang-original.png",
+  "nativeSha256": "b6d73d65181319bf80dc2e1e87edc203c8a331099308c374fffbff234bc2c8cb",
+  "promptSha256": "78e41c10e797c4b29765cfedbe8ab5146563c252920624cafe438a5c08b909c2",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "ouyang-front.png",
+      "sha256": "606b9c73d5e6938a1c97fc3e65a43f6c9168fae07f149405a3621275e81e6228",
+      "bounds": [
+        50,
+        32,
+        141,
+        254
+      ],
+      "visiblePixels": 13927
+    },
+    {
+      "facing": "left",
+      "file": "ouyang-left.png",
+      "sha256": "8d15cda6eeff1cd870df358653231d2e7c67c51baea5ea1755b692b714c44e69",
+      "bounds": [
+        64,
+        32,
+        127,
+        254
+      ],
+      "visiblePixels": 10354
+    },
+    {
+      "facing": "back",
+      "file": "ouyang-back.png",
+      "sha256": "c7e153f017abc798341e894be77d3306a5358803e7a458900cd5ad14c5f47469",
+      "bounds": [
+        50,
+        32,
+        141,
+        254
+      ],
+      "visiblePixels": 13851
+    }
+  ],
+  "sheetSha256": "2d806d423a1c656b2e93ff2e67924ca7ed1aba8be140b9e19b056b68ebc37373",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

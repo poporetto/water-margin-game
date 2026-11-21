@@ -1,0 +1,55 @@
+{
+  "id": "npc-caijiu",
+  "name": "Prefect Cai Jiu",
+  "nativeSource": "caijiu-original.png",
+  "nativeSha256": "429e51c6b8afdfc1b93a0607ee457d0c18d509bd73455afb2c20e237c4111d78",
+  "promptSha256": "fc129375dc5d7b32c32d1504c2541b1742faa9bfd5f66a7442d46db4797fd702",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "caijiu-front.png",
+      "sha256": "e9f9ac6962df6a3ac1571ac48b572fed6c3190b1deb8c5ba27aaaaf99e310ca4",
+      "bounds": [
+        45,
+        39,
+        145,
+        254
+      ],
+      "visiblePixels": 14520
+    },
+    {
+      "facing": "left",
+      "file": "caijiu-left.png",
+      "sha256": "8b790f77310c7233b668e5f7bd6d2cc2beaf2cb900a5969203b1e5a5cbbafdc8",
+      "bounds": [
+        60,
+        39,
+        130,
+        254
+      ],
+      "visiblePixels": 10741
+    },
+    {
+      "facing": "back",
+      "file": "caijiu-back.png",
+      "sha256": "09342fb535f737615dc5c1263ccce0ae1fc2d78dddffbb1130625447c3d600d5",
+      "bounds": [
+        45,
+        39,
+        145,
+        254
+      ],
+      "visiblePixels": 14506
+    }
+  ],
+  "sheetSha256": "026e079af7f3405f93c8b35fd913594eb76366c6400ebe99e797123e8f4cedf1",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

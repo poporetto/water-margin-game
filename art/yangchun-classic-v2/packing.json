@@ -1,0 +1,48 @@
+{
+  "scale": 0.29726205997392435,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "yangchun",
+      "source": "yangchun-original.png",
+      "bounds": [
+        {
+          "left": 250,
+          "top": 76,
+          "width": 362,
+          "height": 770
+        },
+        {
+          "left": 781,
+          "top": 76,
+          "width": 280,
+          "height": 770
+        },
+        {
+          "left": 1165,
+          "top": 78,
+          "width": 354,
+          "height": 768
+        }
+      ],
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "directionSources": {
+        "front": "yangchun-original.png",
+        "left": "../yangchun-classic-v1/yangchun-original.png",
+        "back": "../yangchun-classic-v1/yangchun-original.png"
+      }
+    }
+  ]
+}

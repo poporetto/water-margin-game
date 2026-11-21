@@ -1,0 +1,117 @@
+{
+  "character": "npc-daoistA",
+  "status": "user-approved-standing-views",
+  "comparisonRows": [
+    "unchanged approved original",
+    "new imagegen transparent cutout proposal"
+  ],
+  "columns": [
+    "front",
+    "left",
+    "back"
+  ],
+  "standingSourcesUnchanged": true,
+  "walkingReview": "../npc-daoistA-classic-motion-v2/npc-daoistA-walking.png",
+  "rejectedFirstAttempt": {
+    "prompt": "prompt.txt",
+    "raw": "triptych-raw.png",
+    "reason": "Full-triptych edit retained the tinted alpha haze."
+  },
+  "comparisonFiles": [
+    "game-comparison.png",
+    "detail-comparison.png"
+  ],
+  "processing": "Nearest sample from new native imagegen cutouts into 192x256 RGBA; no palette reduction; no edits to approved assets",
+  "directions": [
+    {
+      "direction": "front",
+      "promptFile": "front-cutout-prompt.txt",
+      "rawFile": "front-cutout-raw.png",
+      "rawSize": [
+        806,
+        1951
+      ],
+      "rawBounds": {
+        "left": 67,
+        "top": 68,
+        "width": 673,
+        "height": 1804
+      },
+      "proposalFile": "front-proposal.png",
+      "proposalSize": [
+        192,
+        256
+      ],
+      "figureSize": [
+        80,
+        215
+      ],
+      "figureOrigin": [
+        56,
+        40
+      ],
+      "originalFile": "../npc-daoistA-classic-v1/npc-daoistA-front.png",
+      "originalUnchanged": true
+    },
+    {
+      "direction": "left",
+      "promptFile": "left-cutout-prompt.txt",
+      "rawFile": "left-cutout-raw.png",
+      "rawSize": [
+        725,
+        2170
+      ],
+      "rawBounds": {
+        "left": 104,
+        "top": 70,
+        "width": 512,
+        "height": 2011
+      },
+      "proposalFile": "left-proposal.png",
+      "proposalSize": [
+        192,
+        256
+      ],
+      "figureSize": [
+        55,
+        215
+      ],
+      "figureOrigin": [
+        68,
+        40
+      ],
+      "originalFile": "../npc-daoistA-classic-v1/npc-daoistA-left.png",
+      "originalUnchanged": true
+    },
+    {
+      "direction": "back",
+      "promptFile": "back-cutout-prompt.txt",
+      "rawFile": "back-cutout-raw.png",
+      "rawSize": [
+        806,
+        1951
+      ],
+      "rawBounds": {
+        "left": 71,
+        "top": 62,
+        "width": 660,
+        "height": 1815
+      },
+      "proposalFile": "back-proposal.png",
+      "proposalSize": [
+        192,
+        256
+      ],
+      "figureSize": [
+        78,
+        215
+      ],
+      "figureOrigin": [
+        57,
+        40
+      ],
+      "originalFile": "../npc-daoistA-classic-v1/npc-daoistA-back.png",
+      "originalUnchanged": true
+    }
+  ]
+}

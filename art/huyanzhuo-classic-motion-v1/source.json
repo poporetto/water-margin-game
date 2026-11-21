@@ -1,0 +1,33 @@
+{
+  "character": "huyanzhuo",
+  "approved": "../huyanzhuo-classic-v1",
+  "native": {
+    "front": {
+      "source": "../huyanzhuo-classic-v1/huyanzhuo-original.png",
+      "bounds": {
+        "left": 243,
+        "top": 72,
+        "width": 354,
+        "height": 758
+      }
+    },
+    "left": {
+      "source": "../huyanzhuo-classic-v1/huyanzhuo-original.png",
+      "bounds": {
+        "left": 754,
+        "top": 72,
+        "width": 293,
+        "height": 759
+      }
+    },
+    "back": {
+      "source": "../huyanzhuo-classic-v1/huyanzhuo-original.png",
+      "bounds": {
+        "left": 1142,
+        "top": 72,
+        "width": 370,
+        "height": 759
+      }
+    }
+  }
+}

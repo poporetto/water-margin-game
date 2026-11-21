@@ -1,0 +1,33 @@
+{
+  "character": "kongliang",
+  "approved": "../kongliang-classic-v1",
+  "native": {
+    "front": {
+      "source": "../kongliang-classic-v1/kongliang-original.png",
+      "bounds": {
+        "left": 253,
+        "top": 59,
+        "width": 341,
+        "height": 776
+      }
+    },
+    "left": {
+      "source": "../kongliang-classic-v1/kongliang-original.png",
+      "bounds": {
+        "left": 762,
+        "top": 69,
+        "width": 267,
+        "height": 766
+      }
+    },
+    "back": {
+      "source": "../kongliang-classic-v1/kongliang-original.png",
+      "bounds": {
+        "left": 1190,
+        "top": 75,
+        "width": 335,
+        "height": 759
+      }
+    }
+  }
+}

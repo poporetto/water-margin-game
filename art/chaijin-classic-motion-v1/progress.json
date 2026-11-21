@@ -1,0 +1,39 @@
+{
+  "character": "chaijin",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "reviewed",
+      "sha256": "5aec0eea7cc5e712bbaa08f250e114d230400686a1e0bd7aad9aea4f884bf247"
+    },
+    "left": {
+      "status": "reviewed",
+      "sha256": "743e47ef13d5f7c9ef59d2d47974bf1f1dcb3bc7ec18f7c26df157f1ca8739c3"
+    },
+    "right": {
+      "status": "reviewed",
+      "sha256": "3afaa9f4c41f965adc197ffe7bacc30fd2a43f77be52a367e4f0ec4220d350b6"
+    },
+    "back": {
+      "status": "reviewed",
+      "sha256": "07bb8db05ab5f559d0717b917b6cb419a36903b2c3fe48aa2e56a3e406774573"
+    }
+  },
+  "visualQA": {
+    "native": true,
+    "packed": true,
+    "directions": [
+      "front",
+      "left",
+      "right",
+      "back"
+    ],
+    "checks": [
+      "opposing arm and leg phases",
+      "same identity and head/body proportions",
+      "original material hue and luminance family",
+      "visible alpha clean and silhouettes unclipped",
+      "exact original front/left/back neutral PNGs"
+    ]
+  }
+}

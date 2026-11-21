@@ -1,0 +1,42 @@
+{
+  "character": "npc-cangzhouboy",
+  "standingPrefix": "cangzhouboy",
+  "approved": "../../../npc-cangzhouboy-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-cangzhouboy-classic-v1/cangzhouboy-original.png",
+      "bounds": {
+        "left": 62,
+        "top": 124,
+        "width": 326,
+        "height": 941
+      }
+    },
+    "left": {
+      "source": "../../../npc-cangzhouboy-classic-v1/cangzhouboy-original.png",
+      "bounds": {
+        "left": 512,
+        "top": 124,
+        "width": 306,
+        "height": 941
+      }
+    },
+    "back": {
+      "source": "../../../npc-cangzhouboy-classic-v1/cangzhouboy-original.png",
+      "bounds": {
+        "left": 939,
+        "top": 124,
+        "width": 312,
+        "height": 940
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "5eb423dd1818a6b8513cf663e7cff280938ffe278b2e7466a2f3eff84352d7cb",
+    "left": "3f3a1836c566cd64abb2462a365e2e42c8411c22455d3696b37f9d65040084d2",
+    "back": "e4fa88f41125cda3c148af1d71308f007b8ea9c9cbb9e339ada81c919eb3dab0"
+  },
+  "standingSheetSHA256": "09909bb1da467bd9ab5aff167fa4bff45d7ff8de552bdde67157c2b0765ac6ba",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

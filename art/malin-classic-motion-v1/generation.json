@@ -1,0 +1,52 @@
+{
+  "character": "malin",
+  "method": "built-in imagegen full-direction native strips; direct nearest RGBA pack, no splicing or palette reduction",
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-B-leg-after-arm-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-d530420f-531a-441e-bca0-37e7b4afad3a.png",
+      "sha256": "7d1353c7a122d311c2386b20f5927e4d093681626e0523a6aa43fb408d096ded"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-B-near-arm-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-b3777acf-e8c1-48b2-ac57-da772b5eb52c.png",
+      "sha256": "60062028816d6daa8359b0ee30b8b499604574b4fea8dce23fc327fbfbac125f"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-B-near-arm-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-e9d6c1e5-fd0d-4c88-9fc1-828cd4f6d7c7.png",
+      "sha256": "266b683991cbf68df2bfbaa0c7ffd64c9c12e285f4f45b19af197bad1e816ed0"
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-B-arm-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-5ae65e16-fe9d-40b3-9555-1d9ca1cfcec3.png",
+      "sha256": "3089eac8150bf2f60c48c595acab05d5fd3d64221b0670218fa299eedd4c209c"
+    }
+  },
+  "initial": {
+    "front": {
+      "raw": "front-raw-initial.png",
+      "prompt": "front-prompt.txt"
+    },
+    "back": {
+      "raw": "back-raw-initial.png",
+      "prompt": "back-prompt.txt"
+    },
+    "left": {
+      "raw": "left-raw-initial.png",
+      "prompt": "left-prompt.txt"
+    },
+    "right": {
+      "raw": "right-raw-initial.png",
+      "prompt": "right-prompt.txt"
+    }
+  },
+  "frontArmAttempt": "front-B-arm-attempt.png",
+  "approvedStanding": "../malin-classic-v1",
+  "exactNeutrals": "neutral-hashes.json",
+  "frameSampling": "frames.json"
+}

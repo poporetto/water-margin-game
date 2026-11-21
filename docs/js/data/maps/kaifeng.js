@@ -45,7 +45,7 @@
   // south bank: temples
   var yueDoor = g.house(3, 28, 10, 5, { roof: 'v', wall: 'R', door: 5 });
   // the Great Xiangguo Monastery: a walled compound, its hall within a paved court, one gate onto the avenue
-  g.frame(41, 26, 15, 7, 'R');
+  g.frame(41, 26, 15, 7, '▥');
   g.rect(42, 27, 13, 5, '=');
   g.house(44, 27, 9, 4, { roof: 'v', wall: 'R', door: false });
   g.set(43, 30, 'L'); g.set(53, 30, 'L');
@@ -75,6 +75,7 @@
     keepFlankingLanterns: true,   // the avenue's lanterns stand in pairs, facing each other across it
    
     name: 'The Eastern Capital', theme: 'spring', music: 'town_kaifeng', rows: g.rows(), battleBg: 'town', spawn: [29, 40],
+    buildingArt: [{ x: 44, y: 27, w: 9, h: 4, sheet: 'xiangguoCityHall', ground: '=' }],
     exits: [WM.toWorld('kaifeng', 28, 44, 4, 2)]   // out of the south gate, onto the road below the Eastern Capital on the world map
   });
   WM.data.kaifengDoors = { gao: gaoDoor, fan: fanDoor, li: liDoor, shop: shopDoor, smith: smithDoor, inn: innDoor, tal: talDoor, luqian: luDoor, yue: yueDoor, xiangguo: xgDoor, wang: wangDoor, lin: linDoor, xu: xuDoor };

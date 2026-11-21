@@ -1,0 +1,77 @@
+{
+  "character": "xiezhen",
+  "tool": "built-in imagegen",
+  "transparentBackground": true,
+  "directions": {
+    "front": {
+      "raw": "front-raw.png",
+      "sha256": "bd1dea03ee1bdaaf6ef3c2d2d4dd4c6045ec44eeee1abe170b03bdaa2d562944",
+      "promptFile": "front-prompt.txt",
+      "prompt": "Create ONE horizontal transparent pixel-art sprite strip with THREE equal full-body slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native directional edit canvas; input2 is a HEADLESS limb-motion guide ONLY and must not transfer its costume or colours; input3 is the exact directional standing identity reference. Retain original head/cheek width, expression, adult body scale, outfit detail and material tones. No chibi enlargement, colour grading, new accessories, weapon, scenery, labels, shadow or redesign. Same stable head/torso anchor and foot baseline, with only a small natural bob. Keep all figures separate and complete with transparent margins. Xie Zhen, mature stern man with black topknot, thick eyebrows, black moustache and pointed beard, medium-brown sleeveless fur-edged leather over charcoal robe, ivory fur collars/hem, dark sash hanging at image left, charcoal trousers, brown bracers and boots. Preserve his original broad adult body and modest head. All three figures strictly straight FRONT-facing. Neutral arms down. A: image LEFT fist forward at belt, image RIGHT hand low/behind; image LEFT boot projects toward viewer and RIGHT boot trails. B: image RIGHT fist forward at belt, image LEFT hand low/behind; image RIGHT boot projects toward viewer and LEFT boot trails. Both visible fists and forward boots MUST exchange image sides.\n",
+      "references": [
+        "front-edit.png",
+        "gait-body-front.png",
+        "front-seed.png"
+      ]
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "sha256": "19c63bb7166e27a46e6546bdd59f2eb1335c19873499dac3404be07f0b3f5140",
+      "promptFile": "left-prompt.txt",
+      "prompt": "Create ONE horizontal transparent pixel-art sprite strip with THREE equal full-body slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native directional edit canvas; input2 is a HEADLESS limb-motion guide ONLY and must not transfer its costume or colours; input3 is the exact directional standing identity reference. Retain original head/cheek width, expression, adult body scale, outfit detail and material tones. No chibi enlargement, colour grading, new accessories, weapon, scenery, labels, shadow or redesign. Same stable head/torso anchor and foot baseline, with only a small natural bob. Keep all figures separate and complete with transparent margins. Xie Zhen, mature stern man with black topknot, thick eyebrows, black moustache and pointed beard, medium-brown sleeveless fur-edged leather over charcoal robe, ivory fur collars/hem, dark sash hanging at image left, charcoal trousers, brown bracers and boots. Preserve his original broad adult body and modest head. All three figures strict SCREEN-LEFT profile. A near arm trails behind the hip toward image RIGHT while near leg strides toward image LEFT; B near forearm/fist moves forward toward image LEFT at belt while near leg bends backward toward image RIGHT. Far limbs counter-swing; boots visibly change depth. Neutral stands arms down.\n",
+      "references": [
+        "left-edit.png",
+        "gait-body-left.png",
+        "left-seed.png"
+      ]
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "sha256": "f3171e92456ebe2254e52379645e47f171ecfa6c73bce4d59986ef7497bec8b8",
+      "promptFile": "right-prompt.txt",
+      "prompt": "Create ONE horizontal transparent pixel-art sprite strip with THREE equal full-body slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native directional edit canvas; input2 is a HEADLESS limb-motion guide ONLY and must not transfer its costume or colours; input3 is the exact directional standing identity reference. Retain original head/cheek width, expression, adult body scale, outfit detail and material tones. No chibi enlargement, colour grading, new accessories, weapon, scenery, labels, shadow or redesign. Same stable head/torso anchor and foot baseline, with only a small natural bob. Keep all figures separate and complete with transparent margins. Xie Zhen, mature stern man with black topknot, thick eyebrows, black moustache and pointed beard, medium-brown sleeveless fur-edged leather over charcoal robe, ivory fur collars/hem, dark sash hanging at image left, charcoal trousers, brown bracers and boots. Preserve his original broad adult body and modest head. All three figures strict SCREEN-RIGHT profile, including a separately authored new neutral. The left-facing standing reference establishes identity only; AUTHOR anatomically correct right-side view, do not copy the left-facing direction. A near arm trails behind toward image LEFT while near leg strides toward image RIGHT; B near fist moves forward toward image RIGHT at belt while near leg bends backward toward image LEFT. Far limbs counter-swing; boots visibly change depth. Neutral stands arms down.\n",
+      "references": [
+        "right-edit.png",
+        "gait-body-right.png",
+        "left-seed.png"
+      ]
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "sha256": "0b5c07d2d9890b071b1a97098fd79c4d32aebd9310a3f622f20d189efd76c26d",
+      "promptFile": "back-prompt.txt",
+      "prompt": "Create ONE horizontal transparent pixel-art sprite strip with THREE equal full-body slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native directional edit canvas; input2 is a HEADLESS limb-motion guide ONLY and must not transfer its costume or colours; input3 is the exact directional standing identity reference. Retain original head/cheek width, expression, adult body scale, outfit detail and material tones. No chibi enlargement, colour grading, new accessories, weapon, scenery, labels, shadow or redesign. Same stable head/torso anchor and foot baseline, with only a small natural bob. Keep all figures separate and complete with transparent margins. Xie Zhen, mature stern man with black topknot, thick eyebrows, black moustache and pointed beard, medium-brown sleeveless fur-edged leather over charcoal robe, ivory fur collars/hem, dark sash hanging at image left, charcoal trousers, brown bracers and boots. Preserve his original broad adult body and modest head. All three figures strict BACK-facing, no face visible. Neutral arms down. A image RIGHT boot sole raised toward viewer, image LEFT boot planted; image LEFT fist hangs visible behind hip and image RIGHT hand is hidden forward. B image LEFT sole raised and image RIGHT boot planted; image RIGHT fist hangs visible behind hip and image LEFT hand is hidden forward. Both arms and raised soles MUST exchange image sides.\n",
+      "references": [
+        "back-edit.png",
+        "gait-body-back.png",
+        "back-seed.png"
+      ]
+    }
+  },
+  "corrections": [
+    {
+      "raw": "right-neutral-direction-single-raw.png",
+      "sha256": "3ed463bd744ba201b2c028d8b38b421a25f7f04b25ec9632ca697c2d5b2f2c60",
+      "promptFile": "right-neutral-direction-prompt.txt",
+      "prompt": "Correct the FIRST full-body Xie Zhen NEUTRAL sprite into strict SCREEN-RIGHT profile. His nose, eyes and beard must point RIGHT, matching the second reference's right-facing anatomy. Keep neutral standing feet together and arms down. Preserve exact approved fur-lined medium-brown sleeveless leather coat, charcoal sleeves/trousers, ivory fur collar and hems, black topknot, black moustache and pointed beard, original body/head scale and muted colours. The third left-facing standing reference is identity/costume only; do not copy its direction. Return ONE whole transparent pixel-art full-body right-profile neutral with margins, no shadow, text or scenery.\n"
+    },
+    {
+      "raw": "right-A-direction-single-raw.png",
+      "sha256": "a0ac4d1ddf893ae42bf2ecd9f99a75f1b54a7d468805a7aef03310a3065ed4e3",
+      "promptFile": "right-A-direction-prompt.txt",
+      "prompt": "Correct the FIRST full-body Xie Zhen WALKING stride A into strict SCREEN-RIGHT profile: nose, gaze and beard point RIGHT, matching the second reference's right-facing stride B anatomy. Keep the first reference's A gait phase but orient the whole figure correctly: near leg steps toward image RIGHT; near arm trails behind toward image LEFT and far limbs counter-swing. Preserve exact approved fur-lined medium-brown sleeveless leather coat, charcoal sleeves/trousers, ivory fur collar and hem, black topknot, moustache and pointed beard, original body/head scale, muted colours, original garment asymmetry. The third left-facing standing reference is identity/costume only. Return ONE complete transparent pixel-art full-body right-profile stride with margins, no shadow, text or scenery.\n"
+    },
+    {
+      "raw": "front-B-phase-single-raw.png",
+      "sha256": "f6e187a4bfec9ae95d02afb758755a2556c08789c8849976b6a64e7c77a8b1ce",
+      "promptFile": "front-B-phase-prompt.txt",
+      "prompt": "Edit the FIRST Xie Zhen transparent full-body FRONT walking stride B into the OPPOSITE gait phase from the second reference stride A. In B, move the raised fist from the LEFT SIDE OF THE IMAGE to the RIGHT SIDE OF THE IMAGE beside the belt; lower the LEFT hand behind the hip. Also move the forward/foreshortened boot from the RIGHT SIDE OF THE IMAGE to the LEFT SIDE OF THE IMAGE; the right boot trails. The change must be obvious at sprite size. Keep strict front-facing adult head with exact original narrow cheek width, black topknot, brows, moustache and pointed beard. Preserve medium-brown leather coat, ivory fur collar/hem, charcoal sleeves/trousers, brown bracers/boots, sash asymmetry, body scale, palette and detail. Return ONE complete transparent pixel-art sprite with margins, no new objects, scenery, shadows or text.\n"
+    },
+    {
+      "raw": "front-B-costume-single-raw.png",
+      "sha256": "0b5ba5c0683deb8d63f701200ed56e3d99fbe3f457c429e4ee9cee86820b502a",
+      "promptFile": "front-B-costume-prompt.txt",
+      "prompt": "Correct ONLY the lower-torso COSTUME ORIENTATION in the FIRST Xie Zhen full-body FRONT walking stride B. Keep his current crossed gait EXACTLY: image RIGHT fist forward, image LEFT hand low, image LEFT boot forward, image RIGHT boot trailing. Keep the straight front-facing head/hair/beard, body size, face, arms, legs and stance unchanged. The coat was accidentally mirrored below the belt: move the hanging DARK charcoal belt sash/tassel to the LEFT SIDE OF THE IMAGE, and keep the long MEDIUM-BROWN front coat panel with vertical stitched trim on the RIGHT SIDE OF THE IMAGE, matching the second reference and approved third reference. Preserve ivory fur edges, charcoal underrobe, brown leather, original muted palette, texture and details. Return one entire transparent pixel-art full-body sprite with no background, shadow, labels or other changes.\n"
+    }
+  ]
+}

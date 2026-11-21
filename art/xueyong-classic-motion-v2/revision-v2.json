@@ -1,0 +1,73 @@
+{
+  "character": "xueyong",
+  "revision": "v2",
+  "baseline": "../xueyong-classic-motion-v1",
+  "nativeProportionEdits": [
+    "left-raw.png",
+    "right-raw.png"
+  ],
+  "selectedPrompts": [
+    "left-proportions-prompt-v2.txt",
+    "right-proportions-prompt-v2.txt"
+  ],
+  "toneMethod": "region-tone-v2.py from untouched pre-colour RGBA",
+  "sideSkullAlphaWidthsAtTopOffsets24_32_40_48": {
+    "left": {
+      "neutral": [
+        53,
+        59,
+        60,
+        58
+      ],
+      "strideA": [
+        49,
+        56,
+        54,
+        53
+      ],
+      "strideB": [
+        51,
+        56,
+        55,
+        53
+      ]
+    },
+    "right": {
+      "neutral": [
+        51,
+        51,
+        56,
+        56
+      ],
+      "strideA": [
+        52,
+        53,
+        59,
+        59
+      ],
+      "strideB": [
+        53,
+        53,
+        60,
+        60
+      ]
+    }
+  },
+  "sideTorsoCoreWidthAtTopPlus80": {
+    "left": [
+      45,
+      51,
+      53
+    ],
+    "right": [
+      43,
+      45,
+      57
+    ]
+  },
+  "note": "Top+80 includes moved sleeves, particularly right stride B; side skull spans measured from full opaque alpha, not skin-only mask. All side figures 227-228 px from top to sole.",
+  "atlasSha256": "954469ca1f48dd7e51f09695e1802db9969da0a20cc70305153c0a25621b9682",
+  "masterSha256": "d9af2582aceedb4ebefe51c362691660b5b05d5fd2d3dacb2cd39b564f9c4e5c",
+  "validation": "validation.json",
+  "colourCorrection": "colour-correction.json"
+}

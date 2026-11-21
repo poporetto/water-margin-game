@@ -1,0 +1,21 @@
+{
+  "status": "worker-packed-review-passed",
+  "date": "2026-10-27",
+  "rows": {
+    "front": "Exact neutral, corrected B opposite fist/boot; full black beard/head width and straight face close. Cross-body strap unchanged. Olive B scarf matched neutral without skin/bronze/ivory changes.",
+    "left": "Exact neutral. B near-arm forward, A trails, near/far legs exchange. Wholeframe native source correction; same original broad build/head profile. Selective A cape soft colour match.",
+    "right": "Separately authored neutral/right anatomy. A near arm trails/B leads; B near leg depth corrected. Helmet/torso stable, no width caps. A/B olive cape matched approved left counterpart.",
+    "back": "Exact neutral, both raised soles and arms alternate; rear helmet centered, original cape/armour details. Cape A/B medians now [76,75,49] equal own exact rear neutral."
+  },
+  "materialAudit": "material-head-metrics.json",
+  "colourChain": "colour-correction.json",
+  "nativeSourceMaster": "sunli-walking-master.png",
+  "checks": [
+    "head width and facial angle",
+    "opposite arms/boots",
+    "costume strap asymmetry",
+    "material-specific hue/brightness",
+    "clean visible alpha and no clipping",
+    "native tuple and lossless byte packing"
+  ]
+}

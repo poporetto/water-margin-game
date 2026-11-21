@@ -1,0 +1,33 @@
+{
+  "character": "daizong",
+  "approved": "../daizong-classic-v1",
+  "native": {
+    "front": {
+      "source": "../daizong-classic-v1/daizong-original.png",
+      "bounds": {
+        "left": 270,
+        "top": 85,
+        "width": 352,
+        "height": 754
+      }
+    },
+    "left": {
+      "source": "../daizong-classic-v1/daizong-original.png",
+      "bounds": {
+        "left": 740,
+        "top": 85,
+        "width": 312,
+        "height": 754
+      }
+    },
+    "back": {
+      "source": "../daizong-classic-v1/daizong-original.png",
+      "bounds": {
+        "left": 1153,
+        "top": 85,
+        "width": 351,
+        "height": 754
+      }
+    }
+  }
+}

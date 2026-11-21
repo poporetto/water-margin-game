@@ -1,0 +1,33 @@
+{
+  "character": "qinming",
+  "approved": "../qinming-classic-v2",
+  "native": {
+    "front": {
+      "source": "../qinming-classic-v2/qinming-original.png",
+      "bounds": {
+        "left": 182,
+        "top": 80,
+        "width": 418,
+        "height": 726
+      }
+    },
+    "left": {
+      "source": "../qinming-classic-v2/qinming-original.png",
+      "bounds": {
+        "left": 725,
+        "top": 80,
+        "width": 358,
+        "height": 727
+      }
+    },
+    "back": {
+      "source": "../qinming-classic-v2/qinming-original.png",
+      "bounds": {
+        "left": 1178,
+        "top": 76,
+        "width": 418,
+        "height": 729
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "character": "npc-gaoyanei",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-gaoyanei-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "c6804fe7daf63fb9a021a5c3bca6bf3ad0c5a01ae2cd5a0eda77673a8a9829ac"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "bf1633801bef54c692706280ceecf9d54525d534071f8925242e1cd038279879"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "b46c0819a034740c3c0fff043dff271641683694157abf774496e288eb00dd03"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "7ac35fc67f233437dedf5d7b18e5dcbe56d9edabdfc4807fd9262e3fa5a2823e"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-gaoyanei-walking.png",
+    "sha256": "bd1d8e8445f54011fa666a741f75bf70996f5276ca78ce32d07c1c3f400a18d5"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-gaoyanei-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "rightDirectionPhaseCorrection": {
+    "prompt": "right-direction-and-phase-correction-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-direction-phase-correction.png"
+  },
+  "rightRearHeelCorrection": {
+    "prompt": "right-rear-heel-single-prompt.txt",
+    "authoredPose": "right-rear-heel-single-before-head-correction.png",
+    "headProportionPrompt": "right-head-proportion-correction-prompt.txt",
+    "finalAuthoredPose": "right-rear-heel-single-raw.png",
+    "preservedOriginalStrip": "right-raw-before-rear-heel-composite.png",
+    "compositionScript": "compose-right-opposite.cjs",
+    "compositionReport": "right-rear-heel-composite.json"
+  }
+}

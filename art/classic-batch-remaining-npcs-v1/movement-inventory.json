@@ -1,0 +1,6232 @@
+{
+  "scope": "Explicit scripted movement and map wandering. A staged spawn may walk depending on the scene and requires separate verification. Dynamic aliases also require scene review.",
+  "entries": [
+    {
+      "id": "npc-lixiaoer",
+      "moves": [
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 334,
+          "action": "walking exit",
+          "alias": "lix"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 330,
+          "action": "spawn",
+          "alias": "lix"
+        },
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 341,
+          "action": "spawn",
+          "alias": "lix"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-lixiaoerwife",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 341,
+          "action": "spawn",
+          "alias": "wife"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-overseer",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-oldsoldier",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 360,
+          "action": "spawn",
+          "alias": "old"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-wanglun",
+      "moves": [
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 511,
+          "action": "walking exit",
+          "alias": "wanglun"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 470,
+          "action": "spawn",
+          "alias": "wanglun"
+        },
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 505,
+          "action": "spawn",
+          "alias": "wanglun"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 589,
+          "action": "spawn",
+          "alias": "wanglun"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-gaoofficer2",
+      "moves": [
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 167,
+          "action": "walking exit",
+          "alias": "o1"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 157,
+          "action": "spawn",
+          "alias": "o1"
+        },
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 157,
+          "action": "spawn",
+          "alias": "o2"
+        },
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 165,
+          "action": "spawn",
+          "alias": "o1"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-niuer",
+      "moves": [
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 86,
+          "action": "move",
+          "alias": "niuer"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 85,
+          "action": "spawn",
+          "alias": "niuer"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-zhoujin",
+      "moves": [
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 147,
+          "action": "walking exit",
+          "alias": "zhoujin"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 133,
+          "action": "spawn",
+          "alias": "zhoujin"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-liangzhongshu",
+      "moves": [
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 147,
+          "action": "walking exit",
+          "alias": "liang"
+        },
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 159,
+          "action": "walking exit",
+          "alias": "liang"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 123,
+          "action": "spawn",
+          "alias": "liang"
+        },
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 132,
+          "action": "spawn",
+          "alias": "liang"
+        },
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 151,
+          "action": "spawn",
+          "alias": "liang"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-kfinnkeep",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-hetao",
+      "moves": [
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 485,
+          "action": "walking exit",
+          "alias": "hetao"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 465,
+          "action": "spawn",
+          "alias": "hetao"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 479,
+          "action": "spawn",
+          "alias": "hetao"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 558,
+          "action": "spawn",
+          "alias": "ht"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-laoduguan",
+      "moves": [
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 282,
+          "action": "follow",
+          "alias": "steward"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 277,
+          "action": "spawn",
+          "alias": "steward"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-denglong",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 435,
+          "action": "spawn",
+          "alias": "deng"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-huangan",
+      "moves": [
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 659,
+          "action": "move",
+          "alias": "ha2"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 648,
+          "action": "spawn",
+          "alias": "ha"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 658,
+          "action": "spawn",
+          "alias": "ha2"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-chaoservant",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 141,
+          "action": "spawn",
+          "alias": "serv"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 242,
+          "action": "spawn",
+          "alias": "sv1"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 242,
+          "action": "spawn",
+          "alias": "sv2"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-erlongguard",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 422,
+          "action": "spawn",
+          "alias": "gd"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-yanpo",
+      "moves": [
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 51,
+          "action": "move",
+          "alias": "yanpo"
+        },
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 123,
+          "action": "move",
+          "alias": "yanpo"
+        },
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 142,
+          "action": "walking exit",
+          "alias": "yanpo"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 50,
+          "action": "spawn",
+          "alias": "yanpo"
+        },
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 62,
+          "action": "spawn",
+          "alias": "yanpo"
+        },
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 103,
+          "action": "spawn",
+          "alias": "yanpo"
+        },
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 112,
+          "action": "spawn",
+          "alias": "yanpo"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-yanpoxi",
+      "moves": [
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 92,
+          "action": "walkTo",
+          "alias": "poxi"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 62,
+          "action": "spawn",
+          "alias": "poxi"
+        },
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 79,
+          "action": "spawn",
+          "alias": "poxi"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-tangniuer",
+      "moves": [
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 120,
+          "action": "walkTo",
+          "alias": "tang"
+        },
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 137,
+          "action": "walkTo",
+          "alias": "tang"
+        },
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 138,
+          "action": "walkTo",
+          "alias": "tang"
+        },
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 139,
+          "action": "walkTo",
+          "alias": "tang"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 112,
+          "action": "spawn",
+          "alias": "tang"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-songtaigong",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 469,
+          "action": "spawn",
+          "alias": "father"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 175,
+          "action": "spawn",
+          "alias": "tg"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-oldwang",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 71,
+          "action": "spawn",
+          "alias": "wang"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-wudalang",
+      "moves": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 173,
+          "action": "walkTo",
+          "alias": "dalang"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 178,
+          "action": "fallIn",
+          "alias": "dalang"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 188,
+          "action": "walkTo",
+          "alias": "dalang"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 263,
+          "action": "move",
+          "alias": "dalang"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 272,
+          "action": "walking exit",
+          "alias": "dalang"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 172,
+          "action": "spawn",
+          "alias": "dalang"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 188,
+          "action": "spawn",
+          "alias": "dalang"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 221,
+          "action": "spawn",
+          "alias": "dalang"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 256,
+          "action": "spawn",
+          "alias": "dalang"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-panjinlian",
+      "moves": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 191,
+          "action": "walkTo",
+          "alias": "jinlian"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 202,
+          "action": "walkTo",
+          "alias": "jinlian"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 202,
+          "action": "walkTo",
+          "alias": "jinlian"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 248,
+          "action": "walkTo",
+          "alias": "jinlian"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 251,
+          "action": "walkTo",
+          "alias": "jinlian"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 251,
+          "action": "walkTo",
+          "alias": "jinlian"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 251,
+          "action": "walkTo",
+          "alias": "jinlian"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 188,
+          "action": "spawn",
+          "alias": "jinlian"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 233,
+          "action": "spawn",
+          "alias": "jinlian"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 277,
+          "action": "spawn",
+          "alias": "jinlian"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 366,
+          "action": "spawn",
+          "alias": "jinlian"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-wangpo",
+      "moves": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 247,
+          "action": "move",
+          "alias": "wangpo"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 253,
+          "action": "move",
+          "alias": "wangpo"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 264,
+          "action": "move",
+          "alias": "wangpo"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 233,
+          "action": "spawn",
+          "alias": "wangpo"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 366,
+          "action": "spawn",
+          "alias": "wangpo"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-ximenqing",
+      "moves": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 235,
+          "action": "move",
+          "alias": "ximen"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 243,
+          "action": "walkTo",
+          "alias": "ximen"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 250,
+          "action": "walkTo",
+          "alias": "ximen"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 270,
+          "action": "walking exit",
+          "alias": "xm2"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 233,
+          "action": "spawn",
+          "alias": "ximen"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 267,
+          "action": "spawn",
+          "alias": "xm2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 415,
+          "action": "spawn",
+          "alias": "ximen"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-yunge",
+      "moves": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 259,
+          "action": "move",
+          "alias": "yg"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 262,
+          "action": "move",
+          "alias": "yg"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 270,
+          "action": "walking exit",
+          "alias": "yg"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 356,
+          "action": "fallIn",
+          "alias": "ch7_yunge"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 258,
+          "action": "spawn",
+          "alias": "yg"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 327,
+          "action": "spawn",
+          "alias": "yg"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-hejiu",
+      "moves": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 319,
+          "action": "fallIn",
+          "alias": "ch7_hejiu"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 327,
+          "action": "spawn",
+          "alias": "hj"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-yangguofficial",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-tigerhunter",
+      "moves": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 150,
+          "action": "walkTo",
+          "alias": "h1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 150,
+          "action": "walkTo",
+          "alias": "h2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 156,
+          "action": "walking exit",
+          "alias": "h1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 156,
+          "action": "walking exit",
+          "alias": "h2"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 914,
+          "action": "walkTo",
+          "alias": "f1"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 948,
+          "action": "walkTo",
+          "alias": "f1"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 148,
+          "action": "spawn",
+          "alias": "h1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 148,
+          "action": "spawn",
+          "alias": "h2"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 912,
+          "action": "spawn",
+          "alias": "f1"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 940,
+          "action": "spawn",
+          "alias": "f1"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-shienfather",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-jiangmenshen",
+      "moves": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 512,
+          "action": "walking exit",
+          "alias": "jiang"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 505,
+          "action": "spawn",
+          "alias": "jiang"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 590,
+          "action": "spawn",
+          "alias": "jm"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-zhangdujian",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 590,
+          "action": "spawn",
+          "alias": "zd"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-zhangtuanlian",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 590,
+          "action": "spawn",
+          "alias": "zt"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-yulan",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-daoistwang",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 669,
+          "action": "spawn",
+          "alias": "daoist"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-tavernkeep",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-liugao",
+      "moves": [
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 152,
+          "action": "move",
+          "alias": "liugao"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 176,
+          "action": "walkTo",
+          "alias": "liugao"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 151,
+          "action": "spawn",
+          "alias": "liugao"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 245,
+          "action": "spawn",
+          "alias": "lg"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 279,
+          "action": "spawn",
+          "alias": "lg"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-liuwife",
+      "moves": [
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 126,
+          "action": "walking exit",
+          "alias": "lady"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 152,
+          "action": "move",
+          "alias": "lady"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 176,
+          "action": "walkTo",
+          "alias": "lady"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 120,
+          "action": "spawn",
+          "alias": "lady"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 151,
+          "action": "spawn",
+          "alias": "lady"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-qingzhouprefect",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-zhaoneng",
+      "moves": [
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 46,
+          "action": "moveTo",
+          "alias": "zn0"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 49,
+          "action": "walkTo",
+          "alias": "zn0"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 73,
+          "action": "walkTo",
+          "alias": "c1"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 77,
+          "action": "walking exit",
+          "alias": "c1"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 98,
+          "action": "walkTo",
+          "alias": "c1"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 107,
+          "action": "walkTo",
+          "alias": "c1"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 150,
+          "action": "walkTo",
+          "alias": "c1"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 42,
+          "action": "spawn",
+          "alias": "zn0"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 72,
+          "action": "spawn",
+          "alias": "c1"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 97,
+          "action": "spawn",
+          "alias": "c1"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 149,
+          "action": "spawn",
+          "alias": "c1"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-escortzhang",
+      "moves": [
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 90,
+          "action": "move",
+          "alias": "ez"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 102,
+          "action": "walkTo",
+          "alias": "ez"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 88,
+          "action": "spawn",
+          "alias": "ez"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 123,
+          "action": "spawn",
+          "alias": "esc"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-mutaigong",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-caijiu",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 470,
+          "action": "spawn",
+          "alias": "cj9"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 587,
+          "action": "spawn",
+          "alias": "cj9"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-huangwenbing",
+      "moves": [
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 595,
+          "action": "walkTo",
+          "alias": "hw9"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 748,
+          "action": "walkTo",
+          "alias": "hw"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 461,
+          "action": "spawn",
+          "alias": "huang"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 471,
+          "action": "spawn",
+          "alias": "hw9"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 588,
+          "action": "spawn",
+          "alias": "hw9"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 747,
+          "action": "spawn",
+          "alias": "hw"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-executioner",
+      "moves": [
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 507,
+          "action": "walkTo",
+          "alias": "ex"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 615,
+          "action": "spawn",
+          "alias": "ex1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 615,
+          "action": "spawn",
+          "alias": "ex2"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 501,
+          "action": "spawn",
+          "alias": "ex"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-jademaiden",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 112,
+          "action": "spawn",
+          "alias": "m1"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 112,
+          "action": "spawn",
+          "alias": "m2"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 121,
+          "action": "spawn",
+          "alias": "m1"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 121,
+          "action": "spawn",
+          "alias": "m2"
+        },
+        {
+          "file": "js/data/story/ch21_liao.js",
+          "line": 159,
+          "action": "spawn",
+          "alias": "m1"
+        },
+        {
+          "file": "js/data/story/ch21_liao.js",
+          "line": 159,
+          "action": "spawn",
+          "alias": "m2"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-xuannu",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 120,
+          "action": "spawn",
+          "alias": "lady"
+        },
+        {
+          "file": "js/data/story/ch21_liao.js",
+          "line": 159,
+          "action": "spawn",
+          "alias": "lady"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-likuimother",
+      "moves": [
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 282,
+          "action": "walking exit",
+          "alias": "mother"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 273,
+          "action": "spawn",
+          "alias": "mother"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 291,
+          "action": "spawn",
+          "alias": "mother"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-lida",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 278,
+          "action": "spawn",
+          "alias": "lida"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-ligui",
+      "moves": [
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 234,
+          "action": "walkTo",
+          "alias": "ligui"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 248,
+          "action": "walkTo",
+          "alias": "ligui"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 227,
+          "action": "spawn",
+          "alias": "ligui"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-squirecao",
+      "moves": [
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 426,
+          "action": "walkTo",
+          "alias": "cao"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 380,
+          "action": "spawn",
+          "alias": "cao"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 408,
+          "action": "spawn",
+          "alias": "cao"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-zhangbao",
+      "moves": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 154,
+          "action": "walkTo",
+          "alias": "zb"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 175,
+          "action": "walkTo",
+          "alias": "zb"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 153,
+          "action": "spawn",
+          "alias": "zb"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-pangong",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 244,
+          "action": "spawn",
+          "alias": "pg"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 255,
+          "action": "spawn",
+          "alias": "pg"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 352,
+          "action": "spawn",
+          "alias": "pg"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-qiaoyun",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 244,
+          "action": "spawn",
+          "alias": "qy"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 255,
+          "action": "spawn",
+          "alias": "qy"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 334,
+          "action": "spawn",
+          "alias": "qy"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 442,
+          "action": "spawn",
+          "alias": "qy"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-yinger",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 442,
+          "action": "spawn",
+          "alias": "ye"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-peiruhai",
+      "moves": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 261,
+          "action": "walkTo",
+          "alias": "pr"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 276,
+          "action": "walking exit",
+          "alias": "pr"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 306,
+          "action": "walkTo",
+          "alias": "pr"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 312,
+          "action": "walking exit",
+          "alias": "pr"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 393,
+          "action": "walkTo",
+          "alias": "pr"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 260,
+          "action": "spawn",
+          "alias": "pr"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 304,
+          "action": "spawn",
+          "alias": "pr"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 392,
+          "action": "spawn",
+          "alias": "pr"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-hudao",
+      "moves": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 300,
+          "action": "walkTo",
+          "alias": "hd"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 312,
+          "action": "walkTo",
+          "alias": "hd"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 299,
+          "action": "spawn",
+          "alias": "hd"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 380,
+          "action": "spawn",
+          "alias": "hd"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-zhubiao",
+      "moves": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 608,
+          "action": "walkTo",
+          "alias": "zb"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 622,
+          "action": "walking exit",
+          "alias": "zb"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 600,
+          "action": "spawn",
+          "alias": "zb"
+        },
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 540,
+          "action": "spawn",
+          "alias": "zb"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-zhongli",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 184,
+          "action": "spawn",
+          "alias": "zl"
+        },
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 196,
+          "action": "spawn",
+          "alias": "zl"
+        },
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 580,
+          "action": "spawn",
+          "alias": "zl"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-luantingyu",
+      "moves": [
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 528,
+          "action": "walkTo",
+          "alias": "lt"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 527,
+          "action": "spawn",
+          "alias": "lt"
+        },
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 540,
+          "action": "spawn",
+          "alias": "lt"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-zhulong",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 540,
+          "action": "spawn",
+          "alias": "zl"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-zhuhu",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 540,
+          "action": "spawn",
+          "alias": "zh"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-squirezhu",
+      "moves": [
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 549,
+          "action": "walking exit",
+          "alias": "sz"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 540,
+          "action": "spawn",
+          "alias": "sz"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-hucheng",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 513,
+          "action": "spawn",
+          "alias": "hc"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-maotaigong",
+      "moves": [
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 440,
+          "action": "walking exit",
+          "alias": "mt"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 402,
+          "action": "spawn",
+          "alias": "mt"
+        },
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 413,
+          "action": "spawn",
+          "alias": "mt"
+        },
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 434,
+          "action": "spawn",
+          "alias": "mt"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-maozhong",
+      "moves": [
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 421,
+          "action": "walkTo",
+          "alias": "mz"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 420,
+          "action": "spawn",
+          "alias": "mz"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-baoji",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 434,
+          "action": "spawn",
+          "alias": "bj"
+        },
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 472,
+          "action": "spawn",
+          "alias": "bj"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-baixiuying",
+      "moves": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 156,
+          "action": "walkTo",
+          "alias": "bx"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 171,
+          "action": "walking exit",
+          "alias": "bx"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 187,
+          "action": "moveTo",
+          "alias": "bx"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 140,
+          "action": "spawn",
+          "alias": "bx"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 182,
+          "action": "spawn",
+          "alias": "bx"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-baiyuqiao",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 140,
+          "action": "spawn",
+          "alias": "by"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-leimother",
+      "moves": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 197,
+          "action": "walking exit",
+          "alias": "lm"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 182,
+          "action": "spawn",
+          "alias": "lm"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-yintianxi",
+      "moves": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 353,
+          "action": "walkTo",
+          "alias": "yt"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 352,
+          "action": "spawn",
+          "alias": "yt"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-chaihuangcheng",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 335,
+          "action": "spawn",
+          "alias": "hc"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-gaolian",
+      "moves": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 582,
+          "action": "walkTo",
+          "alias": "gl"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 597,
+          "action": "move",
+          "alias": "gl"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 600,
+          "action": "move",
+          "alias": "gl"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 582,
+          "action": "spawn",
+          "alias": "gl"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-luozhenren",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 486,
+          "action": "spawn",
+          "alias": "luo"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 513,
+          "action": "spawn",
+          "alias": "luo"
+        },
+        {
+          "file": "js/data/story/ch21_liao.js",
+          "line": 130,
+          "action": "spawn",
+          "alias": "luo"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-gongsunmother",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 469,
+          "action": "spawn",
+          "alias": "gm"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-linren",
+      "moves": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 610,
+          "action": "walkTo",
+          "alias": "lr"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 613,
+          "action": "walking exit",
+          "alias": "lr"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 610,
+          "action": "spawn",
+          "alias": "lr"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-cangzhouboy",
+      "moves": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 217,
+          "action": "walkTo",
+          "alias": "boy"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 236,
+          "action": "walkTo",
+          "alias": "boy"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 215,
+          "action": "spawn",
+          "alias": "boy"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 235,
+          "action": "spawn",
+          "alias": "boy"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-murong",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch14_chained.js",
+          "line": 451,
+          "action": "spawn",
+          "alias": "mr"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-kongbin",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-xuwife",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch14_chained.js",
+          "line": 330,
+          "action": "spawn",
+          "alias": "wf"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-heprefect",
+      "moves": [
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 93,
+          "action": "walkTo",
+          "alias": "he"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 96,
+          "action": "walkTo",
+          "alias": "he"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 165,
+          "action": "walkTo",
+          "alias": "he"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 92,
+          "action": "spawn",
+          "alias": "he"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 164,
+          "action": "spawn",
+          "alias": "he"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-suyuanjing",
+      "moves": [
+        {
+          "file": "js/data/story/ch21_liao.js",
+          "line": 185,
+          "action": "walkTo",
+          "alias": "su"
+        },
+        {
+          "file": "js/data/story/ch21_liao.js",
+          "line": 188,
+          "action": "walking exit",
+          "alias": "su"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 132,
+          "action": "spawn",
+          "alias": "su"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 149,
+          "action": "spawn",
+          "alias": "su"
+        },
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 368,
+          "action": "spawn",
+          "alias": "su"
+        },
+        {
+          "file": "js/data/story/ch21_liao.js",
+          "line": 184,
+          "action": "spawn",
+          "alias": "su"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-zengkui",
+      "moves": [
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 103,
+          "action": "move",
+          "alias": "zk"
+        },
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 107,
+          "action": "walking exit",
+          "alias": "zk"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 185,
+          "action": "walkTo",
+          "alias": "zkn"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 194,
+          "action": "walking exit",
+          "alias": "zkn"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 102,
+          "action": "spawn",
+          "alias": "zk"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 166,
+          "action": "spawn",
+          "alias": "zk2"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 182,
+          "action": "spawn",
+          "alias": "zkn"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-zengtu",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-shiwengong",
+      "moves": [
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 169,
+          "action": "walking exit",
+          "alias": "swg"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 185,
+          "action": "walkTo",
+          "alias": "swn"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 194,
+          "action": "walking exit",
+          "alias": "swn"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 218,
+          "action": "walkTo",
+          "alias": "sw"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 226,
+          "action": "walking exit",
+          "alias": "sw"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 161,
+          "action": "spawn",
+          "alias": "swg"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 166,
+          "action": "spawn",
+          "alias": "swg"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 182,
+          "action": "spawn",
+          "alias": "swn"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 215,
+          "action": "spawn",
+          "alias": "sw"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-fahuamonk",
+      "moves": [
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 110,
+          "action": "walkTo",
+          "alias": "m1"
+        },
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 110,
+          "action": "walkTo",
+          "alias": "m2"
+        },
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 117,
+          "action": "walking exit",
+          "alias": "m1"
+        },
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 117,
+          "action": "walking exit",
+          "alias": "m2"
+        },
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 127,
+          "action": "walkTo",
+          "alias": "m2"
+        },
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 127,
+          "action": "walkTo",
+          "alias": "m1"
+        },
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 129,
+          "action": "walkTo",
+          "alias": "m1"
+        },
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 129,
+          "action": "walkTo",
+          "alias": "m2"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 109,
+          "action": "spawn",
+          "alias": "m1"
+        },
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 109,
+          "action": "spawn",
+          "alias": "m2"
+        },
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 125,
+          "action": "spawn",
+          "alias": "m1"
+        },
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 125,
+          "action": "spawn",
+          "alias": "m2"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-ligu",
+      "moves": [
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 182,
+          "action": "walking exit",
+          "alias": "lg"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 434,
+          "action": "walkTo",
+          "alias": "lg2"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 437,
+          "action": "walking exit",
+          "alias": "lg2"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 161,
+          "action": "spawn",
+          "alias": "lg"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 212,
+          "action": "spawn",
+          "alias": "lg2"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 412,
+          "action": "spawn",
+          "alias": "lg"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 432,
+          "action": "spawn",
+          "alias": "lg2"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-jiashi",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 412,
+          "action": "spawn",
+          "alias": "js"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-zhangwang",
+      "moves": [
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 798,
+          "action": "move",
+          "alias": "zw"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 805,
+          "action": "walking exit",
+          "alias": "zw"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 846,
+          "action": "walkTo",
+          "alias": "zw"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 793,
+          "action": "spawn",
+          "alias": "zw"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 845,
+          "action": "spawn",
+          "alias": "zw"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 868,
+          "action": "spawn",
+          "alias": "zw"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 874,
+          "action": "spawn",
+          "alias": "zw"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-liqiaonu",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 835,
+          "action": "spawn",
+          "alias": "lq"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-wangfather",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 816,
+          "action": "spawn",
+          "alias": "wf"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-liruilan",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 278,
+          "action": "spawn",
+          "alias": "rl"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-chengprefect",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-zengnong",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 166,
+          "action": "spawn",
+          "alias": "zn"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 205,
+          "action": "spawn",
+          "alias": "zn2"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-hexuantong",
+      "moves": [
+        {
+          "file": "js/data/story/ch19_assembly.js",
+          "line": 52,
+          "action": "walkTo",
+          "alias": "he"
+        },
+        {
+          "file": "js/data/story/ch19_assembly.js",
+          "line": 57,
+          "action": "walking exit",
+          "alias": "he"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch19_assembly.js",
+          "line": 51,
+          "action": "spawn",
+          "alias": "he"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-lishishi",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 137,
+          "action": "spawn",
+          "alias": "ls"
+        },
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 342,
+          "action": "spawn",
+          "alias": "ls"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-huizong",
+      "moves": [
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 167,
+          "action": "walkTo",
+          "alias": "hz"
+        },
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 349,
+          "action": "walkTo",
+          "alias": "hz"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 165,
+          "action": "spawn",
+          "alias": "hz"
+        },
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 347,
+          "action": "spawn",
+          "alias": "hz"
+        },
+        {
+          "file": "js/data/story/ch24_liaoerwa.js",
+          "line": 105,
+          "action": "spawn",
+          "alias": "emp"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-yangjian",
+      "moves": [
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 155,
+          "action": "walkTo",
+          "alias": "yj"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 154,
+          "action": "spawn",
+          "alias": "yj"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-renyuan",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 219,
+          "action": "spawn",
+          "alias": "ry"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-chenzongshan",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 261,
+          "action": "spawn",
+          "alias": "cz"
+        },
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 276,
+          "action": "spawn",
+          "alias": "cz"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-zhangganban",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 261,
+          "action": "spawn",
+          "alias": "zg"
+        },
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 276,
+          "action": "spawn",
+          "alias": "zg"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-tongguan",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-wuyanguang",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-liaosoldier",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-rationclerk",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch21_liao.js",
+          "line": 83,
+          "action": "spawn",
+          "alias": "rc"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-qiaodaoqing",
+      "moves": [
+        {
+          "file": "js/data/story/ch22_hedong.js",
+          "line": 127,
+          "action": "walkTo",
+          "alias": "qd"
+        },
+        {
+          "file": "js/data/story/ch22_hedong.js",
+          "line": 131,
+          "action": "walking exit",
+          "alias": "qd"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch22_hedong.js",
+          "line": 126,
+          "action": "spawn",
+          "alias": "qd"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-tianhu",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-wangqing",
+      "moves": [
+        {
+          "file": "js/data/story/ch22_hedong.js",
+          "line": 179,
+          "action": "walkTo",
+          "alias": "wq"
+        },
+        {
+          "file": "js/data/story/ch22_hedong.js",
+          "line": 182,
+          "action": "move",
+          "alias": "wq"
+        },
+        {
+          "file": "js/data/story/ch22_hedong.js",
+          "line": 188,
+          "action": "move",
+          "alias": "wq"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch22_hedong.js",
+          "line": 176,
+          "action": "spawn",
+          "alias": "wq"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-fangla",
+      "moves": [
+        {
+          "file": "js/data/story/ch23_fangla.js",
+          "line": 218,
+          "action": "walkTo",
+          "alias": "fl"
+        },
+        {
+          "file": "js/data/story/ch23_fangla.js",
+          "line": 223,
+          "action": "walking exit",
+          "alias": "fl"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch23_fangla.js",
+          "line": 217,
+          "action": "spawn",
+          "alias": "fl"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-shibao",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-fangmao",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-villager",
+      "moves": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 698,
+          "action": "walkTo",
+          "alias": "kf1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 698,
+          "action": "walkTo",
+          "alias": "kf2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 710,
+          "action": "walkTo",
+          "alias": "kf1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 710,
+          "action": "walkTo",
+          "alias": "kf2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 732,
+          "action": "walking exit",
+          "alias": "kf3"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 732,
+          "action": "walking exit",
+          "alias": "kf4"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 202,
+          "action": "walking exit",
+          "alias": "c1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 379,
+          "action": "move",
+          "alias": "fb1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 386,
+          "action": "walkTo",
+          "alias": "w1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 425,
+          "action": "walkTo",
+          "alias": "w1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 131,
+          "action": "walking exit",
+          "alias": "q1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 152,
+          "action": "walking exit",
+          "alias": "vl"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 122,
+          "action": "walkTo",
+          "alias": "fr"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 126,
+          "action": "walking exit",
+          "alias": "fr"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 167,
+          "action": "walkTo",
+          "alias": "a1"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 197,
+          "action": "walking exit",
+          "alias": "cr"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 458,
+          "action": "spawn",
+          "alias": "c1"
+        },
+        {
+          "file": "js/data/story/ch02_flowerymonk.js",
+          "line": 194,
+          "action": "spawn",
+          "alias": "c1"
+        },
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 80,
+          "action": "spawn",
+          "alias": "c1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 167,
+          "action": "spawn",
+          "alias": "c1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 365,
+          "action": "spawn",
+          "alias": "nb2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 697,
+          "action": "spawn",
+          "alias": "kf1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 697,
+          "action": "spawn",
+          "alias": "kf2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 728,
+          "action": "spawn",
+          "alias": "kf3"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 728,
+          "action": "spawn",
+          "alias": "kf4"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 165,
+          "action": "spawn",
+          "alias": "c1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 168,
+          "action": "spawn",
+          "alias": "c8"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 366,
+          "action": "spawn",
+          "alias": "fb1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 385,
+          "action": "spawn",
+          "alias": "w1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 120,
+          "action": "spawn",
+          "alias": "q1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 150,
+          "action": "spawn",
+          "alias": "vl"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 121,
+          "action": "spawn",
+          "alias": "fr"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 141,
+          "action": "spawn",
+          "alias": "a1"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 195,
+          "action": "spawn",
+          "alias": "cr"
+        },
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 220,
+          "action": "spawn",
+          "alias": "a1"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-villager2",
+      "moves": [
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 242,
+          "action": "move",
+          "alias": "villagerA"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 386,
+          "action": "walkTo",
+          "alias": "w3"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 425,
+          "action": "walkTo",
+          "alias": "w3"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 241,
+          "action": "spawn",
+          "alias": "villagerA"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 167,
+          "action": "spawn",
+          "alias": "c4"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 385,
+          "action": "spawn",
+          "alias": "w3"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 141,
+          "action": "spawn",
+          "alias": "a3"
+        },
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 220,
+          "action": "spawn",
+          "alias": "a3"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-farmer",
+      "moves": [
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 233,
+          "action": "wander",
+          "alias": "v_farmer"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 188,
+          "action": "move",
+          "alias": "c3"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 202,
+          "action": "walking exit",
+          "alias": "c3"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 379,
+          "action": "move",
+          "alias": "fb2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 386,
+          "action": "walkTo",
+          "alias": "w4"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 425,
+          "action": "walkTo",
+          "alias": "w4"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 530,
+          "action": "walkTo",
+          "alias": "zt1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 530,
+          "action": "walkTo",
+          "alias": "zt2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 530,
+          "action": "walkTo",
+          "alias": "zt3"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 530,
+          "action": "walkTo",
+          "alias": "zt4"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 545,
+          "action": "walkTo",
+          "alias": "zt3"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 545,
+          "action": "walkTo",
+          "alias": "zt4"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 415,
+          "action": "spawn",
+          "alias": "fh1"
+        },
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 415,
+          "action": "spawn",
+          "alias": "fh2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 165,
+          "action": "spawn",
+          "alias": "c3"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 168,
+          "action": "spawn",
+          "alias": "c10"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 366,
+          "action": "spawn",
+          "alias": "fb2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 385,
+          "action": "spawn",
+          "alias": "w4"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 526,
+          "action": "spawn",
+          "alias": "zt1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 526,
+          "action": "spawn",
+          "alias": "zt2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 526,
+          "action": "spawn",
+          "alias": "zt3"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 526,
+          "action": "spawn",
+          "alias": "zt4"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 534,
+          "action": "spawn",
+          "alias": "hk1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 534,
+          "action": "spawn",
+          "alias": "hk2"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 142,
+          "action": "spawn",
+          "alias": "a6"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-woman",
+      "moves": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 677,
+          "action": "walkTo",
+          "alias": "woman"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 681,
+          "action": "walkTo",
+          "alias": "woman"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 681,
+          "action": "move",
+          "alias": "woman"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 202,
+          "action": "walking exit",
+          "alias": "c2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 386,
+          "action": "walkTo",
+          "alias": "w2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 425,
+          "action": "walkTo",
+          "alias": "w2"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 241,
+          "action": "walkTo",
+          "alias": "lgw"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 243,
+          "action": "walkTo",
+          "alias": "lgw"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 263,
+          "action": "walkTo",
+          "alias": "lgw"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 426,
+          "action": "walkTo",
+          "alias": "widow"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 458,
+          "action": "spawn",
+          "alias": "c2"
+        },
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 80,
+          "action": "spawn",
+          "alias": "c2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 167,
+          "action": "spawn",
+          "alias": "c2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 669,
+          "action": "spawn",
+          "alias": "woman"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 165,
+          "action": "spawn",
+          "alias": "c2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 385,
+          "action": "spawn",
+          "alias": "w2"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 240,
+          "action": "spawn",
+          "alias": "lgw"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 380,
+          "action": "spawn",
+          "alias": "widow"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 408,
+          "action": "spawn",
+          "alias": "widow"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-woman2",
+      "moves": [
+        {
+          "file": "js/data/maps/daming.js",
+          "line": 103,
+          "action": "wander",
+          "alias": "dm2"
+        },
+        {
+          "file": "js/data/maps/daming.js",
+          "line": 104,
+          "action": "wander",
+          "alias": "dm2b"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 167,
+          "action": "spawn",
+          "alias": "c7"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 142,
+          "action": "spawn",
+          "alias": "a4"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-oldman",
+      "moves": [
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 226,
+          "action": "move",
+          "alias": "om9"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 230,
+          "action": "move",
+          "alias": "om9"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 426,
+          "action": "walkTo",
+          "alias": "hm"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 365,
+          "action": "spawn",
+          "alias": "nb1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 168,
+          "action": "spawn",
+          "alias": "c9"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 225,
+          "action": "spawn",
+          "alias": "om9"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 408,
+          "action": "spawn",
+          "alias": "hm"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 142,
+          "action": "spawn",
+          "alias": "a5"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 442,
+          "action": "spawn",
+          "alias": "om"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-oldwoman",
+      "moves": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 131,
+          "action": "walking exit",
+          "alias": "q2"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 284,
+          "action": "walking exit",
+          "alias": "rm"
+        },
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 142,
+          "action": "walking exit",
+          "alias": "mm"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 167,
+          "action": "spawn",
+          "alias": "c5"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 120,
+          "action": "spawn",
+          "alias": "q2"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 278,
+          "action": "spawn",
+          "alias": "rm"
+        },
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 138,
+          "action": "spawn",
+          "alias": "mm"
+        },
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 147,
+          "action": "spawn",
+          "alias": "mm"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-child",
+      "moves": [
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 234,
+          "action": "wander",
+          "alias": "v_child"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 386,
+          "action": "walkTo",
+          "alias": "w5"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 425,
+          "action": "walkTo",
+          "alias": "w5"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 151,
+          "action": "walkTo",
+          "alias": "ch1"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 151,
+          "action": "walkTo",
+          "alias": "ch2"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 153,
+          "action": "walking exit",
+          "alias": "ch1"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 153,
+          "action": "walking exit",
+          "alias": "ch2"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 153,
+          "action": "walking exit",
+          "alias": "ch3"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 167,
+          "action": "spawn",
+          "alias": "c3"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 385,
+          "action": "spawn",
+          "alias": "w5"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 147,
+          "action": "spawn",
+          "alias": "ch1"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 147,
+          "action": "spawn",
+          "alias": "ch2"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 147,
+          "action": "spawn",
+          "alias": "ch3"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-merchant",
+      "moves": [
+        {
+          "file": "js/data/maps/daming.js",
+          "line": 101,
+          "action": "wander",
+          "alias": "dm1"
+        },
+        {
+          "file": "js/data/maps/daming.js",
+          "line": 102,
+          "action": "wander",
+          "alias": "dm1b"
+        },
+        {
+          "file": "js/data/maps/kaifeng.js",
+          "line": 136,
+          "action": "wander",
+          "alias": "kv1"
+        },
+        {
+          "file": "js/data/maps/weizhou.js",
+          "line": 60,
+          "action": "wander",
+          "alias": "wz2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 131,
+          "action": "walking exit",
+          "alias": "q3"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 167,
+          "action": "walkTo",
+          "alias": "a2"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 914,
+          "action": "walkTo",
+          "alias": "f2"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 458,
+          "action": "spawn",
+          "alias": "c3"
+        },
+        {
+          "file": "js/data/story/ch02_flowerymonk.js",
+          "line": 194,
+          "action": "spawn",
+          "alias": "c2"
+        },
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 80,
+          "action": "spawn",
+          "alias": "c3"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 167,
+          "action": "spawn",
+          "alias": "c4"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 167,
+          "action": "spawn",
+          "alias": "c6"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 120,
+          "action": "spawn",
+          "alias": "q3"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 141,
+          "action": "spawn",
+          "alias": "a2"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 912,
+          "action": "spawn",
+          "alias": "f2"
+        },
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 220,
+          "action": "spawn",
+          "alias": "a2"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-shopkeep",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-waiter",
+      "moves": [
+        {
+          "file": "js/data/story/ch02_flowerymonk.js",
+          "line": 98,
+          "action": "move",
+          "alias": "waiterP"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 447,
+          "action": "walkTo",
+          "alias": "wt"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 450,
+          "action": "walking exit",
+          "alias": "wt"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch02_flowerymonk.js",
+          "line": 95,
+          "action": "spawn",
+          "alias": "waiterP"
+        },
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 439,
+          "action": "spawn",
+          "alias": "waiterZ"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 446,
+          "action": "spawn",
+          "alias": "wt"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-innkeep",
+      "moves": [
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 213,
+          "action": "walkTo",
+          "alias": "ik9"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 216,
+          "action": "walkTo",
+          "alias": "ik9"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 483,
+          "action": "walking exit",
+          "alias": "ky"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 500,
+          "action": "walkTo",
+          "alias": "ky"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 506,
+          "action": "walking exit",
+          "alias": "ky"
+        },
+        {
+          "file": "js/data/story/ch14_chained.js",
+          "line": 443,
+          "action": "walkTo",
+          "alias": "ik3"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 212,
+          "action": "spawn",
+          "alias": "ik9"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 478,
+          "action": "spawn",
+          "alias": "ky"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 499,
+          "action": "spawn",
+          "alias": "ky"
+        },
+        {
+          "file": "js/data/story/ch14_chained.js",
+          "line": 433,
+          "action": "spawn",
+          "alias": "ik3"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-smith",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-talismaster",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-monk",
+      "moves": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 276,
+          "action": "walking exit",
+          "alias": "mk1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 276,
+          "action": "walking exit",
+          "alias": "mk2"
+        },
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 233,
+          "action": "walkTo",
+          "alias": "dmk"
+        },
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 235,
+          "action": "walking exit",
+          "alias": "dmk"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch02_flowerymonk.js",
+          "line": 594,
+          "action": "spawn",
+          "alias": "mk"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 256,
+          "action": "spawn",
+          "alias": "mk1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 256,
+          "action": "spawn",
+          "alias": "mk2"
+        },
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 232,
+          "action": "spawn",
+          "alias": "dmk"
+        },
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 220,
+          "action": "spawn",
+          "alias": "a4"
+        },
+        {
+          "file": "js/data/story/ch23_fangla.js",
+          "line": 235,
+          "action": "spawn",
+          "alias": "mk"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-daoist",
+      "moves": [
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 914,
+          "action": "walkTo",
+          "alias": "f3"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 496,
+          "action": "spawn",
+          "alias": "aco"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 912,
+          "action": "spawn",
+          "alias": "f3"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-scholar",
+      "moves": [],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch02_flowerymonk.js",
+          "line": 194,
+          "action": "spawn",
+          "alias": "c3"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 365,
+          "action": "spawn",
+          "alias": "sch"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 142,
+          "action": "spawn",
+          "alias": "a7"
+        }
+      ],
+      "review": "stage-entrances-need-review"
+    },
+    {
+      "id": "npc-soldier",
+      "moves": [
+        {
+          "file": "js/data/maps/weizhou.js",
+          "line": 58,
+          "action": "wander",
+          "alias": "wz1"
+        },
+        {
+          "file": "js/data/maps/weizhou.js",
+          "line": 59,
+          "action": "wander",
+          "alias": "wz1b"
+        },
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 118,
+          "action": "move",
+          "alias": "esc1"
+        },
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 118,
+          "action": "move",
+          "alias": "esc2"
+        },
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 147,
+          "action": "walking exit",
+          "alias": "s1"
+        },
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 147,
+          "action": "walking exit",
+          "alias": "s2"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 282,
+          "action": "follow",
+          "alias": "s1"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 282,
+          "action": "follow",
+          "alias": "s2"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 282,
+          "action": "follow",
+          "alias": "s3"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 501,
+          "action": "move",
+          "alias": "k1"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 501,
+          "action": "move",
+          "alias": "k2"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 501,
+          "action": "move",
+          "alias": "k3"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 519,
+          "action": "walkTo",
+          "alias": "k1"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 519,
+          "action": "walkTo",
+          "alias": "k2"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 519,
+          "action": "walkTo",
+          "alias": "k3"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 161,
+          "action": "walkTo",
+          "alias": "g1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 161,
+          "action": "walkTo",
+          "alias": "g2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 161,
+          "action": "walkTo",
+          "alias": "g3"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 162,
+          "action": "walkTo",
+          "alias": "g4"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 177,
+          "action": "walkTo",
+          "alias": "g2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 177,
+          "action": "walkTo",
+          "alias": "g3"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 179,
+          "action": "walkTo",
+          "alias": "g1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 179,
+          "action": "walkTo",
+          "alias": "g4"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 232,
+          "action": "walkTo",
+          "alias": "am1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 232,
+          "action": "walkTo",
+          "alias": "am2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 232,
+          "action": "walkTo",
+          "alias": "am4"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 233,
+          "action": "walkTo",
+          "alias": "am3"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 256,
+          "action": "walkTo",
+          "alias": "fs1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 256,
+          "action": "walkTo",
+          "alias": "fs2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 283,
+          "action": "move",
+          "alias": "so2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 315,
+          "action": "walkTo",
+          "alias": "qs1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 315,
+          "action": "walkTo",
+          "alias": "qs2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 322,
+          "action": "walkTo",
+          "alias": "qs1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 322,
+          "action": "walkTo",
+          "alias": "qs2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 476,
+          "action": "move",
+          "alias": "dg"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 476,
+          "action": "move",
+          "alias": "dg2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 648,
+          "action": "walkTo",
+          "alias": "rs1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 648,
+          "action": "walkTo",
+          "alias": "rs2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 648,
+          "action": "walkTo",
+          "alias": "rs3"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 648,
+          "action": "walkTo",
+          "alias": "rs4"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 661,
+          "action": "walkTo",
+          "alias": "ps1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 661,
+          "action": "walkTo",
+          "alias": "ps2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 661,
+          "action": "walkTo",
+          "alias": "ps3"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 710,
+          "action": "walkTo",
+          "alias": "js1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 710,
+          "action": "walkTo",
+          "alias": "js2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 713,
+          "action": "move",
+          "alias": "js1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 713,
+          "action": "move",
+          "alias": "js2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 201,
+          "action": "walkTo",
+          "alias": "ym1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 203,
+          "action": "walking exit",
+          "alias": "ym1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 203,
+          "action": "walking exit",
+          "alias": "ym2"
+        },
+        {
+          "file": "js/data/story/ch14_chained.js",
+          "line": 505,
+          "action": "walkTo",
+          "alias": "g71"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 949,
+          "action": "walking exit",
+          "alias": "sd"
+        },
+        {
+          "file": "js/data/story/ch21_liao.js",
+          "line": 92,
+          "action": "walkTo",
+          "alias": "sd"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 116,
+          "action": "spawn",
+          "alias": "esc1"
+        },
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 116,
+          "action": "spawn",
+          "alias": "esc2"
+        },
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 135,
+          "action": "spawn",
+          "alias": "s1"
+        },
+        {
+          "file": "js/data/story/ch04_blueface.js",
+          "line": 135,
+          "action": "spawn",
+          "alias": "s2"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 277,
+          "action": "spawn",
+          "alias": "s1"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 277,
+          "action": "spawn",
+          "alias": "s2"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 277,
+          "action": "spawn",
+          "alias": "s3"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 498,
+          "action": "spawn",
+          "alias": "k1"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 498,
+          "action": "spawn",
+          "alias": "k2"
+        },
+        {
+          "file": "js/data/story/ch05_birthdaygifts.js",
+          "line": 498,
+          "action": "spawn",
+          "alias": "k3"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 159,
+          "action": "spawn",
+          "alias": "g1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 159,
+          "action": "spawn",
+          "alias": "g2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 159,
+          "action": "spawn",
+          "alias": "g3"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 159,
+          "action": "spawn",
+          "alias": "g4"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 231,
+          "action": "spawn",
+          "alias": "am1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 231,
+          "action": "spawn",
+          "alias": "am2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 231,
+          "action": "spawn",
+          "alias": "am3"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 231,
+          "action": "spawn",
+          "alias": "am4"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 246,
+          "action": "spawn",
+          "alias": "fs1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 246,
+          "action": "spawn",
+          "alias": "fs2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 281,
+          "action": "spawn",
+          "alias": "so1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 281,
+          "action": "spawn",
+          "alias": "so2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 313,
+          "action": "spawn",
+          "alias": "qs1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 313,
+          "action": "spawn",
+          "alias": "qs2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 347,
+          "action": "spawn",
+          "alias": "wg1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 347,
+          "action": "spawn",
+          "alias": "wg2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 473,
+          "action": "spawn",
+          "alias": "dg"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 473,
+          "action": "spawn",
+          "alias": "dg2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 616,
+          "action": "spawn",
+          "alias": "g1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 616,
+          "action": "spawn",
+          "alias": "g2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 646,
+          "action": "spawn",
+          "alias": "rs1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 646,
+          "action": "spawn",
+          "alias": "rs2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 646,
+          "action": "spawn",
+          "alias": "rs3"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 646,
+          "action": "spawn",
+          "alias": "rs4"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 660,
+          "action": "spawn",
+          "alias": "ps1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 660,
+          "action": "spawn",
+          "alias": "ps2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 660,
+          "action": "spawn",
+          "alias": "ps3"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 709,
+          "action": "spawn",
+          "alias": "js1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 709,
+          "action": "spawn",
+          "alias": "js2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 197,
+          "action": "spawn",
+          "alias": "ym1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 197,
+          "action": "spawn",
+          "alias": "ym2"
+        },
+        {
+          "file": "js/data/story/ch14_chained.js",
+          "line": 498,
+          "action": "spawn",
+          "alias": "g71"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 940,
+          "action": "spawn",
+          "alias": "sd"
+        },
+        {
+          "file": "js/data/story/ch21_liao.js",
+          "line": 83,
+          "action": "spawn",
+          "alias": "sd"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-guard",
+      "moves": [
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 202,
+          "action": "walkTo",
+          "alias": "cg2"
+        },
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 202,
+          "action": "walkTo",
+          "alias": "cg1"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 93,
+          "action": "walkTo",
+          "alias": "pg1"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 93,
+          "action": "walkTo",
+          "alias": "pg2"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 96,
+          "action": "walkTo",
+          "alias": "pg1"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 96,
+          "action": "walkTo",
+          "alias": "pg2"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 145,
+          "action": "move",
+          "alias": "g1"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 145,
+          "action": "move",
+          "alias": "g2"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 165,
+          "action": "walkTo",
+          "alias": "g1"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 165,
+          "action": "walkTo",
+          "alias": "g2"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 176,
+          "action": "walkTo",
+          "alias": "g1"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 176,
+          "action": "walkTo",
+          "alias": "g2"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 197,
+          "action": "spawn",
+          "alias": "cg1"
+        },
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 197,
+          "action": "spawn",
+          "alias": "cg2"
+        },
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 232,
+          "action": "spawn",
+          "alias": "lan"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 92,
+          "action": "spawn",
+          "alias": "pg1"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 92,
+          "action": "spawn",
+          "alias": "pg2"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 133,
+          "action": "spawn",
+          "alias": "g1"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 133,
+          "action": "spawn",
+          "alias": "g2"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 164,
+          "action": "spawn",
+          "alias": "g1"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 164,
+          "action": "spawn",
+          "alias": "g2"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 187,
+          "action": "spawn",
+          "alias": "j1"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 187,
+          "action": "spawn",
+          "alias": "j2"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 142,
+          "action": "spawn",
+          "alias": "gd"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-officer",
+      "moves": [
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 107,
+          "action": "walking exit",
+          "alias": "o3"
+        },
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 107,
+          "action": "walking exit",
+          "alias": "o4"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 710,
+          "action": "walkTo",
+          "alias": "js3"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 713,
+          "action": "move",
+          "alias": "js3"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 92,
+          "action": "spawn",
+          "alias": "o3"
+        },
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 92,
+          "action": "spawn",
+          "alias": "o4"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 709,
+          "action": "spawn",
+          "alias": "js3"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-official",
+      "moves": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 345,
+          "action": "walking exit",
+          "alias": "mag"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 222,
+          "action": "walkTo",
+          "alias": "cpf"
+        },
+        {
+          "file": "js/data/story/ch24_liaoerwa.js",
+          "line": 64,
+          "action": "walking exit",
+          "alias": "env"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 326,
+          "action": "spawn",
+          "alias": "mag"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 347,
+          "action": "spawn",
+          "alias": "pf9"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 215,
+          "action": "spawn",
+          "alias": "cpf"
+        },
+        {
+          "file": "js/data/story/ch24_liaoerwa.js",
+          "line": 59,
+          "action": "spawn",
+          "alias": "env"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-constable",
+      "moves": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 484,
+          "action": "walking exit",
+          "alias": "esc1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 484,
+          "action": "walking exit",
+          "alias": "esc2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 548,
+          "action": "walkTo",
+          "alias": "e1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 548,
+          "action": "walkTo",
+          "alias": "e2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 555,
+          "action": "move",
+          "alias": "e1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 555,
+          "action": "move",
+          "alias": "e2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 90,
+          "action": "move",
+          "alias": "el"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 102,
+          "action": "walkTo",
+          "alias": "el"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 46,
+          "action": "moveTo",
+          "alias": "zd0"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 73,
+          "action": "walkTo",
+          "alias": "c2"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 77,
+          "action": "walking exit",
+          "alias": "c2"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 98,
+          "action": "walkTo",
+          "alias": "c2"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 105,
+          "action": "walkTo",
+          "alias": "c2"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 150,
+          "action": "walkTo",
+          "alias": "c2"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 150,
+          "action": "walkTo",
+          "alias": "c3"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 411,
+          "action": "walkTo",
+          "alias": "kc2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 411,
+          "action": "walkTo",
+          "alias": "kc1"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 417,
+          "action": "moveTo",
+          "alias": "c1"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 417,
+          "action": "moveTo",
+          "alias": "c2"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 288,
+          "action": "walkTo",
+          "alias": "k1"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 288,
+          "action": "walkTo",
+          "alias": "k2"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 481,
+          "action": "spawn",
+          "alias": "esc1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 481,
+          "action": "spawn",
+          "alias": "esc2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 547,
+          "action": "spawn",
+          "alias": "e1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 547,
+          "action": "spawn",
+          "alias": "e2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 88,
+          "action": "spawn",
+          "alias": "el"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 123,
+          "action": "spawn",
+          "alias": "esc2"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 42,
+          "action": "spawn",
+          "alias": "zd0"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 72,
+          "action": "spawn",
+          "alias": "c2"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 97,
+          "action": "spawn",
+          "alias": "c2"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 149,
+          "action": "spawn",
+          "alias": "c2"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 149,
+          "action": "spawn",
+          "alias": "c3"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 410,
+          "action": "spawn",
+          "alias": "kc1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 410,
+          "action": "spawn",
+          "alias": "kc2"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 416,
+          "action": "spawn",
+          "alias": "c1"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 416,
+          "action": "spawn",
+          "alias": "c2"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 287,
+          "action": "spawn",
+          "alias": "k1"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 287,
+          "action": "spawn",
+          "alias": "k2"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-bandit",
+      "moves": [
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 250,
+          "action": "move",
+          "alias": "b1"
+        },
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 250,
+          "action": "move",
+          "alias": "b2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 552,
+          "action": "walkTo",
+          "alias": "k1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 552,
+          "action": "walkTo",
+          "alias": "k2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 615,
+          "action": "walkTo",
+          "alias": "h1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 615,
+          "action": "walkTo",
+          "alias": "h2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 615,
+          "action": "walkTo",
+          "alias": "h3"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 616,
+          "action": "walkTo",
+          "alias": "h4"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 621,
+          "action": "walkTo",
+          "alias": "h1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 621,
+          "action": "walkTo",
+          "alias": "h2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 623,
+          "action": "walkTo",
+          "alias": "h3"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 623,
+          "action": "walkTo",
+          "alias": "h4"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 642,
+          "action": "move",
+          "alias": "h1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 642,
+          "action": "move",
+          "alias": "h2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 653,
+          "action": "walking exit",
+          "alias": "h1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 653,
+          "action": "walking exit",
+          "alias": "h2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 88,
+          "action": "walkTo",
+          "alias": "qb1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 88,
+          "action": "walkTo",
+          "alias": "qb2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 88,
+          "action": "walkTo",
+          "alias": "qb3"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 89,
+          "action": "walkTo",
+          "alias": "qb4"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 392,
+          "action": "walkTo",
+          "alias": "sc9"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 89,
+          "action": "walkTo",
+          "alias": "b1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 89,
+          "action": "walkTo",
+          "alias": "b2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 96,
+          "action": "walkTo",
+          "alias": "b1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 96,
+          "action": "walkTo",
+          "alias": "b2"
+        },
+        {
+          "file": "js/data/story/ch14_chained.js",
+          "line": 463,
+          "action": "walkTo",
+          "alias": "ms5"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 1091,
+          "action": "walkTo",
+          "alias": "rd"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 1103,
+          "action": "walking exit",
+          "alias": "rd"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 248,
+          "action": "spawn",
+          "alias": "b1"
+        },
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 248,
+          "action": "spawn",
+          "alias": "b2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 551,
+          "action": "spawn",
+          "alias": "k1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 551,
+          "action": "spawn",
+          "alias": "k2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 606,
+          "action": "spawn",
+          "alias": "h1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 606,
+          "action": "spawn",
+          "alias": "h2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 606,
+          "action": "spawn",
+          "alias": "h3"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 606,
+          "action": "spawn",
+          "alias": "h4"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 635,
+          "action": "spawn",
+          "alias": "h1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 635,
+          "action": "spawn",
+          "alias": "h2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 87,
+          "action": "spawn",
+          "alias": "qb1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 87,
+          "action": "spawn",
+          "alias": "qb2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 87,
+          "action": "spawn",
+          "alias": "qb3"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 87,
+          "action": "spawn",
+          "alias": "qb4"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 289,
+          "action": "spawn",
+          "alias": "b1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 289,
+          "action": "spawn",
+          "alias": "b2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 391,
+          "action": "spawn",
+          "alias": "sc9"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 88,
+          "action": "spawn",
+          "alias": "b1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 88,
+          "action": "spawn",
+          "alias": "b2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 212,
+          "action": "spawn",
+          "alias": "m1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 212,
+          "action": "spawn",
+          "alias": "m2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 212,
+          "action": "spawn",
+          "alias": "m3"
+        },
+        {
+          "file": "js/data/story/ch14_chained.js",
+          "line": 461,
+          "action": "spawn",
+          "alias": "ms5"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 1090,
+          "action": "spawn",
+          "alias": "rd"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-servant",
+      "moves": [
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 154,
+          "action": "move",
+          "alias": "servant"
+        },
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 157,
+          "action": "move",
+          "alias": "servant"
+        },
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 328,
+          "action": "move",
+          "alias": "servantA"
+        },
+        {
+          "file": "js/data/story/ch02_flowerymonk.js",
+          "line": 178,
+          "action": "walking exit",
+          "alias": "helper1"
+        },
+        {
+          "file": "js/data/story/ch02_flowerymonk.js",
+          "line": 178,
+          "action": "walking exit",
+          "alias": "helper2"
+        },
+        {
+          "file": "js/data/story/ch02_flowerymonk.js",
+          "line": 444,
+          "action": "move",
+          "alias": "servant"
+        },
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 497,
+          "action": "move",
+          "alias": "porter"
+        },
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 501,
+          "action": "walking exit",
+          "alias": "porter"
+        },
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 211,
+          "action": "walking exit",
+          "alias": "lamp"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 147,
+          "action": "move",
+          "alias": "sv1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 147,
+          "action": "move",
+          "alias": "sv2"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 160,
+          "action": "walkTo",
+          "alias": "sv1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 160,
+          "action": "walkTo",
+          "alias": "sv2"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 395,
+          "action": "walkTo",
+          "alias": "sv1"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 395,
+          "action": "walkTo",
+          "alias": "sv2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 148,
+          "action": "walkTo",
+          "alias": "pb1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 148,
+          "action": "walkTo",
+          "alias": "pb2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 161,
+          "action": "walkTo",
+          "alias": "pb1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 161,
+          "action": "walkTo",
+          "alias": "pb2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 184,
+          "action": "walking exit",
+          "alias": "pb1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 184,
+          "action": "walking exit",
+          "alias": "pb2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 573,
+          "action": "walkTo",
+          "alias": "ms"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 574,
+          "action": "walking exit",
+          "alias": "ms"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 578,
+          "action": "walkTo",
+          "alias": "ms"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 581,
+          "action": "walking exit",
+          "alias": "ms"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 318,
+          "action": "walkTo",
+          "alias": "msg"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 322,
+          "action": "walking exit",
+          "alias": "msg"
+        },
+        {
+          "file": "js/data/story/ch14_chained.js",
+          "line": 286,
+          "action": "walkTo",
+          "alias": "sv1"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 100,
+          "action": "walkTo",
+          "alias": "rn"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 103,
+          "action": "walking exit",
+          "alias": "rn"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 135,
+          "action": "walkTo",
+          "alias": "zm"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 138,
+          "action": "walking exit",
+          "alias": "zm"
+        },
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 167,
+          "action": "walkTo",
+          "alias": "eu"
+        },
+        {
+          "file": "js/data/story/ch22_hedong.js",
+          "line": 140,
+          "action": "moveTo",
+          "alias": "yeq"
+        },
+        {
+          "file": "js/data/story/ch22_hedong.js",
+          "line": 146,
+          "action": "walking exit",
+          "alias": "yeq"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 153,
+          "action": "spawn",
+          "alias": "servant"
+        },
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 269,
+          "action": "spawn",
+          "alias": "sv"
+        },
+        {
+          "file": "js/data/story/ch01_ninedragons.js",
+          "line": 327,
+          "action": "spawn",
+          "alias": "servantA"
+        },
+        {
+          "file": "js/data/story/ch02_flowerymonk.js",
+          "line": 145,
+          "action": "spawn",
+          "alias": "helper1"
+        },
+        {
+          "file": "js/data/story/ch02_flowerymonk.js",
+          "line": 145,
+          "action": "spawn",
+          "alias": "helper2"
+        },
+        {
+          "file": "js/data/story/ch02_flowerymonk.js",
+          "line": 443,
+          "action": "spawn",
+          "alias": "servant"
+        },
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 71,
+          "action": "spawn",
+          "alias": "lackey1"
+        },
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 71,
+          "action": "spawn",
+          "alias": "lackey2"
+        },
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 496,
+          "action": "spawn",
+          "alias": "porter"
+        },
+        {
+          "file": "js/data/story/ch06_timelyrain.js",
+          "line": 201,
+          "action": "spawn",
+          "alias": "lamp"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 144,
+          "action": "spawn",
+          "alias": "sv1"
+        },
+        {
+          "file": "js/data/story/ch08_qingfeng.js",
+          "line": 144,
+          "action": "spawn",
+          "alias": "sv2"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 394,
+          "action": "spawn",
+          "alias": "sv1"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 394,
+          "action": "spawn",
+          "alias": "sv2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 146,
+          "action": "spawn",
+          "alias": "pb1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 146,
+          "action": "spawn",
+          "alias": "pb2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 573,
+          "action": "spawn",
+          "alias": "ms"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 576,
+          "action": "spawn",
+          "alias": "ms"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 317,
+          "action": "spawn",
+          "alias": "msg"
+        },
+        {
+          "file": "js/data/story/ch14_chained.js",
+          "line": 286,
+          "action": "spawn",
+          "alias": "sv1"
+        },
+        {
+          "file": "js/data/story/ch14_chained.js",
+          "line": 286,
+          "action": "spawn",
+          "alias": "sv2"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 99,
+          "action": "spawn",
+          "alias": "rn"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 212,
+          "action": "spawn",
+          "alias": "pt1"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 212,
+          "action": "spawn",
+          "alias": "pt2"
+        },
+        {
+          "file": "js/data/story/ch18_dongping.js",
+          "line": 134,
+          "action": "spawn",
+          "alias": "zm"
+        },
+        {
+          "file": "js/data/story/ch20_amnesty.js",
+          "line": 165,
+          "action": "spawn",
+          "alias": "eu"
+        },
+        {
+          "file": "js/data/story/ch22_hedong.js",
+          "line": 139,
+          "action": "spawn",
+          "alias": "yeq"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-maid",
+      "moves": [
+        {
+          "file": "js/data/story/ch14_chained.js",
+          "line": 270,
+          "action": "walkTo",
+          "alias": "mm"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch14_chained.js",
+          "line": 270,
+          "action": "spawn",
+          "alias": "mm"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-boatman",
+      "moves": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 648,
+          "action": "moveTo",
+          "alias": "bm"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 798,
+          "action": "move",
+          "alias": "sw"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 805,
+          "action": "walking exit",
+          "alias": "sw"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 647,
+          "action": "spawn",
+          "alias": "bm"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 797,
+          "action": "spawn",
+          "alias": "sw"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-hunter",
+      "moves": [
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 366,
+          "action": "walkTo",
+          "alias": "h1"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 369,
+          "action": "walkTo",
+          "alias": "h3"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 369,
+          "action": "walkTo",
+          "alias": "h2"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 292,
+          "action": "spawn",
+          "alias": "h1"
+        },
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 292,
+          "action": "spawn",
+          "alias": "h2"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 365,
+          "action": "spawn",
+          "alias": "h1"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 365,
+          "action": "spawn",
+          "alias": "h2"
+        },
+        {
+          "file": "js/data/story/ch10_heavenlybooks.js",
+          "line": 365,
+          "action": "spawn",
+          "alias": "h3"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-drunk",
+      "moves": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 154,
+          "action": "walkTo",
+          "alias": "t2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 158,
+          "action": "walkTo",
+          "alias": "t2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 175,
+          "action": "walkTo",
+          "alias": "t2"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 353,
+          "action": "walkTo",
+          "alias": "yg2"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 359,
+          "action": "walkTo",
+          "alias": "yg2"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 365,
+          "action": "move",
+          "alias": "yg2"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch02_flowerymonk.js",
+          "line": 601,
+          "action": "spawn",
+          "alias": "r1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 153,
+          "action": "spawn",
+          "alias": "t2"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 352,
+          "action": "spawn",
+          "alias": "yg2"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-gambler",
+      "moves": [
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 154,
+          "action": "walkTo",
+          "alias": "t1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 158,
+          "action": "walkTo",
+          "alias": "t1"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 175,
+          "action": "walkTo",
+          "alias": "t1"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 353,
+          "action": "walkTo",
+          "alias": "yg1"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 359,
+          "action": "walkTo",
+          "alias": "yg1"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 365,
+          "action": "move",
+          "alias": "yg1"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch02_flowerymonk.js",
+          "line": 601,
+          "action": "spawn",
+          "alias": "r2"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 415,
+          "action": "spawn",
+          "alias": "xg1"
+        },
+        {
+          "file": "js/data/story/ch07_pilgrim.js",
+          "line": 415,
+          "action": "spawn",
+          "alias": "xg2"
+        },
+        {
+          "file": "js/data/story/ch11_cuiping.js",
+          "line": 153,
+          "action": "spawn",
+          "alias": "t1"
+        },
+        {
+          "file": "js/data/story/ch13_gaotang.js",
+          "line": 352,
+          "action": "spawn",
+          "alias": "yg1"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-outlaw",
+      "moves": [
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 511,
+          "action": "walking exit",
+          "alias": "guide"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 94,
+          "action": "walkTo",
+          "alias": "m91"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 94,
+          "action": "walkTo",
+          "alias": "m92"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 551,
+          "action": "walkTo",
+          "alias": "ob1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 551,
+          "action": "walkTo",
+          "alias": "ob2"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 570,
+          "action": "walking exit",
+          "alias": "ob1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 570,
+          "action": "walking exit",
+          "alias": "ob2"
+        },
+        {
+          "file": "js/data/story/ch14_chained.js",
+          "line": 190,
+          "action": "walkTo",
+          "alias": "sc"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 202,
+          "action": "walkTo",
+          "alias": "sct"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 204,
+          "action": "walking exit",
+          "alias": "sct"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 575,
+          "action": "walkTo",
+          "alias": "msg"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 612,
+          "action": "walkTo",
+          "alias": "r1"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 612,
+          "action": "walkTo",
+          "alias": "r2"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 614,
+          "action": "walkTo",
+          "alias": "r1"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 614,
+          "action": "walkTo",
+          "alias": "r2"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 623,
+          "action": "walking exit",
+          "alias": "r1"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 623,
+          "action": "walking exit",
+          "alias": "r2"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 1013,
+          "action": "walkTo",
+          "alias": "ms"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 1015,
+          "action": "walking exit",
+          "alias": "ms"
+        },
+        {
+          "file": "js/data/story/ch19_assembly.js",
+          "line": 112,
+          "action": "walkTo",
+          "alias": "gd1"
+        },
+        {
+          "file": "js/data/story/ch19_assembly.js",
+          "line": 112,
+          "action": "walkTo",
+          "alias": "gd2"
+        },
+        {
+          "file": "js/data/story/ch19_assembly.js",
+          "line": 113,
+          "action": "walking exit",
+          "alias": "gd1"
+        },
+        {
+          "file": "js/data/story/ch19_assembly.js",
+          "line": 113,
+          "action": "walking exit",
+          "alias": "gd2"
+        },
+        {
+          "file": "js/data/story/ch23_fangla.js",
+          "line": 184,
+          "action": "moveTo",
+          "alias": "ws1"
+        },
+        {
+          "file": "js/data/story/ch23_fangla.js",
+          "line": 184,
+          "action": "moveTo",
+          "alias": "ws2"
+        },
+        {
+          "file": "js/data/story/ch23_fangla.js",
+          "line": 189,
+          "action": "walking exit",
+          "alias": "ws1"
+        },
+        {
+          "file": "js/data/story/ch23_fangla.js",
+          "line": 189,
+          "action": "walking exit",
+          "alias": "ws2"
+        }
+      ],
+      "stagedEntries": [
+        {
+          "file": "js/data/story/ch03_pantherhead.js",
+          "line": 493,
+          "action": "spawn",
+          "alias": "guide"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 93,
+          "action": "spawn",
+          "alias": "m91"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 93,
+          "action": "spawn",
+          "alias": "m92"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 550,
+          "action": "spawn",
+          "alias": "ob1"
+        },
+        {
+          "file": "js/data/story/ch09_xunyang.js",
+          "line": 550,
+          "action": "spawn",
+          "alias": "ob2"
+        },
+        {
+          "file": "js/data/story/ch12_zhujia.js",
+          "line": 265,
+          "action": "spawn",
+          "alias": "gc"
+        },
+        {
+          "file": "js/data/story/ch14_chained.js",
+          "line": 190,
+          "action": "spawn",
+          "alias": "sc"
+        },
+        {
+          "file": "js/data/story/ch15_huazhou.js",
+          "line": 201,
+          "action": "spawn",
+          "alias": "sct"
+        },
+        {
+          "file": "js/data/story/ch16_zengtou.js",
+          "line": 42,
+          "action": "spawn",
+          "alias": "bn"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 573,
+          "action": "spawn",
+          "alias": "msg"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 609,
+          "action": "spawn",
+          "alias": "r1"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 609,
+          "action": "spawn",
+          "alias": "r2"
+        },
+        {
+          "file": "js/data/story/ch17_qilin.js",
+          "line": 1012,
+          "action": "spawn",
+          "alias": "ms"
+        },
+        {
+          "file": "js/data/story/ch19_assembly.js",
+          "line": 111,
+          "action": "spawn",
+          "alias": "gd1"
+        },
+        {
+          "file": "js/data/story/ch19_assembly.js",
+          "line": 111,
+          "action": "spawn",
+          "alias": "gd2"
+        },
+        {
+          "file": "js/data/story/ch23_fangla.js",
+          "line": 183,
+          "action": "spawn",
+          "alias": "ws1"
+        },
+        {
+          "file": "js/data/story/ch23_fangla.js",
+          "line": 183,
+          "action": "spawn",
+          "alias": "ws2"
+        }
+      ],
+      "review": "explicit-walking-evidence"
+    },
+    {
+      "id": "npc-outlawW",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    },
+    {
+      "id": "npc-recorder",
+      "moves": [],
+      "stagedEntries": [],
+      "review": "standing-only-unless-other-movement-confirmed"
+    }
+  ]
+}

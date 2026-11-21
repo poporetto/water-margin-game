@@ -1,0 +1,55 @@
+{
+  "id": "npc-wuyanguang",
+  "name": "Wuyan Guang",
+  "nativeSource": "wuyanguang-original.png",
+  "nativeSha256": "94d7e7d8638ef9debe54c7f5da74bd5c8a5c210a66377e55ab94589f8f94589f",
+  "promptSha256": "5e35ff2a3f38895aefcd4281cdcdbb19877d9df9f147f437d5e7177bfed61be4",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "wuyanguang-front.png",
+      "sha256": "68fd4776ee01398fc93e7740e158cfc4fd55ecc6908130c74eb9e9cb24314d6c",
+      "bounds": [
+        48,
+        39,
+        142,
+        254
+      ],
+      "visiblePixels": 12795
+    },
+    {
+      "facing": "left",
+      "file": "wuyanguang-left.png",
+      "sha256": "23d671b1545da04d702a0916674a7d5576b6a74cb991e650a79cf3a5ee390e75",
+      "bounds": [
+        58,
+        39,
+        132,
+        254
+      ],
+      "visiblePixels": 10491
+    },
+    {
+      "facing": "back",
+      "file": "wuyanguang-back.png",
+      "sha256": "6d1ebc179c2a26f3546f37019287ca42356efc9a963928421e4924a8f31581f6",
+      "bounds": [
+        47,
+        39,
+        144,
+        254
+      ],
+      "visiblePixels": 12933
+    }
+  ],
+  "sheetSha256": "d96c656102e677ddea3ac37b815b188a76e0015d827be852ead994deca75d2fc",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

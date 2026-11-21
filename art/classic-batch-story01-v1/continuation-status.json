@@ -1,0 +1,52 @@
+{
+  "status": "review-ready",
+  "startedAt": "2026-11-12T04:06:19.971336+00:00",
+  "scope": "Next20 named story people; front/left/back standing designs",
+  "workers": {
+    "tanglong_proportions_a": [
+      "npc-abbot",
+      "npc-daoistA",
+      "npc-workman",
+      "npc-hongguard",
+      "npc-daoistElder",
+      "npc-oxboy_boy",
+      "npc-gaoqiu"
+    ],
+    "tanglong_proportions_b": [
+      "npc-wangmother",
+      "npc-shitaigong",
+      "npc-wangsi",
+      "npc-liji",
+      "npc-dutyA",
+      "npc-gaoofficer",
+      "npc-zhangservant"
+    ],
+    "tanglong_proportions_c": [
+      "npc-oldjin",
+      "npc-cuilian",
+      "npc-zhengtu",
+      "npc-innwaiter",
+      "npc-zhaoyuanwai",
+      "npc-zhizhen"
+    ]
+  },
+  "previousRosterSets": 114,
+  "futureNamedStoryCharacters": 131,
+  "genericPeopleRemaining": 32,
+  "enemyBriefEntriesRemaining": 115,
+  "model": "Sol",
+  "reasoning": "medium",
+  "walkingApproval": false,
+  "productionInstalled": false,
+  "publishedStandingSets": 20,
+  "remainingStandingSets": 0,
+  "checkpoint": "2026-11-14 Australia/Sydney: All 20 named story NPC front/left/back standing sets generated, source-checked, parent-reviewed on game backgrounds, and published in shared preview. Prior 114 sets unchanged. No walking or production installation; user design review remains.",
+  "imagegenResetAtEpoch": 1794613358,
+  "automaticResume": {
+    "automationId": "resume-water-margin-npc-sprites",
+    "kind": "one-time thread heartbeat",
+    "scheduledLocal": "2026-11-14 11:00 Australia/Sydney",
+    "purpose": "Continue 11 pending native front/left/back NPC standing sprites after imagegen reset",
+    "result": "Completed standing review; one-time automation deleted as obsolete."
+  }
+}

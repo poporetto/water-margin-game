@@ -1,0 +1,55 @@
+{
+  "id": "npc-shibao",
+  "name": "Shi Bao",
+  "nativeSource": "shibao-original.png",
+  "nativeSha256": "0963987422220acb0b0aeca4f57f61ec04ca5612cb772655e605e0e8486babf1",
+  "promptSha256": "9f5db4f359c7dd8a4eab93ffd93caab5e36097ba2cfdba40e10e772d73ad0faa",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "shibao-front.png",
+      "sha256": "bccc59010effb641a1aace3281479f2f1deb2d3f65a59f4ba4964a1febdd0467",
+      "bounds": [
+        47,
+        40,
+        144,
+        254
+      ],
+      "visiblePixels": 13601
+    },
+    {
+      "facing": "left",
+      "file": "shibao-left.png",
+      "sha256": "9677daa789cbc13e77156ba2c31a101920b6bfc59174e70e989cbd212b5bee2b",
+      "bounds": [
+        65,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 9879
+    },
+    {
+      "facing": "back",
+      "file": "shibao-back.png",
+      "sha256": "e8610026bac5fe71c2a1ebdfff32d91502787a9c7cba27021b3b2d41961535b2",
+      "bounds": [
+        46,
+        41,
+        145,
+        254
+      ],
+      "visiblePixels": 13543
+    }
+  ],
+  "sheetSha256": "39e3853e8274943dbe760de2cd7d1eb0161cae18a8c1cf4cd747435fd4997e98",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

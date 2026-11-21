@@ -1,0 +1,11 @@
+{
+  "character": "weidingguo",
+  "status": "review-ready",
+  "directions": {
+    "front": {"status":"native-generated","correction":"full-frame front B opposing arm/boot phase"},
+    "left": {"status":"native-generated"},
+    "right": {"status":"native-generated"},
+    "back": {"status":"native-generated","correction":"full-frame back B opposing arm phase"}
+  },
+  "review": "Parent packed visual, native source audit and four-direction browser checks passed on 2026-10-28."
+}

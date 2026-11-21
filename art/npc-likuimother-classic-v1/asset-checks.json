@@ -1,0 +1,55 @@
+{
+  "id": "npc-likuimother",
+  "name": "Li Kui's Mother",
+  "nativeSource": "likuimother-original.png",
+  "nativeSha256": "e7f9a8e1ed1b663f7c1289b5700858a05c2de1b8989c61ac496f2a207295239a",
+  "promptSha256": "1a81ca5064148de60bf166ceb4ec6c3ccd263de2e343a15232fed11935283403",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "likuimother-front.png",
+      "sha256": "b0682565f45250d022393cca7e2100e23ebbdc9af2da4d4a6e75dbd12bf275e4",
+      "bounds": [
+        46,
+        39,
+        144,
+        254
+      ],
+      "visiblePixels": 14830
+    },
+    {
+      "facing": "left",
+      "file": "likuimother-left.png",
+      "sha256": "3676297af0ffaed650bc0ff5caf38c8b7daf5c0325e5d42aa627022f22b1334f",
+      "bounds": [
+        54,
+        39,
+        137,
+        253
+      ],
+      "visiblePixels": 13585
+    },
+    {
+      "facing": "back",
+      "file": "likuimother-back.png",
+      "sha256": "7143acdd93a6292a211010d929b0f6ef5d31056c4e39b44d8cc2e2e0f5ebcbe4",
+      "bounds": [
+        48,
+        39,
+        143,
+        254
+      ],
+      "visiblePixels": 14662
+    }
+  ],
+  "sheetSha256": "6afb9f69b4ce84e11edf4351ac8967486b4fa97c078256543a61572e29d0981e",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

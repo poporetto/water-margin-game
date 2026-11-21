@@ -1,0 +1,55 @@
+{
+  "id": "npc-oldwang",
+  "name": "Old Wang the Soup-Seller",
+  "nativeSource": "oldwang-original.png",
+  "nativeSha256": "5691c085e1b9e54b93a64be77fc3f31c122c65aba8670ac7a79e8c5d6a2e8e2b",
+  "promptSha256": "cad4440d0cc944482c23e4275b6a36c0e68a7d55c5f0c7a0f5b048e55ed0d1fc",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "oldwang-front.png",
+      "sha256": "d79ad293c78cf88e5d32d24ffc3cb06e3b11a68aa2b39147529bca079780d151",
+      "bounds": [
+        56,
+        39,
+        134,
+        254
+      ],
+      "visiblePixels": 11214
+    },
+    {
+      "facing": "left",
+      "file": "oldwang-left.png",
+      "sha256": "528257bbe1fee3b586da2457d6efc3ee180b3d08551ad249d58e5ab6f3e4c6f2",
+      "bounds": [
+        59,
+        39,
+        131,
+        254
+      ],
+      "visiblePixels": 9721
+    },
+    {
+      "facing": "back",
+      "file": "oldwang-back.png",
+      "sha256": "18132ce6358993ae76a66b6c5e450e118f333fffbe368d2affd8c80e270c77d2",
+      "bounds": [
+        56,
+        41,
+        134,
+        254
+      ],
+      "visiblePixels": 11023
+    }
+  ],
+  "sheetSha256": "2a739e6907eead4e6fcc789460f7154524f17f69ea6f5dc81362c4ae8ed0ff10",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

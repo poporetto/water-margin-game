@@ -1,0 +1,246 @@
+{
+  "group": "peixuantwenty",
+  "approved": "2026-10-29",
+  "characters": [
+    {
+      "id": "peixuan",
+      "name": "Pei Xuan",
+      "standing": "peixuan-classic-v1",
+      "motion": "peixuan-classic-motion-v1",
+      "worker": "prepare_next_twenty",
+      "neutralSHA256": {
+        "front": "6d3df2eb95b20551c8ec308dd3faef5b12b88e0206aef2a4357068aed26ad89f",
+        "left": "1c3a1fcf3d44d9d7da7f4796d7e0f9e53bcc09150b1558a5e513faf7e79c06fe",
+        "back": "be5a5f031afebbd9f76fedcd16e7f1676661a83d1a78e57d51649f4d02d732fd"
+      }
+    },
+    {
+      "id": "oupeng",
+      "name": "Ou Peng",
+      "standing": "oupeng-classic-v1",
+      "motion": "oupeng-classic-motion-v1",
+      "worker": "prepare_next_twenty",
+      "neutralSHA256": {
+        "front": "f19f0bad544a1d87374f3867b3206b6348c680b06f62b5575c54f208f6eaf3be",
+        "left": "7b84c09c202246c7f105997ec1eef20c5906ed36261e287d2d3f99f05f06f651",
+        "back": "e9283a489b4874aa05ca9a66627c865984c095ea75b2b21dc73de8838343cf36"
+      }
+    },
+    {
+      "id": "dengfei",
+      "name": "Deng Fei",
+      "standing": "dengfei-classic-v1",
+      "motion": "dengfei-classic-motion-v1",
+      "worker": "prepare_next_twenty",
+      "neutralSHA256": {
+        "front": "b65dd30b5f167b2ebf21bc256debc52842da6efd17f23f451029ed8bfcab0b30",
+        "left": "aa443a25c3e2d339da7959c6edd176df33ab7b63296f2199de5584408be1ef7a",
+        "back": "085e006f8e58cfa728de1850f248cba696000cb0fcfeccc2b831666e3d744acd"
+      }
+    },
+    {
+      "id": "yanshun",
+      "name": "Yan Shun",
+      "standing": "yanshun-classic-v1",
+      "motion": "yanshun-classic-motion-v1",
+      "worker": "prepare_next_twenty",
+      "neutralSHA256": {
+        "front": "af6cfdac11601421a5fb5605cc8f8c388c016d0915de86911e0998ff8720e64b",
+        "left": "af71f12a9d06a81ba4974f60526c4759e69620559667fb057328b6920ff419d6",
+        "back": "a90c799b349735cf2824277292e9ed3092b2161e30a179a79e593b5f71f6943e"
+      }
+    },
+    {
+      "id": "yanglin",
+      "name": "Yang Lin",
+      "standing": "yanglin-classic-v1",
+      "motion": "yanglin-classic-motion-v1",
+      "worker": "prepare_next_twenty",
+      "neutralSHA256": {
+        "front": "d3865da5d56751c82fb6880e94075e5c79bb96a4735cd7a5b9884cdadfedf00b",
+        "left": "c65536e91741335d9b7fc6ddd57b5c54fe42cf22cf4226c8fd32635f3c637fe4",
+        "back": "dca1acd2fe02729679ef58db2f27654c96ef77f3808ba4cd0c960208037a7dfc"
+      }
+    },
+    {
+      "id": "lingzhen",
+      "name": "Ling Zhen",
+      "standing": "lingzhen-classic-v1",
+      "motion": "lingzhen-classic-motion-v1",
+      "worker": "prepare_next_twenty",
+      "neutralSHA256": {
+        "front": "72a76602f9a33d55d73162bba155038e1a109a59b49284446ed5a631d0f852d8",
+        "left": "ae393ffe6287db95e27b415acc0c579a9e47d44d29f5368811a4e4c2772c9a96",
+        "back": "64d8b4ae33dd5ca740be2ef02521206407de66f4dad14661df77a0e3204c1169"
+      }
+    },
+    {
+      "id": "jiangjing",
+      "name": "Jiang Jing",
+      "standing": "jiangjing-classic-v1",
+      "motion": "jiangjing-classic-motion-v1",
+      "worker": "finish_three_proportions",
+      "neutralSHA256": {
+        "front": "61bdec81152968d6da8a2ca553ef5fb88269c817f138c76d992feac08d45114e",
+        "left": "772650914139a80a1fe6c1e148245f298026c72a1d5713cf81ac2e4707ba061c",
+        "back": "d23be0ece04dcf08f2dd60f158cd620f50efb3b1a6326a3529b5cc26413f3a16"
+      }
+    },
+    {
+      "id": "lufang",
+      "name": "L\u00fc Fang",
+      "standing": "lufang-classic-v1",
+      "motion": "lufang-classic-motion-v1",
+      "worker": "finish_armour_proportions",
+      "neutralSHA256": {
+        "front": "83ff9ec6f1c0bdc12d7e3f40d562ec4cd3cf3b820287b6ad5959869f21b285ae",
+        "left": "9fd17273d1153231fe8d43b70b40637c67a1f253ef5ce6e2316a4feaf5c9897d",
+        "back": "0f1d4f64873bd9527601253df029c7f97b6d54ad4bcb0252ce3239b2da22701e"
+      }
+    },
+    {
+      "id": "guosheng",
+      "name": "Guo Sheng",
+      "standing": "guosheng-classic-v1",
+      "motion": "guosheng-classic-motion-v1",
+      "worker": "finish_armour_proportions",
+      "neutralSHA256": {
+        "front": "c24d10391303174b3182cdac851cebeb46b540405d0d39b7c6d44137adc92055",
+        "left": "6aac25d1391bf205f295b6c12237c6de71d1d1eac04b40203e65c8a807cca186",
+        "back": "6a3c48872c1c492eff7195e7785c10b83c8661bfb8128ac34e3b13f37616478d"
+      }
+    },
+    {
+      "id": "andaoquan",
+      "name": "An Daoquan",
+      "standing": "andaoquan-classic-v1",
+      "motion": "andaoquan-classic-motion-v1",
+      "worker": "finish_armour_proportions",
+      "neutralSHA256": {
+        "front": "6630d3189995cc93d0e2eb24ff04668e0fa1d2a3d94621f67165473126d9db58",
+        "left": "b90f5fc2c7b2049ccbe37228ec97d84429dfb3d40242f088a8bfaecefda39667",
+        "back": "a233bcef054a1badfaeb8a0a8acb67d352d64440467168db00d08010e442eb00"
+      }
+    },
+    {
+      "id": "huangfuduan",
+      "name": "Huangfu Duan",
+      "standing": "huangfuduan-classic-v1",
+      "motion": "huangfuduan-classic-motion-v1",
+      "worker": "finish_armour_proportions",
+      "neutralSHA256": {
+        "front": "8c9302aeac7595beb5bf5230f1c1f96ac715fba87c01c73f3e9fc8b16bca337c",
+        "left": "99671e57ebe8872bb16d025e04afcc9db5b99c382afa7486b7e30bb80d616dcb",
+        "back": "f3e3474c73e5c65bf91932e12f77e58b1a659e3dc0d3ff8da4d76b3551e2b27a"
+      }
+    },
+    {
+      "id": "wangying",
+      "name": "Wang Ying",
+      "standing": "wangying-classic-v1",
+      "motion": "wangying-classic-motion-v1",
+      "worker": "finish_three_proportions",
+      "neutralSHA256": {
+        "front": "cbc2329d8ee437832d470534ede029cbe3441f04a692bb37689cd92be904080e",
+        "left": "86a1881dc74191b6353e5d76a7883e55081ea37da49fe0eab6af9c9affe86914",
+        "back": "9cb43875cb6d6e42215ce14a378ad62a32e185d765b03751a4faa3c5eb044b70"
+      }
+    },
+    {
+      "id": "baoxu",
+      "name": "Bao Xu",
+      "standing": "baoxu-classic-v1",
+      "motion": "baoxu-classic-motion-v1",
+      "worker": "finish_armour_proportions",
+      "neutralSHA256": {
+        "front": "f65fa8397ded7c8b66a9283bb68b937de2a7d35933a22eb2fd8733aeaf06b3d3",
+        "left": "2b251848058342d4c307c5983a57ae700d7f5433d41e60ef9c7619023dd5ec29",
+        "back": "c0ddf97f6d627d545aa0f4b77a2b90ab20f74002153409ebfd6d7efc726517e4"
+      }
+    },
+    {
+      "id": "fanrui",
+      "name": "Fan Rui",
+      "standing": "fanrui-classic-v1",
+      "motion": "fanrui-classic-motion-v1",
+      "worker": "finish_three_proportions",
+      "neutralSHA256": {
+        "front": "8bf64472cef07637a9c5b38f59d8211186e261e984f5caf3dc6fb060cf8bad90",
+        "left": "1f35d7951b5dc9a70bf132a738c5abbe8aa7b6685a2d311a4d0793dccfc969c5",
+        "back": "f2f91afac0db3e87890ffb3820c45689a3aca371269874ffda0a72df88c79f3b"
+      }
+    },
+    {
+      "id": "kongming",
+      "name": "Kong Ming",
+      "standing": "kongming-classic-v1",
+      "motion": "kongming-classic-motion-v1",
+      "worker": "finish_three_proportions",
+      "neutralSHA256": {
+        "front": "0bb4ee70e98fbb6c7ccd7947d4d5d62c53353e71cc0110c91702b86a62f8ce9d",
+        "left": "eb8ad7e1e92249c24e403ef7961fac279a396922d7c8f4628c6088c0cf381287",
+        "back": "0a7ac7c9540da9a6f8f174e8601d6c54e553b4f1001eefeba609c1c01874fcb1"
+      }
+    },
+    {
+      "id": "kongliang",
+      "name": "Kong Liang",
+      "standing": "kongliang-classic-v1",
+      "motion": "kongliang-classic-motion-v1",
+      "worker": "finish_three_proportions",
+      "neutralSHA256": {
+        "front": "684a6786b884f16c75837f1acea97a93c29e196494862eefeabbcc2b367ff022",
+        "left": "e09644f2d14e7929d71601753358aa3f07614951f30757f0bb2a472a3803882f",
+        "back": "69309ccb78a5f3af4b3002418bd94a5e9b9fb0db73978d2278c400401a99e015"
+      }
+    },
+    {
+      "id": "xiangchong",
+      "name": "Xiang Chong",
+      "standing": "xiangchong-classic-v1",
+      "motion": "xiangchong-classic-motion-v1",
+      "worker": "finish_three_proportions",
+      "neutralSHA256": {
+        "front": "d8347d38504ecd02fbb3ed16615f255abddc99954dc4c74b323216ce2fe97f17",
+        "left": "b6776a1568e439d85b5c0c06d59ba040797162b6871c593fe597bf9f97aead05",
+        "back": "a8605b1fca50c5a93f51bd6cfbe2790dc171346f8da089fc847c4fa265fd5186"
+      }
+    },
+    {
+      "id": "ligun",
+      "name": "Li Gun",
+      "standing": "ligun-classic-v1",
+      "motion": "ligun-classic-motion-v1",
+      "worker": "finish_three_proportions",
+      "neutralSHA256": {
+        "front": "ee7f79eea6ee0eab6ad4ee1d09c3675706842253026e588d65e68097dbfcb0ec",
+        "left": "a6e33776a5649068af217f80fb83161182249a6966b864cc6ab9d29804128192",
+        "back": "e014fad0e54ce43a00ba92f512bf6cfc087316456cc7e41af9c93b49b235d008"
+      }
+    },
+    {
+      "id": "jindajian",
+      "name": "Jin Dajian",
+      "standing": "jindajian-classic-v1",
+      "motion": "jindajian-classic-motion-v1",
+      "worker": "finish_three_proportions",
+      "neutralSHA256": {
+        "front": "35bb8b51681ba4b74f5c3a00b1053bce9a58097c6528c679a115a7dbf72d4815",
+        "left": "029eeef2458d74a3e4613ae3bac0522d8cf0069558c84998da05a701e1fc5c1f",
+        "back": "ebba77e305dc95f1e6903e9bd37c271cefb863e51e723b1c62fd9a0e982fb523"
+      }
+    },
+    {
+      "id": "malin",
+      "name": "Ma Lin",
+      "standing": "malin-classic-v1",
+      "motion": "malin-classic-motion-v1",
+      "worker": "finish_three_proportions",
+      "neutralSHA256": {
+        "front": "b9d4c75097981eca8fe64e88ce9afe3a915a84e05772161213f7da859614ca27",
+        "left": "8c7da7a16410ea96421b1f84179d19e49209bfd01f940b6098f0c5e18776678d",
+        "back": "40cf82330fb13853ffd5b74ee250874b5d4fd656981cbe526a4c2161f51cb78c"
+      }
+    }
+  ]
+}

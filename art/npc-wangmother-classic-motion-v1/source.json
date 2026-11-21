@@ -1,0 +1,41 @@
+{
+  "character": "npc-wangmother",
+  "standingPrefix": "npc-wangmother",
+  "approved": "../npc-wangmother-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-wangmother-classic-v1/npc-wangmother-original.png",
+      "bounds": {
+        "left": 305,
+        "top": 90,
+        "width": 283,
+        "height": 727
+      }
+    },
+    "left": {
+      "source": "../npc-wangmother-classic-v1/npc-wangmother-original.png",
+      "bounds": {
+        "left": 784,
+        "top": 90,
+        "width": 228,
+        "height": 727
+      }
+    },
+    "back": {
+      "source": "../npc-wangmother-classic-v1/npc-wangmother-original.png",
+      "bounds": {
+        "left": 1178,
+        "top": 89,
+        "width": 273,
+        "height": 728
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "d7b679fd11a9ef261f91bbfa7d08286ec6b36a2d14a074c8cf4f4bec4be99833",
+    "left": "5ba3ac8adff09cf276bb24af40dbed89340f4338ce646aaac809a68f786a0a86",
+    "back": "fb833a271b65032347087333b08488b38ce4472b96e1e8aab90ba2d982229990"
+  },
+  "standingSheetSHA256": "ed0f5121acc5b85a021cacc64a843fca3288d413291dbd71e01ba4e798cd045f",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/wangmother-expressions.png"
+}

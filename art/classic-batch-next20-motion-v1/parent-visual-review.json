@@ -1,0 +1,150 @@
+{
+  "huyanzhuo-front": {
+    "status": "phase-correction-required",
+    "notes": "Initial A/B repeat viewer-right boot and viewer-left fist leading. Preserve A; B requires viewer-left boot / viewer-right fist. Worker correcting with own neutral identity and gait-only guide."
+  },
+  "huyanzhuo-left": {
+    "status": "phase-correction-required",
+    "notes": "Initial A/B near arm both trail to screen-right. B requires near fist leading screen-left and opposite leg depth. Exact neutral retained."
+  },
+  "zhuwu-front": {
+    "status": "packed-row-provisional-pass",
+    "notes": "Corrected A now leads viewer-right fist and viewer-left boot, opposing preserved B. Packed front head width and face angle remain close to neutral. Full-set tone and scale review pending."
+  },
+  "zhuwu-left": {
+    "status": "native-row-provisional-pass",
+    "notes": "Native row has near arm trailing in A and leading in B, distinct leg depths. Packed head/body scale and tone comparison still required."
+  },
+  "zhuwu-back": {
+    "status": "native-row-provisional-pass",
+    "notes": "Opposite soles/arms, stable rear head. Packed scale and actual neutral tone comparison pending."
+  },
+  "zhuwu-right": {
+    "status": "packed-scale-review-required",
+    "notes": "Separately authored neutral now correctly faces right. Strides alternate near arms. Neutral torso and cheek read slimmer than strides; worker checking size and detail against approved design before full-set approval."
+  },
+  "huyanzhuo-right": {
+    "status": "packed-row-provisional-pass",
+    "notes": "All three poses face right and near arms alternate clearly. Helmet, face and armour detail appear consistent; full-set review pending."
+  },
+  "huyanzhuo": {
+    "status": "packed-review-passed",
+    "notes": "All four packed rows and game-background front/back/side stride screenshots reviewed. Opposing arm/leg phases now readable, original front/left/back neutral PNGs preserved; head/body scale, armour detail and navy tones coherent. Natural plume/cape sway and small whole-frame bob retained. Isolated browser controls pass four directions and three atlas columns with zero page errors."
+  },
+  "zhuwu": {
+    "status": "packed-review-passed",
+    "notes": "Four packed directions reviewed against approved neutrals. Front opposite fist/boot phases corrected; right neutral orientation, torso breadth and tone repaired through imagegen. Left A/B olive material matched using explicitly authorized colour-only correction, with pre-colour/native fidelity and alpha/transparent RGB/dark outlines verified independently. Natural small bob, stable head proportions and original costume detail retained. Browser controls passed four directions/three columns; final published check follows integration."
+  },
+  "liying-front": {
+    "status": "phase-correction-required",
+    "notes": "Initial A/B repeat viewer-left fist and viewer-right boot. Preserve A. Saved front-poseb-raw.png switches boot to viewer-left but still leads viewer-left fist; whole B still needs viewer-right fist and viewer-left boot. Own neutral identity; corrected Huyan opposite phase only as pose guide."
+  },
+  "liying-left": {
+    "status": "head-consistency-correction-required",
+    "notes": "Packed left strides have enlarged faces and hats versus exact neutral. Largest contiguous warm-skin cluster: neutral33x38px, A42x44, B42x43; preserve body scale and gait, correct complete frames to own approved narrow profile/headwrap. Stable nose/face anchor also needs recalibration after correction."
+  },
+  "liying-right": {
+    "status": "head-consistency-correction-required",
+    "notes": "Authored right neutral40x41px face and strides39x40 versus exact approved left33x38. All three right views need original profile/headwrap proportions with same body size. No scripted head splice."
+  },
+  "huangxin-front": {
+    "status": "phase-correction-required",
+    "notes": "Native A middle figure has viewer-right raised boot and viewer-left forward fist, opposing correctly. B has viewer-left raised boot but repeats viewer-left forward fist: preserve A, correct B to viewer-right fist. Verify phase from soles and body depth, not just grounded foot."
+  },
+  "huangxin-left": {
+    "status": "phase-correction-required",
+    "notes": "All three native figures are stride-like; original standing neutral must be copied exactly. Both stride near/lion-side arms remain trailing downward, so create near-arm-forward opposite B while preserving costume. Calibrate body against approved actual standing, not a fabricated neutral stance."
+  },
+  "huangxin-right": {
+    "status": "packed-row-provisional-pass",
+    "notes": "Revised native/packed row correctly has plain anatomical-right near shoulder in all three poses, with opposing arm motion. Head/body scale appears coherent; full-set final QA pending."
+  },
+  "liying-back": {
+    "status": "phase-correction-required",
+    "notes": "Closer inspection confirms both raised soles are viewer-left despite alternating arms. Preserve A; correct B to viewer-right raised sole and viewer-left planted boot. Preserve straps/head/materials."
+  },
+  "huangxin-back": {
+    "status": "asymmetry-correction-required",
+    "notes": "A has correct rear viewer-left lion/clasp and clear gait. B mirrors ornaments to viewer-right; correct complete B to retain viewer-left ornament/clasp while preserving opposite sole and arm phases."
+  },
+  "liying": {
+    "status": "packed-review-passed",
+    "notes": "All four final rows visually compared against approved neutral at packed and game size. Side head widths corrected without body shrink; frontB restored original build and opposing fist/boot; backB now opposite sole. Brown-olive robe tones matched with authorized continuous colour-only transforms and robust material diagnostics. Parent export audit preserves exact neutrals, pre-colour native RGBA tuples, alpha/transparent RGB/dark outlines. Isolated browser four-direction controls and final front stride screenshots pass with zero page errors."
+  },
+  "huangxin": {
+    "status": "packed-review-passed",
+    "notes": "Final packed and actual-game front/back/side strides reviewed. FrontB and leftB arm silhouettes alternate; right shoulder plain and rearB viewer-left lion/clasp preserved. Exact approved front/left/back neutrals unchanged. Authorized cape-only tones matched on rear strides/right row while armour, skin, ivory and outlines retained; native/pre-colour chain audit passes. Four directions/three columns render with no browser errors and coherent original head/body scale."
+  },
+  "sunli": {
+    "status": "packed-review-passed",
+    "notes": "All four packed rows and game-background strides compared against neutral. Front/back opposing fists and soles, leftB near-arm and rightB leg-depth corrections read clearly. Head/helmet/body scale and armour/strap details coherent. Selective authorized olive-only matching preserves bronze, skin, ivory, outlines and alpha. Exact original neutrals, native/pre-colour chain and four-direction browser controls pass."
+  },
+  "xuanzan-front": {
+    "status": "head-consistency-correction-required",
+    "notes": "Opposing fists/boots and frontal angle good, but cheeks slightly broader than exact approved neutral (~48px versus53px worker warm-skin bounds). Focused whole-strip head-width match requested with body/gait preserved."
+  },
+  "xuanzan-sides-back": {
+    "status": "packed-shape-provisional-pass",
+    "notes": "Side near-arm/back sole phases read clearly, anatomical-right scar visible front viewer-left/right profile and hidden left. Silver material brightness matching pending; preserve skin/scar detail."
+  },
+  "dongping": {
+    "status": "packed-review-passed",
+    "notes": "All four packed rows and game-background front/back/side strides reviewed against exact neutrals. Opposing limbs, consistent face/helmet/body scale and silver/blue detail. Right native complete plume/finial restored with clear margins and packed body scale preserved. Authorized silver-only front/back brightness matching retains blue and other materials; frozen-neutral and native/pre-colour/alpha/outline audits pass. Four-direction browser controls render correctly without page errors."
+  },
+  "xuanzan": {
+    "status": "packed-review-passed",
+    "notes": "Final four-direction atlas and game-background front A/B, left and rear strides reviewed against exact approved neutrals. Narrower front jaw and pointed beard restored without changing body scale; scar remains anatomical-right, hidden in left profile. Opposing limb phases and stable armour/cloth detail retained. Authorized silver-only left/back tone matching preserves native pre-colour RGBA, alpha, transparent RGB and dark outlines. Independent export audit and isolated browser controls pass all directions and three columns with zero errors."
+  },
+  "haosiwen": {
+    "status": "packed-review-passed",
+    "notes": "All four packed rows and final game-background front/back/right strides compared against exact neutral. Correct front B and rear A opposite arms/soles, correct authored right direction. Original cap, pointed goatee, face width, body scale and armour detail retained. Authorized silver/green corrections on front B and rear A/B preserve bronze, skin, ivory, alpha, transparent RGB and Lab L*<=8 dark outlines after audit-driven fix. Frozen neutral/native and four-direction browser checks pass."
+  },
+  "zhangqing": {
+    "status": "packed-review-passed",
+    "notes": "Final atlas and actual-game front, rear and both left strides reviewed. Front/back opposing fists/soles and side near-arm exchange read clearly; original face/helmet/body proportions retained. Restored native left plume tips retain body scale. Authorized continuous blue/silver material corrections preserve other materials, alpha, transparent RGB and dark outlines. Frozen neutrals/native source audit and isolated browser four directions/three columns pass with zero errors."
+  },
+  "hantao": {
+    "status": "packed-review-passed",
+    "notes": "All four packed rows plus game-background front A/B, rear and right strides visually reviewed against exact approved neutral. Corrected front B exchanges fist/boot phases; side near arms and rear soles alternate. Head/helmet/beard, body scale, red/bronze material tones and armour detail remain coherent. Original neutrals and native RGBA/source fidelity retained. Isolated browser four directions and three columns pass without page errors."
+  },
+  "xuning": {
+    "status": "packed-review-passed",
+    "notes": "Final four-direction atlas and game-background front A/B reviewed. Front and rear B now exchange arm/leg phases; original ornate helmet and chest engraving restored after standalone pose repair. Head/body scale remains coherent with a small natural lowered stance in B. Gold/red tones matched with permitted continuous colour-only corrections. Exact neutrals and native/pre-colour source chain checked; browser controls pass four directions/three columns without errors."
+  },
+  "pengqi": {
+    "status": "packed-review-passed",
+    "notes": "All four packed rows and game-background front A/B and rear strides reviewed. Front B corrected opposing fist and boot; side near arms and rear soles alternate. Original helmet/face width, body scale and ornate silver detail retained. Final measured slate-blue and small rear silver colour correction preserves other materials/skin/ivory, alpha, transparent RGB and Lab L*<=8 outlines; native/pre-colour audit passes. Browser controls pass all four directions and three columns without errors."
+  },
+  "shantinggui": {
+    "status": "packed-review-passed",
+    "notes": "Four packed directions and actual-game front, sides and rear strides reviewed. Separately authored right neutral matches standing profile proportions, while head/helmet/body scale and opposing arm/leg phases remain coherent. Silver/blue tones compared visually and with material medians; no additional transform warranted. Exact approved neutrals, native/source fidelity and browser four-direction/three-column controls pass with no page errors."
+  },
+  "weidingguo": {
+    "status": "packed-review-passed",
+    "notes": "Final four-direction atlas plus front/side and corrected rear game-background strides reviewed against neutral. Whole-frame front B and rear B repairs produce opposite fists and boot/sole phases. Head/helmet/body scale, plume/costume detail and red/gold/metal tones coherent at game scale. Approved neutrals preserved exactly; native/source fidelity audit and browser four-direction/three-column checks pass without errors."
+  },
+  "xiaorang": {
+    "status": "packed-review-passed",
+    "notes": "All four packed rows and actual-game final front/rear strides reviewed. Original front B restored and front A edited to crossed fist/boot gait; rear B now raises opposite sole. Original head, cap, sash, body scale and grey/ivory robe tones coherent. Exact neutral and native/source fidelity audit passes; browser controls pass four directions/three columns without errors."
+  },
+  "muhong": {
+    "status": "packed-review-passed",
+    "notes": "All four packed rows and actual-game final right/rear strides reviewed. Anatomical-left gold shoulder retained in all views, plain near right shoulder, opposite rear B arm/sole. Original head/body scale, embroidered costume and natural bob coherent. Rear B red/gold matched to neutral by authorized continuous colour-only correction with pre-colour/native records and preserved alpha, transparent RGB and dark outlines. Exact-neutral/source audit and browser four-direction/three-column checks pass."
+  },
+  "xiezhen": {
+    "status": "packed-review-passed",
+    "notes": "Four packed directions and game-background frames reviewed. Right neutral/A now face correctly; front B crossed fist/boot phases retained while sash and stitched brown panel restored to original sides. Final authorized brown-only correction matches original neutral/A, preserving skin, ivory, alpha, transparent RGB and dark outlines with pre-colour provenance. Head/body scale and side/rear phases coherent; exact-neutral/native audit and browser four-direction controls pass."
+  },
+  "zhangheng": {
+    "status": "packed-review-passed",
+    "notes": "Final four-direction atlas and actual-game front/rear strides reviewed. Rear B now raises opposite viewer-right sole, original diagonal strap and hanging tie retained, arms alternate. Head/body scale, rope, hair and ragged costume detail coherent. Authorized rear olive/ivory tone matching retains geometry, alpha, transparent RGB and dark outlines with saved pre-colour/native evidence. Exact neutrals, native/source audit and browser controls pass four directions/three columns without errors."
+  },
+  "xiebao": {
+    "status": "packed-review-passed",
+    "notes": "All four packed directions and actual-game front, rear A/B and right strides reviewed. Rear B corrected to opposite visible fist/sole while rope placement, head/body proportions and costume remain coherent. Authorized rear olive/brown matching retains tan rope, skin, ivory, geometry, alpha, transparent RGB and Lab L*<=8 outlines, with pre-colour/native evidence. Exact-neutral/native audit and browser four-direction/three-column controls pass without errors."
+  },
+  "suochao": {
+    "status": "packed-review-passed",
+    "notes": "Final four-direction atlas and actual-game front A/B, right A/B reviewed. Front B crossed fist/boot gait and original lion helmet/chest detail restored; right neutral stands relaxed and right B near gold-shoulder arm swings forward clearly opposite A. Head/body scale, red/gold tones, cape/plume and armour detail remain coherent. Exact approved neutrals retained. Candidate browser passes all four directions and three columns without errors; native export audit included in final batch validation."
+  }
+}

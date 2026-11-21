@@ -1,0 +1,34 @@
+{
+  "method": "FFmpeg RGBA decoding; visible frame tuples checked against directional native source",
+  "records": [
+    {
+      "id": "npc-cuilian",
+      "sourceSha256": "6ebc5805d67778f7d097c44dbe656b8a261840e87615781c2209402a08c96933",
+      "prompt": "prompt-v1.txt",
+      "promptSha256": "581e137d3b7f94a6cd3143f5fdb49fa62a9b0c09fa68aec1b8c4dfba5ee0e5b7",
+      "frames": [
+        {
+          "direction": "front",
+          "sha256": "245b8eb79765d01a1e1112717d60ab08abd50ba1530eb77ae322611a769d74f0",
+          "nativeSource": "cuilian-original.png",
+          "nativeSHA256": "6ebc5805d67778f7d097c44dbe656b8a261840e87615781c2209402a08c96933",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "left",
+          "sha256": "0311d0fe58e98a6c959ae62da4de166cf1fab68bc24209cac9e625903fbd730d",
+          "nativeSource": "cuilian-original.png",
+          "nativeSHA256": "6ebc5805d67778f7d097c44dbe656b8a261840e87615781c2209402a08c96933",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "back",
+          "sha256": "74fc0d6b6fa45d928a2c21fb21016d7a5c69eb95de3a403e7dbe08dfe4b2cee0",
+          "nativeSource": "cuilian-original.png",
+          "nativeSHA256": "6ebc5805d67778f7d097c44dbe656b8a261840e87615781c2209402a08c96933",
+          "allVisibleRGBAFromNative": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "character": "npc-daoistA",
+  "name": "Daoist",
+  "method": "built-in imagegen native three-view generation",
+  "selectedPrompt": "prompt-v1.txt",
+  "inputs": [
+    "assets/portraits/daoistA-expressions.png",
+    "songjiang-installed-neutral-reference.png"
+  ],
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1ca51-4817-7441-b32d-2a165fdbae5c/exec-32219111-d3a0-439e-afc4-f1d96ff68d3c.png",
+  "nativeSource": "npc-daoistA-original.png",
+  "nativeSha256": "69bd9d56850d6403dd4dc878fc73a5f900e1be95852491fb54b0ef987188c90a",
+  "priorAttempts": [
+    {
+      "source": "native-attempt1.png",
+      "prompt": "prompt-attempt1.txt",
+      "output": "exec-fb83e6c9-80ff-4d1c-8de5-16a243f3d35c.png"
+    },
+    {
+      "source": "native-attempt2.png",
+      "prompt": "prompt-attempt2.txt",
+      "output": "exec-57e52d91-ac08-48e2-b679-8e2cf448dde5.png"
+    }
+  ],
+  "referenceExtraction": {
+    "source": "assets/sprites/songjiang.png",
+    "bounds": {
+      "left": 0,
+      "top": 0,
+      "width": 192,
+      "height": 256
+    },
+    "method": "exact pixel crop"
+  },
+  "status": "standing-review-candidate"
+}

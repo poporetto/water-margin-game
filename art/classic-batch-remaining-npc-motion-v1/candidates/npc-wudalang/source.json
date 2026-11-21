@@ -1,0 +1,44 @@
+{
+  "character": "npc-wudalang",
+  "standingPrefix": "wudalang",
+  "approved": "../../../npc-wudalang-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-wudalang-classic-v1/wudalang-original.png",
+      "bounds": {
+        "left": 76,
+        "top": 198,
+        "width": 361,
+        "height": 812
+      }
+    },
+    "left": {
+      "source": "../../../npc-wudalang-classic-v1/wudalang-original.png",
+      "bounds": {
+        "left": 477,
+        "top": 202,
+        "width": 323,
+        "height": 808
+      }
+    },
+    "back": {
+      "source": "../../../npc-wudalang-classic-v1/wudalang-original.png",
+      "bounds": {
+        "left": 891,
+        "top": 200,
+        "width": 366,
+        "height": 810
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "073b02021f7b32e5bb1bbba84e1fa7c7c3045dfd9771ec6e7bcad2e4dcbc422d",
+    "left": "8d3d6dbe2a8ffd3bc676203e4f940b28fb9f6ec4019bed58d79d6f7f38fd71ed",
+    "back": "5152b3a8c64ffb6870976631bc705a069f5a74aa584c98123008a5e12f2126ae"
+  },
+  "standingSheetSHA256": "5761e1578f9d57a39b5024edef1770e35bdf0cbba7d42597b6fe9093a729545a",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "back": "back-basket-v2-original.png"
+  }
+}

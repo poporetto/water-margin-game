@@ -1,0 +1,42 @@
+{
+  "character": "npc-ouyang",
+  "standingPrefix": "ouyang",
+  "approved": "../../../npc-ouyang-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-ouyang-classic-v1/ouyang-original.png",
+      "bounds": {
+        "left": 298,
+        "top": 91,
+        "width": 296,
+        "height": 718
+      }
+    },
+    "left": {
+      "source": "../../../npc-ouyang-classic-v1/ouyang-original.png",
+      "bounds": {
+        "left": 787,
+        "top": 91,
+        "width": 206,
+        "height": 718
+      }
+    },
+    "back": {
+      "source": "../../../npc-ouyang-classic-v1/ouyang-original.png",
+      "bounds": {
+        "left": 1174,
+        "top": 91,
+        "width": 297,
+        "height": 718
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "606b9c73d5e6938a1c97fc3e65a43f6c9168fae07f149405a3621275e81e6228",
+    "left": "8d15cda6eeff1cd870df358653231d2e7c67c51baea5ea1755b692b714c44e69",
+    "back": "c7e153f017abc798341e894be77d3306a5358803e7a458900cd5ad14c5f47469"
+  },
+  "standingSheetSHA256": "2d806d423a1c656b2e93ff2e67924ca7ed1aba8be140b9e19b056b68ebc37373",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

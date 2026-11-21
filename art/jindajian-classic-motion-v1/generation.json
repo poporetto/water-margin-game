@@ -1,0 +1,40 @@
+{
+  "character": "jindajian",
+  "method": "built-in imagegen full-direction native strips; direct nearest RGBA pack, no splicing or palette reduction",
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-b7fd2d3d-f407-4e3d-928e-59e0d5624fdb.png",
+      "sha256": "cb9bfa6a2b131016a36a5fbcdec46686b613fcf83c14d295d86a87e6015aeb4a"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-0f77a935-614c-4850-8384-d6d242ddb63c.png",
+      "sha256": "a7c4916505038c36abb022a1c432729a9a687d90afc75a27ab0848fc40c39ac3"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-627cead9-91b1-4309-bc17-ee3682ea2573.png",
+      "sha256": "cab8fd1becb6cce820d0dbfbb1d8cb5758870828a3436e9e9e22ed26c238d8ca"
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-B-leg-after-arm-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-b9fab43c-1770-401b-a3d6-d634f18a8958.png",
+      "sha256": "80474e66a35ff5a7bed93d06ef4340bdd7b474f4cde7c1f0cac3d37fc4649f87"
+    }
+  },
+  "initial": {
+    "back": {
+      "raw": "back-raw-initial.png",
+      "prompt": "back-prompt.txt"
+    }
+  },
+  "backArmAttempt": "back-B-arm-attempt.png",
+  "approvedStanding": "../jindajian-classic-v1",
+  "exactNeutrals": "neutral-hashes.json",
+  "frameSampling": "frames.json"
+}

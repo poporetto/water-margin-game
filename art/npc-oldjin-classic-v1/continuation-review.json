@@ -1,0 +1,25 @@
+{
+  "character": "oldjin",
+  "status": "packed-review-ready",
+  "observed": "Initial viewer haze suspicion disproved by alpha-aware game/pale-background composites. Existing artwork retained.",
+  "existingFilesSha256": {
+    "oldjin-back.png": "5ce1336363811136295e96acbdde550ade9a6dd74ce8c3a6ff23d7cd364d723d",
+    "pack.cjs": "ea8660c1e6494b7a20817ce518658f266b844a5e823ef82ec23bc1ae47d84a44",
+    "prompt-v2-alpha.txt": "a96e1283914940a30f7ba2afc0e45b51096c175bac104bca907d000fcaf6f09e",
+    "oldjin-left.png": "c8cd5612c71ae2d83cd5e0b9eda2af8b8ba680724f3bc8a216b228470924e0c2",
+    "prompt-v1.txt": "44bbf82526d75b43b0bf21034fe876a0acc712a78bb75b2cd459e112bd45151b",
+    "packing.json": "e19c7d28fed145c443e92b0886cbb5f8752ce29c7794013277668d0829a075de",
+    "oldjin-original-first.png": "08d3724120ad9698000f50f91f359be0a71fd0ac6fd07c03064f73bdd1f06010",
+    "oldjin-turnaround.png": "eba240df04ecaa29fb9e4a35ced247e906ac66a910c94cdeb598905906379ad1",
+    "oldjin-review-sheet.png": "a6d47acb8bd39102b1fa8360942cb19308c017a01da7d0a802bb46bbf92acf02",
+    "oldjin-front.png": "2f3e059a66f7d41e6c96ee9cbbbb1e5a623f8fdb081ba5abd6169392aaa828df",
+    "check-assets.cjs": "cafe3d938dc694c2e2afed6e50cfd1ecf32a0ee8f27c2ecbe3a0a475e1a11596",
+    "oldjin-original.png": "fe159c47713d3043eac65cd0c6c8038bd74e3338f4d911126893619ab0b98b50"
+  },
+  "nativeSource": "oldjin-original.png",
+  "preservedAllExistingArtwork": true,
+  "pendingPrompt": "Unused historical prompt-v3-clean-alpha-pending.txt; no native correction needed.",
+  "generationBlocker": "Built-in imagegen usage_limit_reached; no retries or fallback.",
+  "validation": "check-assets.cjs passed; source-tuple membership and frozen PNG hashes passed; see alpha-review.json. Parent review pending.",
+  "approval": "Review candidate only; not approved or installed."
+}

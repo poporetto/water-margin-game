@@ -1,0 +1,55 @@
+{
+  "id": "npc-denglong",
+  "name": "Deng Long",
+  "nativeSource": "denglong-original.png",
+  "nativeSha256": "8eecb29b4092de5e2255c005e5b129113b09d85546c8abbd573acd2a4391d2b2",
+  "promptSha256": "bcdd3af47ef9d506acf5dee521176c88d453b4bfa6c01a752ceb02b4ee576bf2",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "denglong-front.png",
+      "sha256": "6a1cddd03da2b37dba8ce51dbde8e6698c0130e39c882bcb844201ada933ffb7",
+      "bounds": [
+        44,
+        40,
+        147,
+        254
+      ],
+      "visiblePixels": 14894
+    },
+    {
+      "facing": "left",
+      "file": "denglong-left.png",
+      "sha256": "cce2ca9cf016e6c577d0581019265e823f13f1ba3cef2fedda38fbf0ed87aa2b",
+      "bounds": [
+        62,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 10381
+    },
+    {
+      "facing": "back",
+      "file": "denglong-back.png",
+      "sha256": "ccb9413c6f5c452d2d707938e794bc67b513dda70cbce66186e4456c0f5a96b4",
+      "bounds": [
+        44,
+        40,
+        147,
+        254
+      ],
+      "visiblePixels": 14565
+    }
+  ],
+  "sheetSha256": "c508af7b0f7c6bb935e974136fce4a0fdacbd470b3dd0db7bb18897596bbfca3",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

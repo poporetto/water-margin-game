@@ -1,0 +1,33 @@
+{
+  "character": "shixiu",
+  "approved": "../shixiu-classic-v1",
+  "native": {
+    "front": {
+      "source": "../shixiu-classic-v1/shixiu-original.png",
+      "bounds": {
+        "left": 216,
+        "top": 71,
+        "width": 378,
+        "height": 781
+      }
+    },
+    "left": {
+      "source": "../shixiu-classic-v1/shixiu-original.png",
+      "bounds": {
+        "left": 750,
+        "top": 71,
+        "width": 281,
+        "height": 781
+      }
+    },
+    "back": {
+      "source": "../shixiu-classic-v1/shixiu-original.png",
+      "bounds": {
+        "left": 1181,
+        "top": 71,
+        "width": 378,
+        "height": 781
+      }
+    }
+  }
+}

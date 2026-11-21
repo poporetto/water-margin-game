@@ -1,0 +1,13 @@
+{
+  "tool": "built-in image_gen",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-53d45440-2290-4eae-ba78-11f6984b73f8.png",
+  "nativeRawPath": "art/peixuan-classic-motion-v1/back-raw.png",
+  "nativeSha256": "e10066efa9f82286f0be28506d17fb43b9ed73b6890a0e02310b863fe9fb1fae",
+  "prompt": "back-prompt.txt",
+  "references": [
+    "art/peixuan-classic-v1/peixuan-original.png",
+    "art/peixuan-classic-motion-v1/back-edit.png"
+  ],
+  "status": "native-ready",
+  "packingNote": "Generated slot order is stride A, neutral, stride B; use settings bounds to map neutral,A,B without altering pixels."
+}

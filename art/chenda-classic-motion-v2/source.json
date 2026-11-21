@@ -1,0 +1,33 @@
+{
+  "character": "chenda",
+  "approved": "../chenda-classic-v1",
+  "native": {
+    "front": {
+      "source": "../chenda-classic-v1/chenda-original.png",
+      "bounds": {
+        "left": 208,
+        "top": 71,
+        "width": 412,
+        "height": 767
+      }
+    },
+    "left": {
+      "source": "../chenda-classic-v1/chenda-original.png",
+      "bounds": {
+        "left": 754,
+        "top": 73,
+        "width": 285,
+        "height": 769
+      }
+    },
+    "back": {
+      "source": "../chenda-classic-v1/chenda-original.png",
+      "bounds": {
+        "left": 1175,
+        "top": 73,
+        "width": 403,
+        "height": 765
+      }
+    }
+  }
+}

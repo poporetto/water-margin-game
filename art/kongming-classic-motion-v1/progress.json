@@ -1,0 +1,25 @@
+{
+  "character": "kongming",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "packed-reviewed",
+      "source": "front-raw.png"
+    },
+    "left": {
+      "status": "packed-reviewed",
+      "source": "left-raw.png"
+    },
+    "right": {
+      "status": "packed-reviewed",
+      "source": "right-raw.png"
+    },
+    "back": {
+      "status": "packed-reviewed",
+      "source": "back-raw.png"
+    }
+  },
+  "colourOnlyAuthorization": false,
+  "validation": "validation.json",
+  "review": "Four rows packed; front and back opposite fist/boot phases corrected with complete native-strip imagegen edits. Exact standing neutrals; no splicing."
+}

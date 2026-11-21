@@ -1,0 +1,42 @@
+{
+  "character": "npc-huangan",
+  "standingPrefix": "huangan",
+  "approved": "../../../npc-huangan-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-huangan-classic-v1/huangan-original.png",
+      "bounds": {
+        "left": 138,
+        "top": 57,
+        "width": 366,
+        "height": 904
+      }
+    },
+    "left": {
+      "source": "../../../npc-huangan-classic-v1/huangan-original.png",
+      "bounds": {
+        "left": 640,
+        "top": 54,
+        "width": 264,
+        "height": 907
+      }
+    },
+    "back": {
+      "source": "../../../npc-huangan-classic-v1/huangan-original.png",
+      "bounds": {
+        "left": 1037,
+        "top": 55,
+        "width": 365,
+        "height": 906
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "1f3209cc3941a87716ed1263d746a75f05198e7dd40bc0206992219ae1265572",
+    "left": "96cf8ea91b0794adafd68a7abd4a3ceec2aac333e1a71250440e3908886e69a8",
+    "back": "45a8fb005bf0786c45ea18d0e4fa7058329e4a5a5438d815e67118042ecc5967"
+  },
+  "standingSheetSHA256": "d83eb71fbd8cc98a4312829a5022347ef790ec49120736c6ff1315080bac93c0",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

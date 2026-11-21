@@ -1,0 +1,41 @@
+{
+  "character": "npc-innwaiter",
+  "standingPrefix": "innwaiter",
+  "approved": "../npc-innwaiter-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-innwaiter-classic-v1/innwaiter-original.png",
+      "bounds": {
+        "left": 125,
+        "top": 41,
+        "width": 340,
+        "height": 930
+      }
+    },
+    "left": {
+      "source": "../npc-innwaiter-classic-v1/innwaiter-original.png",
+      "bounds": {
+        "left": 616,
+        "top": 48,
+        "width": 282,
+        "height": 922
+      }
+    },
+    "back": {
+      "source": "../npc-innwaiter-classic-v1/innwaiter-original.png",
+      "bounds": {
+        "left": 1070,
+        "top": 41,
+        "width": 340,
+        "height": 930
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "f3ded66795bdc2294d5c3630ab07916b920414fbca65daea7f7c08a48f5b1ae9",
+    "left": "db85d7f729ef27f8c7a7fad6e98f1939f68be6572d58e8e5db0695035bff323a",
+    "back": "b37e03197da06d3967deac2e14f5a270c76f19337c845a0112143d0b82050df8"
+  },
+  "standingSheetSHA256": "330bca4a9045ad9241f7e82a5c6bfd4ca1ba65a6791d8f9d1ada3396f9acb3a0",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/innwaiter-expressions.png"
+}

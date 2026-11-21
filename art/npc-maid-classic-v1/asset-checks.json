@@ -1,0 +1,55 @@
+{
+  "id": "npc-maid",
+  "name": "Maid",
+  "nativeSource": "maid-original.png",
+  "nativeSha256": "c9edb008d5241eca906e270b42a560633c386e2c30894ee998f823d026167e7a",
+  "promptSha256": "bcf0695ff48b4419155263f30ec11df6209ebd3fad034c93bfda77b4cfeb8d2c",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "maid-front.png",
+      "sha256": "5461bd2a672bbbed6c11cf0441c5a33d932eac6e544adf355cdb8301864825e1",
+      "bounds": [
+        55,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11568
+    },
+    {
+      "facing": "left",
+      "file": "maid-left.png",
+      "sha256": "53766458c553954d19a31cc80649459dd3e0e0b30cdeb0c304e21318e2184355",
+      "bounds": [
+        68,
+        39,
+        123,
+        254
+      ],
+      "visiblePixels": 8837
+    },
+    {
+      "facing": "back",
+      "file": "maid-back.png",
+      "sha256": "fc6c91b78c602a9c12786e685d9e8f47e9ab450c6e9cc1e79bf0dc7c29198638",
+      "bounds": [
+        53,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 11487
+    }
+  ],
+  "sheetSha256": "0885f41ec8a4000164991e2cd8f1408f49f1fa5967b8104715e80be5830efaf7",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

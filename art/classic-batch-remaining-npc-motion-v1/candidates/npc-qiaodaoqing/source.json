@@ -1,0 +1,42 @@
+{
+  "character": "npc-qiaodaoqing",
+  "standingPrefix": "qiaodaoqing",
+  "approved": "../../../npc-qiaodaoqing-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-qiaodaoqing-classic-v1/qiaodaoqing-original.png",
+      "bounds": {
+        "left": 44,
+        "top": 395,
+        "width": 309,
+        "height": 776
+      }
+    },
+    "left": {
+      "source": "../../../npc-qiaodaoqing-classic-v1/qiaodaoqing-original.png",
+      "bounds": {
+        "left": 433,
+        "top": 393,
+        "width": 216,
+        "height": 778
+      }
+    },
+    "back": {
+      "source": "../../../npc-qiaodaoqing-classic-v1/qiaodaoqing-original.png",
+      "bounds": {
+        "left": 728,
+        "top": 395,
+        "width": 310,
+        "height": 776
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "bc44396efc8b1f81819f0a908bbf1faf015ae55d22eb2643384abecea8ccacf9",
+    "left": "0a8a2ef519c73939c28becaa421eca7400162013c1c7641fd439fd567f36ff34",
+    "back": "4194241eb987a1dad11463a8b14d74a70562a709fbbd696511a7b3e6a8627fda"
+  },
+  "standingSheetSHA256": "130f069f51861f2bbf8e95de9c7ce27f1be12769ec59b01ec876c20981158234",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-yintianxi",
+  "name": "Yin Tianxi",
+  "nativeSource": "yintianxi-original.png",
+  "nativeSha256": "bfe9f4115691c8d2a003851306a744762fe1dc0f3ecd85adf1bace0002be408b",
+  "promptSha256": "eab378c3bbdf1524694b9a34b6d987b56e5b7bb8b87c45fa3f90eebf5a1685ce",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "yintianxi-front.png",
+      "sha256": "ad7334f16df9cf2c5c2871de60fbd2afd2309fc1bd6d135aa71b2be6ab7c1cc4",
+      "bounds": [
+        54,
+        40,
+        137,
+        254
+      ],
+      "visiblePixels": 11884
+    },
+    {
+      "facing": "left",
+      "file": "yintianxi-left.png",
+      "sha256": "c123c60fe9de7afc2ba5549ab165feca8444045c4f864ea2e9d1d63d9480105b",
+      "bounds": [
+        64,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 9304
+    },
+    {
+      "facing": "back",
+      "file": "yintianxi-back.png",
+      "sha256": "60d5ab7cd8db2ee503d77c783f3aa88699aa39f762d2224d43f2f30ac3745e4b",
+      "bounds": [
+        54,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11879
+    }
+  ],
+  "sheetSha256": "6f31793d3e67735dd5c2434485f3325bb012fd28988c2e971d6238152648a17f",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

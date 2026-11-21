@@ -1,0 +1,33 @@
+{
+  "character": "huarong",
+  "approved": "../huarong-classic-v1",
+  "native": {
+    "front": {
+      "source": "../huarong-classic-v1/huarong-original.png",
+      "bounds": {
+        "left": 264,
+        "top": 83,
+        "width": 362,
+        "height": 760
+      }
+    },
+    "left": {
+      "source": "../huarong-classic-v1/huarong-original.png",
+      "bounds": {
+        "left": 749,
+        "top": 83,
+        "width": 263,
+        "height": 760
+      }
+    },
+    "back": {
+      "source": "../huarong-classic-v1/huarong-original.png",
+      "bounds": {
+        "left": 1152,
+        "top": 83,
+        "width": 361,
+        "height": 759
+      }
+    }
+  }
+}

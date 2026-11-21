@@ -1,0 +1,23 @@
+{
+  "character": "zhengtu",
+  "status": "packed-review-ready",
+  "observed": "Initial viewer haze suspicion disproved by alpha-aware game/pale-background composites. Existing artwork retained.",
+  "existingFilesSha256": {
+    "zhengtu-front.png": "e56baf600f3f93d432d33fabf709861b8ad3d66cffdf9530d6e21e5c0cca7555",
+    "zhengtu-left.png": "2d716c000fa9e113e9b16c5841d08a4b6d219ed55f8fa04f8e903438b3d2d879",
+    "pack.cjs": "cee4659957cb07396cca9138cc6c3e6f8d338b43ba52d994c2c23c6ede6f9d99",
+    "zhengtu-original.png": "2d47020b3bc0f21bce2ff970607662ed380fc52782b66de2feeffbb83ee4d2ba",
+    "zhengtu-back.png": "e474e60bc1560a4be0230c225a8eec61813c6aa69d773f31b0141b4ab1c35d90",
+    "prompt-v1.txt": "2f0fb3b7d98f12ff04c5a5b17de8bf58e6fe4fdbaf60809892b97d032d5eb599",
+    "packing.json": "adfdc324ff144ba90bf6957cff3694c966407f22025c31dd80062ca6f1cf2d51",
+    "zhengtu-turnaround.png": "83f83e39a2c6ca988a6cfa4145ae5f84b189fa2245414de375a6c67faab8bcf7",
+    "zhengtu-review-sheet.png": "05b68f7347b8318e6d77d0d4de7b4528bd8232c8afc9ab25c63e4ad42cc95cb5",
+    "check-assets.cjs": "48fd4bd07b6d16b67e5edad8b869bb386b2dda518ab4ea46d9010a275f37da7e"
+  },
+  "nativeSource": "zhengtu-original.png",
+  "preservedAllExistingArtwork": true,
+  "pendingPrompt": "Unused historical prompt-v3-clean-alpha-pending.txt; no native correction needed.",
+  "generationBlocker": "Built-in imagegen usage_limit_reached; no retries or fallback.",
+  "validation": "check-assets.cjs passed; source-tuple membership and frozen PNG hashes passed; see alpha-review.json. Parent review pending.",
+  "approval": "Review candidate only; not approved or installed."
+}

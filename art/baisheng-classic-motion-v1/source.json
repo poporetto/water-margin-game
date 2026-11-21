@@ -1,0 +1,33 @@
+{
+  "character": "baisheng",
+  "approved": "../baisheng-classic-v1",
+  "native": {
+    "front": {
+      "source": "../baisheng-classic-v1/baisheng-original.png",
+      "bounds": {
+        "left": 214,
+        "top": 55,
+        "width": 408,
+        "height": 800
+      }
+    },
+    "left": {
+      "source": "../baisheng-classic-v1/baisheng-original.png",
+      "bounds": {
+        "left": 692,
+        "top": 56,
+        "width": 371,
+        "height": 804
+      }
+    },
+    "back": {
+      "source": "../baisheng-classic-v1/baisheng-original.png",
+      "bounds": {
+        "left": 1153,
+        "top": 56,
+        "width": 408,
+        "height": 799
+      }
+    }
+  }
+}

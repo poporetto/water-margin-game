@@ -1,0 +1,138 @@
+{
+  "authorization": {
+    "date": "2026-10-26",
+    "quote": "Yes—use colour-only correction for this batch",
+    "scope": "new20 walking batch"
+  },
+  "method": "continuous olive and brown material-only matching; native/master retained",
+  "frames": [
+    {
+      "file": "back-1.png",
+      "before": "pre-colour/back-1.png",
+      "beforeSha256": "0be524e3bb388246907349f016fe26f4dd93e1b893880aaad41a7fac8d971aa5",
+      "afterSha256": "8acc49f7e0ce8ea42f76ea1ec4f5d993941c9df44d2b6d47f836a6dc362b8a41",
+      "material": "olive cloth and dark brown leather below neck; tan rope, ivory fur, skin and dark outlines protected",
+      "transform": {
+        "method": "continuous material chroma/luminance weighted channel gain",
+        "oliveFactors": [
+          0.96,
+          0.96,
+          0.9
+        ],
+        "brownFactors": [
+          1,
+          0.99,
+          0.87
+        ],
+        "bodyY": [
+          100,
+          215
+        ],
+        "protected": {
+          "alpha": true,
+          "transparentRGB": true,
+          "LabLightnessAtMost": 8,
+          "nearBlackMax": 50,
+          "skinAndTanRAtLeast": 165,
+          "ivoryGAtLeast": 120
+        },
+        "noPaletteReduction": true
+      },
+      "metrics": {
+        "olive": {
+          "fixedSamplePixels": 1197,
+          "beforeMedianRGB": [
+            98,
+            87,
+            61
+          ],
+          "afterMedianRGB": [
+            94,
+            84,
+            55
+          ],
+          "changedPixels": 1509
+        },
+        "brown": {
+          "fixedSamplePixels": 1621,
+          "beforeMedianRGB": [
+            111,
+            71,
+            48
+          ],
+          "afterMedianRGB": [
+            111,
+            70,
+            42
+          ],
+          "changedPixels": 1831
+        }
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour/back-2.png",
+      "beforeSha256": "4dea2d6c8b91796ca2bf5d44856a32f88e5b4f7adfb0eb277aa568ea47751a59",
+      "afterSha256": "6d89a6498c4f255c2a45288ffcec499c71abb28e4978918b9ba928b9633a4fc6",
+      "material": "olive cloth and dark brown leather below neck; tan rope, ivory fur, skin and dark outlines protected",
+      "transform": {
+        "method": "continuous material chroma/luminance weighted channel gain",
+        "oliveFactors": [
+          0.9,
+          0.9,
+          0.86
+        ],
+        "brownFactors": [
+          1,
+          0.97,
+          0.85
+        ],
+        "bodyY": [
+          100,
+          215
+        ],
+        "protected": {
+          "alpha": true,
+          "transparentRGB": true,
+          "LabLightnessAtMost": 8,
+          "nearBlackMax": 50,
+          "skinAndTanRAtLeast": 165,
+          "ivoryGAtLeast": 120
+        },
+        "noPaletteReduction": true
+      },
+      "metrics": {
+        "olive": {
+          "fixedSamplePixels": 1201,
+          "beforeMedianRGB": [
+            104,
+            93,
+            63
+          ],
+          "afterMedianRGB": [
+            96,
+            86,
+            56
+          ],
+          "changedPixels": 1655
+        },
+        "brown": {
+          "fixedSamplePixels": 1384,
+          "beforeMedianRGB": [
+            111,
+            71,
+            49
+          ],
+          "afterMedianRGB": [
+            111,
+            69,
+            43
+          ],
+          "changedPixels": 1611
+        }
+      },
+      "geometryUnchanged": true
+    }
+  ]
+}

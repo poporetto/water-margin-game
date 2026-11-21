@@ -1,0 +1,178 @@
+{
+  "authorization": {
+    "date": "2026-10-26",
+    "quote": "Yes—use colour-only correction for this batch",
+    "scope": "new20 walking batch"
+  },
+  "method": "continuous silver and green material-only matching; native/master retained",
+  "frames": [
+    {
+      "file": "front-2.png",
+      "before": "pre-colour/front-2.png",
+      "beforeSha256": "c34e1d2c8fd635ebed1ba1cb6c439857f0a647e2267fe0db34570b6b92e32c50",
+      "afterSha256": "e6b890be7d078e1db1578993ba89e126addb4a6a5355f99e452245133cafa9c8",
+      "material": "silver armour and green cloth below neck; bronze, skin, ivory, transparent RGB and near-black outlines protected",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma and luminance weighting",
+        "silverFactors": [
+          0.88,
+          0.89,
+          0.88
+        ],
+        "greenFactors": [
+          1,
+          1,
+          1
+        ],
+        "bodyY": [
+          105,
+          212
+        ],
+        "noPaletteReduction": true
+      },
+      "metrics": {
+        "silver": {
+          "fixedSamplePixels": 1286,
+          "beforeMedianRGB": [
+            134,
+            120,
+            123
+          ],
+          "afterMedianRGB": [
+            118,
+            107,
+            108
+          ],
+          "changedPixels": 1606
+        },
+        "green": {
+          "fixedSamplePixels": 353,
+          "beforeMedianRGB": [
+            44,
+            76,
+            54
+          ],
+          "afterMedianRGB": [
+            44,
+            76,
+            54
+          ],
+          "changedPixels": 0
+        }
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "back-1.png",
+      "before": "pre-colour/back-1.png",
+      "beforeSha256": "9a0c12f0957871a5855bcb2d1e22828691fb6846d8cd93eca4698fbfae03d23d",
+      "afterSha256": "9801dce4412f634979b7b4f40a40d6096d4eed497d31c868a300a4a845855203",
+      "material": "silver armour and green cloth below neck; bronze, skin, ivory, transparent RGB and near-black outlines protected",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma and luminance weighting",
+        "silverFactors": [
+          0.88,
+          0.89,
+          0.88
+        ],
+        "greenFactors": [
+          0.81,
+          0.91,
+          0.89
+        ],
+        "bodyY": [
+          105,
+          212
+        ],
+        "noPaletteReduction": true
+      },
+      "metrics": {
+        "silver": {
+          "fixedSamplePixels": 1430,
+          "beforeMedianRGB": [
+            134,
+            119,
+            121
+          ],
+          "afterMedianRGB": [
+            118,
+            106,
+            106
+          ],
+          "changedPixels": 1705
+        },
+        "green": {
+          "fixedSamplePixels": 906,
+          "beforeMedianRGB": [
+            56,
+            81,
+            59
+          ],
+          "afterMedianRGB": [
+            45,
+            74,
+            53
+          ],
+          "changedPixels": 1159
+        }
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour/back-2.png",
+      "beforeSha256": "c89c8ef417ff847c166b717aa752f4220cd6069355fc127686143cf9a668d04b",
+      "afterSha256": "0a582fff2ec6e52ee4e910171aa5f7a9410f0164573f2a0e59547f59a7b842b0",
+      "material": "silver armour and green cloth below neck; bronze, skin, ivory, transparent RGB and near-black outlines protected",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma and luminance weighting",
+        "silverFactors": [
+          0.87,
+          0.87,
+          0.86
+        ],
+        "greenFactors": [
+          0.81,
+          0.9,
+          0.87
+        ],
+        "bodyY": [
+          105,
+          212
+        ],
+        "noPaletteReduction": true
+      },
+      "metrics": {
+        "silver": {
+          "fixedSamplePixels": 1438,
+          "beforeMedianRGB": [
+            132,
+            119,
+            122
+          ],
+          "afterMedianRGB": [
+            115,
+            104,
+            105
+          ],
+          "changedPixels": 1705
+        },
+        "green": {
+          "fixedSamplePixels": 869,
+          "beforeMedianRGB": [
+            55,
+            84,
+            58
+          ],
+          "afterMedianRGB": [
+            45,
+            76,
+            50
+          ],
+          "changedPixels": 1091
+        }
+      },
+      "geometryUnchanged": true
+    }
+  ]
+}

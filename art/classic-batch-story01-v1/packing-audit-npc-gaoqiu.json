@@ -1,0 +1,34 @@
+{
+  "method": "FFmpeg RGBA decoding; visible frame tuples checked against directional native source",
+  "records": [
+    {
+      "id": "npc-gaoqiu",
+      "sourceSha256": "a6451b084a423af00f36d7a0749f5c7949a3fae46a39bd6a2cbd58467aa85c8f",
+      "prompt": "prompt-v1.txt",
+      "promptSha256": "fddafe4315955d2868d25f42107bf4f98bd79230c33b7e425bfa76d00ab19abd",
+      "frames": [
+        {
+          "direction": "front",
+          "sha256": "2fbdf2e7df0701adb4d90bb6dc50298c2d2925709392536089530bf0b80ab49a",
+          "nativeSource": "npc-gaoqiu-original.png",
+          "nativeSHA256": "a6451b084a423af00f36d7a0749f5c7949a3fae46a39bd6a2cbd58467aa85c8f",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "left",
+          "sha256": "9c3407211e293a555b1bbd5c9014da188140ea25155c8e2a84a6878531e88178",
+          "nativeSource": "npc-gaoqiu-original.png",
+          "nativeSHA256": "a6451b084a423af00f36d7a0749f5c7949a3fae46a39bd6a2cbd58467aa85c8f",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "back",
+          "sha256": "b1bafc1d5859b9a361e902ab0b44aa10b2dd3d275fcdc96eaff55e5e82c20662",
+          "nativeSource": "npc-gaoqiu-original.png",
+          "nativeSHA256": "a6451b084a423af00f36d7a0749f5c7949a3fae46a39bd6a2cbd58467aa85c8f",
+          "allVisibleRGBAFromNative": true
+        }
+      ]
+    }
+  ]
+}

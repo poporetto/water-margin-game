@@ -1,0 +1,41 @@
+{
+  "character": "cuilian",
+  "status": "packed-review-ready",
+  "method": "Read-only raw RGBA samples, source-tuple verification and sharp alpha composites of unchanged packed turnaround on actual assets/backgrounds/interior.png and #b8d5c2.",
+  "finding": "No visible haze or rectangles in either composite. Viewer dark rectangles were hidden RGB in transparent pixels, not a defect. Do not regenerate or strip alpha.",
+  "visualChecks": {
+    "frontStraight": true,
+    "leftTrueProfile": true,
+    "backDirect": true,
+    "identityAndCostumeConsistent": true,
+    "originalClassicAdultProportions": true,
+    "noVisibleHazeOnGameBackground": true,
+    "noVisibleHazeOnPaleBackground": true
+  },
+  "composites": [
+    "/private/tmp/cuilian-game-alpha-review.png",
+    "/private/tmp/cuilian-flat-alpha-review.png"
+  ],
+  "sourceRGBAAudit": [
+    {
+      "direction": "front",
+      "visiblePixelCount": 12789,
+      "allVisibleRGBATuplesInNative": true,
+      "sha256": "245b8eb79765d01a1e1112717d60ab08abd50ba1530eb77ae322611a769d74f0"
+    },
+    {
+      "direction": "left",
+      "visiblePixelCount": 10667,
+      "allVisibleRGBATuplesInNative": true,
+      "sha256": "0311d0fe58e98a6c959ae62da4de166cf1fab68bc24209cac9e625903fbd730d"
+    },
+    {
+      "direction": "back",
+      "visiblePixelCount": 12580,
+      "allVisibleRGBATuplesInNative": true,
+      "sha256": "74fc0d6b6fa45d928a2c21fb21016d7a5c69eb95de3a403e7dbe08dfe4b2cee0"
+    }
+  ],
+  "preservedExistingPNGHashes": true,
+  "review": "Worker passed; pending independent parent review. Not approved or installed."
+}

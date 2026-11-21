@@ -1,0 +1,44 @@
+{
+  "character": "npc-innwaiter",
+  "status": "worker-passed-parent-review-pending",
+  "checks": {
+    "frontStraight": true,
+    "leftTrueProfile": true,
+    "backDirect": true,
+    "portraitIdentityAndCostume": true,
+    "classicAdultProportions": true,
+    "noVisibleHazeOnActualInterior": true,
+    "noVisibleHazeOnPaleBackground": true,
+    "connectedBeadsOrTowelWhereApplicable": true,
+    "nativeVisibleRGBATuplesPreserved": true,
+    "sourcePromptsPreserved": true
+  },
+  "frameAudits": [
+    {
+      "direction": "front",
+      "file": "innwaiter-front.png",
+      "sha256": "f3ded66795bdc2294d5c3630ab07916b920414fbca65daea7f7c08a48f5b1ae9",
+      "visiblePixels": 12246,
+      "allVisibleRGBATuplesInNative": true
+    },
+    {
+      "direction": "left",
+      "file": "innwaiter-left.png",
+      "sha256": "db85d7f729ef27f8c7a7fad6e98f1939f68be6572d58e8e5db0695035bff323a",
+      "visiblePixels": 9467,
+      "allVisibleRGBATuplesInNative": true
+    },
+    {
+      "direction": "back",
+      "file": "innwaiter-back.png",
+      "sha256": "b37e03197da06d3967deac2e14f5a270c76f19337c845a0112143d0b82050df8",
+      "visiblePixels": 11889,
+      "allVisibleRGBATuplesInNative": true
+    }
+  ],
+  "visualEvidence": [
+    "alpha-game-review.png",
+    "alpha-flat-review.png"
+  ],
+  "note": "Raw-image viewer may show dark hidden RGB outside silhouettes. Alpha-aware actual interior and pale-green composites are clean."
+}

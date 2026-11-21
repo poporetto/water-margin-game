@@ -1,0 +1,55 @@
+{
+  "id": "npc-fangmao",
+  "name": "Fang Mao",
+  "nativeSource": "fangmao-original.png",
+  "nativeSha256": "85fcea974874b30cf47d467090fe5680ee22b75c9518368ce9da512cbff71214",
+  "promptSha256": "329d81559945b53731809b76d3129e03c06fb4f09fc57284005ece94c2aeae67",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "fangmao-front.png",
+      "sha256": "8fe11c9107954e0c735288c84cee107a31a68e903328bf3ea61ed74a47bede77",
+      "bounds": [
+        50,
+        39,
+        141,
+        254
+      ],
+      "visiblePixels": 14023
+    },
+    {
+      "facing": "left",
+      "file": "fangmao-left.png",
+      "sha256": "34c20c8dcf2b1b85369796f145227d37901af2c3d0c8af9d704cad5f6baa6602",
+      "bounds": [
+        59,
+        39,
+        132,
+        254
+      ],
+      "visiblePixels": 11683
+    },
+    {
+      "facing": "back",
+      "file": "fangmao-back.png",
+      "sha256": "fc3a788353f784c065c2ec01aacf6b90c562cc5d5723a435dccca7012d7d6bd8",
+      "bounds": [
+        49,
+        39,
+        141,
+        254
+      ],
+      "visiblePixels": 13926
+    }
+  ],
+  "sheetSha256": "39064b38507dc4d6baab95b10c149b5e1e165abf3427b3344f3e3f842f890713",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "character": "huangxin",
+  "method": "built-in imagegen",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a171e8-bcd9-72b2-beaa-c80ed99935cd/exec-ff3a6f25-2b74-4e3d-b600-2765165b8af2.png",
+  "status": "review-ready",
+  "standingOnly": true,
+  "name": "Huang Xin",
+  "nativeSource": "huangxin-original.png",
+  "selectedPrompt": "prompt-back-correction.txt",
+  "portrait": "assets/portraits/huangxin-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "reason": "straight rear helmet",
+  "visualQA": {
+    "nativeAndPacked": true,
+    "frontFaceForward": true,
+    "leftProfileBackChecked": true,
+    "identityCostumeBuildChecked": true,
+    "originalHeadProportionsChecked": true,
+    "cleanAlphaNoHaze": true,
+    "standingOnly": true,
+    "parentPackedAndGameBackgroundPassed": true
+  },
+  "packing": "One native nearest sampling of coordinate indices, then byte-exact source RGBA copying; no palette reduction"
+}

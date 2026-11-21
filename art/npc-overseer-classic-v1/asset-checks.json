@@ -1,0 +1,55 @@
+{
+  "id": "npc-overseer",
+  "name": "Overseer of the Depot",
+  "nativeSource": "overseer-original.png",
+  "nativeSha256": "e5aa656afe1b7591858caf17eca49a6a1011a754780972d044b5868fbdbeffde",
+  "promptSha256": "859a769ba97774ec6b90318fb4db47e666efadb0c266f13548f9604d90fd8558",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "overseer-front.png",
+      "sha256": "f8becd91afbc05f036b4e546d4640743e7ed2d5f72d94bbd8bbbd3593996c845",
+      "bounds": [
+        55,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11609
+    },
+    {
+      "facing": "left",
+      "file": "overseer-left.png",
+      "sha256": "e68931d5ce1845804b4e65d32f034ec89a128e5e60e9aaee9061b2f3d80f6d4d",
+      "bounds": [
+        67,
+        41,
+        123,
+        254
+      ],
+      "visiblePixels": 8369
+    },
+    {
+      "facing": "back",
+      "file": "overseer-back.png",
+      "sha256": "1806ed718184f7ea7282fa221f0b8a1e65177afd8d2821a528058486823585fb",
+      "bounds": [
+        54,
+        41,
+        137,
+        254
+      ],
+      "visiblePixels": 11812
+    }
+  ],
+  "sheetSha256": "cdd10289a26ed1405eab047a3ac82cbd9c7671c24c2c8c3967957cd07a39f994",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

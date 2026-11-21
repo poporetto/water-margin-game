@@ -1,0 +1,102 @@
+{
+  "authorization": "User approved colour-only correction for all twenty classic walking sets, conveyed by parent",
+  "sourceMaster": "Uncorrected direct-native exports saved in pre-colour-v2/",
+  "frames": [
+    {
+      "file": "left-1.png",
+      "before": "pre-colour-v2/left-1.png",
+      "beforeSha256": "e867e27cd0d1ab984b603124f1a6912078e376ccb61626c7111956b72389d329",
+      "afterSha256": "ea81142f0c15a921ce9971f092824281e530aa863512f7f72861efc4c9189b3f",
+      "material": "navy robe and plume cloth",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "factors": [
+          0.98,
+          0.94,
+          0.95
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 2414,
+      "protectedCounts": {
+        "transparent": 32379,
+        "dark": 5610
+      }
+    },
+    {
+      "file": "left-2.png",
+      "before": "pre-colour-v2/left-2.png",
+      "beforeSha256": "32654f8545b90bc0755caac8eb98363f766959782ec8cb83bdfb20ddc9556f70",
+      "afterSha256": "a622ffc88e501d786cbbf7313cdc91b817fd48758d53fc82c557b6953db159de",
+      "material": "navy robe and plume cloth",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "factors": [
+          1,
+          0.97,
+          0.98
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 2107,
+      "protectedCounts": {
+        "transparent": 33503,
+        "dark": 5377
+      }
+    },
+    {
+      "file": "back-1.png",
+      "before": "pre-colour-v2/back-1.png",
+      "beforeSha256": "85d6d269b307b584b43d33952a8ef45242f94111541442323ef4835ab80dec14",
+      "afterSha256": "644742732d2c1cb777eb6f3805cf36eddf34521261cba1eb7a0dc723cae167b4",
+      "material": "navy robe and plume cloth",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "factors": [
+          1,
+          0.94,
+          0.94
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 2453,
+      "protectedCounts": {
+        "transparent": 33702,
+        "dark": 5456
+      }
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour-v2/back-2.png",
+      "beforeSha256": "d229a6cdf34b1b7590766510ed16a9d5a5c513940acab34683d30923434a5a03",
+      "afterSha256": "c2c48427965eff70f4c6633f4ac06d0a537bf3f9f9f0506f9ac9cd88ade3cf48",
+      "material": "navy robe and plume cloth",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "factors": [
+          1,
+          0.96,
+          0.94
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 2406,
+      "protectedCounts": {
+        "transparent": 33841,
+        "dark": 5559
+      }
+    }
+  ]
+}

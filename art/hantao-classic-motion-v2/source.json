@@ -1,0 +1,47 @@
+{
+  "character": "hantao",
+  "approved": "../hantao-classic-v1",
+  "native": {
+    "front": {
+      "source": "../hantao-classic-v1/hantao-original.png",
+      "bounds": {
+        "left": 251,
+        "top": 51,
+        "width": 369,
+        "height": 790
+      }
+    },
+    "left": {
+      "source": "../hantao-classic-v1/hantao-original.png",
+      "bounds": {
+        "left": 773,
+        "top": 51,
+        "width": 241,
+        "height": 790
+      }
+    },
+    "back": {
+      "source": "../hantao-classic-v1/hantao-original.png",
+      "bounds": {
+        "left": 1150,
+        "top": 51,
+        "width": 373,
+        "height": 790
+      }
+    }
+  },
+  "frozenNeutrals": {
+    "front": {
+      "file": "../hantao-classic-v1/hantao-front.png",
+      "sha256": "70570d3aacc0ca913a784dd214029875a510f04ffb89ffc84b94ff16f4bd395c"
+    },
+    "left": {
+      "file": "../hantao-classic-v1/hantao-left.png",
+      "sha256": "22981dc3c3abd9b6e1d8d3f5a42ef7c70ab908a03f109c22b0a8bea04509cec2"
+    },
+    "back": {
+      "file": "../hantao-classic-v1/hantao-back.png",
+      "sha256": "2fa1a93d93c64c1487dd7d331430f975ea636d631f6157d2af6ef57ff6d66e56"
+    }
+  }
+}

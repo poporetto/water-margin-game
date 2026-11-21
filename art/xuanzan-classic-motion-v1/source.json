@@ -1,0 +1,47 @@
+{
+  "character": "xuanzan",
+  "approved": "../xuanzan-classic-v1",
+  "native": {
+    "front": {
+      "source": "../xuanzan-classic-v1/xuanzan-original.png",
+      "bounds": {
+        "left": 275,
+        "top": 56,
+        "width": 370,
+        "height": 787
+      }
+    },
+    "left": {
+      "source": "../xuanzan-classic-v1/xuanzan-original.png",
+      "bounds": {
+        "left": 771,
+        "top": 56,
+        "width": 247,
+        "height": 787
+      }
+    },
+    "back": {
+      "source": "../xuanzan-classic-v1/xuanzan-original.png",
+      "bounds": {
+        "left": 1130,
+        "top": 56,
+        "width": 371,
+        "height": 787
+      }
+    }
+  },
+  "frozenNeutrals": {
+    "front": {
+      "file": "../xuanzan-classic-v1/xuanzan-front.png",
+      "sha256": "4a0186489a25b6ca0609e844bea232030f7eccdc4e34449fefc820a55e1fde82"
+    },
+    "left": {
+      "file": "../xuanzan-classic-v1/xuanzan-left.png",
+      "sha256": "4e9813e858b89e94056a6f1a47de8f98aaa8d0cb49d6faf3c6ef7d931c49b60e"
+    },
+    "back": {
+      "file": "../xuanzan-classic-v1/xuanzan-back.png",
+      "sha256": "b02f051c89cf7cc151f66b22dc06a04afe8c90bb22da5d3cc24036db7b2a183c"
+    }
+  }
+}

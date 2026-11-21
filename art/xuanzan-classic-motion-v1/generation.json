@@ -1,0 +1,92 @@
+{
+  "character": "xuanzan",
+  "method": "built-in image_gen whole directional strips",
+  "approvedInputs": {
+    "character": "xuanzan",
+    "approved": "../xuanzan-classic-v1",
+    "native": {
+      "front": {
+        "source": "../xuanzan-classic-v1/xuanzan-original.png",
+        "bounds": {
+          "left": 275,
+          "top": 56,
+          "width": 370,
+          "height": 787
+        }
+      },
+      "left": {
+        "source": "../xuanzan-classic-v1/xuanzan-original.png",
+        "bounds": {
+          "left": 771,
+          "top": 56,
+          "width": 247,
+          "height": 787
+        }
+      },
+      "back": {
+        "source": "../xuanzan-classic-v1/xuanzan-original.png",
+        "bounds": {
+          "left": 1130,
+          "top": 56,
+          "width": 371,
+          "height": 787
+        }
+      }
+    },
+    "frozenNeutrals": {
+      "front": {
+        "file": "../xuanzan-classic-v1/xuanzan-front.png",
+        "sha256": "4a0186489a25b6ca0609e844bea232030f7eccdc4e34449fefc820a55e1fde82"
+      },
+      "left": {
+        "file": "../xuanzan-classic-v1/xuanzan-left.png",
+        "sha256": "4e9813e858b89e94056a6f1a47de8f98aaa8d0cb49d6faf3c6ef7d931c49b60e"
+      },
+      "back": {
+        "file": "../xuanzan-classic-v1/xuanzan-back.png",
+        "sha256": "b02f051c89cf7cc151f66b22dc06a04afe8c90bb22da5d3cc24036db7b2a183c"
+      }
+    }
+  },
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-f652cc03-b9db-4911-bfc2-3788c91f5a8d.png",
+      "sha256": "c25ec9734d7e99d6858e02163cf511e0334327dbb79230e14298ac1138257995"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-13063a2d-720f-49ce-a422-7f9819c0ce3b.png",
+      "sha256": "7d4fae9ab485cc6865f1db1087ae1a058c58fcd7fc3be80401b980f1b8dfc2a1"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-26999938-ddd5-478e-b5db-bead0adc2a93.png",
+      "sha256": "eb03190034373e7286fdd306c0422df8337929d67306b8f82b06935e4d60c4fe"
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-9863cd5f-04bc-4ea3-85c5-0e34479d80c1.png",
+      "sha256": "04491126f109edd789cf320f1451d431b088b0bac25f80f538589b2484328695"
+    }
+  },
+  "archive": [
+    {
+      "raw": "front-raw.png",
+      "prompt": "front-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-f652cc03-b9db-4911-bfc2-3788c91f5a8d.png",
+      "sha256": "c25ec9734d7e99d6858e02163cf511e0334327dbb79230e14298ac1138257995"
+    },
+    {
+      "raw": "front-raw.png",
+      "prompt": "front-head-match-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/Documents/github/water-margin-game/art/xuanzan-classic-motion-v1/front-head-match-raw.png",
+      "sha256": "ab334cd8252ae372066e316d557038801a26adb85ba8050928bf94b77864afe8"
+    }
+  ],
+  "neutralPolicy": "Exact approved front/left/back PNGs, separately authored right; no colour transforms or head splices."
+}

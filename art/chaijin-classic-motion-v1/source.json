@@ -1,0 +1,33 @@
+{
+  "character": "chaijin",
+  "approved": "../chaijin-classic-v1",
+  "native": {
+    "front": {
+      "source": "../chaijin-classic-v1/chaijin-original.png",
+      "bounds": {
+        "left": 268,
+        "top": 94,
+        "width": 355,
+        "height": 735
+      }
+    },
+    "left": {
+      "source": "../chaijin-classic-v1/chaijin-original.png",
+      "bounds": {
+        "left": 752,
+        "top": 94,
+        "width": 284,
+        "height": 735
+      }
+    },
+    "back": {
+      "source": "../chaijin-classic-v1/chaijin-original.png",
+      "bounds": {
+        "left": 1151,
+        "top": 94,
+        "width": 356,
+        "height": 735
+      }
+    }
+  }
+}

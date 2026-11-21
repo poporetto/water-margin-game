@@ -1,0 +1,239 @@
+{
+  "method": "Packed body materials below y105, green chroma separated from silver/brown/skin/ivory. Neutral and both strides sampled at same scale; visual review accompanies medians.",
+  "front": [
+    {
+      "file": "front-0.png",
+      "green": {
+        "pixels": 1128,
+        "medianRGB": [
+          33,
+          61,
+          41
+        ]
+      },
+      "silver": {
+        "pixels": 1518,
+        "medianRGB": [
+          118,
+          107,
+          110
+        ]
+      }
+    },
+    {
+      "file": "front-1.png",
+      "green": {
+        "pixels": 1124,
+        "medianRGB": [
+          34,
+          62,
+          41
+        ]
+      },
+      "silver": {
+        "pixels": 1393,
+        "medianRGB": [
+          121,
+          111,
+          114
+        ]
+      }
+    },
+    {
+      "file": "front-2.png",
+      "green": {
+        "pixels": 1055,
+        "medianRGB": [
+          26,
+          61,
+          41
+        ]
+      },
+      "silver": {
+        "pixels": 1407,
+        "medianRGB": [
+          121,
+          110,
+          111
+        ]
+      }
+    }
+  ],
+  "left": [
+    {
+      "file": "left-0.png",
+      "green": {
+        "pixels": 638,
+        "medianRGB": [
+          31,
+          57,
+          37
+        ]
+      },
+      "silver": {
+        "pixels": 914,
+        "medianRGB": [
+          116,
+          106,
+          107
+        ]
+      }
+    },
+    {
+      "file": "left-1.png",
+      "green": {
+        "pixels": 1199,
+        "medianRGB": [
+          34,
+          64,
+          40
+        ]
+      },
+      "silver": {
+        "pixels": 1262,
+        "medianRGB": [
+          121,
+          111,
+          112
+        ]
+      }
+    },
+    {
+      "file": "left-2.png",
+      "green": {
+        "pixels": 1221,
+        "medianRGB": [
+          34,
+          63,
+          39
+        ]
+      },
+      "silver": {
+        "pixels": 1151,
+        "medianRGB": [
+          120,
+          109,
+          111
+        ]
+      }
+    }
+  ],
+  "right": [
+    {
+      "file": "right-0.png",
+      "green": {
+        "pixels": 751,
+        "medianRGB": [
+          32,
+          61,
+          40
+        ]
+      },
+      "silver": {
+        "pixels": 838,
+        "medianRGB": [
+          124,
+          115,
+          115
+        ]
+      }
+    },
+    {
+      "file": "right-1.png",
+      "green": {
+        "pixels": 1040,
+        "medianRGB": [
+          34,
+          65,
+          43
+        ]
+      },
+      "silver": {
+        "pixels": 1053,
+        "medianRGB": [
+          121,
+          111,
+          110
+        ]
+      }
+    },
+    {
+      "file": "right-2.png",
+      "green": {
+        "pixels": 882,
+        "medianRGB": [
+          33,
+          62,
+          42
+        ]
+      },
+      "silver": {
+        "pixels": 916,
+        "medianRGB": [
+          122,
+          112,
+          113
+        ]
+      }
+    }
+  ],
+  "back": [
+    {
+      "file": "back-0.png",
+      "green": {
+        "pixels": 1442,
+        "medianRGB": [
+          34,
+          62,
+          41
+        ]
+      },
+      "silver": {
+        "pixels": 1613,
+        "medianRGB": [
+          116,
+          105,
+          107
+        ]
+      }
+    },
+    {
+      "file": "back-1.png",
+      "green": {
+        "pixels": 1659,
+        "medianRGB": [
+          38,
+          63,
+          44
+        ]
+      },
+      "silver": {
+        "pixels": 1598,
+        "medianRGB": [
+          121,
+          109,
+          110
+        ]
+      }
+    },
+    {
+      "file": "back-2.png",
+      "green": {
+        "pixels": 1600,
+        "medianRGB": [
+          36,
+          63,
+          42
+        ]
+      },
+      "silver": {
+        "pixels": 1553,
+        "medianRGB": [
+          118,
+          106,
+          108
+        ]
+      }
+    }
+  ]
+}

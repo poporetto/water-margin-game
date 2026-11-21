@@ -26,3 +26,9 @@ Production integration is checked by `tools/test-luda-sprite.js`, including exac
 Chao Gai, Yang Zhi and Wu Yong standing reviews are now in the selector, along with a three-character new-batch comparison. Li Kui’s standing design is approved. All ten sets appear in a two-row roster. The batch has front/left/back only; no walking or right-facing artwork is implied. The browser check covers the three new default pages, detail images and batch controls.
 
 The animation batch now shows Chao Gai, Li Kui, Yang Zhi and Wu Yong in four directions, with original approved standing references available in individual selections. All ten character sets support right-facing walking. Wu Song uses the v2 stride-size correction. New motion sets are reviews; production manifests are unchanged.
+
+Latest update: Chao Gai uses motion v2 with only front stride B tone refined. New standing reviews for Lu Junyi, Gongsun Sheng, Hua Rong and Shi Jin are available individually and under “Next four”. All 14 appear in the full roster; its default location is Liangshan courtyard. Right is disabled only for selections containing unauthored standing views; the four-character walking batch retains all directions.
+
+Current selector: 24 entries, including four new walking reviews and ten new standing designs. Li Kui loads motion v2 for the back-stride tone correction. The new batch pages and provenance are in [the October 23 batch record](../classic-batch-2026-10-23/README.md).
+
+Yang Zhi now loads [motion v2](../yangzhi-classic-motion-v2/README.md) for his back-stride tone correction; other ten frames are unchanged.

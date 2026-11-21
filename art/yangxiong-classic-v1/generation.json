@@ -1,0 +1,22 @@
+{
+  "character": "yangxiong",
+  "name": "Yang Xiong",
+  "status": "review-ready",
+  "method": "built-in imagegen",
+  "portrait": "assets/portraits/yangxiong-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "nativeSource": "yangxiong-original.png",
+  "selectedPrompt": "prompt-v1.txt",
+  "targetHeight": 228,
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a168c3-6dda-7072-8623-03cd1ffaae97/exec-27dc0e90-da62-47f5-b88e-6e5a5ef50f78.png",
+  "visualQA": {
+    "nativeAndPacked": true,
+    "frontFaceForward": true,
+    "leftProfileBackChecked": true,
+    "identityCostumeBuildChecked": true,
+    "cleanAlphaNoHaze": true,
+    "asymmetry": "anatomical left temple tattoo retained in front and left profile",
+    "standingOnly": true,
+    "bodyScale": "228px target, body readable and proportional"
+  }
+}

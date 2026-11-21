@@ -1,0 +1,25 @@
+{
+  "character": "npc-abbot",
+  "name": "Abbot of Shangqing",
+  "method": "built-in imagegen native three-view generation",
+  "selectedPrompt": "prompt-v1.txt",
+  "inputs": [
+    "assets/portraits/abbot-expressions.png",
+    "songjiang-installed-neutral-reference.png",
+    "art/songjiang-style-variations-v8/variant-a-original.png"
+  ],
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1ca51-4817-7441-b32d-2a165fdbae5c/exec-0b8f6606-9503-428d-a471-4b5cd96bb3d1.png",
+  "nativeSource": "npc-abbot-original.png",
+  "nativeSha256": "f5816bac8f9b7879e9e1a18b46437feab033f67e033e073305f0fd671ef702f8",
+  "referenceExtraction": {
+    "source": "assets/sprites/songjiang.png",
+    "bounds": {
+      "left": 0,
+      "top": 0,
+      "width": 192,
+      "height": 256
+    },
+    "method": "exact pixel crop"
+  },
+  "status": "standing-review-candidate"
+}

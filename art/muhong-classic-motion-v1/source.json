@@ -1,0 +1,33 @@
+{
+  "character": "muhong",
+  "approved": "../muhong-classic-v1",
+  "native": {
+    "front": {
+      "source": "../muhong-classic-v1/muhong-original.png",
+      "bounds": {
+        "left": 287,
+        "top": 78,
+        "width": 337,
+        "height": 752
+      }
+    },
+    "left": {
+      "source": "../muhong-classic-v1/muhong-original.png",
+      "bounds": {
+        "left": 774,
+        "top": 78,
+        "width": 225,
+        "height": 752
+      }
+    },
+    "back": {
+      "source": "../muhong-classic-v1/muhong-original.png",
+      "bounds": {
+        "left": 1152,
+        "top": 78,
+        "width": 336,
+        "height": 752
+      }
+    }
+  }
+}

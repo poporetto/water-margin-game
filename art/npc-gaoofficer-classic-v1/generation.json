@@ -1,0 +1,14 @@
+{
+  "character": "npc-gaoofficer",
+  "name": "Guard Officer",
+  "method": "built-in imagegen, whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1d1e4-86c1-7350-8521-0e3ae43d1d5e/exec-2f2f5144-4a11-4a2b-8b0c-dfb25edce20e.png",
+  "nativeSource": "npc-gaoofficer-original.png",
+  "nativeSha256": "c572e39449498884dd6c1a8191429d58802bdc16c90230dc8ce513e956140cfa",
+  "portraitReference": "assets/portraits/gaoofficer-expressions.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral, extracted to /private/tmp/songjiang-neutral-actual.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "descriptionSource": "js/data/story/ch01_ninedragons.js",
+  "status": "review candidate; no approval or production installation"
+}

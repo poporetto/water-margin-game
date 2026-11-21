@@ -1,0 +1,11 @@
+Water Margin Classic pixel-art browser RPG. Generate isolated full-body static game sprites on a genuinely transparent RGBA canvas. Use reference image 1 for the original Classic dark outlines, crisp irregular pixel clusters, warm shadows, readable details and original adult head proportions. Keep the subjects distinct from the reference character.
+
+Layout: two equal side-by-side cells. Place exactly one fully visible sprite in each specified cell. Leave a generous transparent outer margin and a completely empty gutter along every midpoint. No dividers, labels, UI, swatches or decorative border. Any unused cell stays fully transparent.
+
+left half: Qiu Xiaoyi, facing screen-left. Northern Song Chinese combatant. Game appearance {"skin":"#e0b090","hairStyle":"daoist","crown":"#3a3a3a","beard":"short","body":"#2a3a2a","trim":"#8a3a2a","weapon":"sword","face":"long","eyes":"sharp"}. Hold one straight jian sword in a combat-ready position. Copy only Qiu Xiaoyi's identity, costume and proportions from reference image 2.
+
+right half: Lu Qian, facing screen-left. Northern Song Chinese combatant. Game appearance {"skin":"#e8b48a","hairStyle":"scarf","band":"#2a2a3a","body":"#4a3a5a","trim":"#c8b890","face":"long","eyes":"narrow","brows":"angled"}. Fight unarmed, with bare fists. Copy only Lu Qian's identity, costume and proportions from reference image 3.
+
+Each subject has one still pose. Put grounded characters in a dynamic, physically clear stance with weight on the ground, complete feet, and readable silhouette. The whole head, tail, limbs, equipment and weapon must fit entirely inside that subject’s assigned cell. Keep all creature anatomy coherent and weapons in a natural grip. No background, cast shadow, platform, glow, motion blur, speed lines, combat effect, floating pixels, blood, scenery, text or checkerboard.
+
+Reference images in order: art/classic-batch-remaining-npcs-v1/songjiang-neutral.png; art/npc-qiuxiaoyi-classic-v1/qiuxiaoyi-front.png; art/npc-luqian-classic-v1/luqian-front.png.

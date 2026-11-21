@@ -1,0 +1,55 @@
+{
+  "id": "npc-xuannu",
+  "name": "Mysterious Lady of the Ninth Heaven",
+  "nativeSource": "xuannu-original.png",
+  "nativeSha256": "0e7704ffe1a5c87d48f85cd5023a8ff087e13853b5b35345cc4d8ce5d834f1ff",
+  "promptSha256": "8bc63a1b177029b4da70792fcc951da8d995551f52095e50770a867afba50a3c",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "xuannu-front.png",
+      "sha256": "956d11734d18ad3111a734243ccfb8affe4b86ed1f98379875f75333f8ce36f5",
+      "bounds": [
+        58,
+        39,
+        132,
+        254
+      ],
+      "visiblePixels": 12471
+    },
+    {
+      "facing": "left",
+      "file": "xuannu-left.png",
+      "sha256": "99500f8c963971fa35608a25f40fae52463deed7e8df2d8f35fde359e4af87dd",
+      "bounds": [
+        64,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 10137
+    },
+    {
+      "facing": "back",
+      "file": "xuannu-back.png",
+      "sha256": "733341cb1ce556a645158ae7195ac4fe07368d0bef37d87063460886a67164c1",
+      "bounds": [
+        58,
+        39,
+        132,
+        254
+      ],
+      "visiblePixels": 12206
+    }
+  ],
+  "sheetSha256": "db36282b0b9da300cd6917afe15322717189e007aa90136abc301c08710cd049",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

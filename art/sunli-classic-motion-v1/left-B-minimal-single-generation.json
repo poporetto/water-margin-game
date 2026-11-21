@@ -1,0 +1,19 @@
+{
+  "character": "sunli",
+  "method": "built-in imagegen whole full-body frame correction",
+  "raw": "left-B-minimal-single-raw.png",
+  "prompt": "left-B-minimal-prompt.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-05a01755-68f9-4b63-9021-7e10506cc4da.png",
+  "sha256": "6843f4efc685beb664f4385430d48d1036e3dd133cc7579ae794cd6d97ccb730",
+  "status": "selected-whole-frame",
+  "noHeadSplice": true,
+  "sourceCalibration": {
+    "file": "left-B-minimal-single-raw.png",
+    "generation": "left-B-minimal-single-generation.json",
+    "scaleToBase": 0.5760963026655203,
+    "originalPoseHeight": 670,
+    "sourcePoseHeight": 1163,
+    "normalization": "single shared whole-body source-resolution calibration; final sampling directly from original native only",
+    "noIntermediateRasterResize": true
+  }
+}

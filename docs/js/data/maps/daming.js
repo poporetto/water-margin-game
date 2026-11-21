@@ -36,7 +36,7 @@
   g.set(46, 29, 'L');   // (none on the right: that side of the tower is the city wall)
   [inn, shop, smith, tal, tower].forEach(function (d) { g.vline(d.x, d.y + 1, 35, ':'); });
   // the prison (south-west)
-  var prison = g.house(4, 38, 11, 5, { roof: 'v', wall: '#', door: 5 });
+  var prison = g.house(4, 38, 11, 5, { roof: 'v', wall: '▤', door: 5 });
   g.hline(3, 15, 43, ':'); g.vline(3, 38, 43, ':');
   // execution ground (cross street)
   g.rect(20, 39, 6, 4, '=');

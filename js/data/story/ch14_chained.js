@@ -456,11 +456,11 @@
       // Peach Blossom Mountain sends to Mount Erlong for help
       await s.fadeOut(0.8);
       WM.data.clear(s, ['mr', 'hy4']);
-      await s.warp('erlong_in', 9, 8, 'up', { noFade: true });
+      await s.warp('erlong_in', 8, 8, 'up', { noFade: true });
       s.hide('player');
-      s.spawn('lz5', 'luzhishen', 9, 6, 'down'); s.spawn('yz5', 'yangzhi', 6, 6, 'right'); s.spawn('ws5', 'wusong', 11, 6, 'left'); s.spawn('ms5', 'bandit', 9, 9, 'up');
+      s.spawn('lz5', 'luzhishen', 8, 7, 'down'); s.spawn('yz5', 'yangzhi', 6, 7, 'right'); s.spawn('ws5', 'wusong', 10, 7, 'left'); s.spawn('ms5', 'bandit', 8, 9, 'up');   // (the hall's centre line is x 8)
       await s.fadeIn(0.8);
-      await s.walkTo('ms5', 9, 8, { run: true }); s.face('ms5', 'up');
+      await s.walkTo('ms5', 8, 8, { run: true }); s.face('ms5', 'up');
       await s.say('bandit', 'Masters of Mount Erlong! Li Zhong and Zhou Tong of Peach Blossom Mountain beg your help! Huyan Zhuo has come with two thousand men from Qingzhou — we cannot hold him!');
       await s.say('luzhishen:angry', 'Zhou Tong? The little bridegroom I beat in his own bridal bed? Ha! He is a brother now. Huyan Zhuo, is it — let me see what this famous general is made of.');
       await s.say('yangzhi', 'Huyan Zhuo is no common soldier. But three of us against one — he will find us a hard meal.');

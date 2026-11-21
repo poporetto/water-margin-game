@@ -1,0 +1,38 @@
+{
+  "character": "zhoutong",
+  "tool": "built-in imagegen",
+  "selectedPrompt": "prompt-v2.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-8bc49130-626b-48d9-84f3-6f28060bd486.png",
+  "nativeSha256": "f484464370b37c4491bf495295ed42680a9341215079d8f57c4eecdcbabbad8e",
+  "editTarget": "art/zhoutong-classic-v1/zhoutong-original.png",
+  "referenceRoles": [
+    {
+      "path": "art/zhoutong-classic-v1/zhoutong-original.png",
+      "role": "whole native turnaround edit target, body and costume source"
+    },
+    {
+      "path": "assets/portraits/zhoutong-expressions.png",
+      "role": "face and identity reference"
+    },
+    {
+      "path": "art/songjiang-style-variations-v8/variant-a-original.png",
+      "role": "straight front geometry and Classic proportions"
+    }
+  ],
+  "directionSources": {
+    "front": "zhoutong-original.png",
+    "left": "../zhoutong-classic-v1/zhoutong-original.png",
+    "back": "../zhoutong-classic-v1/zhoutong-original.png"
+  },
+  "packedSideSources": {
+    "left": {
+      "path": "../zhoutong-classic-v1/zhoutong-left.png",
+      "sha256": "16cd1ce80c6b782e534fa2de209aedaf3afdd90092082232506cc618745087b2"
+    },
+    "back": {
+      "path": "../zhoutong-classic-v1/zhoutong-back.png",
+      "sha256": "70310251983e49d678bc17195c2e7160555a4aa5c5368dced7fc3fe4e847bcbf"
+    }
+  },
+  "status": "candidate-for-parent-qa"
+}

@@ -1,0 +1,43 @@
+{
+  "scale": 0.25,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "outlawW",
+      "source": "outlawW-original.png",
+      "bounds": [
+        {
+          "left": 57,
+          "top": 295,
+          "width": 293,
+          "height": 860
+        },
+        {
+          "left": 440,
+          "top": 291,
+          "width": 234,
+          "height": 864
+        },
+        {
+          "left": 735,
+          "top": 297,
+          "width": 294,
+          "height": 858
+        }
+      ],
+      "sourceSize": [
+        1086,
+        1448
+      ]
+    }
+  ]
+}

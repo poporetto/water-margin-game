@@ -1,0 +1,12 @@
+{
+  "authorized": true,
+  "scope": "All20 Tong Wei through Zhou Tong walking batch",
+  "userReply": "Yes\u2014colour-only correction for this batch",
+  "recordedAt": "2026-11-01T12:03:35.243070+00:00",
+  "constraints": [
+    "Continuous material-specific colour matching to approved standing sprites only",
+    "Preserve geometry, every alpha byte, invisible RGB and near-black outlines",
+    "Preserve detail; no palette reduction or geometry splices",
+    "Keep pre-colour frames and exact correction scripts for audit"
+  ]
+}

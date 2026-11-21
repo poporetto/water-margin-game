@@ -1,0 +1,55 @@
+{
+  "character": "npc-liutaigong",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-liutaigong-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "3e8a4c88c9f3dc2de969270335c535212719bbf9a668520f595051928856ea9d"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "4c7fc76a578f7b23e501f81095e2740526a6ee2a648ea115c810b61e033a01c8"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "a5a64954b52e214e3fcb9669f6e716f2e019a5312b26d94022bf6e69dde6d2ba"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "652639f1f4cc615b8595cf65ec7d4f9dee8183c69e4fc8e8d12d34eb437c75b2"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-liutaigong-walking.png",
+    "sha256": "d8e529c4093f49775359888dcca71a1cebe4d7fcc2ae8f1606c27c2c1550e60b"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-liutaigong-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "rightNeutralCorrection": {
+    "prompt": "right-neutral-correction-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-neutral-correction.png"
+  },
+  "backOppositePhaseCorrection": {
+    "prompt": "back-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "back-raw-before-opposite-phase.png"
+  }
+}

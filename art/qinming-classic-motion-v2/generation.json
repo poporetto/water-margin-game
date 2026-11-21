@@ -1,0 +1,231 @@
+{
+  "character": "qinming",
+  "method": "built-in imagegen right cape correction plus deterministic whole-frame horizontal landmark registration",
+  "priorMotion": "../qinming-classic-motion-v1",
+  "priorGenerationSha256": "6198fe2caecef8243caba7cf6b98505d66c67bbf8a62d2d3b89f955e7694622f",
+  "approvedInputs": {
+    "character": "qinming",
+    "approved": "../qinming-classic-v2",
+    "native": {
+      "front": {
+        "source": "../qinming-classic-v2/qinming-original.png",
+        "bounds": {
+          "left": 182,
+          "top": 80,
+          "width": 418,
+          "height": 726
+        }
+      },
+      "left": {
+        "source": "../qinming-classic-v2/qinming-original.png",
+        "bounds": {
+          "left": 725,
+          "top": 80,
+          "width": 358,
+          "height": 727
+        }
+      },
+      "back": {
+        "source": "../qinming-classic-v2/qinming-original.png",
+        "bounds": {
+          "left": 1178,
+          "top": 76,
+          "width": 418,
+          "height": 729
+        }
+      }
+    }
+  },
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "sha256": "9a356db4343ca828a7ffcdd544acc90064b3037e2fe2672b2e69151106074e3a",
+      "prompt": "../qinming-classic-motion-v1/front-arm-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-02ea311f-2c7c-4fe0-b929-8985fa07cabe.png",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../qinming-classic-motion-v1/front-0.png",
+          "sourceSha256": "7b4d77098b3e55c66bf4c51167524c13223438495a3784674ee138fba9309d58",
+          "byteExact": true,
+          "exactApprovedNeutral": true
+        },
+        {
+          "column": 1,
+          "source": "../qinming-classic-motion-v1/front-1.png",
+          "sourceColumn": 1,
+          "prompt": null,
+          "generatedOutputPath": null,
+          "beforeAlignment": "front-1-before-alignment.png",
+          "translation": {
+            "x": 0,
+            "y": 0
+          },
+          "sourceScaleMasterTranslation": {
+            "x": -21,
+            "y": 0
+          },
+          "visibleRGBAByteExact": true
+        },
+        {
+          "column": 2,
+          "source": "../qinming-classic-motion-v1/front-2.png",
+          "sourceColumn": 2,
+          "prompt": null,
+          "generatedOutputPath": null,
+          "beforeAlignment": "front-2-before-alignment.png",
+          "translation": {
+            "x": 16,
+            "y": 0
+          },
+          "sourceScaleMasterTranslation": {
+            "x": 29,
+            "y": 0
+          },
+          "visibleRGBAByteExact": true
+        }
+      ]
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "sha256": "6ef895a8207608472e56e7f9d42e1dbc4c40eea0859ab57bf217d5bf9545ac50",
+      "prompt": "../qinming-classic-motion-v1/left-cape-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-a6c7f944-c4b4-4b86-8353-fa533ff075ed.png",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../qinming-classic-motion-v1/left-0.png",
+          "sourceSha256": "f862eac02cf8313693e989017452a8c2031bda9e9e6cfc1b41236eb5712e89d5",
+          "byteExact": true,
+          "exactApprovedNeutral": true
+        },
+        {
+          "column": 1,
+          "source": "../qinming-classic-motion-v1/left-1.png",
+          "sourceSha256": "f0f0759557b1d7fc93ca3d1a1b632b1b7eba6bdb505e28632f8eecf6d36b34fa",
+          "byteExact": true,
+          "exactApprovedNeutral": false
+        },
+        {
+          "column": 2,
+          "source": "../qinming-classic-motion-v1/left-2.png",
+          "sourceSha256": "1c2e0c35c982ea0a836bc6886dc575d7cd7ae7f2e75a5fd10c9fbecb8fab6700",
+          "byteExact": true,
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "sha256": "fb10f9e8e11f7d43aaa1e4ada0e9ba49edda3346b7b943797cf8829628406982",
+      "prompt": "right-cape-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-1e0b869e-d629-4d98-b7df-ea9ed093e8d3.png",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../qinming-classic-motion-v1/right-0.png",
+          "sourceSha256": "35d82867c546a541089dc96a50e0ae53f090f5f11bb9b00172395a0372877f40",
+          "byteExact": true,
+          "exactApprovedNeutral": false
+        },
+        {
+          "column": 1,
+          "source": "right-raw.png",
+          "sourceColumn": 1,
+          "prompt": "right-cape-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-1e0b869e-d629-4d98-b7df-ea9ed093e8d3.png",
+          "beforeAlignment": "right-1-before-alignment.png",
+          "translation": {
+            "x": -3,
+            "y": 0
+          },
+          "sourceScaleMasterTranslation": {
+            "x": -9,
+            "y": 0
+          },
+          "visibleRGBAByteExact": true
+        },
+        {
+          "column": 2,
+          "source": "right-raw.png",
+          "sourceColumn": 2,
+          "prompt": "right-cape-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-1e0b869e-d629-4d98-b7df-ea9ed093e8d3.png",
+          "beforeAlignment": "right-2-before-alignment.png",
+          "translation": {
+            "x": -3,
+            "y": 0
+          },
+          "sourceScaleMasterTranslation": {
+            "x": -8,
+            "y": 0
+          },
+          "visibleRGBAByteExact": true
+        }
+      ]
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "sha256": "d8aefc807ee70dd19bd31b1cf77333b07e44432405ff551b1938af0374289cbc",
+      "prompt": "../qinming-classic-motion-v1/back-head-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-154946cc-29af-4a3d-bc10-669426d8ce71.png",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../qinming-classic-motion-v1/back-0.png",
+          "sourceSha256": "4dbe993ccb18b0eaac9b06cda05bbfb68d7ac6e1f6a32f9ac7f95e48fcbf176a",
+          "byteExact": true,
+          "exactApprovedNeutral": true
+        },
+        {
+          "column": 1,
+          "source": "../qinming-classic-motion-v1/back-1.png",
+          "sourceColumn": 1,
+          "prompt": null,
+          "generatedOutputPath": null,
+          "beforeAlignment": "back-1-before-alignment.png",
+          "translation": {
+            "x": 1,
+            "y": 0
+          },
+          "sourceScaleMasterTranslation": {
+            "x": 40,
+            "y": 0
+          },
+          "visibleRGBAByteExact": true
+        },
+        {
+          "column": 2,
+          "source": "../qinming-classic-motion-v1/back-2.png",
+          "sourceColumn": 2,
+          "prompt": null,
+          "generatedOutputPath": null,
+          "beforeAlignment": "back-2-before-alignment.png",
+          "translation": {
+            "x": -26,
+            "y": 0
+          },
+          "sourceScaleMasterTranslation": {
+            "x": -49,
+            "y": 0
+          },
+          "visibleRGBAByteExact": true
+        }
+      ]
+    }
+  },
+  "alignment": "alignment.json",
+  "noScriptedColourChanges": true,
+  "noBodyWarp": true,
+  "noHeadSplices": true,
+  "neutralPolicy": "Exact approved front/back neutrals, all three left PNGs, and prior authored right neutral retained byte-exact.",
+  "rightBodyScaleCalibration": {
+    "priorNativeToTargetScale": 0.35949764521193095,
+    "currentNativeToTargetScale": 0.35669781931464173,
+    "priorNeutralNativeHeight": 637,
+    "currentNeutralNativeHeight": 642,
+    "priorTargetHeight": 229.00000000000003,
+    "currentTargetHeight": 229,
+    "explanation": "Generated neutral native height differs slightly; one uniform source-resolution calibration retains the exact original 229px target body height. No width-driven whole-body reduction."
+  }
+}

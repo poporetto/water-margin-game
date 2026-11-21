@@ -1,0 +1,42 @@
+{
+  "character": "npc-suyuanjing",
+  "standingPrefix": "suyuanjing",
+  "approved": "../../../npc-suyuanjing-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-suyuanjing-classic-v1/suyuanjing-original.png",
+      "bounds": {
+        "left": 110,
+        "top": 88,
+        "width": 350,
+        "height": 927
+      }
+    },
+    "left": {
+      "source": "../../../npc-suyuanjing-classic-v1/suyuanjing-original.png",
+      "bounds": {
+        "left": 602,
+        "top": 88,
+        "width": 243,
+        "height": 927
+      }
+    },
+    "back": {
+      "source": "../../../npc-suyuanjing-classic-v1/suyuanjing-original.png",
+      "bounds": {
+        "left": 986,
+        "top": 88,
+        "width": 348,
+        "height": 927
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "79fef0b48dff4959f9b1f277ac2924803ee4cd77c0da8835068aa57c54fc5dd0",
+    "left": "1b62f92fd14a76b3b570b31b849c21050571e8353c48b20c0818e61b866e394f",
+    "back": "3bb88de21e550fda8e3e7d9f6ba3491239abeb993d366f6cb872b2607277dbe4"
+  },
+  "standingSheetSHA256": "b590d7f172b3ddf11bb95dd8da06e964e3a5f3b475aeb6f0be01d90b01528279",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-yinger",
+  "name": "Ying'er",
+  "nativeSource": "yinger-original.png",
+  "nativeSha256": "cb5c435fe7e6ab080f878fe2ca0e542aaddb04a927d99b3e3ccda7beea69156c",
+  "promptSha256": "a5d13324674094a9a79ec0b7535df32085cf77cb63f389a4e2074307e18d0fbe",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "yinger-front.png",
+      "sha256": "8fa88320f116a53fc27425695824bcec63bfdf23a97ddac144c0a831b9094583",
+      "bounds": [
+        59,
+        39,
+        132,
+        254
+      ],
+      "visiblePixels": 10623
+    },
+    {
+      "facing": "left",
+      "file": "yinger-left.png",
+      "sha256": "395853e4e65c58ebdae50ae7695b145546a8cbc217968f781484db7778117122",
+      "bounds": [
+        65,
+        39,
+        125,
+        254
+      ],
+      "visiblePixels": 9190
+    },
+    {
+      "facing": "back",
+      "file": "yinger-back.png",
+      "sha256": "d1ca3fcea60357a46be96199b772c124657f907e4ec4b248c42db6d63aa271ec",
+      "bounds": [
+        59,
+        39,
+        132,
+        254
+      ],
+      "visiblePixels": 10701
+    }
+  ],
+  "sheetSha256": "28835d56c3b4c5d077025378b0b2cebf6a29ede3bd476febf311d82322ed9683",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

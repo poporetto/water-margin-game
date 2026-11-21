@@ -1,0 +1,33 @@
+{
+  "character": "dongping",
+  "approved": "../dongping-classic-v1",
+  "native": {
+    "front": {
+      "source": "../dongping-classic-v1/dongping-original.png",
+      "bounds": {
+        "left": 304,
+        "top": 82,
+        "width": 306,
+        "height": 744
+      }
+    },
+    "left": {
+      "source": "../dongping-classic-v1/dongping-original.png",
+      "bounds": {
+        "left": 783,
+        "top": 97,
+        "width": 225,
+        "height": 737
+      }
+    },
+    "back": {
+      "source": "../dongping-classic-v1/dongping-original.png",
+      "bounds": {
+        "left": 1162,
+        "top": 89,
+        "width": 306,
+        "height": 737
+      }
+    }
+  }
+}

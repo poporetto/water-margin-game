@@ -1,0 +1,34 @@
+{
+  "method": "FFmpeg RGBA decoding; visible frame tuples checked against directional native source",
+  "records": [
+    {
+      "id": "npc-zhizhen",
+      "sourceSha256": "2b8d61bde20e826d348f1eb3f10d1efcd51fd73bfb7cabc2c1ce305ece4d8bc3",
+      "prompt": "prompt-v1.txt",
+      "promptSha256": "45bc0658d2b06ea16463cc6651d7de1a2963800a837e100f2e737aedcc31a6e6",
+      "frames": [
+        {
+          "direction": "front",
+          "sha256": "f2bd095679978b73ce316eb28fab66075321efc168b3fe3cd41dcbff81acc2de",
+          "nativeSource": "zhizhen-original.png",
+          "nativeSHA256": "2b8d61bde20e826d348f1eb3f10d1efcd51fd73bfb7cabc2c1ce305ece4d8bc3",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "left",
+          "sha256": "9000985836ae6a05ce6ed255dcf4e48e22942c72037c6928a58874a965579f3f",
+          "nativeSource": "zhizhen-original.png",
+          "nativeSHA256": "2b8d61bde20e826d348f1eb3f10d1efcd51fd73bfb7cabc2c1ce305ece4d8bc3",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "back",
+          "sha256": "91f254877eb6c228574a53ed2a185d4d53199a88844feb83076265464e96d7ed",
+          "nativeSource": "zhizhen-original.png",
+          "nativeSHA256": "2b8d61bde20e826d348f1eb3f10d1efcd51fd73bfb7cabc2c1ce305ece4d8bc3",
+          "allVisibleRGBAFromNative": true
+        }
+      ]
+    }
+  ]
+}

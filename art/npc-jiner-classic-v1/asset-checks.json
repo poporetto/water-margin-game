@@ -1,0 +1,55 @@
+{
+  "id": "npc-jiner",
+  "name": "Jin'er",
+  "nativeSource": "jiner-original.png",
+  "nativeSha256": "22353b8f6b8db7a3d8e4d66bd9a7aebe8d1517f150dbbbfdf1065b31ee69489c",
+  "promptSha256": "50a00257d56e783748052fda6266571a6af1cc558d9d5df5aeedf107bdc8136d",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "jiner-front.png",
+      "sha256": "88dffdb72085166bae0474649ffd00027a1a7a3937902f09ce63ca3130acec6c",
+      "bounds": [
+        60,
+        39,
+        131,
+        254
+      ],
+      "visiblePixels": 10491
+    },
+    {
+      "facing": "left",
+      "file": "jiner-left.png",
+      "sha256": "00dd6c8567f9f1d3e39d9f7507c2e07d20d1e02396a13669112e8b575b1461d9",
+      "bounds": [
+        61,
+        39,
+        129,
+        254
+      ],
+      "visiblePixels": 8295
+    },
+    {
+      "facing": "back",
+      "file": "jiner-back.png",
+      "sha256": "4512e992f4686313a3fdb913fee3be196fdcf05dcdd14b0f419ab2f632c980d9",
+      "bounds": [
+        60,
+        40,
+        131,
+        254
+      ],
+      "visiblePixels": 10411
+    }
+  ],
+  "sheetSha256": "6c9bfcb035f3d09cd0d5ff03dd536a7ede74ddc4d5394f087d66c42b6358c8ab",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

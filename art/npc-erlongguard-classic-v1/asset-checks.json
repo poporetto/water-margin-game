@@ -1,0 +1,55 @@
+{
+  "id": "npc-erlongguard",
+  "name": "Gate Guard",
+  "nativeSource": "erlongguard-original.png",
+  "nativeSha256": "f74c83205effddf4d35ec31864bbb1c89b5bb710d8b362eb31b909b21712f86a",
+  "promptSha256": "5d88a3e7eadc62181d61b098229519ba1819d4c325ecd5d1826a727a5b750a15",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "erlongguard-front.png",
+      "sha256": "08dcee860af61d596553ed4ecfa9393913ae82520a22aee9de0c374ef66ab6a2",
+      "bounds": [
+        47,
+        39,
+        144,
+        254
+      ],
+      "visiblePixels": 14266
+    },
+    {
+      "facing": "left",
+      "file": "erlongguard-left.png",
+      "sha256": "89a546e5f5a09e3bbc46768a643e24814a92b35a1a3b49bfec72c8d3bff435ca",
+      "bounds": [
+        62,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 10374
+    },
+    {
+      "facing": "back",
+      "file": "erlongguard-back.png",
+      "sha256": "d7dfb3c384f42996569085aadfe9b8a5bef85544b7ad7f485d172e200504a67a",
+      "bounds": [
+        47,
+        39,
+        143,
+        254
+      ],
+      "visiblePixels": 14096
+    }
+  ],
+  "sheetSha256": "6fedf9505b0f8f6010848d8ae10b16b3cea7cf4b6017c8a94f4c2eb6bd0dcff8",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

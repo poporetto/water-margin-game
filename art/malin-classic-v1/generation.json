@@ -1,0 +1,22 @@
+{
+  "character": "malin",
+  "tool": "built-in image_gen",
+  "selectedPrompt": "prompt-v3-back-consistency.txt",
+  "outputPath": "art/malin-classic-v1/malin-original.png",
+  "sha256": "7ab1c4e9a1c442cd659f2e7a650e27eca5d8a142cba49b6c86d985d9ac33bbf8",
+  "referenceImages": [
+    "art/malin-classic-v1/malin-original-before-back-consistency.png"
+  ],
+  "transparentBackground": true,
+  "name": "Ma Lin",
+  "nativeSource": "malin-original.png",
+  "portrait": "assets/portraits/malin-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "packed-review-ready",
+  "previousSourcePath": "art/malin-classic-v1/malin-original-before-back-consistency.png",
+  "previousSourceSha256": "70b4569fe002f5fd01bebf4948fe6ff929ddb1c1e035de8c625aad37e22ee64f",
+  "revision": "Built-in imagegen rear anatomical-left sword mount correction; unchanged original first two views",
+  "imagegenBackRawPath": "art/malin-classic-v1/malin-back-consistency-raw.png",
+  "imagegenBackRawSha256": "c44898373b867fef15c9880420f57d6854168cc82457faed32a84766f129b112",
+  "composition": "Original front and left native RGBA bytes retained at x<1100; imagegen revised rear at x>=1100, lossless raw RGBA copy"
+}

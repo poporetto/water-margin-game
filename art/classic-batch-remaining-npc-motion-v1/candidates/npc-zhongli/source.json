@@ -1,0 +1,42 @@
+{
+  "character": "npc-zhongli",
+  "standingPrefix": "zhongli",
+  "approved": "../../../npc-zhongli-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-zhongli-classic-v1/zhongli-original.png",
+      "bounds": {
+        "left": 161,
+        "top": 83,
+        "width": 309,
+        "height": 877
+      }
+    },
+    "left": {
+      "source": "../../../npc-zhongli-classic-v1/zhongli-original.png",
+      "bounds": {
+        "left": 631,
+        "top": 82,
+        "width": 260,
+        "height": 876
+      }
+    },
+    "back": {
+      "source": "../../../npc-zhongli-classic-v1/zhongli-original.png",
+      "bounds": {
+        "left": 1057,
+        "top": 82,
+        "width": 315,
+        "height": 879
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "4b95fc8e7473247a656f091a3c3d3e7b9e7f0357d7e9b923e665971eca4b7bc4",
+    "left": "7f303c08e84ae4879cb3f06d10943ea68b07cd0fe37b4902029f09a513f524e6",
+    "back": "6af3c10590b214a72e042091e91e6f037ef4d7672290ca4af13887fded2cac59"
+  },
+  "standingSheetSHA256": "21e199a85934f4d6cb283ced2e92df1e991377f657baea5725b03a35d1cf7aa0",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

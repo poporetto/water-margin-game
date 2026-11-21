@@ -1,0 +1,47 @@
+{
+  "character": "npc-wangmother",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-wangmother-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "edaa6b5ac3a6cee279bf804a8e03b8670d523d7025ba7e3fdec84dd92c015add"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "7fc49d4d044780883fde6290acc693fffa86de56ce7fd6a7296bf0fee61fcf83"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "1b738b8bcdbb957daf69fc4984bb4f533af2ad053ba63bb1ef20e60fa24252d4"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "2bb97cfc9ac320b2173adcf3ab3ebfa9e9e8b3d89970a6dfa9541fe96010023f"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-wangmother-walking.png",
+    "sha256": "801df309cd59398fb2252fc0d4423716827d6453bf52acadb78fbcec779d7995"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-wangmother-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-caijing",
+  "name": "Cai Jing",
+  "nativeSource": "caijing-original.png",
+  "nativeSha256": "688687e066712da477fc63ab6a9e3213f76ca210158d5c4edaee9d537e4c0ddd",
+  "promptSha256": "941957c78cf46e21b3e8546688ab02985a0c2dd6b9d1500198ece8337a53cc3b",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "caijing-front.png",
+      "sha256": "360561fa8d3f7a1dadbdfd54af22a4083f7825bb0e94ca81f7bfa3d781e969ed",
+      "bounds": [
+        50,
+        31,
+        140,
+        254
+      ],
+      "visiblePixels": 13290
+    },
+    {
+      "facing": "left",
+      "file": "caijing-left.png",
+      "sha256": "acda16f9455476db59452b0831b07a8da59ab3bfdb5c427ea8c41ddd43f67000",
+      "bounds": [
+        63,
+        31,
+        128,
+        254
+      ],
+      "visiblePixels": 10231
+    },
+    {
+      "facing": "back",
+      "file": "caijing-back.png",
+      "sha256": "3208cafe93197426db8bbc0aa6355c54b4577405b040ef209aa9f786a26b184b",
+      "bounds": [
+        50,
+        32,
+        140,
+        254
+      ],
+      "visiblePixels": 13318
+    }
+  ],
+  "sheetSha256": "3a9806265c95a3cd296943f96dcbe351fbe230c1fc965fd618d41670cc0a8dde",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

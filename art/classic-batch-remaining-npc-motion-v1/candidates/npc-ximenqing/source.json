@@ -1,0 +1,42 @@
+{
+  "character": "npc-ximenqing",
+  "standingPrefix": "ximenqing",
+  "approved": "../../../npc-ximenqing-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-ximenqing-classic-v1/ximenqing-original.png",
+      "bounds": {
+        "left": 111,
+        "top": 111,
+        "width": 348,
+        "height": 915
+      }
+    },
+    "left": {
+      "source": "../../../npc-ximenqing-classic-v1/ximenqing-original.png",
+      "bounds": {
+        "left": 601,
+        "top": 110,
+        "width": 258,
+        "height": 915
+      }
+    },
+    "back": {
+      "source": "../../../npc-ximenqing-classic-v1/ximenqing-original.png",
+      "bounds": {
+        "left": 988,
+        "top": 110,
+        "width": 348,
+        "height": 916
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "b9b3e2e2b87b8f72d974e84e94343ee898ee08605bb23338a04169af03ea0f5f",
+    "left": "af78cd300bba101222357e77c1349f1e35fb2429867615cb1f73d144b371a073",
+    "back": "81a0820fffc95cc8161a75855f1aab6915ba6a16659c7c747d9dc41760277e00"
+  },
+  "standingSheetSHA256": "63491d0db6a5294f29514b13908eef06970ec4c640ba44214571bf6bfb607e1c",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

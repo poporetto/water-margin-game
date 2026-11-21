@@ -1,0 +1,44 @@
+{
+  "character": "gudasao",
+  "standingPrefix": "gudasao",
+  "approved": "../../../gudasao-classic-v3",
+  "native": {
+    "front": {
+      "source": "../../../gudasao-classic-v3/gudasao-original.png",
+      "bounds": {
+        "left": 214,
+        "top": 5,
+        "width": 405,
+        "height": 880
+      }
+    },
+    "left": {
+      "source": "../../../gudasao-classic-v3/gudasao-original.png",
+      "bounds": {
+        "left": 744,
+        "top": 13,
+        "width": 270,
+        "height": 872
+      }
+    },
+    "back": {
+      "source": "../../../gudasao-classic-v3/gudasao-original.png",
+      "bounds": {
+        "left": 1150,
+        "top": 10,
+        "width": 404,
+        "height": 875
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "bc67e514b1a1d4b9af0325dfe81d5544f8509de4fa05a70f14ea50e877b26785",
+    "left": "10cffdd2a72ba8dd1fce973ae142b04101e222adb461cacdc0dca90fc5a1652a",
+    "back": "baf44019ebf7010036ec7c09b66fe9b8a6b041eba593d72d8669c8cd1d310755"
+  },
+  "standingSheetSHA256": "d7e47bedbed706f15ae8a7be6b382c2ecc8e6c847980022e00a358e643ceb7fc",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-revision-original.png"
+  }
+}

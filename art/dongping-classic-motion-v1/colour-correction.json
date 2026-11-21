@@ -1,0 +1,227 @@
+{
+  "authorization": {
+    "date": "2026-10-26",
+    "quote": "Yes—use colour-only correction for this batch",
+    "scope": "new20 approved walking batch, conveyed by parent from user"
+  },
+  "method": "continuous material-aware colour-only matching; no palette reduction",
+  "sourceMaster": "Native originals and source-scale master retain original colors.",
+  "frames": [
+    {
+      "file": "front-1.png",
+      "before": "pre-colour/front-1.png",
+      "beforeSha256": "a32aa135251036a33875aa7f835b1fa598c68007e2a9c9a944471d34f5055566",
+      "afterSha256": "06b3a94d1c0a97ed14c71b18f216db01cbab6a667ea991c6280a28efcda0cef7",
+      "material": "silver armor only",
+      "referenceFile": "front-0.png",
+      "referenceMaterial": {
+        "pixels": 1913,
+        "medianRGB": [
+          170,
+          153,
+          144
+        ],
+        "selector": "y95..210,alpha>240,G90..220,channelRange<35"
+      },
+      "beforeMaterial": {
+        "pixels": 1965,
+        "medianRGB": [
+          179,
+          162,
+          153
+        ],
+        "selector": "y95..210,alpha>240,G90..220,channelRange<35"
+      },
+      "afterMaterial": {
+        "pixels": 2023,
+        "medianRGB": [
+          172,
+          157,
+          147
+        ],
+        "selector": "y95..210,alpha>240,G90..220,channelRange<35"
+      },
+      "changedPixels": 2294,
+      "transform": {
+        "method": "continuous soft low-chroma material channel gains",
+        "factors": [
+          0.9444444444444444,
+          0.9444444444444444,
+          0.9411764705882353
+        ],
+        "roi": {
+          "y": [
+            95,
+            210
+          ]
+        },
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "geometryUnchanged": true
+      }
+    },
+    {
+      "file": "front-2.png",
+      "before": "pre-colour/front-2.png",
+      "beforeSha256": "8f2161d1d7bc90d5b579b47afee5ab0da62b30ba8077a6d487310e8b159965d1",
+      "afterSha256": "957f41a333b21e77108562d62ec9f05a76c77d65c904da139514b97b679a5c2b",
+      "material": "silver armor only",
+      "referenceFile": "front-0.png",
+      "referenceMaterial": {
+        "pixels": 1913,
+        "medianRGB": [
+          170,
+          153,
+          144
+        ],
+        "selector": "y95..210,alpha>240,G90..220,channelRange<35"
+      },
+      "beforeMaterial": {
+        "pixels": 2105,
+        "medianRGB": [
+          179,
+          163,
+          154
+        ],
+        "selector": "y95..210,alpha>240,G90..220,channelRange<35"
+      },
+      "afterMaterial": {
+        "pixels": 2103,
+        "medianRGB": [
+          173,
+          155,
+          145
+        ],
+        "selector": "y95..210,alpha>240,G90..220,channelRange<35"
+      },
+      "changedPixels": 2440,
+      "transform": {
+        "method": "continuous soft low-chroma material channel gains",
+        "factors": [
+          0.9497206703910615,
+          0.9386503067484663,
+          0.935064935064935
+        ],
+        "roi": {
+          "y": [
+            95,
+            210
+          ]
+        },
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "geometryUnchanged": true
+      }
+    },
+    {
+      "file": "back-1.png",
+      "before": "pre-colour/back-1.png",
+      "beforeSha256": "290412a5d2c1c033c5745b59e1e58889108253e6cc608160bad7d27781e3f3af",
+      "afterSha256": "998c7096854ae88cd7eee94592047de17237d534145a80d1f7681633b7691ad7",
+      "material": "silver armor only",
+      "referenceFile": "back-0.png",
+      "referenceMaterial": {
+        "pixels": 2284,
+        "medianRGB": [
+          169,
+          153,
+          144
+        ],
+        "selector": "y95..210,alpha>240,G90..220,channelRange<35"
+      },
+      "beforeMaterial": {
+        "pixels": 2234,
+        "medianRGB": [
+          176,
+          159,
+          149
+        ],
+        "selector": "y95..210,alpha>240,G90..220,channelRange<35"
+      },
+      "afterMaterial": {
+        "pixels": 2365,
+        "medianRGB": [
+          174,
+          157,
+          148
+        ],
+        "selector": "y95..210,alpha>240,G90..220,channelRange<35"
+      },
+      "changedPixels": 2768,
+      "transform": {
+        "method": "continuous soft low-chroma material channel gains",
+        "factors": [
+          0.9602272727272727,
+          0.9622641509433962,
+          0.9664429530201343
+        ],
+        "roi": {
+          "y": [
+            95,
+            210
+          ]
+        },
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "geometryUnchanged": true
+      }
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour/back-2.png",
+      "beforeSha256": "b8ca6b912f49f8e82e898e22cbe01a8fba05125415be6680196dab5077900bad",
+      "afterSha256": "8b28205ee58a4b9bec1616480b20b83342c8fd8be796d77ce9be3eaa4a280950",
+      "material": "silver armor only",
+      "referenceFile": "back-0.png",
+      "referenceMaterial": {
+        "pixels": 2284,
+        "medianRGB": [
+          169,
+          153,
+          144
+        ],
+        "selector": "y95..210,alpha>240,G90..220,channelRange<35"
+      },
+      "beforeMaterial": {
+        "pixels": 2235,
+        "medianRGB": [
+          178,
+          162,
+          151
+        ],
+        "selector": "y95..210,alpha>240,G90..220,channelRange<35"
+      },
+      "afterMaterial": {
+        "pixels": 2368,
+        "medianRGB": [
+          173,
+          157,
+          149
+        ],
+        "selector": "y95..210,alpha>240,G90..220,channelRange<35"
+      },
+      "changedPixels": 2757,
+      "transform": {
+        "method": "continuous soft low-chroma material channel gains",
+        "factors": [
+          0.9441340782122905,
+          0.9444444444444444,
+          0.9536423841059603
+        ],
+        "roi": {
+          "y": [
+            95,
+            210
+          ]
+        },
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "geometryUnchanged": true
+      }
+    }
+  ]
+}

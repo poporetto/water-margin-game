@@ -1,0 +1,33 @@
+{
+  "character": "wangjin",
+  "approved": "../wangjin-classic-v1",
+  "native": {
+    "front": {
+      "source": "../wangjin-classic-v1/wangjin-original.png",
+      "bounds": {
+        "left": 262,
+        "top": 72,
+        "width": 352,
+        "height": 782
+      }
+    },
+    "left": {
+      "source": "../wangjin-classic-v1/wangjin-original.png",
+      "bounds": {
+        "left": 748,
+        "top": 77,
+        "width": 296,
+        "height": 779
+      }
+    },
+    "back": {
+      "source": "../wangjin-classic-v1/wangjin-original.png",
+      "bounds": {
+        "left": 1160,
+        "top": 72,
+        "width": 352,
+        "height": 783
+      }
+    }
+  }
+}

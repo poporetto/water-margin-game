@@ -1,0 +1,155 @@
+{
+  "character": "yangxiong",
+  "method": "built-in image_gen whole directional strips",
+  "approvedInputs": {
+    "character": "yangxiong",
+    "approved": "../yangxiong-classic-v1",
+    "native": {
+      "front": {
+        "source": "../yangxiong-classic-v1/yangxiong-original.png",
+        "bounds": {
+          "left": 251,
+          "top": 81,
+          "width": 360,
+          "height": 762
+        }
+      },
+      "left": {
+        "source": "../yangxiong-classic-v1/yangxiong-original.png",
+        "bounds": {
+          "left": 773,
+          "top": 82,
+          "width": 275,
+          "height": 761
+        }
+      },
+      "back": {
+        "source": "../yangxiong-classic-v1/yangxiong-original.png",
+        "bounds": {
+          "left": 1186,
+          "top": 83,
+          "width": 350,
+          "height": 760
+        }
+      }
+    }
+  },
+  "selected": {
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-39aecc82-0812-44d4-8e6f-2f13fabe8f02.png",
+      "sha256": "4952b8e2b93144e9f2230386a4376bfdaecc2dcb6f4ecf23a6ff817a9b9d3bf6",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../yangxiong-classic-v1/yangxiong-left.png",
+          "sha256": "ad206f64ceba37e36752688a60f5c8e64a1d2b2d5ccc746225d5617ae9f3bde2",
+          "exactApprovedNeutral": true,
+          "nativeMasterSource": "left-seed.png"
+        },
+        {
+          "column": 1,
+          "source": "left-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-39aecc82-0812-44d4-8e6f-2f13fabe8f02.png",
+          "prompt": "left-prompt.txt"
+        },
+        {
+          "column": 2,
+          "source": "left-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-39aecc82-0812-44d4-8e6f-2f13fabe8f02.png",
+          "prompt": "left-prompt.txt"
+        }
+      ]
+    },
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-6757dd2d-273b-4b5d-9fb2-51636422b40a.png",
+      "sha256": "5dadc4693b2f4f03c54e5efef2f07183ffea2b45a01936624f0edfd2a056e6b9",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../yangxiong-classic-v1/yangxiong-front.png",
+          "sha256": "5dff0096da3405b59b60f37624019c91846415a567cf851a305ec48433797821",
+          "exactApprovedNeutral": true,
+          "nativeMasterSource": "front-seed.png"
+        },
+        {
+          "column": 1,
+          "source": "front-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-6757dd2d-273b-4b5d-9fb2-51636422b40a.png",
+          "prompt": "front-prompt.txt"
+        },
+        {
+          "column": 2,
+          "source": "front-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-6757dd2d-273b-4b5d-9fb2-51636422b40a.png",
+          "prompt": "front-prompt.txt"
+        }
+      ]
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-clean-skin-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-90b70ae2-f344-4abd-9a18-b5f4c4d3fe07.png",
+      "sha256": "f762947867ec686f69868470faf6699b3b9883d2034f7d6aaa740e1b9876bbaa",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "right-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-90b70ae2-f344-4abd-9a18-b5f4c4d3fe07.png",
+          "prompt": "right-clean-skin-prompt.txt"
+        },
+        {
+          "column": 1,
+          "source": "right-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-90b70ae2-f344-4abd-9a18-b5f4c4d3fe07.png",
+          "prompt": "right-clean-skin-prompt.txt"
+        },
+        {
+          "column": 2,
+          "source": "right-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-90b70ae2-f344-4abd-9a18-b5f4c4d3fe07.png",
+          "prompt": "right-clean-skin-prompt.txt"
+        }
+      ]
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-c5a12831-e572-47cb-bdc6-38dd0760a87f.png",
+      "sha256": "ad5e679baf92b221d35eaceea5bab8a292f6b99b06b9b5448f3e54a3cfe48c0f",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../yangxiong-classic-v1/yangxiong-back.png",
+          "sha256": "de06cbdb53ef2fce49d206c1e3633ea0665c5086718375ff5f5866e16904bfb8",
+          "exactApprovedNeutral": true,
+          "nativeMasterSource": "back-seed.png"
+        },
+        {
+          "column": 1,
+          "source": "back-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-c5a12831-e572-47cb-bdc6-38dd0760a87f.png",
+          "prompt": "back-prompt.txt"
+        },
+        {
+          "column": 2,
+          "source": "back-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-c5a12831-e572-47cb-bdc6-38dd0760a87f.png",
+          "prompt": "back-prompt.txt"
+        }
+      ]
+    }
+  },
+  "archive": [
+    {
+      "raw": "right-raw-before-clean-skin.png",
+      "prompt": "right-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-5dffa7ea-e534-4df1-838e-198e3f55b069.png",
+      "sha256": "c9033278d60cc383f2022b4bd6e7bcebe2d0860538c3e8adf52f58b301e265d6"
+    }
+  ],
+  "neutralPolicy": "Exact approved front/left/back PNGs, separately authored right; no colour transforms or head splices."
+}

@@ -1,0 +1,19 @@
+{
+  "character": "haosiwen",
+  "method": "built-in imagegen whole full-body frame correction",
+  "raw": "front-B-minimal-single-raw.png",
+  "prompt": "front-B-minimal-prompt.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-e092e9c6-5670-44e6-847a-50d7d6954c40.png",
+  "sha256": "da8f5aff5ef3c23d6b7d53beb795361f48c13b64f282bce3986d527420afff94",
+  "status": "selected-whole-frame",
+  "noHeadSplice": true,
+  "sourceCalibration": {
+    "file": "front-B-minimal-single-raw.png",
+    "generation": "front-B-minimal-single-generation.json",
+    "scaleToBase": 0.5679611650485437,
+    "originalPoseHeight": 702,
+    "sourcePoseHeight": 1236,
+    "normalization": "single shared whole-body source-resolution calibration; final sampling directly from original native only",
+    "noIntermediateRasterResize": true
+  }
+}

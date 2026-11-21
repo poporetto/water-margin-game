@@ -1,0 +1,39 @@
+{
+  "character": "ligun",
+  "method": "built-in imagegen full-direction native strips; direct nearest RGBA pack, no splicing or palette reduction",
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-dc7d5a7f-f4e8-41ee-8687-a8e8a0f8aba4.png",
+      "sha256": "1c143320145b3292e47dc398c0a7d2b687fd1e4becbfef0c5fd881ac4eaacaaa"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-be90ab0d-fb73-478e-ae25-1248b007decc.png",
+      "sha256": "4b99266a3d691e1be2c362fa523a62d5ef3d31993b917630967b38c570698375"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-75222eed-cecd-46ad-ae0d-60d215d1c104.png",
+      "sha256": "42d0008110e14696e6b9e7d5e197dfe82cf99a2696084b40a5a8811cf415e45a"
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-B-arm-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-cad636b3-7986-4d93-aeb3-204281d53cd1.png",
+      "sha256": "30074ab99856153c08cc0f851b34b18e1245686145f8d639366e8c8a6555b83d"
+    }
+  },
+  "initial": {
+    "back": {
+      "raw": "back-raw-initial.png",
+      "prompt": "back-prompt.txt"
+    }
+  },
+  "approvedStanding": "../ligun-classic-v1",
+  "exactNeutrals": "neutral-hashes.json",
+  "frameSampling": "frames.json"
+}

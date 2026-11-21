@@ -1,0 +1,73 @@
+{
+  "authorization": "User authorized colour-only correction for entire next20 walking batch, 2026-10-26",
+  "method": "continuous material-specific RGB gains on rear strides; no palette or premultiplication",
+  "sourceMaster": "Native sources and walking-master retain pre-colour tuples",
+  "frames": [
+    {
+      "file": "back-1.png",
+      "before": "pre-colour/back-1.png",
+      "beforeSha256": "f7192052d16ad5752145c27c68775b511198d2bd674393b480941d6e4574e055",
+      "afterSha256": "11fff958816ffd4c260e11d4c7d46ef0e4d33c52a3f4691471c37070fa103f01",
+      "beforeSource": "back-raw.png",
+      "changedPixels": 4061,
+      "transform": {
+        "material": "olive vest and ivory ragged hem",
+        "oliveFactors": [
+          0.86,
+          0.86,
+          0.81
+        ],
+        "ivoryFactors": [
+          0.88,
+          0.89,
+          0.89
+        ],
+        "roiY": [
+          80,
+          220
+        ],
+        "ivoryY": [
+          150,
+          220
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "nearBlackMaxPreserved": 50,
+        "geometryUnchanged": true
+      }
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour/back-2.png",
+      "beforeSha256": "ab78a6e9bc6f515a5c2c088c22921ead0152bd70b41ed665e899fec1212b0190",
+      "afterSha256": "b30cae2a42559f2b4cdb5ae218187ccca3f6eca1fa01b3a821dfa03a0300d82c",
+      "beforeSource": "back-B-strap-single-raw.png",
+      "changedPixels": 4770,
+      "transform": {
+        "material": "olive vest and ivory ragged hem",
+        "oliveFactors": [
+          0.83,
+          0.84,
+          0.75
+        ],
+        "ivoryFactors": [
+          0.83,
+          0.84,
+          0.77
+        ],
+        "roiY": [
+          80,
+          220
+        ],
+        "ivoryY": [
+          150,
+          220
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "nearBlackMaxPreserved": 50,
+        "geometryUnchanged": true
+      }
+    }
+  ]
+}

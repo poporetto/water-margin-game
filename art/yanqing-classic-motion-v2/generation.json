@@ -1,0 +1,15 @@
+{
+  "character": "yanqing",
+  "method": "built-in image_gen whole front strip head correction",
+  "previous": "../yanqing-classic-motion-v1/generation.json",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a158a8-0bab-75d1-a8d6-f3488a581a16/exec-23a0445a-9888-4a3d-9ee2-9cf8ecb2da56.png",
+  "prompt": "front-head-consistency-prompt.txt",
+  "input": [
+    "../yanqing-classic-motion-v1/front-raw.png",
+    "front-seed.png"
+  ],
+  "changes": "front stride heads; original neutral and all other direction frames retained exact",
+  "status": "review-ready",
+  "sha256": "678a7b4843c5c2abcb5ea3c3ecee38b71751ff9d0960939afa36f993826b004b",
+  "visualReview": "Packed fronts checked against original neutral: head width and frontal orientation, material tone and existing opposing limb phases."
+}

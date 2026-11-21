@@ -1,0 +1,55 @@
+{
+  "id": "npc-oldman",
+  "name": "Old Man",
+  "nativeSource": "oldman-original.png",
+  "nativeSha256": "46a290be080dce2acb7837edc07fa36267be4ce0b1375b88e23db5a08e2a1c9b",
+  "promptSha256": "988bfa4993b8246e01238dce3ffd2af50b1f1525cd7c3bf7147e5986240552b0",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "oldman-front.png",
+      "sha256": "6f599f58d4edf1083a3566f1385d46e6e14b2c30a6c8afc22cbd9538745c61cb",
+      "bounds": [
+        51,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 12439
+    },
+    {
+      "facing": "left",
+      "file": "oldman-left.png",
+      "sha256": "1739e5e3c11d0233473ef6a71472eab1af3a14d4cd4daef09e0458a35321cca3",
+      "bounds": [
+        64,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 10003
+    },
+    {
+      "facing": "back",
+      "file": "oldman-back.png",
+      "sha256": "ce969035658de495a48991c68302223507b3dface08805f227fe5ba48979b1f9",
+      "bounds": [
+        51,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 12342
+    }
+  ],
+  "sheetSha256": "ced3b8d2e0b9bd5834adc51044b252ea19af4d0280f82cb0aa78e648790f81a0",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

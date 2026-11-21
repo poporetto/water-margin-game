@@ -1,0 +1,42 @@
+{
+  "character": "npc-zhubiao",
+  "standingPrefix": "zhubiao",
+  "approved": "../../../npc-zhubiao-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-zhubiao-classic-v1/zhubiao-original.png",
+      "bounds": {
+        "left": 242,
+        "top": 60,
+        "width": 303,
+        "height": 783
+      }
+    },
+    "left": {
+      "source": "../../../npc-zhubiao-classic-v1/zhubiao-original.png",
+      "bounds": {
+        "left": 698,
+        "top": 60,
+        "width": 296,
+        "height": 783
+      }
+    },
+    "back": {
+      "source": "../../../npc-zhubiao-classic-v1/zhubiao-original.png",
+      "bounds": {
+        "left": 1165,
+        "top": 60,
+        "width": 310,
+        "height": 783
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "a8b37dd412e1ecca85ed249180908ece79e514ec51839c5c173a7208e1b2586e",
+    "left": "cf26e5d7483fa61d3016642104662207909b3d0dd6d266d430ffdb2f82436f4a",
+    "back": "4947bce3b001ab7fbda624b77754fd6976603f571b75ae4531ea4bfa4c9c8211"
+  },
+  "standingSheetSHA256": "e55147ef3416ece8a0f3cddbad82423b1e36c05d6558b078f414e1d84741888c",
+  "generatedAtlas": "walk-clean-v2-original.png",
+  "directionRevisions": {}
+}

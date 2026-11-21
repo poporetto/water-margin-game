@@ -1,0 +1,56 @@
+{
+  "authorization": "User explicitly authorized colour-only correction for Pei Xuan twenty walking batch on 30 October 2026",
+  "sourceMaster": "Uncorrected direct-native exports saved in pre-colour-v1/",
+  "frames": [
+    {
+      "file": "front-1.png",
+      "before": "pre-colour-v1/front-1.png",
+      "beforeSha256": "8de867ac75b9921a0753afdca42ee03df39d89b637aea2c6f423c99e0b093025",
+      "afterSha256": "6e92fff2006ba8246ae553f41c6119adc2d78ac7723a684aac46ec30497cbdd0",
+      "material": "cinnabar red cape and armor cloth in front strides",
+      "transform": {
+        "method": "continuous material-weighted red-channel gain",
+        "factors": [
+          0.86,
+          1,
+          1
+        ],
+        "mask": "front y>=95, red-dominant cloth; gold, skin, ivory, dark outlines protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 6172,
+      "protectedCounts": {
+        "transparent": 29978,
+        "dark": 5418
+      }
+    },
+    {
+      "file": "front-2.png",
+      "before": "pre-colour-v1/front-2.png",
+      "beforeSha256": "01c2ba39740e52e5f364fd57eb3ab27ace4682a6b3996b5d8e568f2d5008e67f",
+      "afterSha256": "b635245744ea75a075470000bec6712766c6d310aa963615fee3ee2524c9b1f8",
+      "material": "cinnabar red cape and armor cloth in front strides",
+      "transform": {
+        "method": "continuous material-weighted red-channel gain",
+        "factors": [
+          0.86,
+          1,
+          1
+        ],
+        "mask": "front y>=95, red-dominant cloth; gold, skin, ivory, dark outlines protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 6000,
+      "protectedCounts": {
+        "transparent": 30155,
+        "dark": 5224
+      }
+    }
+  ]
+}

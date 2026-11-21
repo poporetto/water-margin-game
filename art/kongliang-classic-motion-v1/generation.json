@@ -1,0 +1,52 @@
+{
+  "character": "kongliang",
+  "method": "built-in imagegen full-direction native strips; direct nearest RGBA pack, no splicing or palette reduction",
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-B-opposite-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-5b190ef9-5d4f-469c-aaba-1149160e008e.png",
+      "sha256": "69a1e03735f497bb4184afa6457787a525a8b2a53cf413039318006947c1cd8d"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-B-arm-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-59b08a4e-7ae9-4753-8956-5a3d6b5065c5.png",
+      "sha256": "cc3e387823bb991ca07979bca3b8a9cadf340bc8ef3b3fa3b4b7222fd5b99df2"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-B-arm-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-c7200c24-8f2a-413c-a9f5-2fff8865462f.png",
+      "sha256": "a6cc9f47fe402fa417df698293e1cc164ba6b91f7f179867274bed7dc984992c"
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-B-leg-after-arm-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-f5439184-76da-43eb-acb7-d593ede5636f.png",
+      "sha256": "e6080ddaba326188f4c2b304aa2f2ccb37113c49ffb97131744569740d9230a7"
+    }
+  },
+  "initial": {
+    "front": {
+      "raw": "front-raw-initial.png",
+      "prompt": "front-prompt.txt"
+    },
+    "left": {
+      "raw": "left-raw-initial.png",
+      "prompt": "left-prompt.txt"
+    },
+    "right": {
+      "raw": "right-raw-initial.png",
+      "prompt": "right-prompt.txt"
+    },
+    "back": {
+      "raw": "back-raw-initial.png",
+      "prompt": "back-prompt.txt"
+    }
+  },
+  "backArmAttempt": "back-B-arm-attempt.png",
+  "approvedStanding": "../kongliang-classic-v1",
+  "exactNeutrals": "neutral-hashes.json",
+  "frameSampling": "frames.json"
+}

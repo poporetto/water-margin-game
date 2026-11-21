@@ -1,0 +1,659 @@
+{
+  "scope": "two recent story NPC batches; explicit scripted move/walk/leave or wander",
+  "movers": [
+    {
+      "id": "npc-abbot",
+      "name": "Abbot of Shangqing",
+      "folder": "npc-abbot-classic-v1",
+      "evidence": [
+        {
+          "file": "ch00_prologue.js",
+          "line": 174,
+          "action": "move",
+          "alias": "abbotT"
+        },
+        {
+          "file": "ch00_prologue.js",
+          "line": 188,
+          "action": "move",
+          "alias": "abbotT"
+        }
+      ]
+    },
+    {
+      "id": "npc-daoistA",
+      "name": "Daoist",
+      "folder": "npc-daoistA-classic-v1",
+      "evidence": [
+        {
+          "file": "ch00_prologue.js",
+          "line": 169,
+          "action": "wander"
+        }
+      ]
+    },
+    {
+      "id": "npc-workman",
+      "name": "Workman",
+      "folder": "npc-workman-classic-v1",
+      "evidence": [
+        {
+          "file": "ch11_cuiping.js",
+          "line": 508,
+          "action": "move",
+          "alias": "hn1"
+        }
+      ]
+    },
+    {
+      "id": "npc-gaoqiu",
+      "name": "Gao Qiu",
+      "folder": "npc-gaoqiu-classic-v1",
+      "evidence": [
+        {
+          "file": "ch20_amnesty.js",
+          "line": 319,
+          "action": "move",
+          "alias": "gq"
+        },
+        {
+          "file": "ch20_amnesty.js",
+          "line": 324,
+          "action": "move",
+          "alias": "gq"
+        },
+        {
+          "file": "ch20_amnesty.js",
+          "line": 331,
+          "action": "leave",
+          "alias": "gq"
+        }
+      ]
+    },
+    {
+      "id": "npc-wangmother",
+      "name": "Wang Jin's Mother",
+      "folder": "npc-wangmother-classic-v1",
+      "evidence": [
+        {
+          "file": "ch01_ninedragons.js",
+          "line": 171,
+          "action": "leave",
+          "alias": "mother"
+        },
+        {
+          "file": "ch01_ninedragons.js",
+          "line": 219,
+          "action": "move",
+          "alias": "mother"
+        },
+        {
+          "file": "ch01_ninedragons.js",
+          "line": 220,
+          "action": "leave",
+          "alias": "mother"
+        }
+      ]
+    },
+    {
+      "id": "npc-shitaigong",
+      "name": "Shi Taigong",
+      "folder": "npc-shitaigong-classic-v1",
+      "evidence": [
+        {
+          "file": "ch01_ninedragons.js",
+          "line": 171,
+          "action": "leave",
+          "alias": "taigong"
+        },
+        {
+          "file": "ch01_ninedragons.js",
+          "line": 182,
+          "action": "move",
+          "alias": "taigong"
+        },
+        {
+          "file": "ch01_ninedragons.js",
+          "line": 200,
+          "action": "leave",
+          "alias": "taigong"
+        },
+        {
+          "file": "ch01_ninedragons.js",
+          "line": 223,
+          "action": "leave",
+          "alias": "taigong"
+        }
+      ]
+    },
+    {
+      "id": "npc-wangsi",
+      "name": "Wang Si",
+      "folder": "npc-wangsi-classic-v1",
+      "evidence": [
+        {
+          "file": "ch01_ninedragons.js",
+          "line": 294,
+          "action": "move",
+          "alias": "ws"
+        },
+        {
+          "file": "ch01_ninedragons.js",
+          "line": 296,
+          "action": "move",
+          "alias": "ws"
+        },
+        {
+          "file": "ch01_ninedragons.js",
+          "line": 336,
+          "action": "move",
+          "alias": "wangsi"
+        }
+      ]
+    },
+    {
+      "id": "npc-liji",
+      "name": "Li Ji the Hunter",
+      "folder": "npc-liji-classic-v1",
+      "evidence": [
+        {
+          "file": "ch01_ninedragons.js",
+          "line": 300,
+          "action": "move",
+          "alias": "lj"
+        },
+        {
+          "file": "ch01_ninedragons.js",
+          "line": 304,
+          "action": "leave",
+          "alias": "lj"
+        }
+      ]
+    },
+    {
+      "id": "npc-dutyA",
+      "name": "Duty Officer",
+      "folder": "npc-dutyA-classic-v1",
+      "evidence": [
+        {
+          "file": "ch01_ninedragons.js",
+          "line": 370,
+          "action": "leave",
+          "alias": "d2"
+        },
+        {
+          "file": "ch01_ninedragons.js",
+          "line": 370,
+          "action": "leave",
+          "alias": "d1"
+        }
+      ]
+    },
+    {
+      "id": "npc-gaoofficer",
+      "name": "Guard Officer",
+      "folder": "npc-gaoofficer-classic-v1",
+      "evidence": [
+        {
+          "file": "ch01_ninedragons.js",
+          "line": 107,
+          "action": "leave",
+          "alias": "o1"
+        },
+        {
+          "file": "ch01_ninedragons.js",
+          "line": 107,
+          "action": "leave",
+          "alias": "o2"
+        }
+      ]
+    },
+    {
+      "id": "npc-oldjin",
+      "name": "Old Jin",
+      "folder": "npc-oldjin-classic-v1",
+      "evidence": [
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 101,
+          "action": "move",
+          "alias": "oldjin"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 134,
+          "action": "move",
+          "alias": "oldjin"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 135,
+          "action": "leave",
+          "alias": "oldjin"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 198,
+          "action": "move",
+          "alias": "oldjin"
+        }
+      ]
+    },
+    {
+      "id": "npc-cuilian",
+      "name": "Jin Cuilian",
+      "folder": "npc-cuilian-classic-v1",
+      "evidence": [
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 101,
+          "action": "move",
+          "alias": "cuilian"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 134,
+          "action": "move",
+          "alias": "cuilian"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 135,
+          "action": "leave",
+          "alias": "cuilian"
+        }
+      ]
+    },
+    {
+      "id": "npc-innwaiter",
+      "name": "Inn Boy",
+      "folder": "npc-innwaiter-classic-v1",
+      "evidence": [
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 132,
+          "action": "leave",
+          "alias": "innboy"
+        }
+      ]
+    },
+    {
+      "id": "npc-zhaoyuanwai",
+      "name": "Squire Zhao",
+      "folder": "npc-zhaoyuanwai-classic-v1",
+      "evidence": [
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 211,
+          "action": "move",
+          "alias": "zhao"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 222,
+          "action": "leave",
+          "alias": "zhao"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 258,
+          "action": "leave",
+          "alias": "zhao"
+        }
+      ]
+    },
+    {
+      "id": "npc-zhizhen",
+      "name": "Abbot Zhizhen",
+      "folder": "npc-zhizhen-classic-v1",
+      "evidence": [
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 292,
+          "action": "move",
+          "alias": "zhizhen"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 297,
+          "action": "leave",
+          "alias": "zhizhen"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 423,
+          "action": "move",
+          "alias": "zhizhen"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 431,
+          "action": "leave",
+          "alias": "zhizhen"
+        }
+      ]
+    },
+    {
+      "id": "npc-wutaimonk",
+      "name": "Monk of Wutai",
+      "folder": "npc-wutaimonk-classic-v1",
+      "evidence": [
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 288,
+          "action": "leave",
+          "alias": "m1"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 405,
+          "action": "move",
+          "alias": "m1"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 416,
+          "action": "move",
+          "alias": "m1"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 421,
+          "action": "leave",
+          "alias": "m1"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 421,
+          "action": "leave",
+          "alias": "m3"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 288,
+          "action": "leave",
+          "alias": "m2"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 405,
+          "action": "move",
+          "alias": "m2"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 416,
+          "action": "move",
+          "alias": "m2"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 421,
+          "action": "leave",
+          "alias": "m2"
+        }
+      ]
+    },
+    {
+      "id": "npc-peddler",
+      "name": "Wine Peddler",
+      "folder": "npc-peddler-classic-v1",
+      "evidence": [
+        {
+          "file": "ch11_cuiping.js",
+          "line": 407,
+          "action": "move",
+          "alias": "pc"
+        },
+        {
+          "file": "ch17_qilin.js",
+          "line": 914,
+          "action": "move",
+          "alias": "f4"
+        },
+        {
+          "file": "ch17_qilin.js",
+          "line": 948,
+          "action": "move",
+          "alias": "f4"
+        }
+      ]
+    },
+    {
+      "id": "npc-liutaigong",
+      "name": "Liu Taigong",
+      "folder": "npc-liutaigong-classic-v1",
+      "evidence": [
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 449,
+          "action": "move",
+          "alias": "liu"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 489,
+          "action": "leave",
+          "alias": "liu"
+        }
+      ]
+    },
+    {
+      "id": "npc-cuidaocheng",
+      "name": "Cui Daocheng",
+      "folder": "npc-cuidaocheng-classic-v1",
+      "evidence": [
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 553,
+          "action": "move",
+          "alias": "cui"
+        }
+      ]
+    },
+    {
+      "id": "npc-qiuxiaoyi",
+      "name": "Qiu Xiaoyi",
+      "folder": "npc-qiuxiaoyi-classic-v1",
+      "evidence": [
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 553,
+          "action": "move",
+          "alias": "qiu"
+        }
+      ]
+    },
+    {
+      "id": "npc-zhangsan",
+      "name": "Zhang San",
+      "folder": "npc-zhangsan-classic-v1",
+      "evidence": [
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 630,
+          "action": "move",
+          "alias": "zhangsan"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 639,
+          "action": "move",
+          "alias": "zhangsan"
+        }
+      ]
+    },
+    {
+      "id": "npc-lisi",
+      "name": "Li Si",
+      "folder": "npc-lisi-classic-v1",
+      "evidence": [
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 630,
+          "action": "move",
+          "alias": "lisi"
+        },
+        {
+          "file": "ch02_flowerymonk.js",
+          "line": 639,
+          "action": "move",
+          "alias": "lisi"
+        }
+      ]
+    },
+    {
+      "id": "npc-gaoyanei",
+      "name": "Gao Yanei",
+      "folder": "npc-gaoyanei-classic-v1",
+      "evidence": [
+        {
+          "file": "ch03_pantherhead.js",
+          "line": 79,
+          "action": "leave",
+          "alias": "gaoyanei"
+        }
+      ]
+    },
+    {
+      "id": "npc-linwife",
+      "name": "Lady Zhang",
+      "folder": "npc-linwife-classic-v1",
+      "evidence": [
+        {
+          "file": "ch03_pantherhead.js",
+          "line": 202,
+          "action": "leave",
+          "alias": "wife"
+        }
+      ]
+    },
+    {
+      "id": "npc-zhangjiaotou",
+      "name": "Instructor Zhang",
+      "folder": "npc-zhangjiaotou-classic-v1",
+      "evidence": [
+        {
+          "file": "ch03_pantherhead.js",
+          "line": 202,
+          "action": "leave",
+          "alias": "zhang"
+        }
+      ]
+    },
+    {
+      "id": "npc-luqian",
+      "name": "Lu Qian",
+      "folder": "npc-luqian-classic-v1",
+      "evidence": [
+        {
+          "file": "ch03_pantherhead.js",
+          "line": 213,
+          "action": "move",
+          "alias": "lq"
+        },
+        {
+          "file": "ch03_pantherhead.js",
+          "line": 100,
+          "action": "leave",
+          "alias": "luqian"
+        },
+        {
+          "file": "ch03_pantherhead.js",
+          "line": 112,
+          "action": "leave",
+          "alias": "luqian"
+        }
+      ]
+    },
+    {
+      "id": "npc-xueba",
+      "name": "Xue Ba",
+      "folder": "npc-xueba-classic-v1",
+      "evidence": [
+        {
+          "file": "ch03_pantherhead.js",
+          "line": 252,
+          "action": "move",
+          "alias": "xue"
+        },
+        {
+          "file": "ch03_pantherhead.js",
+          "line": 226,
+          "action": "move",
+          "alias": "xb2"
+        }
+      ]
+    },
+    {
+      "id": "npc-hongjiaotou",
+      "name": "Instructor Hong",
+      "folder": "npc-hongjiaotou-classic-v1",
+      "evidence": [
+        {
+          "file": "ch03_pantherhead.js",
+          "line": 307,
+          "action": "leave",
+          "alias": "hong"
+        },
+        {
+          "file": "ch03_pantherhead.js",
+          "line": 312,
+          "action": "leave",
+          "alias": "hong"
+        }
+      ]
+    }
+  ],
+  "stationary": [
+    {
+      "id": "npc-hongguard",
+      "name": "Escort"
+    },
+    {
+      "id": "npc-daoistElder",
+      "name": "Elder Daoist"
+    },
+    {
+      "id": "npc-oxboy_boy",
+      "name": "Herd-Boy"
+    },
+    {
+      "id": "npc-zhangservant",
+      "name": "Servant Zhang"
+    },
+    {
+      "id": "npc-zhengtu",
+      "name": "Zheng the Butcher"
+    },
+    {
+      "id": "npc-oldmonk",
+      "name": "Old Monk"
+    },
+    {
+      "id": "npc-zhiqing",
+      "name": "Abbot Zhiqing"
+    },
+    {
+      "id": "npc-jiner",
+      "name": "Jin'er"
+    },
+    {
+      "id": "npc-fuan",
+      "name": "Fu An"
+    },
+    {
+      "id": "npc-swordseller",
+      "name": "Sword Seller"
+    },
+    {
+      "id": "npc-dongchao",
+      "name": "Dong Chao"
+    },
+    {
+      "id": "npc-warden",
+      "name": "Camp Warden"
+    }
+  ],
+  "note": "Herd-Boy uses spawnBeast(oxboy), not the named NPC standing sprite; manual review needed if replacing beast renderer."
+}

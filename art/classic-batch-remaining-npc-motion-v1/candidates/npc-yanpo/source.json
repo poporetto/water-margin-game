@@ -1,0 +1,44 @@
+{
+  "character": "npc-yanpo",
+  "standingPrefix": "yanpo",
+  "approved": "../../../npc-yanpo-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-yanpo-classic-v1/yanpo-original.png",
+      "bounds": {
+        "left": 105,
+        "top": 102,
+        "width": 366,
+        "height": 869
+      }
+    },
+    "left": {
+      "source": "../../../npc-yanpo-classic-v1/yanpo-original.png",
+      "bounds": {
+        "left": 589,
+        "top": 101,
+        "width": 250,
+        "height": 870
+      }
+    },
+    "back": {
+      "source": "../../../npc-yanpo-classic-v1/yanpo-original.png",
+      "bounds": {
+        "left": 977,
+        "top": 103,
+        "width": 366,
+        "height": 868
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "70f0871bfd478d417bd359816c517857079f755d661439f9682718d80f41921b",
+    "left": "d8f36de8f6ca8e5eebe5845a976bc9b1942415d63fafbea133e12743f432cf68",
+    "back": "8cce187360e98fd5c88cbe70358ca76a40c6cce8866d76db8b5758a83253bbec"
+  },
+  "standingSheetSHA256": "74326de97f3e1e310d0810a922e499a9fe33eec8d1ecbad62ac59547cb1c64c2",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-repair-original.png"
+  }
+}

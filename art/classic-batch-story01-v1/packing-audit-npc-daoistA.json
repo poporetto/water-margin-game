@@ -1,0 +1,34 @@
+{
+  "method": "One nearest-neighbour reduction from directional native PNG, RGBA byte-copy packing, no quantization",
+  "records": [
+    {
+      "id": "npc-daoistA",
+      "sourceSha256": "69bd9d56850d6403dd4dc878fc73a5f900e1be95852491fb54b0ef987188c90a",
+      "prompt": "prompt-v1.txt",
+      "promptSha256": "ca899cd872b2d618ee788e180a2f84256ecc827aed019f39818fdfc9783681ac",
+      "frames": [
+        {
+          "direction": "front",
+          "sha256": "6819e9c630159aa7b1e91e25386d7cdf90bbd483da03a5dc3a01a9e7ce4c68d6",
+          "nativeSource": "npc-daoistA-original.png",
+          "nativeSHA256": "69bd9d56850d6403dd4dc878fc73a5f900e1be95852491fb54b0ef987188c90a",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "left",
+          "sha256": "f5a7eff16114cc53937faf41aaaf1f68991e98162dd66e365608f7e95a4e6154",
+          "nativeSource": "npc-daoistA-original.png",
+          "nativeSHA256": "69bd9d56850d6403dd4dc878fc73a5f900e1be95852491fb54b0ef987188c90a",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "back",
+          "sha256": "dc71a16e4a2377f3f75fb5b495d302e14ea73c8679b42f513a2451bce9f722b5",
+          "nativeSource": "npc-daoistA-original.png",
+          "nativeSHA256": "69bd9d56850d6403dd4dc878fc73a5f900e1be95852491fb54b0ef987188c90a",
+          "allVisibleRGBAFromNative": true
+        }
+      ]
+    }
+  ]
+}

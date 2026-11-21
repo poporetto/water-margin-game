@@ -1,0 +1,55 @@
+{
+  "id": "npc-swordseller",
+  "name": "Sword Seller",
+  "nativeSource": "swordseller-original.png",
+  "nativeSha256": "69611885b28446cb891b4f052fb854908f4eb8c1135f78d766c8ccaa5d92c32a",
+  "promptSha256": "d9a8af801f9660cbff0f7b67f2d84a886900f5fbd6db1add2f486e41fe43fd22",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "swordseller-front.png",
+      "sha256": "163c7d882a147fe895b4f3f5dde1f0d9fd10024c8a9a1fbd16afa96fd6089683",
+      "bounds": [
+        49,
+        39,
+        142,
+        254
+      ],
+      "visiblePixels": 12865
+    },
+    {
+      "facing": "left",
+      "file": "swordseller-left.png",
+      "sha256": "16b1c993c563b84d622eeb0a96bc0fcbdd7b30742f3707cf3e4c71ac26a98d51",
+      "bounds": [
+        64,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 9650
+    },
+    {
+      "facing": "back",
+      "file": "swordseller-back.png",
+      "sha256": "e10e85d4e1f38765ab36314f6a22214ca369b98003a201d1ce86adfaec0e8ba6",
+      "bounds": [
+        49,
+        39,
+        142,
+        254
+      ],
+      "visiblePixels": 12944
+    }
+  ],
+  "sheetSha256": "ccdfd2287567d4271a21afce5bc9c9cae3d3810ba21a542a4bc627fcca7667b8",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,1055 @@
+{
+  "authorization": {
+    "date": "2026-10-26",
+    "quote": "Yes—use colour-only correction for this batch",
+    "scope": "new20 approved walking batch, conveyed by parent from human user"
+  },
+  "method": "continuous material-aware colour-only matching; no palette reduction",
+  "sourceMaster": "Original native colours retained in source-scale master; final exported colour chain is recorded here.",
+  "frames": [
+    {
+      "file": "front-1.png",
+      "before": "pre-colour/front-1.png",
+      "beforeSha256": "58fe675e4f116cd9a58a9a49190e078f366657af2aaa2f84ba3d6aacad2c161e",
+      "afterSha256": "a292c90b5e5aa230e1caa58270fedd19624226fc33ad65843998a9be1664b187",
+      "material": "olive robe fabric",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma/luminance weighting",
+        "factors": [
+          0.9310344827586207,
+          0.92,
+          0.86
+        ],
+        "mask": {
+          "y": [
+            100,
+            220
+          ],
+          "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+        },
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "skinAndIvoryProtected": true
+      },
+      "referenceFile": "front-0.png",
+      "referenceMaterial": {
+        "pixels": 1728,
+        "medianRGB": [
+          81,
+          69,
+          43
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "beforeMaterial": {
+        "pixels": 1523,
+        "medianRGB": [
+          87,
+          75,
+          50
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "afterMaterial": {
+        "pixels": 1507,
+        "medianRGB": [
+          82,
+          70,
+          44
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "changedPixels": 1898,
+      "protectedCounts": {
+        "transparent": 32930,
+        "outlines": 7864,
+        "skin": 3214,
+        "ivory": 2210
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "front-2.png",
+      "before": "pre-colour/front-2.png",
+      "beforeSha256": "12c7ede73112886e851b9971f66012bff36a9974851d582911599764e6de0b65",
+      "afterSha256": "13723c66f5395ffce423d086501ef937e864665c71d7940fda40f0ec04d2bfda",
+      "material": "olive robe fabric",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma/luminance weighting",
+        "factors": [
+          0.9204545454545454,
+          0.9078947368421053,
+          0.86
+        ],
+        "mask": {
+          "y": [
+            100,
+            220
+          ],
+          "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+        },
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "skinAndIvoryProtected": true
+      },
+      "referenceFile": "front-0.png",
+      "referenceMaterial": {
+        "pixels": 1728,
+        "medianRGB": [
+          81,
+          69,
+          43
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "beforeMaterial": {
+        "pixels": 1766,
+        "medianRGB": [
+          88,
+          76,
+          50
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "afterMaterial": {
+        "pixels": 1746,
+        "medianRGB": [
+          81,
+          69,
+          43
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "changedPixels": 2113,
+      "protectedCounts": {
+        "transparent": 32634,
+        "outlines": 7510,
+        "skin": 3305,
+        "ivory": 2474
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "left-1.png",
+      "before": "pre-colour/left-1.png",
+      "beforeSha256": "ef41b62a42024ae79c1df59eb1efe8d4b46fb7f2a9e60849279d2525710000ed",
+      "afterSha256": "feef1f8f80f82e92eb34ecd56dcb87215535b8fee88a5591d628d7447a4ef02c",
+      "material": "olive robe fabric",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma/luminance weighting",
+        "factors": [
+          0.8842105263157894,
+          0.8888888888888888,
+          0.7719298245614035
+        ],
+        "mask": {
+          "y": [
+            100,
+            220
+          ],
+          "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+        },
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "skinAndIvoryProtected": true
+      },
+      "referenceFile": "left-0.png",
+      "referenceMaterial": {
+        "pixels": 1505,
+        "medianRGB": [
+          84,
+          72,
+          44
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "beforeMaterial": {
+        "pixels": 2141,
+        "medianRGB": [
+          95,
+          81,
+          57
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "afterMaterial": {
+        "pixels": 2101,
+        "medianRGB": [
+          85,
+          73,
+          45
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "changedPixels": 2418,
+      "protectedCounts": {
+        "transparent": 31060,
+        "outlines": 8625,
+        "skin": 3845,
+        "ivory": 1923
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "left-2.png",
+      "before": "pre-colour/left-2.png",
+      "beforeSha256": "ab5176d6e83496a7ccd25e5fe6b991b77fbae6429bba254c4ebf662c5083fd82",
+      "afterSha256": "b6d4006c2ea5050a3a47dd398609bfb4dbfd14340cad30fd4a0ac1aba42ad4f2",
+      "material": "olive robe fabric",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma/luminance weighting",
+        "factors": [
+          0.9130434782608695,
+          0.9113924050632911,
+          0.7857142857142857
+        ],
+        "mask": {
+          "y": [
+            100,
+            220
+          ],
+          "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+        },
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "skinAndIvoryProtected": true
+      },
+      "referenceFile": "left-0.png",
+      "referenceMaterial": {
+        "pixels": 1505,
+        "medianRGB": [
+          84,
+          72,
+          44
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "beforeMaterial": {
+        "pixels": 2675,
+        "medianRGB": [
+          92,
+          79,
+          56
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "afterMaterial": {
+        "pixels": 2669,
+        "medianRGB": [
+          84,
+          73,
+          45
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "changedPixels": 2983,
+      "protectedCounts": {
+        "transparent": 31339,
+        "outlines": 8246,
+        "skin": 3488,
+        "ivory": 1829
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "right-0.png",
+      "before": "pre-colour/right-0.png",
+      "beforeSha256": "312a5b6f1a7cce3eb7255cf0a09513f2405191357164b69d677a8a45f6e8c213",
+      "afterSha256": "1cf36b394e0cc5e4a0a4b72f3df7c1ebad79fa74356df2fd46f41a713c1eed44",
+      "material": "olive robe fabric",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma/luminance weighting",
+        "factors": [
+          0.875,
+          0.8674698795180723,
+          0.7719298245614035
+        ],
+        "mask": {
+          "y": [
+            100,
+            220
+          ],
+          "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+        },
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "skinAndIvoryProtected": true
+      },
+      "referenceFile": "left-0.png",
+      "referenceMaterial": {
+        "pixels": 1505,
+        "medianRGB": [
+          84,
+          72,
+          44
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "beforeMaterial": {
+        "pixels": 1725,
+        "medianRGB": [
+          96,
+          83,
+          57
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "afterMaterial": {
+        "pixels": 1696,
+        "medianRGB": [
+          84,
+          72,
+          44
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "changedPixels": 2183,
+      "protectedCounts": {
+        "transparent": 33769,
+        "outlines": 6339,
+        "skin": 3241,
+        "ivory": 2072
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "right-1.png",
+      "before": "pre-colour/right-1.png",
+      "beforeSha256": "04e34397314c23f2d5aa7d134f1005c38e0fdf59b8959e6b3680880573c1d1e8",
+      "afterSha256": "6d566e48349a5a9085bf1b583b684185bd7f28ecd0acd08ecee1226cc0e2ddf9",
+      "material": "olive robe fabric",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma/luminance weighting",
+        "factors": [
+          0.9130434782608695,
+          0.9113924050632911,
+          0.8148148148148148
+        ],
+        "mask": {
+          "y": [
+            100,
+            220
+          ],
+          "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+        },
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "skinAndIvoryProtected": true
+      },
+      "referenceFile": "left-0.png",
+      "referenceMaterial": {
+        "pixels": 1505,
+        "medianRGB": [
+          84,
+          72,
+          44
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "beforeMaterial": {
+        "pixels": 2132,
+        "medianRGB": [
+          92,
+          79,
+          54
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "afterMaterial": {
+        "pixels": 2128,
+        "medianRGB": [
+          86,
+          73,
+          45
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "changedPixels": 2626,
+      "protectedCounts": {
+        "transparent": 31444,
+        "outlines": 7548,
+        "skin": 3655,
+        "ivory": 2382
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "right-2.png",
+      "before": "pre-colour/right-2.png",
+      "beforeSha256": "24ebcba7241bf67030f4b6279952fa8e9662d971e9b223e8641eaf10d4a206d5",
+      "afterSha256": "e019f5a00f83d052240fb57a4e9d5c06f39e8ce4a3678cab793ad22981bb2cbc",
+      "material": "olive robe fabric",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma/luminance weighting",
+        "factors": [
+          0.9032258064516129,
+          0.9,
+          0.8
+        ],
+        "mask": {
+          "y": [
+            100,
+            220
+          ],
+          "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+        },
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "skinAndIvoryProtected": true
+      },
+      "referenceFile": "left-0.png",
+      "referenceMaterial": {
+        "pixels": 1505,
+        "medianRGB": [
+          84,
+          72,
+          44
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "beforeMaterial": {
+        "pixels": 2193,
+        "medianRGB": [
+          93,
+          80,
+          55
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "afterMaterial": {
+        "pixels": 2171,
+        "medianRGB": [
+          85,
+          73,
+          45
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "changedPixels": 2685,
+      "protectedCounts": {
+        "transparent": 31921,
+        "outlines": 7400,
+        "skin": 3365,
+        "ivory": 2209
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "back-1.png",
+      "before": "pre-colour/back-1.png",
+      "beforeSha256": "689a305aa686cce5798b5c5e08051fa5a3f84a4ea8fdb07ea1cdf9d340ff7faf",
+      "afterSha256": "1a8ba71d888316cc4f6b623361fcb4d5e53f1a84761b5762f1e3f3bcec99bebd",
+      "material": "olive robe fabric",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma/luminance weighting",
+        "factors": [
+          0.826530612244898,
+          0.813953488372093,
+          0.7543859649122807
+        ],
+        "mask": {
+          "y": [
+            100,
+            220
+          ],
+          "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+        },
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "skinAndIvoryProtected": true
+      },
+      "referenceFile": "back-0.png",
+      "referenceMaterial": {
+        "pixels": 2712,
+        "medianRGB": [
+          81,
+          70,
+          43
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "beforeMaterial": {
+        "pixels": 2510,
+        "medianRGB": [
+          98,
+          86,
+          57
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "afterMaterial": {
+        "pixels": 2485,
+        "medianRGB": [
+          83,
+          71,
+          44
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "changedPixels": 3218,
+      "protectedCounts": {
+        "transparent": 33127,
+        "outlines": 7083,
+        "skin": 2591,
+        "ivory": 1667
+      },
+      "geometryUnchanged": true
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour/back-2.png",
+      "beforeSha256": "9d8eb391fa0d0b8412b559ea028850c4ebae6c477ba4f2e8324305d0db786a76",
+      "afterSha256": "854c68beab05e8b414347c74a1ed7108670c37a0830301dfc31845db4bebd12c",
+      "material": "olive robe fabric",
+      "transform": {
+        "method": "continuous channel gain with soft material chroma/luminance weighting",
+        "factors": [
+          0.7941176470588235,
+          0.7954545454545454,
+          0.7049180327868853
+        ],
+        "mask": {
+          "y": [
+            100,
+            220
+          ],
+          "family": "olive; skin, ivory, brown leather, hair and outlines protected"
+        },
+        "nearBlackMaxPreserved": 50,
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "skinAndIvoryProtected": true
+      },
+      "referenceFile": "back-0.png",
+      "referenceMaterial": {
+        "pixels": 2712,
+        "medianRGB": [
+          81,
+          70,
+          43
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "beforeMaterial": {
+        "pixels": 2670,
+        "medianRGB": [
+          102,
+          88,
+          61
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "afterMaterial": {
+        "pixels": 2522,
+        "medianRGB": [
+          83,
+          72,
+          44
+        ],
+        "selector": {
+          "y": [
+            105,
+            215
+          ],
+          "g": [
+            50,
+            145
+          ],
+          "rOverG": [
+            0.98,
+            1.23
+          ],
+          "bOverG": [
+            0.4,
+            0.79
+          ],
+          "alphaMin": 240
+        }
+      },
+      "changedPixels": 3330,
+      "protectedCounts": {
+        "transparent": 32986,
+        "outlines": 7109,
+        "skin": 2472,
+        "ivory": 1749
+      },
+      "geometryUnchanged": true
+    }
+  ]
+}

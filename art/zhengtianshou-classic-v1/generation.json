@@ -1,0 +1,23 @@
+{
+  "character": "zhengtianshou",
+  "tool": "built-in imagegen",
+  "selectedPrompt": "prompt-v1.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-0c3b90a2-7b36-4b2e-953e-a45acf030678.png",
+  "nativeSha256": "ee39157e93cc73b3370781b9e8757f1b9abc6f713daf86607e9f5b3c705ec38a",
+  "referenceRoles": [
+    {
+      "path": "assets/portraits/zhengtianshou-expressions.png",
+      "role": "identity, hair, costume, palette"
+    },
+    {
+      "path": "art/songjiang-style-variations-v8/variant-a-original.png",
+      "role": "approved Classic pixel style and adult proportions"
+    }
+  ],
+  "designNotes": "design-notes.md",
+  "name": "Zheng Tianshou",
+  "nativeSource": "zhengtianshou-original.png",
+  "portrait": "assets/portraits/zhengtianshou-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

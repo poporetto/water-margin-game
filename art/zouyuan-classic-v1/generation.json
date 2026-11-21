@@ -1,0 +1,24 @@
+{
+  "character": "zouyuan",
+  "tool": "built-in imagegen",
+  "selectedPrompt": "prompt-v1.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-a5dd16f8-25ea-4480-86cf-e3ccfc6ca9ad.png",
+  "nativeSha256": "27780ea0f6686f55440eb00bd0080bc0705a78b08f7a7864ba6b5c6e07b1d54b",
+  "referenceRoles": [
+    {
+      "path": "assets/portraits/zouyuan-expressions.png",
+      "role": "identity, face, hair, costume, palette"
+    },
+    {
+      "path": "art/songjiang-style-variations-v8/variant-a-original.png",
+      "role": "approved Classic pixel style and adult proportions"
+    }
+  ],
+  "designNotes": "design-notes.md",
+  "name": "Zou Yuan",
+  "nativeSource": "zouyuan-original.png",
+  "portrait": "assets/portraits/zouyuan-expressions.png",
+  "descriptionSource": "js/data/chars.js",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

@@ -1,0 +1,49 @@
+{
+  "character": "npc-daoistA",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-daoistA-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "f288a4a0dbf97088f67aa0059dc48ecd215843f063f38b51fc8ca7ecb03378ed"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "4d37889a6c3fe9d512f7c04880fbf16769ac7b3e501281cdebb15c8cf10d3ae6"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "70306733cd53698bb05e04fb8164db04a8ac978bcbba4c55103984ba20d4ae40"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "52af4ac4d702a9e4bd881a33dc80af225a77f3bfee28a723f4c7a1e985cd6590"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-daoistA-walking.png",
+    "sha256": "82581fccfee916198057821a173551d5545421d86bd62f1ec3c5147dc54b5681"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-daoistA-game-contact.png",
+  "status": "held-walking-review",
+  "productionInstalled": false,
+  "holdReason": "Original exact standing neutral frames contain visible tinted alpha rectangle. New clean standing cutouts are a separate proposal requiring user approval before the walking sheet can use them.",
+  "standingRepairProposal": "../npc-daoistA-alpha-repair-proposal-v1/proposal.json"
+}

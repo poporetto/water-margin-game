@@ -1,0 +1,55 @@
+{
+  "id": "npc-zhangtuanlian",
+  "name": "Militia Captain Zhang",
+  "nativeSource": "zhangtuanlian-original.png",
+  "nativeSha256": "5bceb8e3e5dc367d35ca94cf25fc3dbeaecb975241a0379b6cf8c5d8a922bdff",
+  "promptSha256": "3fb70e02e17ecd57ae2a248966e226aba5d728acd582626440f67cf29374705a",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "zhangtuanlian-front.png",
+      "sha256": "ff23aec5c2c40cf1c068a02d817258de5b74d10eb743862d7600add94240acf6",
+      "bounds": [
+        55,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11545
+    },
+    {
+      "facing": "left",
+      "file": "zhangtuanlian-left.png",
+      "sha256": "06b1c8e8928a299c603e169dccb01d66858da056882b0bd7bc961350a69b3db6",
+      "bounds": [
+        66,
+        40,
+        124,
+        254
+      ],
+      "visiblePixels": 8958
+    },
+    {
+      "facing": "back",
+      "file": "zhangtuanlian-back.png",
+      "sha256": "d92b55ebfebad8bd1a8249bd30ade55bdeb8fa963c88ba652f3c08f14cac4dbb",
+      "bounds": [
+        55,
+        41,
+        135,
+        254
+      ],
+      "visiblePixels": 11325
+    }
+  ],
+  "sheetSha256": "0303b4ad3dde65a7800efa582174ed4caf0394cbb4273f7564d7086f6416b759",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-maozhong",
+  "name": "Mao Zhong",
+  "nativeSource": "maozhong-original.png",
+  "nativeSha256": "c63ba0b20b4788446f4b08b5e0fa320bffa6efe73336ff3c54f3e68d5c3e656b",
+  "promptSha256": "e917b20184f377b8d49e6b0f1d08d6d3be73154c8dba4776c21c3f152c5d0653",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "maozhong-front.png",
+      "sha256": "fef0bf2c6d2404def6aaa5b3c0d17f50788fe36ecd6b250322bfa25e107ef152",
+      "bounds": [
+        53,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 11863
+    },
+    {
+      "facing": "left",
+      "file": "maozhong-left.png",
+      "sha256": "c4b7a54c3b2c307b7a0db170da202f592e56bf5e4bc504be5ae72bb5b8a14259",
+      "bounds": [
+        62,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 9645
+    },
+    {
+      "facing": "back",
+      "file": "maozhong-back.png",
+      "sha256": "2e12bdc37a8fc02492548df8d4394eff80126a2c654208642f88fff527cb24a8",
+      "bounds": [
+        53,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 11964
+    }
+  ],
+  "sheetSha256": "01ff70447eeac36cae687df2d4da0106b63a5ad15996d808aac2041eb3aef171",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

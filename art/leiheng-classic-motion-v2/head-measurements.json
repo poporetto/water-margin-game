@@ -1,0 +1,165 @@
+{
+  "note": "Diagnostic upper32% bright warm skin/trim bounds; manually compare actual skull and face, especially bronze helmets. Not an automatic art approval.",
+  "reports": [
+    {
+      "direction": "front",
+      "measurements": [
+        {
+          "column": 0,
+          "upperWarmPixelBounds": [
+            58,
+            45,
+            133,
+            98
+          ],
+          "width": 76
+        },
+        {
+          "column": 1,
+          "upperWarmPixelBounds": [
+            59,
+            40,
+            136,
+            96
+          ],
+          "width": 78
+        },
+        {
+          "column": 2,
+          "upperWarmPixelBounds": [
+            58,
+            41,
+            133,
+            96
+          ],
+          "width": 76
+        }
+      ],
+      "widthRatios": [
+        1,
+        1.0263157894736843,
+        1
+      ]
+    },
+    {
+      "direction": "left",
+      "measurements": [
+        {
+          "column": 0,
+          "upperWarmPixelBounds": [
+            63,
+            43,
+            109,
+            98
+          ],
+          "width": 47
+        },
+        {
+          "column": 1,
+          "upperWarmPixelBounds": [
+            62,
+            45,
+            108,
+            97
+          ],
+          "width": 47
+        },
+        {
+          "column": 2,
+          "upperWarmPixelBounds": [
+            61,
+            45,
+            108,
+            97
+          ],
+          "width": 48
+        }
+      ],
+      "widthRatios": [
+        1,
+        1,
+        1.0212765957446808
+      ]
+    },
+    {
+      "direction": "right",
+      "measurements": [
+        {
+          "column": 0,
+          "upperWarmPixelBounds": [
+            81,
+            44,
+            129,
+            98
+          ],
+          "width": 49
+        },
+        {
+          "column": 1,
+          "upperWarmPixelBounds": [
+            82,
+            43,
+            131,
+            97
+          ],
+          "width": 50
+        },
+        {
+          "column": 2,
+          "upperWarmPixelBounds": [
+            80,
+            43,
+            128,
+            97
+          ],
+          "width": 49
+        }
+      ],
+      "widthRatios": [
+        1,
+        1.0204081632653061,
+        1
+      ]
+    },
+    {
+      "direction": "back",
+      "measurements": [
+        {
+          "column": 0,
+          "upperWarmPixelBounds": [
+            57,
+            62,
+            134,
+            98
+          ],
+          "width": 78
+        },
+        {
+          "column": 1,
+          "upperWarmPixelBounds": [
+            56,
+            57,
+            131,
+            96
+          ],
+          "width": 76
+        },
+        {
+          "column": 2,
+          "upperWarmPixelBounds": [
+            57,
+            58,
+            133,
+            97
+          ],
+          "width": 77
+        }
+      ],
+      "widthRatios": [
+        1,
+        0.9743589743589743,
+        0.9871794871794872
+      ]
+    }
+  ]
+}

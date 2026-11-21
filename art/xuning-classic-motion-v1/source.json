@@ -1,0 +1,33 @@
+{
+  "character": "xuning",
+  "approved": "../xuning-classic-v1",
+  "native": {
+    "front": {
+      "source": "../xuning-classic-v1/xuning-original.png",
+      "bounds": {
+        "left": 281,
+        "top": 47,
+        "width": 324,
+        "height": 798
+      }
+    },
+    "left": {
+      "source": "../xuning-classic-v1/xuning-original.png",
+      "bounds": {
+        "left": 777,
+        "top": 47,
+        "width": 302,
+        "height": 798
+      }
+    },
+    "back": {
+      "source": "../xuning-classic-v1/xuning-original.png",
+      "bounds": {
+        "left": 1169,
+        "top": 59,
+        "width": 324,
+        "height": 786
+      }
+    }
+  }
+}

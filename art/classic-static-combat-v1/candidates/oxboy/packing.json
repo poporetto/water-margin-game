@@ -1,0 +1,21 @@
+{
+  "source": "sources/oxboy-rear-facing-rider-v2/original.png",
+  "region": {
+    "left": 0,
+    "top": 0,
+    "right": 1536,
+    "bottom": 1024
+  },
+  "bounds": {
+    "left": 243,
+    "top": 80,
+    "width": 1064,
+    "height": 897
+  },
+  "width": 272,
+  "height": 256,
+  "scale": 0.23745819397993312,
+  "solidAlpha": 200,
+  "edgeMargin": 2,
+  "sampler": "Nearest source RGBA, with background speckles outside the silhouette edge removed"
+}

@@ -12,7 +12,7 @@
   // ---------------- Shangqing Temple at the foot of the mountain ----------------
   var g = L.grid(32, 30, '.');
   g.border('P', 2, [{ side: 'n', from: 2, to: 3 }, { side: 's', from: 15, to: 16 }]);
-  g.frame(4, 6, 24, 20, 'R');
+  g.frame(4, 6, 24, 20, '▥');
   g.rect(15, 25, 2, 1, '=');
   g.rect(15, 14, 2, 11, '=');
   g.rect(9, 19, 14, 1, '=');
@@ -31,6 +31,10 @@
   g.set(14, 27, 'I');
   WM.defMap('longhu', {
     name: 'Shangqing Temple, Dragon-Tiger Mountain', theme: 'summer', music: 'palace', rows: g.rows(), spawn: [15, 27],
+    buildingArt: [
+      { x: hall.x - 6, y: hall.y - 4, w: 12, h: 5, roofOverhang: 1, sheet: 'shangqingHall' },
+      { x: demon.x - 1.5, y: demon.y - 3, w: 4, h: 4, sheet: 'subduedDemonsHall', openFlag: 'pro_tour' }
+    ],
     exits: [WM.toWorld('longhu', 15, 29, 2, 1), { x: 2, y: 0, w: 2, h: 1, to: 'longhu_path', tx: 11, ty: 38, dir: 'up' }]
   });
 

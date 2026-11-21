@@ -1,0 +1,55 @@
+{
+  "id": "npc-squirezhu",
+  "name": "Squire Zhu",
+  "nativeSource": "squirezhu-original.png",
+  "nativeSha256": "632c719d3322ceeb0a5bbbf72ef2177009a566bb4a8ac65e21433640e00f0359",
+  "promptSha256": "8b93b8a9ed01b0dc4f82476dab62bb6159150089a967a04198314d15728a6905",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "squirezhu-front.png",
+      "sha256": "d112a0bb8de9a9c15145164701a18750d1cdd34173c68092fd128cefc29746f9",
+      "bounds": [
+        52,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12546
+    },
+    {
+      "facing": "left",
+      "file": "squirezhu-left.png",
+      "sha256": "819fc63694124002e8729bdca5a5fffcebe6486ef7dc7a8388052d60aa42d2f7",
+      "bounds": [
+        63,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 9912
+    },
+    {
+      "facing": "back",
+      "file": "squirezhu-back.png",
+      "sha256": "820b08f008a42aae3b3470ab620546a32d50afc12b7514afde8f8bf640e85ff1",
+      "bounds": [
+        52,
+        40,
+        138,
+        254
+      ],
+      "visiblePixels": 12101
+    }
+  ],
+  "sheetSha256": "a274d4c792f902ba4f790fe544ea4ea7c6d17d35301064525dad6fbc70f55b02",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

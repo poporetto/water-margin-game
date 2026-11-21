@@ -1,0 +1,55 @@
+{
+  "id": "npc-officer",
+  "name": "Officer",
+  "nativeSource": "officer-original.png",
+  "nativeSha256": "b00f08be6df73cd45c55889cb7b3b96a1c9adcb742cd9b3bc27a7a4f4b5dbc9e",
+  "promptSha256": "c09741fcc4ff2430d8f87f3d38d7eea8964594bd5e7f9e496e23de3f2a2d1f01",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "officer-front.png",
+      "sha256": "bc6fce2007d8bb24d74adc9e24433758c8e5930dfb1fcb9d8b1ae2ee133c54a0",
+      "bounds": [
+        51,
+        40,
+        139,
+        254
+      ],
+      "visiblePixels": 12319
+    },
+    {
+      "facing": "left",
+      "file": "officer-left.png",
+      "sha256": "f1621d0efd61f0eda47f3aa8b423e35b08b5eeb1c5f38d5956c991ebcaba78bd",
+      "bounds": [
+        64,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 8744
+    },
+    {
+      "facing": "back",
+      "file": "officer-back.png",
+      "sha256": "59df33f22e80d267b2d14eee2aad23a8c5d0a9c6095f5729666c5529fce2ea65",
+      "bounds": [
+        53,
+        40,
+        137,
+        254
+      ],
+      "visiblePixels": 11952
+    }
+  ],
+  "sheetSha256": "bc6bc3d0d0183693506252b7fca26647baa8d613719f547610f0f9680fd16cba",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

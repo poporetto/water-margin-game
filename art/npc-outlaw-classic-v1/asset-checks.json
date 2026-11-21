@@ -1,0 +1,55 @@
+{
+  "id": "npc-outlaw",
+  "name": "Liangshan Man",
+  "nativeSource": "outlaw-original.png",
+  "nativeSha256": "cf96e48706a1b7926cd553559be43fda58a53eb57bb34037318d8cc9075d5ced",
+  "promptSha256": "db75543244f8e85a99a4434e02b2705b8ad46172708e6fa5ca3ffe025d0bd67b",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "outlaw-front.png",
+      "sha256": "4bbf117025035adcfe9c83eb2cbc3898be1a73f645e11d1bea87b9180a6ece02",
+      "bounds": [
+        53,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12648
+    },
+    {
+      "facing": "left",
+      "file": "outlaw-left.png",
+      "sha256": "e9e6c2cd5fa9aa009d4454d70955520fd657a46dc13635df6f21ecf9299b7990",
+      "bounds": [
+        61,
+        39,
+        129,
+        254
+      ],
+      "visiblePixels": 10124
+    },
+    {
+      "facing": "back",
+      "file": "outlaw-back.png",
+      "sha256": "1e23436b3398ebec1e156ece99e1f13fdbf87085c63c15085b3bb75e6fb1a52a",
+      "bounds": [
+        54,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 12511
+    }
+  ],
+  "sheetSha256": "49359fae1e5dc9cb10d8dd8b520cf92e73598dba437b2bf7333a1620e20575ac",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

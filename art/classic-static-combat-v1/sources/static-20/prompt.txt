@@ -1,0 +1,11 @@
+Water Margin Classic pixel-art browser RPG. Generate isolated full-body static game sprites on a genuinely transparent RGBA canvas. Use reference image 1 for the original Classic dark outlines, crisp irregular pixel clusters, warm shadows, readable details and original adult head proportions. Keep the subjects distinct from the reference character.
+
+Layout: two equal side-by-side cells. Place exactly one fully visible sprite in each specified cell. Leave a generous transparent outer margin and a completely empty gutter along every midpoint. No dividers, labels, UI, swatches or decorative border. Any unused cell stays fully transparent.
+
+left half: Liu Gao, facing screen-left. Northern Song Chinese combatant. Game appearance {"skin":"#f0c49a","hairStyle":"futou","beard":"mustache","body":"#3a2a5a","trim":"#c8b890","face":"long","eyes":"narrow","brows":"angled"}. Fight unarmed, with bare fists. Copy only Liu Gao's identity, costume and proportions from reference image 2.
+
+right half: Huang Wenbing, facing screen-left. Northern Song Chinese combatant. Game appearance {"skin":"#f0c49a","hairStyle":"scarf","band":"#1a1a2a","beard":"mustache","body":"#3a4a3a","trim":"#c8b890","face":"long","eyes":"narrow","brows":"angled"}. Fight unarmed, with bare fists. Copy only Huang Wenbing's identity, costume and proportions from reference image 3.
+
+Each subject has one still pose. Put grounded characters in a dynamic, physically clear stance with weight on the ground, complete feet, and readable silhouette. The whole head, tail, limbs, equipment and weapon must fit entirely inside that subject’s assigned cell. Keep all creature anatomy coherent and weapons in a natural grip. No background, cast shadow, platform, glow, motion blur, speed lines, combat effect, floating pixels, blood, scenery, text or checkerboard.
+
+Reference images in order: art/classic-batch-remaining-npcs-v1/songjiang-neutral.png; art/npc-liugao-classic-v1/liugao-front.png; art/npc-huangwenbing-classic-v1/huangwenbing-front.png.

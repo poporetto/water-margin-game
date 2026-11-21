@@ -1,0 +1,55 @@
+{
+  "id": "npc-warden",
+  "name": "Camp Warden",
+  "nativeSource": "warden-original.png",
+  "nativeSha256": "011e862146738e2b22f6ea9701bb82cc4207d3a7cfe563391e2c19c51bc95797",
+  "promptSha256": "65a32c490cac4645ba8774f28c70210f88ffadd2f10cb907abb92b1f37af095c",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "warden-front.png",
+      "sha256": "7acf603b7bea095f0b85c934774e5f6a96ef74aef108cb1011f12b8a8f12c0ad",
+      "bounds": [
+        49,
+        39,
+        141,
+        254
+      ],
+      "visiblePixels": 13677
+    },
+    {
+      "facing": "left",
+      "file": "warden-left.png",
+      "sha256": "4a099ef3ebe403142ad589ea23ae7fd407cf14c68941252b03164105e495052b",
+      "bounds": [
+        62,
+        39,
+        129,
+        254
+      ],
+      "visiblePixels": 10419
+    },
+    {
+      "facing": "back",
+      "file": "warden-back.png",
+      "sha256": "b8d4f45de4dfcdbe8fcd4e0210664b1556468c1f42be1658d358accd923b93cb",
+      "bounds": [
+        48,
+        39,
+        143,
+        254
+      ],
+      "visiblePixels": 13983
+    }
+  ],
+  "sheetSha256": "f39a9e86810060b1f0c6b71c9c535eb38f6e4a9b74e22457b8c267e326b6b60a",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

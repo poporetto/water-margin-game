@@ -18,7 +18,7 @@
   g.set(22, 11, 'L'); g.set(35, 11, 'L'); g.set(19, 4, 'P'); g.set(38, 4, 'P');
   // drill ground (north-east)
   g.frame(43, 3, 13, 16, 'F'); g.rect(44, 4, 11, 14, '=');
-  g.house(46, 4, 7, 3, { roof: 'v', wall: 'R', door: false, wallRows: 1 });   // reviewing stand
+  g.house(46, 4, 7, 4, { roof: 'v', wall: 'R', door: false });   // reviewing stand (two rows of wall, so it stands taller than a fence)
   g.set(44, 9, 'j'); g.set(54, 9, 'j'); g.set(44, 14, 'j'); g.set(54, 14, 'j'); g.set(47, 17, 'Y'); g.set(51, 17, 'Y');   // a banner either side of the entrance
   g.rect(48, 18, 3, 4, ':');   // the entrance, three wide, in the middle of the south fence, and its path down to the street
   // Lu Junyi's mansion (north-west)
@@ -36,7 +36,7 @@
   g.set(46, 29, 'L');   // (none on the right: that side of the tower is the city wall)
   [inn, shop, smith, tal, tower].forEach(function (d) { g.vline(d.x, d.y + 1, 35, ':'); });
   // the prison (south-west)
-  var prison = g.house(4, 38, 11, 5, { roof: 'v', wall: '#', door: 5 });
+  var prison = g.house(4, 38, 11, 5, { roof: 'v', wall: '▤', door: 5 });
   g.hline(3, 15, 43, ':'); g.vline(3, 38, 43, ':');
   // execution ground (cross street)
   g.rect(20, 39, 6, 4, '=');
@@ -50,6 +50,15 @@
   g.set(25, 42, 'I');
   WM.defMap('daming', { name: 'Daming Prefecture', theme: 'autumn', music: 'town_daming', rows: g.rows(), spawn: [28, 42], battleBg: 'town',
     exits: [WM.toWorld('daming', 27, 45, 4, 1)] });
+  (function (dm) {
+    // in the winter campaign the whole prefecture lies under snow; and Wu Yong's pit, dug across the crossroads road
+    // and covered with snow, opens under Suo Chao (flag ch17_pit)
+    Object.defineProperty(dm, 'theme', { configurable: true, get: function () { return WM.state && WM.state.flags && WM.state.flags.weather === 'snow' ? 'snow' : 'autumn'; } });
+    var shut = dm.rows, open = shut.map(function (r, y) { return y === 36 ? r.slice(0, 17) + '__' + r.slice(19) : r; });
+    var pit = function () { return !!(WM.state && WM.state.flags && WM.state.flags.ch17_pit); };
+    dm.rows = function () { return pit() ? open : shut; };
+    dm.cacheKey = function () { return pit() ? 'pit' : 'shut'; };
+  })(WM.data.maps.daming);
   WM.data.damingDoors = { yamen: yamen, lu: lu, inn: inn, shop: shop, smith: smith, tal: tal, tower: tower, prison: prison };
 
   var I = L.grid(74, 24, 'x');
@@ -76,6 +85,16 @@
     L.smith('dmsmith', 67, 4, 10),
     L.talis('dmtal', 44, 13, 'daming_t')
   ]);
+  var shiqianOut = function (S2) { return S2.has('ch17_cured') && !S2.has('ev:daming_in:ch17_tower'); };
+  async function chasedOff(s) {
+    await s.emote('player', '!');
+    await s.say('soldier', 'You there — creeping about in the dark on festival night? Clear off, before I run you in!');
+    await s.emote('player', 'sweat');
+    await s.fadeOut(0.5);
+    s.place('player', 47, 33, 'up');   // back where he started, in the shadows by the inn
+    await s.fadeIn(0.5);
+    await s.say('shiqian', '(Too close. Keep to the shadows, and give the watch a wide berth.)');
+  }
   WM.defEvents('daming', [
     L.sign('dmsign', 25, 42, 'Daming Prefecture, the Northern Capital. Governor: the Honourable Liang Zhongshu.'),
     // what Daming talks about: the birthday gifts, Yang Zhi, and the Lantern Festival when Liangshan came in
@@ -85,6 +104,10 @@
     { id: 'dm2b', x: 12, y: 33, npc: 'woman2', wander: true, cond: function (S2) { return S2.has('ch17_fire'); }, text: ['On the night of the Lantern Festival the Cuiyun Tower went up like a torch. Then the beggars and pedlars in the crowd drew swords — Liangshan men, every one of them.'] },
     { id: 'dm3', x: 40, y: 34, npc: 'soldier', cond: function (S2) { return !S2.has('ch4_done'); }, text: ['The drill ground is at the north-east of the city. The Governor reviews the troops there.'] },
     { id: 'dm3b', x: 40, y: 34, npc: 'soldier', cond: function (S2) { return S2.has('ch4_done') && !S2.has('ch5_gifts'); }, text: ['You should have seen the contest on the drill ground! Yang Zhi and Suo Chao fought fifty bouts and neither could win. The Governor made them both captains on the spot.'] },
-    { id: 'dm3c', x: 40, y: 34, npc: 'soldier', cond: function (S2) { return S2.has('ch5_gifts'); }, text: ['Captain Yang Zhi took the birthday gifts south, and never came back. The Governor has put a price on his head. A good soldier, that one. Unlucky.'] }
+    // on the night of the Lantern Festival Shi Qian has to keep out of the watch's sight: a soldier who sees him
+    // (talking to him, or a step within reach) runs him off, and he slips back to where he started
+    { id: 'dm3s', x: 40, y: 34, npc: 'soldier', dir: 'left', cond: shiqianOut, run: chasedOff },
+    { id: 'dm3sight', x: 39, y: 33, w: 3, h: 3, trigger: 'touch', cond: shiqianOut, run: chasedOff },
+    { id: 'dm3c', x: 40, y: 34, npc: 'soldier', cond: function (S2) { return S2.has('ch5_gifts') && !shiqianOut(S2); }, text: ['Captain Yang Zhi took the birthday gifts south, and never came back. The Governor has put a price on his head. A good soldier, that one. Unlucky.'] }
   ]);
 })();

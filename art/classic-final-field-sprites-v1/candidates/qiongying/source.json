@@ -1,0 +1,42 @@
+{
+  "character": "qiongying",
+  "standingPrefix": "qiongying",
+  "approved": "../../../qiongying-classic-v3",
+  "native": {
+    "front": {
+      "source": "../../../qiongying-classic-v3/qiongying-original.png",
+      "bounds": {
+        "left": 343,
+        "top": 145,
+        "width": 221,
+        "height": 633
+      }
+    },
+    "left": {
+      "source": "../../../qiongying-classic-v3/qiongying-original.png",
+      "bounds": {
+        "left": 796,
+        "top": 145,
+        "width": 189,
+        "height": 633
+      }
+    },
+    "back": {
+      "source": "../../../qiongying-classic-v3/qiongying-original.png",
+      "bounds": {
+        "left": 1210,
+        "top": 145,
+        "width": 222,
+        "height": 633
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "f3e48cbd0632f916cbf105d058f06b5fe34f8680573192955b875926015da1c1",
+    "left": "69b4629fcc4d764c40d94160350d19db6294f66259815b398008e25016e05199",
+    "back": "37458a74de57813648925a114310b5b42e8706bcff8fd654f5f30989f1b8862a"
+  },
+  "standingSheetSHA256": "2a09ed5bbd7fbb939b2d96a858df1a716376f39e86c64344e70a554dca6a4abb",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

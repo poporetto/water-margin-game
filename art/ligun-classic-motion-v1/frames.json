@@ -1,0 +1,454 @@
+{
+  "frame": [
+    192,
+    256
+  ],
+  "sheet": [
+    576,
+    1024
+  ],
+  "artScale": 8,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "rows": [
+    "front",
+    "left",
+    "right",
+    "back"
+  ],
+  "columns": [
+    "neutral",
+    "strideA",
+    "strideB"
+  ],
+  "sequence": [
+    0,
+    1,
+    0,
+    2
+  ],
+  "sharedScalePerStrip": true,
+  "nearestRawRGBA": true,
+  "paletteQuantization": false,
+  "headSplices": false,
+  "reports": [
+    {
+      "facing": "front",
+      "sourceSize": [
+        1882,
+        836
+      ],
+      "baseScale": 0.33781763826606875,
+      "density": 3.223684210526316,
+      "placements": [
+        {
+          "column": 0,
+          "source": "front-raw.png",
+          "sourceBounds": {
+            "left": 354,
+            "top": 102,
+            "width": 288,
+            "height": 669
+          },
+          "scale": 0.33781763826606875,
+          "width": 99,
+          "height": 227,
+          "x": 46,
+          "y": 27,
+          "registration": {
+            "score": 21.00168376068377,
+            "dx": -1,
+            "measuredDy": -2
+          },
+          "appliedTranslation": {
+            "dx": -1,
+            "dy": 0
+          },
+          "stableROI": {
+            "left": 74,
+            "top": 82,
+            "width": 44,
+            "height": 41
+          },
+          "exactApprovedNeutral": true
+        },
+        {
+          "column": 1,
+          "source": "front-raw.png",
+          "sourceBounds": {
+            "left": 803,
+            "top": 105,
+            "width": 281,
+            "height": 672
+          },
+          "scale": 0.33781763826606875,
+          "width": 96,
+          "height": 228,
+          "x": 46,
+          "y": 26,
+          "registration": {
+            "score": 32.1724273504274,
+            "dx": -2,
+            "measuredDy": -1
+          },
+          "appliedTranslation": {
+            "dx": -2,
+            "dy": 0
+          },
+          "stableROI": {
+            "left": 74,
+            "top": 82,
+            "width": 44,
+            "height": 41
+          },
+          "exactApprovedNeutral": false
+        },
+        {
+          "column": 2,
+          "source": "front-raw.png",
+          "sourceBounds": {
+            "left": 1265,
+            "top": 102,
+            "width": 281,
+            "height": 675
+          },
+          "scale": 0.33781763826606875,
+          "width": 96,
+          "height": 229,
+          "x": 50,
+          "y": 25,
+          "registration": {
+            "score": 26.164393162393168,
+            "dx": 2,
+            "measuredDy": 0
+          },
+          "appliedTranslation": {
+            "dx": 2,
+            "dy": 0
+          },
+          "stableROI": {
+            "left": 74,
+            "top": 82,
+            "width": 44,
+            "height": 41
+          },
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "facing": "left",
+      "sourceSize": [
+        1882,
+        836
+      ],
+      "baseScale": 0.31520223152022314,
+      "density": 3.223684210526316,
+      "placements": [
+        {
+          "column": 0,
+          "source": "left-raw.png",
+          "sourceBounds": {
+            "left": 217,
+            "top": 73,
+            "width": 250,
+            "height": 717
+          },
+          "scale": 0.31520223152022314,
+          "width": 80,
+          "height": 227,
+          "x": 56,
+          "y": 27,
+          "registration": {
+            "score": 15.373333333333335,
+            "dx": 0,
+            "measuredDy": -2
+          },
+          "appliedTranslation": {
+            "dx": 0,
+            "dy": 0
+          },
+          "stableROI": {
+            "left": 79,
+            "top": 82,
+            "width": 35,
+            "height": 41
+          },
+          "exactApprovedNeutral": true
+        },
+        {
+          "column": 1,
+          "source": "left-raw.png",
+          "sourceBounds": {
+            "left": 680,
+            "top": 73,
+            "width": 413,
+            "height": 711
+          },
+          "scale": 0.31520223152022314,
+          "width": 131,
+          "height": 225,
+          "x": 28,
+          "y": 29,
+          "registration": {
+            "score": 23.163401606425726,
+            "dx": -3,
+            "measuredDy": -3
+          },
+          "appliedTranslation": {
+            "dx": -3,
+            "dy": 0
+          },
+          "stableROI": {
+            "left": 79,
+            "top": 82,
+            "width": 35,
+            "height": 41
+          },
+          "exactApprovedNeutral": false
+        },
+        {
+          "column": 2,
+          "source": "left-raw.png",
+          "sourceBounds": {
+            "left": 1289,
+            "top": 74,
+            "width": 384,
+            "height": 712
+          },
+          "scale": 0.31520223152022314,
+          "width": 122,
+          "height": 226,
+          "x": 23,
+          "y": 28,
+          "registration": {
+            "score": 30.92856913367755,
+            "dx": -12,
+            "measuredDy": -3
+          },
+          "appliedTranslation": {
+            "dx": -12,
+            "dy": 0
+          },
+          "stableROI": {
+            "left": 79,
+            "top": 82,
+            "width": 35,
+            "height": 41
+          },
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "facing": "right",
+      "sourceSize": [
+        1882,
+        836
+      ],
+      "baseScale": 0.3876500857632933,
+      "density": 3.223684210526316,
+      "placements": [
+        {
+          "column": 0,
+          "source": "right-raw.png",
+          "sourceBounds": {
+            "left": 201,
+            "top": 177,
+            "width": 210,
+            "height": 583
+          },
+          "scale": 0.3876500857632933,
+          "width": 83,
+          "height": 228,
+          "x": 53,
+          "y": 26,
+          "registration": {
+            "score": 16.06458943781942,
+            "dx": -2,
+            "measuredDy": 1
+          },
+          "appliedTranslation": {
+            "dx": -2,
+            "dy": 0
+          },
+          "stableROI": {
+            "left": 79,
+            "top": 82,
+            "width": 35,
+            "height": 41
+          },
+          "exactApprovedNeutral": false
+        },
+        {
+          "column": 1,
+          "source": "right-raw.png",
+          "sourceBounds": {
+            "left": 751,
+            "top": 179,
+            "width": 300,
+            "height": 578
+          },
+          "scale": 0.3876500857632933,
+          "width": 118,
+          "height": 226,
+          "x": 39,
+          "y": 28,
+          "registration": {
+            "score": 22.753437802907914,
+            "dx": 2,
+            "measuredDy": -3
+          },
+          "appliedTranslation": {
+            "dx": 2,
+            "dy": 0
+          },
+          "stableROI": {
+            "left": 79,
+            "top": 82,
+            "width": 35,
+            "height": 41
+          },
+          "exactApprovedNeutral": false
+        },
+        {
+          "column": 2,
+          "source": "right-raw.png",
+          "sourceBounds": {
+            "left": 1334,
+            "top": 177,
+            "width": 316,
+            "height": 583
+          },
+          "scale": 0.3876500857632933,
+          "width": 124,
+          "height": 228,
+          "x": 51,
+          "y": 26,
+          "registration": {
+            "score": 28.724743672590215,
+            "dx": 17,
+            "measuredDy": -2
+          },
+          "appliedTranslation": {
+            "dx": 17,
+            "dy": 0
+          },
+          "stableROI": {
+            "left": 79,
+            "top": 82,
+            "width": 35,
+            "height": 41
+          },
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "facing": "back",
+      "sourceSize": [
+        1882,
+        836
+      ],
+      "baseScale": 0.3639291465378422,
+      "density": 3.223684210526316,
+      "placements": [
+        {
+          "column": 0,
+          "source": "back-raw.png",
+          "sourceBounds": {
+            "left": 276,
+            "top": 132,
+            "width": 272,
+            "height": 621
+          },
+          "scale": 0.3639291465378422,
+          "width": 100,
+          "height": 227,
+          "x": 47,
+          "y": 27,
+          "registration": {
+            "score": 19.15120742884707,
+            "dx": 1,
+            "measuredDy": 3
+          },
+          "appliedTranslation": {
+            "dx": 1,
+            "dy": 0
+          },
+          "stableROI": {
+            "left": 74,
+            "top": 82,
+            "width": 44,
+            "height": 41
+          },
+          "exactApprovedNeutral": true
+        },
+        {
+          "column": 1,
+          "source": "back-raw.png",
+          "sourceBounds": {
+            "left": 791,
+            "top": 132,
+            "width": 285,
+            "height": 621
+          },
+          "scale": 0.3639291465378422,
+          "width": 105,
+          "height": 227,
+          "x": 45,
+          "y": 27,
+          "registration": {
+            "score": 25.191246020260486,
+            "dx": 1,
+            "measuredDy": 3
+          },
+          "appliedTranslation": {
+            "dx": 1,
+            "dy": 0
+          },
+          "stableROI": {
+            "left": 74,
+            "top": 82,
+            "width": 44,
+            "height": 41
+          },
+          "exactApprovedNeutral": false
+        },
+        {
+          "column": 2,
+          "source": "back-raw.png",
+          "sourceBounds": {
+            "left": 1326,
+            "top": 132,
+            "width": 282,
+            "height": 621
+          },
+          "scale": 0.3639291465378422,
+          "width": 104,
+          "height": 227,
+          "x": 47,
+          "y": 27,
+          "registration": {
+            "score": 24.827109985528207,
+            "dx": 3,
+            "measuredDy": 3
+          },
+          "appliedTranslation": {
+            "dx": 3,
+            "dy": 0
+          },
+          "stableROI": {
+            "left": 74,
+            "top": 82,
+            "width": 44,
+            "height": 41
+          },
+          "exactApprovedNeutral": false
+        }
+      ]
+    }
+  ]
+}

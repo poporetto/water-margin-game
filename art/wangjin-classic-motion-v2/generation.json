@@ -1,0 +1,14 @@
+{
+  "character": "wangjin",
+  "method": "built-in image_gen whole front strip head correction",
+  "previous": "../wangjin-classic-motion-v1/generation.json",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a158a8-0bab-75d1-a8d6-f3488a581a16/exec-2fbff504-725e-4772-aa29-4115f99af0c0.png",
+  "prompt": "front-canvas-head-prompt.txt",
+  "input": [
+    "front-original-neutral-edit-canvas.png"
+  ],
+  "changes": "front stride heads; original neutral and all other direction frames retained exact",
+  "status": "review-ready",
+  "sha256": "d9198a5a8e9ac2524c935bbeb8bd69c129b4fa0130c3c6719caf1b9b570903be",
+  "visualReview": "Packed fronts checked against original neutral: head width and frontal orientation, material tone and existing opposing limb phases."
+}

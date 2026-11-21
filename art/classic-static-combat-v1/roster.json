@@ -1,0 +1,2461 @@
+[
+  {
+    "id": "wolf",
+    "name": "Grey Wolf",
+    "category": "beast",
+    "sprite": {
+      "kind": "beast",
+      "art": "wolf"
+    },
+    "aliases": [
+      {
+        "id": "wolf",
+        "name": "Grey Wolf"
+      }
+    ],
+    "description": "a lean grey wolf with pointed ears, grey guard hair, narrow muzzle and bushy low tail",
+    "background": "forest",
+    "pose": "screen-left",
+    "filename": "en-wolf-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "wolf2",
+    "name": "Mountain Wolf",
+    "category": "beast",
+    "sprite": {
+      "kind": "beast",
+      "art": "wolf",
+      "params": {
+        "body": "#5a5a62"
+      }
+    },
+    "aliases": [
+      {
+        "id": "wolf2",
+        "name": "Mountain Wolf"
+      }
+    ],
+    "description": "a lean grey wolf with pointed ears, grey guard hair, narrow muzzle and bushy low tail; charcoal mountain coat; coat colour #5a5a62",
+    "background": "forest",
+    "pose": "screen-left",
+    "filename": "en-wolf2-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "boar",
+    "name": "Wild Boar",
+    "category": "beast",
+    "sprite": {
+      "kind": "beast",
+      "art": "boar"
+    },
+    "aliases": [
+      {
+        "id": "boar",
+        "name": "Wild Boar"
+      },
+      {
+        "id": "boar2",
+        "name": "Tusked Boar"
+      }
+    ],
+    "description": "a stocky dark-brown wild boar with coarse dorsal bristles, two ivory tusks, wide muddy snout and hooves",
+    "background": "forest",
+    "pose": "screen-left",
+    "filename": "en-boar-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "snake",
+    "name": "Mountain Viper",
+    "category": "beast",
+    "sprite": {
+      "kind": "beast",
+      "art": "snake"
+    },
+    "aliases": [
+      {
+        "id": "snake",
+        "name": "Mountain Viper"
+      }
+    ],
+    "description": "a green snake with a long visible serpentine body, olive patterned scales and cream belly, head slightly raised",
+    "background": "marsh",
+    "pose": "screen-left",
+    "filename": "en-snake-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "snake2",
+    "name": "Green Python",
+    "category": "beast",
+    "sprite": {
+      "kind": "beast",
+      "art": "snake",
+      "params": {
+        "body": "#2a7a3a"
+      }
+    },
+    "aliases": [
+      {
+        "id": "snake2",
+        "name": "Green Python"
+      }
+    ],
+    "description": "a green snake with a long visible serpentine body, olive patterned scales and cream belly, head slightly raised; a thick muscular python with rounded head; coat colour #2a7a3a",
+    "background": "marsh",
+    "pose": "screen-left",
+    "filename": "en-snake2-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "eagle",
+    "name": "Mountain Hawk",
+    "category": "beast",
+    "sprite": {
+      "kind": "beast",
+      "art": "eagle"
+    },
+    "aliases": [
+      {
+        "id": "eagle",
+        "name": "Mountain Hawk"
+      }
+    ],
+    "description": "a mountain hawk with brown spread wings, a pale head, hooked yellow beak and visible talons, seen from the side as it banks",
+    "background": "forest",
+    "pose": "screen-left",
+    "filename": "en-eagle-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "bear",
+    "name": "Black Bear",
+    "category": "beast",
+    "sprite": {
+      "kind": "beast",
+      "art": "bear"
+    },
+    "aliases": [
+      {
+        "id": "bear",
+        "name": "Black Bear"
+      },
+      {
+        "id": "n_bear",
+        "name": "Mountain Bear"
+      }
+    ],
+    "description": "an Asian black bear with brown-black shaggy fur, small round ears, pale muzzle and subdued cream chest chevron",
+    "background": "forest",
+    "pose": "screen-left",
+    "filename": "en-bear-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "monkey",
+    "name": "Gibbon",
+    "category": "beast",
+    "sprite": {
+      "kind": "beast",
+      "art": "monkey"
+    },
+    "aliases": [
+      {
+        "id": "monkey",
+        "name": "Gibbon"
+      }
+    ],
+    "description": "a slim brown gibbon with a peach face and very long arms, with no tail, crouching alertly",
+    "background": "forest",
+    "pose": "screen-left",
+    "filename": "en-monkey-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "bat",
+    "name": "Cave Bat",
+    "category": "beast",
+    "sprite": {
+      "kind": "beast",
+      "art": "bat"
+    },
+    "aliases": [
+      {
+        "id": "bat",
+        "name": "Cave Bat"
+      },
+      {
+        "id": "well_bat",
+        "name": "Well Bat"
+      }
+    ],
+    "description": "a brown-violet cave bat with two raised scalloped membrane wings, pointed ears and dark red eyes",
+    "background": "cave",
+    "pose": "screen-left",
+    "filename": "en-bat-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "ghostfire",
+    "name": "Wandering Ghost-Fire",
+    "category": "beast",
+    "sprite": {
+      "kind": "beast",
+      "art": "spirit"
+    },
+    "aliases": [
+      {
+        "id": "ghostfire",
+        "name": "Wandering Ghost-Fire"
+      }
+    ],
+    "description": "a single compact blue ghost-fire creature with a cyan flame silhouette, pale core and dark eye markings; crisp solid pixel clusters",
+    "background": "cave",
+    "pose": "screen-left",
+    "filename": "en-ghostfire-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "crocodile",
+    "name": "River Crocodile",
+    "category": "beast",
+    "sprite": {
+      "kind": "beast",
+      "art": "crocodile"
+    },
+    "aliases": [
+      {
+        "id": "crocodile",
+        "name": "River Crocodile"
+      }
+    ],
+    "description": "a river crocodile, dark olive armored back, amber eye, long low snout, four short legs and full tapering tail",
+    "background": "marsh",
+    "pose": "screen-left",
+    "filename": "en-crocodile-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "toad",
+    "name": "Marsh Toad",
+    "category": "beast",
+    "sprite": {
+      "kind": "beast",
+      "art": "toad"
+    },
+    "aliases": [
+      {
+        "id": "toad",
+        "name": "Marsh Toad"
+      }
+    ],
+    "description": "a squat marsh toad with mottled olive warty skin, golden throat, staring eyes and wide folded hind legs",
+    "background": "marsh",
+    "pose": "screen-left",
+    "filename": "en-toad-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "tiger",
+    "name": "Tiger",
+    "category": "beast",
+    "sprite": {
+      "kind": "beast",
+      "art": "tiger"
+    },
+    "aliases": [
+      {
+        "id": "tiger",
+        "name": "Tiger"
+      },
+      {
+        "id": "jy_tiger",
+        "name": "Tiger of Jingyang Ridge"
+      },
+      {
+        "id": "dz_tiger",
+        "name": "Tiger of Dengzhou Hill"
+      }
+    ],
+    "description": "a southern Chinese tiger with orange fur, black stripes, pale cheek and belly, four paws and a full curved tail",
+    "background": "forest",
+    "pose": "screen-left",
+    "filename": "en-tiger-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "tiger_cub",
+    "name": "Tiger Cub",
+    "category": "beast",
+    "sprite": {
+      "kind": "beast",
+      "art": "tiger",
+      "params": {
+        "body": "#e8b060"
+      }
+    },
+    "aliases": [
+      {
+        "id": "tiger_cub",
+        "name": "Tiger Cub"
+      }
+    ],
+    "description": "a southern Chinese tiger with orange fur, black stripes, pale cheek and belly, four paws and a full curved tail; clearly juvenile cub, round ears and small paws; coat colour #e8b060",
+    "background": "forest",
+    "pose": "screen-left",
+    "filename": "en-tiger_cub-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "yi_tiger",
+    "name": "White-Browed Tiger",
+    "category": "beast",
+    "sprite": {
+      "kind": "beast",
+      "art": "tiger",
+      "params": {
+        "body": "#c87a2a"
+      }
+    },
+    "aliases": [
+      {
+        "id": "yi_tiger",
+        "name": "White-Browed Tiger"
+      }
+    ],
+    "description": "a southern Chinese tiger with orange fur, black stripes, pale cheek and belly, four paws and a full curved tail; deep burnt orange adult with conspicuous white brow stripes; coat colour #c87a2a",
+    "background": "forest",
+    "pose": "screen-left",
+    "filename": "en-yi_tiger-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "n_wolf",
+    "name": "Northern Wolf",
+    "category": "beast",
+    "sprite": {
+      "kind": "beast",
+      "art": "wolf",
+      "params": {
+        "body": "#8a8a8a"
+      }
+    },
+    "aliases": [
+      {
+        "id": "n_wolf",
+        "name": "Northern Wolf"
+      }
+    ],
+    "description": "a lean grey wolf with pointed ears, grey guard hair, narrow muzzle and bushy low tail; light ash-gray winter coat; coat colour #8a8a8a",
+    "background": "forest",
+    "pose": "screen-left",
+    "filename": "en-n_wolf-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "horse",
+    "name": "Riding Horse",
+    "category": "field",
+    "sprite": {
+      "art": "horse",
+      "params": {}
+    },
+    "aliases": [],
+    "description": "a dark bay Song-dynasty riding horse with simple saddle, bridle, black mane, four hooves and no rider",
+    "background": "forest",
+    "pose": "screen-right",
+    "filename": "horse.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "oxboy",
+    "name": "Herd-Boy and Ox",
+    "category": "field",
+    "sprite": {
+      "art": "oxboy",
+      "params": {}
+    },
+    "aliases": [],
+    "description": "a dark-brown horned ox with the small green-robed Herd-Boy seated backwards on its back with a short iron flute",
+    "background": "forest",
+    "pose": "screen-right",
+    "filename": "oxboy.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "dog",
+    "name": "Guard Dog",
+    "category": "field",
+    "sprite": {
+      "art": "wolf",
+      "params": {
+        "body": "#c8a050"
+      }
+    },
+    "aliases": [],
+    "description": "a small domesticated tan dog with soft ears and a curved tail, never wolf-like; coat colour #c8a050",
+    "background": "forest",
+    "pose": "screen-right",
+    "filename": "dog.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "tigress",
+    "name": "Tigress",
+    "category": "field",
+    "sprite": {
+      "art": "tiger",
+      "params": {
+        "body": "#d8a050"
+      }
+    },
+    "aliases": [],
+    "description": "a southern Chinese tiger with orange fur, black stripes, pale cheek and belly, four paws and a full curved tail; an adult female with golden orange fur and a lean build; coat colour #d8a050",
+    "background": "forest",
+    "pose": "screen-right",
+    "filename": "tigress.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "white_snake",
+    "name": "White Serpent",
+    "category": "field",
+    "sprite": {
+      "art": "snake",
+      "params": {
+        "body": "#e8e8e0"
+      }
+    },
+    "aliases": [],
+    "description": "a white snake with pale ivory scales and dark eyes; coat colour #e8e8e0",
+    "background": "marsh",
+    "pose": "screen-right",
+    "filename": "white_snake.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "demonqi",
+    "name": "Demon Vapour",
+    "category": "field",
+    "sprite": {
+      "art": "demonqi",
+      "params": {}
+    },
+    "aliases": [],
+    "description": "a compact opaque, stepped silhouette of violet-black demon vapour with two tiny ember-red eyes and short downward tendrils",
+    "background": "cave",
+    "pose": "screen-right",
+    "filename": "demonqi.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "golem",
+    "name": "Yellow-Scarf Warrior",
+    "category": "field",
+    "sprite": {
+      "art": "golem",
+      "params": {}
+    },
+    "aliases": [],
+    "description": "a broad yellow-scarf warrior, a sorcerous giant in ochre lamellar armor with scarlet-brown boots and a straight sword",
+    "background": "forest",
+    "pose": "screen-right",
+    "filename": "golem.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "bandit",
+    "name": "Mountain Bandit",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "headband",
+        "band": "#7a2a1a",
+        "body": "#5a4a3a",
+        "trim": "#3a2a1a",
+        "beard": "stubble",
+        "weapon": "dao"
+      }
+    },
+    "aliases": [
+      {
+        "id": "bandit",
+        "name": "Mountain Bandit"
+      },
+      {
+        "id": "roadbandit",
+        "name": "Highwayman"
+      },
+      {
+        "id": "chenda_bandit",
+        "name": "Shaohua Bandit"
+      },
+      {
+        "id": "peach_bandit",
+        "name": "Peach Blossom Bandit"
+      },
+      {
+        "id": "escort_killer",
+        "name": "Hired Killer"
+      },
+      {
+        "id": "n_bandit",
+        "name": "Hill Bandit"
+      },
+      {
+        "id": "wangjiang_foe",
+        "name": "Wang Jiang"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"headband\",\"band\":\"#7a2a1a\",\"body\":\"#5a4a3a\",\"trim\":\"#3a2a1a\",\"beard\":\"stubble\",\"weapon\":\"dao\"}. Hold one curved single-edged dao in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-bandit-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "bandit2",
+    "name": "Bandit Brute",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#b8804e",
+        "hairStyle": "wild",
+        "body": "#4a3a2a",
+        "trim": "#7a2a1a",
+        "beard": "full",
+        "weapon": "axes",
+        "build": "big"
+      }
+    },
+    "aliases": [
+      {
+        "id": "bandit2",
+        "name": "Bandit Brute"
+      },
+      {
+        "id": "roadbrute",
+        "name": "Highway Brute"
+      },
+      {
+        "id": "niutou_bandit",
+        "name": "Niutou Bandit"
+      },
+      {
+        "id": "donghai_foe",
+        "name": "Dong Hai"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#b8804e\",\"hairStyle\":\"wild\",\"body\":\"#4a3a2a\",\"trim\":\"#7a2a1a\",\"beard\":\"full\",\"weapon\":\"axes\",\"build\":\"big\"}. Hold a matching pair of short axes in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-bandit2-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "banditArcher",
+    "name": "Bandit Archer",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "headband",
+        "band": "#3a5a2a",
+        "body": "#4a5a3a",
+        "trim": "#3a2a1a",
+        "weapon": "bow"
+      }
+    },
+    "aliases": [
+      {
+        "id": "banditArcher",
+        "name": "Bandit Archer"
+      },
+      {
+        "id": "roadarcher",
+        "name": "Highway Archer"
+      },
+      {
+        "id": "chenda_archer",
+        "name": "Shaohua Archer"
+      },
+      {
+        "id": "n_archer",
+        "name": "Hill Archer"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"headband\",\"band\":\"#3a5a2a\",\"body\":\"#4a5a3a\",\"trim\":\"#3a2a1a\",\"weapon\":\"bow\"}. Hold a traditional recurved bow held with an arrow in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-banditArcher-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "thug",
+    "name": "Street Tough",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#d8a070",
+        "hairStyle": "topknot",
+        "body": "#6a5a6a",
+        "trim": "#3a2a3a",
+        "chest": true,
+        "weapon": "fists"
+      }
+    },
+    "aliases": [
+      {
+        "id": "thug",
+        "name": "Street Tough"
+      },
+      {
+        "id": "rascal",
+        "name": "Garden Rascal"
+      },
+      {
+        "id": "ximen_guard",
+        "name": "Ximen's Bodyguard"
+      },
+      {
+        "id": "jiang_man",
+        "name": "Happy Forest Tough"
+      },
+      {
+        "id": "jy_tough",
+        "name": "Jieyang Tough"
+      },
+      {
+        "id": "jz_tough",
+        "name": "Zhang Bao's Crony"
+      },
+      {
+        "id": "zhu_waiter",
+        "name": "Inn Hand"
+      },
+      {
+        "id": "yin_thug",
+        "name": "Yin Tianxi's Bully"
+      },
+      {
+        "id": "sunwu_foe",
+        "name": "Sun Wu"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#d8a070\",\"hairStyle\":\"topknot\",\"body\":\"#6a5a6a\",\"trim\":\"#3a2a3a\",\"chest\":true,\"weapon\":\"fists\"}. Fight unarmed, with bare fists.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-thug-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "soldier",
+    "name": "Government Soldier",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "helmet",
+        "helmColor": "#6a6a72",
+        "tassel": "#c8302a",
+        "body": "#8a2a2a",
+        "trim": "#c8b890",
+        "weapon": "spear"
+      }
+    },
+    "aliases": [
+      {
+        "id": "soldier",
+        "name": "Government Soldier"
+      },
+      {
+        "id": "soldier2",
+        "name": "Garrison Soldier"
+      },
+      {
+        "id": "soldier3",
+        "name": "Imperial Soldier"
+      },
+      {
+        "id": "soldier4",
+        "name": "Palace Guard"
+      },
+      {
+        "id": "escort_soldier",
+        "name": "Escort Soldier"
+      },
+      {
+        "id": "qz_soldier",
+        "name": "Qingzhou Soldier"
+      },
+      {
+        "id": "jz_guard",
+        "name": "Jiangzhou Guard"
+      },
+      {
+        "id": "zhu_hook",
+        "name": "Zhu Village Hook-Man"
+      },
+      {
+        "id": "zhu_rider",
+        "name": "Zhu Village Rider"
+      },
+      {
+        "id": "zj_ambush",
+        "name": "Zhu Village Spearman"
+      },
+      {
+        "id": "zj_guard",
+        "name": "Zhu Manor Guard"
+      },
+      {
+        "id": "gunner",
+        "name": "Ling Zhen's Bombardier"
+      },
+      {
+        "id": "qz_guard",
+        "name": "Qingzhou Guard"
+      },
+      {
+        "id": "hz_guard",
+        "name": "Huazhou Guard"
+      },
+      {
+        "id": "zt_spear",
+        "name": "Zengtou Spearman"
+      },
+      {
+        "id": "dm_guard",
+        "name": "Daming Guard"
+      },
+      {
+        "id": "lz_soldier",
+        "name": "Lingzhou Soldier"
+      },
+      {
+        "id": "zt_guard",
+        "name": "Zeng Family Guard"
+      },
+      {
+        "id": "kf_guard",
+        "name": "Palace Guard"
+      },
+      {
+        "id": "gaofleet",
+        "name": "Marine of the Sea-Eel Ships"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"helmet\",\"helmColor\":\"#6a6a72\",\"tassel\":\"#c8302a\",\"body\":\"#8a2a2a\",\"trim\":\"#c8b890\",\"weapon\":\"spear\"}. Hold a long wood-shafted spear in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-soldier-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "archer",
+    "name": "Government Archer",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "helmet",
+        "helmColor": "#6a6a72",
+        "tassel": "#c8302a",
+        "body": "#8a3a2a",
+        "trim": "#c8b890",
+        "weapon": "bow"
+      }
+    },
+    "aliases": [
+      {
+        "id": "archer",
+        "name": "Government Archer"
+      },
+      {
+        "id": "archer2",
+        "name": "Garrison Archer"
+      },
+      {
+        "id": "archer3",
+        "name": "Imperial Archer"
+      },
+      {
+        "id": "archer4",
+        "name": "Palace Archer"
+      },
+      {
+        "id": "county_archer",
+        "name": "County Archer"
+      },
+      {
+        "id": "qz_archer",
+        "name": "Qingzhou Archer"
+      },
+      {
+        "id": "jz_archer",
+        "name": "Jiangzhou Archer"
+      },
+      {
+        "id": "zj_archer",
+        "name": "Zhu Village Archer"
+      },
+      {
+        "id": "qz_archer2",
+        "name": "Qingzhou Archer"
+      },
+      {
+        "id": "zt_archer",
+        "name": "Zengtou Archer"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"helmet\",\"helmColor\":\"#6a6a72\",\"tassel\":\"#c8302a\",\"body\":\"#8a3a2a\",\"trim\":\"#c8b890\",\"weapon\":\"bow\"}. Hold a traditional recurved bow held with an arrow in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-archer-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "constable",
+    "name": "Yamen Runner",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "scarf",
+        "band": "#1a1a1a",
+        "body": "#2a2a2a",
+        "trim": "#c8302a",
+        "weapon": "dao"
+      }
+    },
+    "aliases": [
+      {
+        "id": "constable",
+        "name": "Yamen Runner"
+      },
+      {
+        "id": "county_runner",
+        "name": "County Constable"
+      },
+      {
+        "id": "escort_guard",
+        "name": "Crooked Escort"
+      },
+      {
+        "id": "liugao_guard",
+        "name": "Liu Gao's Guard"
+      },
+      {
+        "id": "huang_guard",
+        "name": "Huang's Retainer"
+      },
+      {
+        "id": "zhao_constable",
+        "name": "Yuncheng Constable"
+      },
+      {
+        "id": "dz_guard",
+        "name": "Dengzhou Jailer"
+      },
+      {
+        "id": "hz_jailer",
+        "name": "Huazhou Jailer"
+      },
+      {
+        "id": "dm_jailer",
+        "name": "Daming Jailer"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"scarf\",\"band\":\"#1a1a1a\",\"body\":\"#2a2a2a\",\"trim\":\"#c8302a\",\"weapon\":\"dao\"}. Hold one curved single-edged dao in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-constable-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "officer2",
+    "name": "Garrison Officer",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#d8a070",
+        "hairStyle": "helmet",
+        "helmColor": "#8a7a3a",
+        "tassel": "#c8302a",
+        "body": "#6a2a2a",
+        "trim": "#d8b36a",
+        "weapon": "saber",
+        "beard": "short"
+      }
+    },
+    "aliases": [
+      {
+        "id": "officer2",
+        "name": "Garrison Officer"
+      },
+      {
+        "id": "officer3",
+        "name": "Imperial Officer"
+      },
+      {
+        "id": "officer4",
+        "name": "Guard Commander"
+      },
+      {
+        "id": "jz_officer",
+        "name": "Execution Officer"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#d8a070\",\"hairStyle\":\"helmet\",\"helmColor\":\"#8a7a3a\",\"tassel\":\"#c8302a\",\"body\":\"#6a2a2a\",\"trim\":\"#d8b36a\",\"weapon\":\"saber\",\"beard\":\"short\"}. Hold one military saber in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-officer2-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "liji_boss",
+    "name": "Li Ji",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "headband",
+        "band": "#5a4a2a",
+        "body": "#6a5a3a",
+        "trim": "#8a6a4a",
+        "weapon": "bow",
+        "beard": "stubble",
+        "eyes": "narrow",
+        "face": "narrow"
+      }
+    },
+    "aliases": [
+      {
+        "id": "liji_boss",
+        "name": "Li Ji"
+      }
+    ],
+    "reference": "art/npc-liji-classic-v1/npc-liji-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"headband\",\"band\":\"#5a4a2a\",\"body\":\"#6a5a3a\",\"trim\":\"#8a6a4a\",\"weapon\":\"bow\",\"beard\":\"stubble\",\"eyes\":\"narrow\",\"face\":\"narrow\"}. Hold a traditional recurved bow held with an arrow in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-liji_boss-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-liji-classic-v1/npc-liji-front.png"
+    ]
+  },
+  {
+    "id": "duty_boss",
+    "name": "Duty Officer",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "scarf",
+        "band": "#1a1a1a",
+        "body": "#2a2a2a",
+        "trim": "#c8302a",
+        "weapon": "dao",
+        "beard": "short"
+      }
+    },
+    "aliases": [
+      {
+        "id": "duty_boss",
+        "name": "Duty Officer"
+      }
+    ],
+    "reference": "art/npc-dutyA-classic-v1/npc-dutyA-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"scarf\",\"band\":\"#1a1a1a\",\"body\":\"#2a2a2a\",\"trim\":\"#c8302a\",\"weapon\":\"dao\",\"beard\":\"short\"}. Hold one curved single-edged dao in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-duty_boss-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-dutyA-classic-v1/npc-dutyA-front.png"
+    ]
+  },
+  {
+    "id": "wutai_monk",
+    "name": "Monk of Wutai",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#e8b48a",
+        "hairStyle": "bald",
+        "body": "#7a6a4a",
+        "trim": "#c8a060",
+        "weapon": "staff"
+      }
+    },
+    "aliases": [
+      {
+        "id": "wutai_monk",
+        "name": "Monk of Wutai"
+      }
+    ],
+    "reference": "art/npc-wutaimonk-classic-v1/wutaimonk-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#e8b48a\",\"hairStyle\":\"bald\",\"body\":\"#7a6a4a\",\"trim\":\"#c8a060\",\"weapon\":\"staff\"}. Hold a long two-handed staff in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-wutai_monk-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-wutaimonk-classic-v1/wutaimonk-front.png"
+    ]
+  },
+  {
+    "id": "wutai_monk2",
+    "name": "Wutai Warrior-Monk",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#d8a070",
+        "hairStyle": "bald",
+        "body": "#5a3a2a",
+        "trim": "#8a6a3a",
+        "weapon": "staff"
+      }
+    },
+    "aliases": [
+      {
+        "id": "wutai_monk2",
+        "name": "Wutai Warrior-Monk"
+      },
+      {
+        "id": "erlong_monk",
+        "name": "Erlong Bandit-Monk"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#d8a070\",\"hairStyle\":\"bald\",\"body\":\"#5a3a2a\",\"trim\":\"#8a6a3a\",\"weapon\":\"staff\"}. Hold a long two-handed staff in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-wutai_monk2-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "zhoutong_boss",
+    "name": "Zhou Tong",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "topknot",
+        "beard": "stubble",
+        "body": "#7a3a3a",
+        "trim": "#c8a040",
+        "weapon": "spear",
+        "face": "round"
+      }
+    },
+    "aliases": [
+      {
+        "id": "zhoutong_boss",
+        "name": "Zhou Tong"
+      }
+    ],
+    "reference": "art/zhoutong-classic-v2/zhoutong-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"topknot\",\"beard\":\"stubble\",\"body\":\"#7a3a3a\",\"trim\":\"#c8a040\",\"weapon\":\"spear\",\"face\":\"round\"}. Hold a long wood-shafted spear in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-zhoutong_boss-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/zhoutong-classic-v2/zhoutong-front.png"
+    ]
+  },
+  {
+    "id": "cui_boss",
+    "name": "Cui Daocheng",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#d8a070",
+        "hairStyle": "bald",
+        "beard": "full",
+        "body": "#3a2a2a",
+        "trim": "#8a6a3a",
+        "build": "big",
+        "weapon": "dao",
+        "face": "square",
+        "eyes": "fierce",
+        "fierce": true
+      }
+    },
+    "aliases": [
+      {
+        "id": "cui_boss",
+        "name": "Cui Daocheng"
+      },
+      {
+        "id": "cui_strong",
+        "name": "Cui Daocheng"
+      }
+    ],
+    "reference": "art/npc-cuidaocheng-classic-v1/cuidaocheng-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#d8a070\",\"hairStyle\":\"bald\",\"beard\":\"full\",\"body\":\"#3a2a2a\",\"trim\":\"#8a6a3a\",\"build\":\"big\",\"weapon\":\"dao\",\"face\":\"square\",\"eyes\":\"fierce\",\"fierce\":true}. Hold one curved single-edged dao in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-cui_boss-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-cuidaocheng-classic-v1/cuidaocheng-front.png"
+    ]
+  },
+  {
+    "id": "qiu_boss",
+    "name": "Qiu Xiaoyi",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#e0b090",
+        "hairStyle": "daoist",
+        "crown": "#3a3a3a",
+        "beard": "short",
+        "body": "#2a3a2a",
+        "trim": "#8a3a2a",
+        "weapon": "sword",
+        "face": "long",
+        "eyes": "sharp"
+      }
+    },
+    "aliases": [
+      {
+        "id": "qiu_boss",
+        "name": "Qiu Xiaoyi"
+      },
+      {
+        "id": "qiu_strong",
+        "name": "Qiu Xiaoyi"
+      }
+    ],
+    "reference": "art/npc-qiuxiaoyi-classic-v1/qiuxiaoyi-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#e0b090\",\"hairStyle\":\"daoist\",\"crown\":\"#3a3a3a\",\"beard\":\"short\",\"body\":\"#2a3a2a\",\"trim\":\"#8a3a2a\",\"weapon\":\"sword\",\"face\":\"long\",\"eyes\":\"sharp\"}. Hold one straight jian sword in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-qiu_boss-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-qiuxiaoyi-classic-v1/qiuxiaoyi-front.png"
+    ]
+  },
+  {
+    "id": "luqian_foe",
+    "name": "Lu Qian",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#e8b48a",
+        "hairStyle": "scarf",
+        "band": "#2a2a3a",
+        "body": "#4a3a5a",
+        "trim": "#c8b890",
+        "face": "long",
+        "eyes": "narrow",
+        "brows": "angled"
+      }
+    },
+    "aliases": [
+      {
+        "id": "luqian_foe",
+        "name": "Lu Qian"
+      }
+    ],
+    "reference": "art/npc-luqian-classic-v1/luqian-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#e8b48a\",\"hairStyle\":\"scarf\",\"band\":\"#2a2a3a\",\"body\":\"#4a3a5a\",\"trim\":\"#c8b890\",\"face\":\"long\",\"eyes\":\"narrow\",\"brows\":\"angled\"}. Fight unarmed, with bare fists.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-luqian_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-luqian-classic-v1/luqian-front.png"
+    ]
+  },
+  {
+    "id": "fuan_foe",
+    "name": "Fu An",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#e8b48a",
+        "hairStyle": "scarf",
+        "band": "#5a2a1a",
+        "body": "#6a4a3a",
+        "trim": "#c8b890",
+        "face": "narrow",
+        "eyes": "narrow"
+      }
+    },
+    "aliases": [
+      {
+        "id": "fuan_foe",
+        "name": "Fu An"
+      }
+    ],
+    "reference": "art/npc-fuan-classic-v1/fuan-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#e8b48a\",\"hairStyle\":\"scarf\",\"band\":\"#5a2a1a\",\"body\":\"#6a4a3a\",\"trim\":\"#c8b890\",\"face\":\"narrow\",\"eyes\":\"narrow\"}. Fight unarmed, with bare fists.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-fuan_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-fuan-classic-v1/fuan-front.png"
+    ]
+  },
+  {
+    "id": "overseer_foe",
+    "name": "Overseer",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "scarf",
+        "band": "#2a2a2a",
+        "beard": "short",
+        "body": "#4a4a3a",
+        "trim": "#8a6a4a",
+        "face": "narrow",
+        "eyes": "narrow"
+      }
+    },
+    "aliases": [
+      {
+        "id": "overseer_foe",
+        "name": "Overseer"
+      }
+    ],
+    "reference": "art/npc-overseer-classic-v1/overseer-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"scarf\",\"band\":\"#2a2a2a\",\"beard\":\"short\",\"body\":\"#4a4a3a\",\"trim\":\"#8a6a4a\",\"face\":\"narrow\",\"eyes\":\"narrow\"}. Fight unarmed, with bare fists.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-overseer_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-overseer-classic-v1/overseer-front.png"
+    ]
+  },
+  {
+    "id": "denglong_boss",
+    "name": "Deng Long",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#d8a070",
+        "hairStyle": "bald",
+        "beard": "full",
+        "body": "#3a2a2a",
+        "trim": "#8a3a2a",
+        "build": "big",
+        "weapon": "staff",
+        "face": "square",
+        "eyes": "fierce",
+        "fierce": true
+      }
+    },
+    "aliases": [
+      {
+        "id": "denglong_boss",
+        "name": "Deng Long"
+      }
+    ],
+    "reference": "art/npc-denglong-classic-v1/denglong-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#d8a070\",\"hairStyle\":\"bald\",\"beard\":\"full\",\"body\":\"#3a2a2a\",\"trim\":\"#8a3a2a\",\"build\":\"big\",\"weapon\":\"staff\",\"face\":\"square\",\"eyes\":\"fierce\",\"fierce\":true}. Hold a long two-handed staff in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-denglong_boss-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-denglong-classic-v1/denglong-front.png"
+    ]
+  },
+  {
+    "id": "ximen_boss",
+    "name": "Ximen Qing",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#f0c49a",
+        "hairStyle": "scarf",
+        "band": "#6a2a6a",
+        "body": "#8a3a8a",
+        "trim": "#e8c060",
+        "face": "long",
+        "eyes": "narrow",
+        "brows": "angled",
+        "beard": "mustache"
+      }
+    },
+    "aliases": [
+      {
+        "id": "ximen_boss",
+        "name": "Ximen Qing"
+      }
+    ],
+    "reference": "art/npc-ximenqing-classic-v1/ximenqing-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#f0c49a\",\"hairStyle\":\"scarf\",\"band\":\"#6a2a6a\",\"body\":\"#8a3a8a\",\"trim\":\"#e8c060\",\"face\":\"long\",\"eyes\":\"narrow\",\"brows\":\"angled\",\"beard\":\"mustache\"}. Fight unarmed, with bare fists.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-ximen_boss-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-ximenqing-classic-v1/ximenqing-front.png"
+    ]
+  },
+  {
+    "id": "jiang_boss",
+    "name": "Jiang the Door God",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c88a6a",
+        "hairStyle": "wild",
+        "hair": "#1a1a1a",
+        "beard": "full",
+        "body": "#e8e0d0",
+        "trim": "#5a3a2a",
+        "build": "big",
+        "chest": true,
+        "face": "square",
+        "eyes": "round",
+        "fierce": true
+      }
+    },
+    "aliases": [
+      {
+        "id": "jiang_boss",
+        "name": "Jiang the Door God"
+      },
+      {
+        "id": "jiang_boss2",
+        "name": "Jiang the Door God"
+      }
+    ],
+    "reference": "art/npc-jiangmenshen-classic-v1/jiangmenshen-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c88a6a\",\"hairStyle\":\"wild\",\"hair\":\"#1a1a1a\",\"beard\":\"full\",\"body\":\"#e8e0d0\",\"trim\":\"#5a3a2a\",\"build\":\"big\",\"chest\":true,\"face\":\"square\",\"eyes\":\"round\",\"fierce\":true}. Fight unarmed, with bare fists.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-jiang_boss-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-jiangmenshen-classic-v1/jiangmenshen-front.png"
+    ]
+  },
+  {
+    "id": "zhangdu_boss",
+    "name": "Commander Zhang",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#f0c49a",
+        "hairStyle": "helmet",
+        "helmColor": "#8a7a3a",
+        "tassel": "#c8302a",
+        "beard": "long",
+        "body": "#6a1a1a",
+        "trim": "#d8b36a",
+        "face": "long",
+        "eyes": "narrow"
+      }
+    },
+    "aliases": [
+      {
+        "id": "zhangdu_boss",
+        "name": "Commander Zhang"
+      }
+    ],
+    "reference": "art/npc-zhangdujian-classic-v1/zhangdujian-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#f0c49a\",\"hairStyle\":\"helmet\",\"helmColor\":\"#8a7a3a\",\"tassel\":\"#c8302a\",\"beard\":\"long\",\"body\":\"#6a1a1a\",\"trim\":\"#d8b36a\",\"face\":\"long\",\"eyes\":\"narrow\"}. Fight unarmed, with bare fists.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-zhangdu_boss-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-zhangdujian-classic-v1/zhangdujian-front.png"
+    ]
+  },
+  {
+    "id": "zhangtuan_boss",
+    "name": "Militia Captain Zhang",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#e0a880",
+        "hairStyle": "helmet",
+        "helmColor": "#5a5a6a",
+        "beard": "short",
+        "body": "#3a3a5a",
+        "trim": "#c8b890"
+      }
+    },
+    "aliases": [
+      {
+        "id": "zhangtuan_boss",
+        "name": "Militia Captain Zhang"
+      }
+    ],
+    "reference": "art/npc-zhangtuanlian-classic-v1/zhangtuanlian-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#e0a880\",\"hairStyle\":\"helmet\",\"helmColor\":\"#5a5a6a\",\"beard\":\"short\",\"body\":\"#3a3a5a\",\"trim\":\"#c8b890\"}. Fight unarmed, with bare fists.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-zhangtuan_boss-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-zhangtuanlian-classic-v1/zhangtuanlian-front.png"
+    ]
+  },
+  {
+    "id": "daoist_boss",
+    "name": "Daoist of Centipede Ridge",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#e0b090",
+        "hairStyle": "daoist",
+        "crown": "#5a3a5a",
+        "beard": "short",
+        "body": "#4a2a4a",
+        "trim": "#c8a040",
+        "weapon": "sword",
+        "face": "long",
+        "eyes": "sharp"
+      }
+    },
+    "aliases": [
+      {
+        "id": "daoist_boss",
+        "name": "Daoist of Centipede Ridge"
+      }
+    ],
+    "reference": "art/npc-daoistwang-classic-v1/daoistwang-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#e0b090\",\"hairStyle\":\"daoist\",\"crown\":\"#5a3a5a\",\"beard\":\"short\",\"body\":\"#4a2a4a\",\"trim\":\"#c8a040\",\"weapon\":\"sword\",\"face\":\"long\",\"eyes\":\"sharp\"}. Hold one straight jian sword in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-daoist_boss-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-daoistwang-classic-v1/daoistwang-front.png"
+    ]
+  },
+  {
+    "id": "daoist_boy",
+    "name": "Daoist Acolyte",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#e8b48a",
+        "hairStyle": "topknot",
+        "body": "#4a2a4a",
+        "trim": "#c8a040",
+        "weapon": "sword",
+        "build": "small"
+      }
+    },
+    "aliases": [
+      {
+        "id": "daoist_boy",
+        "name": "Daoist Acolyte"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#e8b48a\",\"hairStyle\":\"topknot\",\"body\":\"#4a2a4a\",\"trim\":\"#c8a040\",\"weapon\":\"sword\",\"build\":\"small\"}. Hold one straight jian sword in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-daoist_boy-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "huangxin_boss",
+    "name": "Huang Xin",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#d8a070",
+        "hairStyle": "helmet",
+        "helmColor": "#8a7a3a",
+        "beard": "short",
+        "body": "#5a4a2a",
+        "trim": "#d8b36a",
+        "weapon": "saber",
+        "face": "square"
+      }
+    },
+    "aliases": [
+      {
+        "id": "huangxin_boss",
+        "name": "Huang Xin"
+      }
+    ],
+    "reference": "art/huangxin-classic-v1/huangxin-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#d8a070\",\"hairStyle\":\"helmet\",\"helmColor\":\"#8a7a3a\",\"beard\":\"short\",\"body\":\"#5a4a2a\",\"trim\":\"#d8b36a\",\"weapon\":\"saber\",\"face\":\"square\"}. Hold one military saber in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-huangxin_boss-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/huangxin-classic-v1/huangxin-front.png"
+    ]
+  },
+  {
+    "id": "liugao_boss",
+    "name": "Liu Gao",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#f0c49a",
+        "hairStyle": "futou",
+        "beard": "mustache",
+        "body": "#3a2a5a",
+        "trim": "#c8b890",
+        "face": "long",
+        "eyes": "narrow",
+        "brows": "angled"
+      }
+    },
+    "aliases": [
+      {
+        "id": "liugao_boss",
+        "name": "Liu Gao"
+      }
+    ],
+    "reference": "art/npc-liugao-classic-v1/liugao-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#f0c49a\",\"hairStyle\":\"futou\",\"beard\":\"mustache\",\"body\":\"#3a2a5a\",\"trim\":\"#c8b890\",\"face\":\"long\",\"eyes\":\"narrow\",\"brows\":\"angled\"}. Fight unarmed, with bare fists.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-liugao_boss-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-liugao-classic-v1/liugao-front.png"
+    ]
+  },
+  {
+    "id": "huang_boss",
+    "name": "Huang Wenbing",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#f0c49a",
+        "hairStyle": "scarf",
+        "band": "#1a1a2a",
+        "beard": "mustache",
+        "body": "#3a4a3a",
+        "trim": "#c8b890",
+        "face": "long",
+        "eyes": "narrow",
+        "brows": "angled"
+      }
+    },
+    "aliases": [
+      {
+        "id": "huang_boss",
+        "name": "Huang Wenbing"
+      }
+    ],
+    "reference": "art/npc-huangwenbing-classic-v1/huangwenbing-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#f0c49a\",\"hairStyle\":\"scarf\",\"band\":\"#1a1a2a\",\"beard\":\"mustache\",\"body\":\"#3a4a3a\",\"trim\":\"#c8b890\",\"face\":\"long\",\"eyes\":\"narrow\",\"brows\":\"angled\"}. Fight unarmed, with bare fists.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-huang_boss-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-huangwenbing-classic-v1/huangwenbing-front.png"
+    ]
+  },
+  {
+    "id": "ligui_foe",
+    "name": "Li Gui",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#5a4a3a",
+        "hairStyle": "wild",
+        "hair": "#0e0a08",
+        "body": "#2a2a2a",
+        "trim": "#5a3a2a",
+        "weapon": "axes",
+        "face": "square",
+        "eyes": "narrow"
+      }
+    },
+    "aliases": [
+      {
+        "id": "ligui_foe",
+        "name": "Li Gui"
+      }
+    ],
+    "reference": "art/npc-ligui-classic-v1/ligui-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#5a4a3a\",\"hairStyle\":\"wild\",\"hair\":\"#0e0a08\",\"body\":\"#2a2a2a\",\"trim\":\"#5a3a2a\",\"weapon\":\"axes\",\"face\":\"square\",\"eyes\":\"narrow\"}. Hold a matching pair of short axes in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-ligui_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-ligui-classic-v1/ligui-front.png"
+    ]
+  },
+  {
+    "id": "zhangbao_foe",
+    "name": "Zhang Bao",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "headband",
+        "band": "#5a2a1a",
+        "body": "#5a4a2a",
+        "trim": "#2a1a0a",
+        "beard": "stubble",
+        "build": "big",
+        "face": "square",
+        "eyes": "narrow"
+      }
+    },
+    "aliases": [
+      {
+        "id": "zhangbao_foe",
+        "name": "Zhang Bao"
+      }
+    ],
+    "reference": "art/npc-zhangbao-classic-v1/zhangbao-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"headband\",\"band\":\"#5a2a1a\",\"body\":\"#5a4a2a\",\"trim\":\"#2a1a0a\",\"beard\":\"stubble\",\"build\":\"big\",\"face\":\"square\",\"eyes\":\"narrow\"}. Fight unarmed, with bare fists.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-zhangbao_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-zhangbao-classic-v1/zhangbao-front.png"
+    ]
+  },
+  {
+    "id": "baoji_foe",
+    "name": "Bao Ji",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "scarf",
+        "band": "#1a1a1a",
+        "beard": "full",
+        "body": "#2a2a2a",
+        "trim": "#8a1a1a",
+        "weapon": "dao",
+        "build": "big",
+        "face": "square",
+        "eyes": "narrow"
+      }
+    },
+    "aliases": [
+      {
+        "id": "baoji_foe",
+        "name": "Bao Ji"
+      }
+    ],
+    "reference": "art/npc-baoji-classic-v1/baoji-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"scarf\",\"band\":\"#1a1a1a\",\"beard\":\"full\",\"body\":\"#2a2a2a\",\"trim\":\"#8a1a1a\",\"weapon\":\"dao\",\"build\":\"big\",\"face\":\"square\",\"eyes\":\"narrow\"}. Hold one curved single-edged dao in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-baoji_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-baoji-classic-v1/baoji-front.png"
+    ]
+  },
+  {
+    "id": "yin_boss",
+    "name": "Yin Tianxi",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#f6dcc4",
+        "hairStyle": "futou",
+        "body": "#8a2a6a",
+        "trim": "#f0d8a0",
+        "face": "narrow",
+        "eyes": "sharp",
+        "lips": "#c86060"
+      }
+    },
+    "aliases": [
+      {
+        "id": "yin_boss",
+        "name": "Yin Tianxi"
+      }
+    ],
+    "reference": "art/npc-yintianxi-classic-v1/yintianxi-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#f6dcc4\",\"hairStyle\":\"futou\",\"body\":\"#8a2a6a\",\"trim\":\"#f0d8a0\",\"face\":\"narrow\",\"eyes\":\"sharp\",\"lips\":\"#c86060\"}. Fight unarmed, with bare fists.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-yin_boss-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-yintianxi-classic-v1/yintianxi-front.png"
+    ]
+  },
+  {
+    "id": "lingzhen_foe",
+    "name": "Ling Zhen",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#d8a070",
+        "hairStyle": "helmet",
+        "helmColor": "#3a3a3a",
+        "beard": "full",
+        "body": "#4a3a2a",
+        "trim": "#c8302a",
+        "build": "big",
+        "weapon": "none",
+        "face": "round",
+        "eyes": "round"
+      }
+    },
+    "aliases": [
+      {
+        "id": "lingzhen_foe",
+        "name": "Ling Zhen"
+      }
+    ],
+    "reference": "art/lingzhen-classic-v1/lingzhen-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#d8a070\",\"hairStyle\":\"helmet\",\"helmColor\":\"#3a3a3a\",\"beard\":\"full\",\"body\":\"#4a3a2a\",\"trim\":\"#c8302a\",\"build\":\"big\",\"weapon\":\"none\",\"face\":\"round\",\"eyes\":\"round\"}. Fight unarmed, with bare fists.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-lingzhen_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/lingzhen-classic-v1/lingzhen-front.png"
+    ]
+  },
+  {
+    "id": "xiang_foe",
+    "name": "Xiang Chong",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "headband",
+        "band": "#5a2a1a",
+        "beard": "short",
+        "body": "#5a3a1a",
+        "trim": "#c8a040",
+        "weapon": "shield",
+        "face": "square"
+      }
+    },
+    "aliases": [
+      {
+        "id": "xiang_foe",
+        "name": "Xiang Chong"
+      }
+    ],
+    "reference": "art/xiangchong-classic-v1/xiangchong-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"headband\",\"band\":\"#5a2a1a\",\"beard\":\"short\",\"body\":\"#5a3a1a\",\"trim\":\"#c8a040\",\"weapon\":\"shield\",\"face\":\"square\"}. Hold a wooden shield in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-xiang_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/xiangchong-classic-v1/xiangchong-front.png"
+    ]
+  },
+  {
+    "id": "ligun_foe",
+    "name": "Li Gun",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "headband",
+        "band": "#2a4a2a",
+        "beard": "stubble",
+        "body": "#3a4a2a",
+        "trim": "#c8a040",
+        "weapon": "shield",
+        "face": "square"
+      }
+    },
+    "aliases": [
+      {
+        "id": "ligun_foe",
+        "name": "Li Gun"
+      }
+    ],
+    "reference": "art/ligun-classic-v1/ligun-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"headband\",\"band\":\"#2a4a2a\",\"beard\":\"stubble\",\"body\":\"#3a4a2a\",\"trim\":\"#c8a040\",\"weapon\":\"shield\",\"face\":\"square\"}. Hold a wooden shield in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-ligun_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/ligun-classic-v1/ligun-front.png"
+    ]
+  },
+  {
+    "id": "lu_liutang",
+    "name": "Liu Tang",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hair": "#a8301a",
+        "hairStyle": "wild",
+        "beard": "stubble",
+        "beardColor": "#a8301a",
+        "body": "#3a3a2a",
+        "trim": "#7a2a1a",
+        "weapon": "halberd",
+        "mark": "scar",
+        "face": "square",
+        "eyes": "round",
+        "fierce": true
+      }
+    },
+    "aliases": [
+      {
+        "id": "lu_liutang",
+        "name": "Liu Tang"
+      }
+    ],
+    "reference": "art/liutang-classic-v2/liutang-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hair\":\"#a8301a\",\"hairStyle\":\"wild\",\"beard\":\"stubble\",\"beardColor\":\"#a8301a\",\"body\":\"#3a3a2a\",\"trim\":\"#7a2a1a\",\"weapon\":\"halberd\",\"mark\":\"scar\",\"face\":\"square\",\"eyes\":\"round\",\"fierce\":true}. Hold a Chinese ji halberd in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-lu_liutang-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/liutang-classic-v2/liutang-front.png"
+    ]
+  },
+  {
+    "id": "lu_muhong",
+    "name": "Mu Hong",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "topknot",
+        "beard": "short",
+        "body": "#6a4a3a",
+        "trim": "#c8b890",
+        "weapon": "spear",
+        "face": "square",
+        "eyes": "sharp"
+      }
+    },
+    "aliases": [
+      {
+        "id": "lu_muhong",
+        "name": "Mu Hong"
+      }
+    ],
+    "reference": "art/muhong-classic-v1/muhong-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"topknot\",\"beard\":\"short\",\"body\":\"#6a4a3a\",\"trim\":\"#c8b890\",\"weapon\":\"spear\",\"face\":\"square\",\"eyes\":\"sharp\"}. Hold a long wood-shafted spear in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-lu_muhong-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/muhong-classic-v1/muhong-front.png"
+    ]
+  },
+  {
+    "id": "lu_liying",
+    "name": "Li Ying",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#e8b48a",
+        "hairStyle": "scarf",
+        "band": "#3a3a3a",
+        "beard": "short",
+        "body": "#4a5a3a",
+        "trim": "#c8b890",
+        "weapon": "spear",
+        "face": "square",
+        "eyes": "sharp"
+      }
+    },
+    "aliases": [
+      {
+        "id": "lu_liying",
+        "name": "Li Ying"
+      }
+    ],
+    "reference": "art/liying-classic-v1/liying-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#e8b48a\",\"hairStyle\":\"scarf\",\"band\":\"#3a3a3a\",\"beard\":\"short\",\"body\":\"#4a5a3a\",\"trim\":\"#c8b890\",\"weapon\":\"spear\",\"face\":\"square\",\"eyes\":\"sharp\"}. Hold a long wood-shafted spear in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-lu_liying-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/liying-classic-v1/liying-front.png"
+    ]
+  },
+  {
+    "id": "zhangwang_foe",
+    "name": "Zhang Wang",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#a8784e",
+        "hairStyle": "headband",
+        "band": "#2a2a2a",
+        "beard": "stubble",
+        "body": "#3a3a3a",
+        "trim": "#5a4a3a",
+        "weapon": "dao",
+        "face": "square",
+        "eyes": "narrow"
+      }
+    },
+    "aliases": [
+      {
+        "id": "zhangwang_foe",
+        "name": "Zhang Wang"
+      }
+    ],
+    "reference": "art/npc-zhangwang-classic-v1/zhangwang-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#a8784e\",\"hairStyle\":\"headband\",\"band\":\"#2a2a2a\",\"beard\":\"stubble\",\"body\":\"#3a3a3a\",\"trim\":\"#5a4a3a\",\"weapon\":\"dao\",\"face\":\"square\",\"eyes\":\"narrow\"}. Hold one curved single-edged dao in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-zhangwang_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-zhangwang-classic-v1/zhangwang-front.png"
+    ]
+  },
+  {
+    "id": "lz_fire",
+    "name": "Divine Fire Trooper",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "helmet",
+        "helmColor": "#c8302a",
+        "tassel": "#ffb040",
+        "body": "#c83a1a",
+        "trim": "#ffd040",
+        "weapon": "spear"
+      }
+    },
+    "aliases": [
+      {
+        "id": "lz_fire",
+        "name": "Divine Fire Trooper"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"helmet\",\"helmColor\":\"#c8302a\",\"tassel\":\"#ffb040\",\"body\":\"#c83a1a\",\"trim\":\"#ffd040\",\"weapon\":\"spear\"}. Hold a long wood-shafted spear in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-lz_fire-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "zhangqing_foe",
+    "name": "Zhang Qing",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#e8b48a",
+        "hairStyle": "helmet",
+        "helmColor": "#6a6a7a",
+        "tassel": "#5a8ac8",
+        "beard": "none",
+        "body": "#3a6a8a",
+        "trim": "#c8c0a0",
+        "weapon": "stones",
+        "face": "oval",
+        "eyes": "sharp"
+      }
+    },
+    "aliases": [
+      {
+        "id": "zhangqing_foe",
+        "name": "Zhang Qing"
+      }
+    ],
+    "reference": "art/zhangqing-classic-v1/zhangqing-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#e8b48a\",\"hairStyle\":\"helmet\",\"helmColor\":\"#6a6a7a\",\"tassel\":\"#5a8ac8\",\"beard\":\"none\",\"body\":\"#3a6a8a\",\"trim\":\"#c8c0a0\",\"weapon\":\"stones\",\"face\":\"oval\",\"eyes\":\"sharp\"}. Hold a small throwing stone in one hand in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-zhangqing_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/zhangqing-classic-v1/zhangqing-front.png"
+    ]
+  },
+  {
+    "id": "gongwang_foe",
+    "name": "Gong Wang",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "helmet",
+        "helmColor": "#5a5a3a",
+        "beard": "short",
+        "body": "#5a5a3a",
+        "trim": "#c8b890",
+        "weapon": "spear",
+        "mark": "tattooFace",
+        "face": "square"
+      }
+    },
+    "aliases": [
+      {
+        "id": "gongwang_foe",
+        "name": "Gong Wang"
+      }
+    ],
+    "reference": "art/gongwang-classic-v1/gongwang-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"helmet\",\"helmColor\":\"#5a5a3a\",\"beard\":\"short\",\"body\":\"#5a5a3a\",\"trim\":\"#c8b890\",\"weapon\":\"spear\",\"mark\":\"tattooFace\",\"face\":\"square\"}. Hold a long wood-shafted spear in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-gongwang_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/gongwang-classic-v1/gongwang-front.png"
+    ]
+  },
+  {
+    "id": "dingdesun_foe",
+    "name": "Ding Desun",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "helmet",
+        "helmColor": "#3a5a3a",
+        "beard": "stubble",
+        "body": "#3a5a3a",
+        "trim": "#c8b890",
+        "weapon": "fork",
+        "mark": "scar",
+        "face": "square"
+      }
+    },
+    "aliases": [
+      {
+        "id": "dingdesun_foe",
+        "name": "Ding Desun"
+      }
+    ],
+    "reference": "art/dingdesun-classic-v1/dingdesun-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"helmet\",\"helmColor\":\"#3a5a3a\",\"beard\":\"stubble\",\"body\":\"#3a5a3a\",\"trim\":\"#c8b890\",\"weapon\":\"fork\",\"mark\":\"scar\",\"face\":\"square\"}. Hold a long, three-pronged hunting fork in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-dingdesun_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/dingdesun-classic-v1/dingdesun-front.png"
+    ]
+  },
+  {
+    "id": "liao_rider",
+    "name": "Liao Rider",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#e0b090",
+        "hairStyle": "helmet",
+        "helmColor": "#4a4a52",
+        "tassel": "#2a6a8a",
+        "body": "#2a5a7a",
+        "trim": "#e8e0c0",
+        "weapon": "spear"
+      }
+    },
+    "aliases": [
+      {
+        "id": "liao_rider",
+        "name": "Liao Rider"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#e0b090\",\"hairStyle\":\"helmet\",\"helmColor\":\"#4a4a52\",\"tassel\":\"#2a6a8a\",\"body\":\"#2a5a7a\",\"trim\":\"#e8e0c0\",\"weapon\":\"spear\"}. Hold a long wood-shafted spear in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-liao_rider-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "liao_archer",
+    "name": "Liao Horse-Archer",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#e0b090",
+        "hairStyle": "helmet",
+        "helmColor": "#4a4a52",
+        "tassel": "#2a6a8a",
+        "body": "#2a5a7a",
+        "trim": "#e8e0c0",
+        "weapon": "bow"
+      }
+    },
+    "aliases": [
+      {
+        "id": "liao_archer",
+        "name": "Liao Horse-Archer"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#e0b090\",\"hairStyle\":\"helmet\",\"helmColor\":\"#4a4a52\",\"tassel\":\"#2a6a8a\",\"body\":\"#2a5a7a\",\"trim\":\"#e8e0c0\",\"weapon\":\"bow\"}. Hold a traditional recurved bow held with an arrow in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-liao_archer-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "aliqi_foe",
+    "name": "Ali Qi",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#e0b090",
+        "hairStyle": "helmet",
+        "helmColor": "#d8b040",
+        "tassel": "#2a6a8a",
+        "body": "#7a2a2a",
+        "trim": "#e8e0c0",
+        "weapon": "spear"
+      }
+    },
+    "aliases": [
+      {
+        "id": "aliqi_foe",
+        "name": "Ali Qi"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#e0b090\",\"hairStyle\":\"helmet\",\"helmColor\":\"#d8b040\",\"tassel\":\"#2a6a8a\",\"body\":\"#7a2a2a\",\"trim\":\"#e8e0c0\",\"weapon\":\"spear\"}. Hold a long wood-shafted spear in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-aliqi_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "qiao_foe",
+    "name": "Qiao Daoqing",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#e8c0a0",
+        "hairStyle": "daoist",
+        "beard": "long",
+        "beardColor": "#2a2a2a",
+        "body": "#3a2a4a",
+        "trim": "#c8302a",
+        "weapon": "sword",
+        "face": "long",
+        "eyes": "sharp"
+      }
+    },
+    "aliases": [
+      {
+        "id": "qiao_foe",
+        "name": "Qiao Daoqing"
+      }
+    ],
+    "reference": "art/npc-qiaodaoqing-classic-v1/qiaodaoqing-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#e8c0a0\",\"hairStyle\":\"daoist\",\"beard\":\"long\",\"beardColor\":\"#2a2a2a\",\"body\":\"#3a2a4a\",\"trim\":\"#c8302a\",\"weapon\":\"sword\",\"face\":\"long\",\"eyes\":\"sharp\"}. Hold one straight jian sword in a combat-ready position.",
+    "background": "temple",
+    "pose": "screen-left",
+    "filename": "en-qiao_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-qiaodaoqing-classic-v1/qiaodaoqing-front.png"
+    ]
+  },
+  {
+    "id": "paper_soldier",
+    "name": "Paper Soldier",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#f0f0e8",
+        "hairStyle": "helmet",
+        "helmColor": "#e8e8e0",
+        "tassel": "#c8302a",
+        "body": "#f0ece0",
+        "trim": "#c8302a",
+        "weapon": "spear"
+      }
+    },
+    "aliases": [
+      {
+        "id": "paper_soldier",
+        "name": "Paper Soldier"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#f0f0e8\",\"hairStyle\":\"helmet\",\"helmColor\":\"#e8e8e0\",\"tassel\":\"#c8302a\",\"body\":\"#f0ece0\",\"trim\":\"#c8302a\",\"weapon\":\"spear\"}. Hold a long wood-shafted spear in a combat-ready position.",
+    "background": "temple",
+    "pose": "screen-left",
+    "filename": "en-paper_soldier-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "south_spear",
+    "name": "Southern Spearman",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "helmet",
+        "helmColor": "#5a5a62",
+        "tassel": "#e8c840",
+        "body": "#5a3a6a",
+        "trim": "#e8c860",
+        "weapon": "spear"
+      }
+    },
+    "aliases": [
+      {
+        "id": "south_spear",
+        "name": "Southern Spearman"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"helmet\",\"helmColor\":\"#5a5a62\",\"tassel\":\"#e8c840\",\"body\":\"#5a3a6a\",\"trim\":\"#e8c860\",\"weapon\":\"spear\"}. Hold a long wood-shafted spear in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-south_spear-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "south_archer",
+    "name": "Southern Archer",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "helmet",
+        "helmColor": "#5a5a62",
+        "tassel": "#e8c840",
+        "body": "#5a3a6a",
+        "trim": "#e8c860",
+        "weapon": "bow"
+      }
+    },
+    "aliases": [
+      {
+        "id": "south_archer",
+        "name": "Southern Archer"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"helmet\",\"helmColor\":\"#5a5a62\",\"tassel\":\"#e8c840\",\"body\":\"#5a3a6a\",\"trim\":\"#e8c860\",\"weapon\":\"bow\"}. Hold a traditional recurved bow held with an arrow in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-south_archer-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  },
+  {
+    "id": "fangmao_foe",
+    "name": "Fang Mao",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#e8c0a0",
+        "hairStyle": "helmet",
+        "helmColor": "#d8b040",
+        "tassel": "#c8302a",
+        "body": "#7a2a2a",
+        "trim": "#e8c860",
+        "weapon": "spear",
+        "face": "round"
+      }
+    },
+    "aliases": [
+      {
+        "id": "fangmao_foe",
+        "name": "Fang Mao"
+      }
+    ],
+    "reference": "art/npc-fangmao-classic-v1/fangmao-front.png",
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#e8c0a0\",\"hairStyle\":\"helmet\",\"helmColor\":\"#d8b040\",\"tassel\":\"#c8302a\",\"body\":\"#7a2a2a\",\"trim\":\"#e8c860\",\"weapon\":\"spear\",\"face\":\"round\"}. Hold a long wood-shafted spear in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-fangmao_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png",
+      "art/npc-fangmao-classic-v1/fangmao-front.png"
+    ]
+  },
+  {
+    "id": "pangwanchun_foe",
+    "name": "Pang Wanchun",
+    "category": "enemy",
+    "sprite": {
+      "kind": "human",
+      "look": {
+        "skin": "#c8905e",
+        "hairStyle": "helmet",
+        "helmColor": "#5a5a62",
+        "tassel": "#e8c840",
+        "body": "#2a5a3a",
+        "trim": "#e8c860",
+        "weapon": "bow"
+      }
+    },
+    "aliases": [
+      {
+        "id": "pangwanchun_foe",
+        "name": "Pang Wanchun"
+      }
+    ],
+    "reference": null,
+    "description": "Northern Song Chinese combatant. Game appearance {\"skin\":\"#c8905e\",\"hairStyle\":\"helmet\",\"helmColor\":\"#5a5a62\",\"tassel\":\"#e8c840\",\"body\":\"#2a5a3a\",\"trim\":\"#e8c860\",\"weapon\":\"bow\"}. Hold a traditional recurved bow held with an arrow in a combat-ready position.",
+    "background": "plains",
+    "pose": "screen-left",
+    "filename": "en-pangwanchun_foe-battle.png",
+    "references": [
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ]
+  }
+]

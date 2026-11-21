@@ -1,0 +1,17 @@
+Use case: stylized-concept. Asset: Water Margin Classic RPG static standing sprite turnaround.
+
+Draw Child, a Northern Song Chinese town or garrison character. Build, hairstyle and carried equipment: short, topknot.
+
+Image 1 supplies this character’s face, age, hair, clothing and colors. Use its normal expression for the standing sprite.
+
+Game costume and appearance reference: WM.npc('child', 'Child', { skin: SK.light, hairStyle: 'topknot', body: '#c85a4a', trim: '#f0e0c0', build: 'small' });
+
+Image 2 is the approved Song Jiang Original Classic pixel rendering. Image 3 is its actual packed front frame for adult head, torso and leg proportions. Use these for style and scale only. Keep this character’s own identity and posture.
+
+Exactly three distinct full-body figures in a single horizontal row, clearly separated: straight FRONT, strict screen-LEFT profile with one eye, and straight BACK. All have the same costume, figure scale and foot baseline. All stand still. Keep listed carried equipment on a consistent anatomical side and leave the full item visible.
+
+Crisp irregular pixel clusters, dark hand-placed outlines, readable features, muted garment tones. Preserve the original Classic head size and substantial torso and legs. True transparent RGBA with alpha zero outside all silhouettes and between views. No floor, shadow, haze, glow, scene, labels, stamps, extra figures, clipped anatomy or motion.
+
+Target packed character height 170 within a 192×256 frame. This is a three-view standing turnaround.
+
+Image references in order: assets/portraits/child-expressions.png; art/songjiang-style-variations-v8/variant-a-original.png; art/classic-batch-remaining-npcs-v1/songjiang-neutral.png.

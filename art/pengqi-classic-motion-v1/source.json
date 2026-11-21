@@ -1,0 +1,47 @@
+{
+  "character": "pengqi",
+  "approved": "../pengqi-classic-v1",
+  "native": {
+    "front": {
+      "source": "../pengqi-classic-v1/pengqi-original.png",
+      "bounds": {
+        "left": 294,
+        "top": 67,
+        "width": 310,
+        "height": 768
+      }
+    },
+    "left": {
+      "source": "../pengqi-classic-v1/pengqi-original.png",
+      "bounds": {
+        "left": 776,
+        "top": 67,
+        "width": 268,
+        "height": 768
+      }
+    },
+    "back": {
+      "source": "../pengqi-classic-v1/pengqi-original.png",
+      "bounds": {
+        "left": 1161,
+        "top": 76,
+        "width": 323,
+        "height": 758
+      }
+    }
+  },
+  "frozenNeutrals": {
+    "front": {
+      "file": "../pengqi-classic-v1/pengqi-front.png",
+      "sha256": "24d5321d0c9525ef8c73087ebc1b7bb56d0374a17645345c7e232545a48fa025"
+    },
+    "left": {
+      "file": "../pengqi-classic-v1/pengqi-left.png",
+      "sha256": "553d71e5432a3bf9d57511fc2da91e22a7fe7fc506d66a3c6e729b193a6f4a35"
+    },
+    "back": {
+      "file": "../pengqi-classic-v1/pengqi-back.png",
+      "sha256": "6b96ddb89d109b86fd358f10a69126f99e52738a86dbdf41dd107618f9b96d20"
+    }
+  }
+}

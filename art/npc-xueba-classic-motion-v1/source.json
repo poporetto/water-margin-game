@@ -1,0 +1,41 @@
+{
+  "character": "npc-xueba",
+  "standingPrefix": "xueba",
+  "approved": "../npc-xueba-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-xueba-classic-v1/xueba-original.png",
+      "bounds": {
+        "left": 87,
+        "top": 42,
+        "width": 377,
+        "height": 1016
+      }
+    },
+    "left": {
+      "source": "../npc-xueba-classic-v1/xueba-original.png",
+      "bounds": {
+        "left": 575,
+        "top": 42,
+        "width": 313,
+        "height": 1016
+      }
+    },
+    "back": {
+      "source": "../npc-xueba-classic-v1/xueba-original.png",
+      "bounds": {
+        "left": 983,
+        "top": 42,
+        "width": 376,
+        "height": 1016
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "377966691091b546359f47d336a13a2876a871907635a9839901b06f28737831",
+    "left": "ea0515ff91589c7aae9005c3e609c5c757236db890a413b9f2b416387892a85c",
+    "back": "ecb63e2817ce300b607413060a4525df0c0f5d80d158766d9505413a7a259af4"
+  },
+  "standingSheetSHA256": "2eded842b2dac19f57223e8b6b523ebf50daf7b28c4bf0ba42b3250b2becf4ff",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/xueba-expressions.png"
+}

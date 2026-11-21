@@ -1,0 +1,21 @@
+{
+  "method": "One uniform whole-strip export scale, no head/geometry edits",
+  "originalScale": 0.32345013477088946,
+  "multiplier": 1.05,
+  "selectedScale": 0.33962264150943394,
+  "nativeLandmarksApproximate": {
+    "v1": {
+      "beltCenterY": 500,
+      "bootBaselineY": 825,
+      "beltToGround": 325,
+      "shoulderAttachmentSpan": 250
+    },
+    "v2": {
+      "beltCenterY": 475,
+      "bootBaselineY": 795,
+      "beltToGround": 320,
+      "shoulderAttachmentSpan": 237
+    }
+  },
+  "rationale": "Restore shoulder/torso mass and leg stature; max sleeve/hand spread changes with arm placement and is not body calibration anchor."
+}

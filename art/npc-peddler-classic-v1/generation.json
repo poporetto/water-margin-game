@@ -1,0 +1,24 @@
+{
+  "character": "npc-peddler",
+  "name": "Wine Peddler",
+  "method": "built-in imagegen whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "promptSha256": "816a6d13ad5fefb2fdaafaf43b144068e3fa8e196a38fca08788a83b7e360a8d",
+  "nativeSource": "peddler-original.png",
+  "nativeSha256": "f4c969e4aae5705f0d4745156b53a238a34e3a00258d1b89963cdb08f0aaf532",
+  "portraitReference": "assets/portraits/peddler-expressions.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral",
+  "targetHeight": 216,
+  "frame": [
+    192,
+    256
+  ],
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "status": "packed-review-ready; root visual/source/game checks passed",
+  "review": "Standing candidate only; no walking or production installation."
+}

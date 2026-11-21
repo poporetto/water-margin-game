@@ -1,0 +1,42 @@
+{
+  "character": "sunerniang",
+  "standingPrefix": "sunerniang",
+  "approved": "../../../sunerniang-classic-v2",
+  "native": {
+    "front": {
+      "source": "../../../sunerniang-classic-v2/sunerniang-original.png",
+      "bounds": {
+        "left": 294,
+        "top": 65,
+        "width": 294,
+        "height": 781
+      }
+    },
+    "left": {
+      "source": "../../../sunerniang-classic-v2/sunerniang-original.png",
+      "bounds": {
+        "left": 733,
+        "top": 65,
+        "width": 266,
+        "height": 781
+      }
+    },
+    "back": {
+      "source": "../../../sunerniang-classic-v2/sunerniang-original.png",
+      "bounds": {
+        "left": 1176,
+        "top": 65,
+        "width": 293,
+        "height": 781
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "b8a9348e2f8c79195549f35a6a084a2c3b3e28e0f0642ba844a30721e52abab4",
+    "left": "e3eae12c64463528c82254b6303efc470d02347091994406d78ed8c75c49aa99",
+    "back": "35e685c433d39b25910818b41af50c22e5639a53d0342847b05d152902c70b47"
+  },
+  "standingSheetSHA256": "072b4de19361468d5e0468129a5e8c8e88b080ac9884c99af7f3e480ecf6bd54",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

@@ -1,0 +1,34 @@
+{
+  "method": "FFmpeg RGBA decoding; visible frame tuples checked against directional native source",
+  "records": [
+    {
+      "id": "npc-oldjin",
+      "sourceSha256": "fe159c47713d3043eac65cd0c6c8038bd74e3338f4d911126893619ab0b98b50",
+      "prompt": "prompt-v2-alpha.txt",
+      "promptSha256": "a96e1283914940a30f7ba2afc0e45b51096c175bac104bca907d000fcaf6f09e",
+      "frames": [
+        {
+          "direction": "front",
+          "sha256": "2f3e059a66f7d41e6c96ee9cbbbb1e5a623f8fdb081ba5abd6169392aaa828df",
+          "nativeSource": "oldjin-original.png",
+          "nativeSHA256": "fe159c47713d3043eac65cd0c6c8038bd74e3338f4d911126893619ab0b98b50",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "left",
+          "sha256": "c8cd5612c71ae2d83cd5e0b9eda2af8b8ba680724f3bc8a216b228470924e0c2",
+          "nativeSource": "oldjin-original.png",
+          "nativeSHA256": "fe159c47713d3043eac65cd0c6c8038bd74e3338f4d911126893619ab0b98b50",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "back",
+          "sha256": "5ce1336363811136295e96acbdde550ade9a6dd74ce8c3a6ff23d7cd364d723d",
+          "nativeSource": "oldjin-original.png",
+          "nativeSHA256": "fe159c47713d3043eac65cd0c6c8038bd74e3338f4d911126893619ab0b98b50",
+          "allVisibleRGBAFromNative": true
+        }
+      ]
+    }
+  ]
+}

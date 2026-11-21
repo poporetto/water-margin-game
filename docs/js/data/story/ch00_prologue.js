@@ -33,8 +33,8 @@
   WM.defMap('longhu', {
     name: 'Shangqing Temple, Dragon-Tiger Mountain', theme: 'summer', music: 'palace', rows: g.rows(), spawn: [15, 27],
     buildingArt: [
-      { x: hall.x - 6, y: hall.y - 3, w: 12, h: 4, sheet: 'shangqingHall' },
-      { x: demon.x - 1, y: demon.y - 3, w: 3, h: 4, sheet: 'subduedDemonsHall', openFlag: 'pro_tour' }
+      { x: hall.x - 6, y: hall.y - 4, w: 12, h: 5, roofOverhang: 1, sheet: 'shangqingHall' },
+      { x: demon.x - 1.5, y: demon.y - 3, w: 4, h: 4, sheet: 'subduedDemonsHall', openFlag: 'pro_tour' }
     ],
     exits: [WM.toWorld('longhu', 15, 29, 2, 1), { x: 2, y: 0, w: 2, h: 1, to: 'longhu_path', tx: 11, ty: 38, dir: 'up' }]
   });

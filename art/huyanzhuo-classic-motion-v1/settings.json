@@ -1,0 +1,19 @@
+{
+  "front": {
+    "sources": {
+      "2": "front-poseb-cape-raw.png"
+    },
+    "singleSources": [
+      2
+    ]
+  },
+  "left": {
+    "sources": {
+      "2": "left-phase-raw.png"
+    },
+    "dx": {
+      "2": 4
+    },
+    "anchorNote": "Stable face registration requested +8; cape overflow extends3px outside192 cell. Applied +4 (4px natural horizontal offset) keeps original source RGBA and body scale with1px clear margin."
+  }
+}

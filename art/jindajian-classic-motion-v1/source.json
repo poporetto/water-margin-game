@@ -1,0 +1,33 @@
+{
+  "character": "jindajian",
+  "approved": "../jindajian-classic-v1",
+  "native": {
+    "front": {
+      "source": "../jindajian-classic-v1/jindajian-original.png",
+      "bounds": {
+        "left": 285,
+        "top": 85,
+        "width": 336,
+        "height": 749
+      }
+    },
+    "left": {
+      "source": "../jindajian-classic-v1/jindajian-original.png",
+      "bounds": {
+        "left": 781,
+        "top": 85,
+        "width": 244,
+        "height": 749
+      }
+    },
+    "back": {
+      "source": "../jindajian-classic-v1/jindajian-original.png",
+      "bounds": {
+        "left": 1153,
+        "top": 85,
+        "width": 336,
+        "height": 749
+      }
+    }
+  }
+}

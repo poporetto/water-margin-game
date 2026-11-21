@@ -1,0 +1,33 @@
+{
+  "character": "leiheng",
+  "approved": "../leiheng-classic-v1",
+  "native": {
+    "front": {
+      "source": "../leiheng-classic-v1/leiheng-original.png",
+      "bounds": {
+        "left": 213,
+        "top": 85,
+        "width": 442,
+        "height": 742
+      }
+    },
+    "left": {
+      "source": "../leiheng-classic-v1/leiheng-original.png",
+      "bounds": {
+        "left": 753,
+        "top": 85,
+        "width": 282,
+        "height": 742
+      }
+    },
+    "back": {
+      "source": "../leiheng-classic-v1/leiheng-original.png",
+      "bounds": {
+        "left": 1117,
+        "top": 85,
+        "width": 440,
+        "height": 742
+      }
+    }
+  }
+}

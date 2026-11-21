@@ -1,0 +1,55 @@
+{
+  "id": "npc-smith",
+  "name": "Blacksmith",
+  "nativeSource": "smith-original.png",
+  "nativeSha256": "b2e52a82d36a0785d7f1514a6c88dbe58cf63f0e162b52d9714a3e68fd2c260c",
+  "promptSha256": "19c13e9bdde87eb7850719fc7dd775639f78e7c4c4b3ea553de7be170663754e",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "smith-front.png",
+      "sha256": "ceefcfd5f01945c6a452da041aa665ae778be6151ffb3739b8d1fbc623eaa0c5",
+      "bounds": [
+        42,
+        30,
+        148,
+        254
+      ],
+      "visiblePixels": 15497
+    },
+    {
+      "facing": "left",
+      "file": "smith-left.png",
+      "sha256": "db1e2717971a6ea08e8ccc8302fe42dde7c9a01801fd9f12ce29c7a682b11123",
+      "bounds": [
+        60,
+        29,
+        130,
+        254
+      ],
+      "visiblePixels": 11225
+    },
+    {
+      "facing": "back",
+      "file": "smith-back.png",
+      "sha256": "91736858d51b050c25737e27cc48271f7878a17405587dc26bfbc3827e90a617",
+      "bounds": [
+        42,
+        29,
+        148,
+        254
+      ],
+      "visiblePixels": 15387
+    }
+  ],
+  "sheetSha256": "4a7db95d7f88a53b09b7ef7e69c59b30f1c77040aaf1c952a30c631ecfd3392f",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

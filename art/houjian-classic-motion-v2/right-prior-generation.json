@@ -1,0 +1,12 @@
+{
+  "tool": "image_gen__imagegen",
+  "selectedPrompt": "right-prompt.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-2e24091a-8e29-4830-adc7-a94ea273d243.png",
+  "nativeFile": "right-raw.png",
+  "nativeSha256": "69ed380c42a68a187ec4cc4b077dcc04f3e0abfee1b14abb25e07bfae988cb80",
+  "referenceRoles": {
+    "approvedNative": "../houjian-classic-v1/houjian-original.png",
+    "directionalCanvas": "right-edit.png",
+    "poseOnlyGuide": "../oupeng-classic-motion-v1/right-pose-guide.png"
+  }
+}

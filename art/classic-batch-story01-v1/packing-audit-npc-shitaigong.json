@@ -1,0 +1,34 @@
+{
+  "method": "One nearest-neighbour reduction from directional native PNG, RGBA byte-copy packing, no quantization",
+  "records": [
+    {
+      "id": "npc-shitaigong",
+      "sourceSha256": "f6687084f66e2b64a3e1cf0573ba74710b779adbc69f6c4bf11a324e45ad3e34",
+      "prompt": "prompt-v1.txt",
+      "promptSha256": "e04636b5ab286f4b48c3b370602664c50d4f60a94554dbd42fa5813318f950da",
+      "frames": [
+        {
+          "direction": "front",
+          "sha256": "190f17808789122788f2df6ab5c1cb54909818563be781cb8e758e9fd3d16b85",
+          "nativeSource": "npc-shitaigong-original.png",
+          "nativeSHA256": "f6687084f66e2b64a3e1cf0573ba74710b779adbc69f6c4bf11a324e45ad3e34",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "left",
+          "sha256": "d37f1c60501fcd843df2db096a48f384434a555907f27a1095384b01e495acae",
+          "nativeSource": "npc-shitaigong-original.png",
+          "nativeSHA256": "f6687084f66e2b64a3e1cf0573ba74710b779adbc69f6c4bf11a324e45ad3e34",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "back",
+          "sha256": "6c41628320f1526a431fca2b68f7eff85d8889b577d4ace272f0c6f6c35341e7",
+          "nativeSource": "npc-shitaigong-original.png",
+          "nativeSHA256": "f6687084f66e2b64a3e1cf0573ba74710b779adbc69f6c4bf11a324e45ad3e34",
+          "allVisibleRGBAFromNative": true
+        }
+      ]
+    }
+  ]
+}

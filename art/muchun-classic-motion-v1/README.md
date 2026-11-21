@@ -1,0 +1,3 @@
+# Mu Chun Classic walking candidate
+
+Four native three-figure strips authored with built-in image generation from approved standing. Front strip was revised as a whole strip to restore true transparency; initial raw is retained. Front stride native export is 96% to match exact standing face width. User-authorized colour adjustment derives from pre-colour direct-native frames and preserves alpha, invisible RGB, and source CIELAB L* <= 8 pixels. Right strip independently authored. Front, left, back neutral exports exactly match approved standing. Twelve 192 × 256 frames packed losslessly at 8× art scale. See `generation.json`, `frames.json`, `validation.json`, `colour-correction.json`.

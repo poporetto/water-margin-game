@@ -1,0 +1,33 @@
+{
+  "character": "zhangshun",
+  "approved": "../zhangshun-classic-v1",
+  "native": {
+    "front": {
+      "source": "../zhangshun-classic-v1/zhangshun-original.png",
+      "bounds": {
+        "left": 250,
+        "top": 68,
+        "width": 360,
+        "height": 779
+      }
+    },
+    "left": {
+      "source": "../zhangshun-classic-v1/zhangshun-original.png",
+      "bounds": {
+        "left": 737,
+        "top": 61,
+        "width": 310,
+        "height": 786
+      }
+    },
+    "back": {
+      "source": "../zhangshun-classic-v1/zhangshun-original.png",
+      "bounds": {
+        "left": 1168,
+        "top": 68,
+        "width": 355,
+        "height": 779
+      }
+    }
+  }
+}

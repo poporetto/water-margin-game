@@ -1,0 +1,32 @@
+{
+  "character": "shiqian",
+  "method": "built-in imagegen whole full-body frame correction",
+  "raw": "right-A-head-wrap-single-raw.png",
+  "prompt": "right-A-head-wrap-prompt.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-6e6f9dbb-278c-45f8-8e64-b89b1b948ea5.png",
+  "sha256": "3e9054550d47bfab7ab42afd7167e46739b5aca105ca63463c86174ada6ec5cb",
+  "status": "selected-whole-frame",
+  "noHeadSplice": true,
+  "normalization": {
+    "method": "one uniform full-body native resolution calibration, nearest neighbour",
+    "scale": 0.5898778359511344,
+    "sourceBounds": {
+      "left": 310,
+      "top": 65,
+      "width": 718,
+      "height": 1146
+    },
+    "targetBounds": {
+      "left": 135,
+      "top": 43,
+      "width": 424,
+      "height": 676
+    },
+    "originalFrameBounds": {
+      "left": 833,
+      "top": 43,
+      "width": 415,
+      "height": 676
+    }
+  }
+}

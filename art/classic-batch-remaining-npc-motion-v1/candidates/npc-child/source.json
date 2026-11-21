@@ -1,0 +1,44 @@
+{
+  "character": "npc-child",
+  "standingPrefix": "child",
+  "approved": "../../../npc-child-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-child-classic-v1/child-original.png",
+      "bounds": {
+        "left": 53,
+        "top": 304,
+        "width": 293,
+        "height": 825
+      }
+    },
+    "left": {
+      "source": "../../../npc-child-classic-v1/child-original.png",
+      "bounds": {
+        "left": 404,
+        "top": 304,
+        "width": 254,
+        "height": 826
+      }
+    },
+    "back": {
+      "source": "../../../npc-child-classic-v1/child-original.png",
+      "bounds": {
+        "left": 734,
+        "top": 304,
+        "width": 299,
+        "height": 825
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "d3fa900917082bcb2c07519efdb3566e750f49f6ecb1a672c38e8f2a30b3e17e",
+    "left": "78f9784761bc918dfb354ec2ee3d521842d904139cf3ee260b08d899719fcc49",
+    "back": "bdd010c6b4cbdde31c58039601601aac66b38f9856598595d8b858f3b9fbab75"
+  },
+  "standingSheetSHA256": "92ae727a155d6e89be73fb55282f308c1a1d28802bd44d444d409ade035bdc27",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-repair-original.png"
+  }
+}

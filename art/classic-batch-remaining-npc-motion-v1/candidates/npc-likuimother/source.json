@@ -1,0 +1,45 @@
+{
+  "character": "npc-likuimother",
+  "standingPrefix": "likuimother",
+  "approved": "../../../npc-likuimother-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-likuimother-classic-v1/likuimother-original.png",
+      "bounds": {
+        "left": 185,
+        "top": 81,
+        "width": 355,
+        "height": 776
+      }
+    },
+    "left": {
+      "source": "../../../npc-likuimother-classic-v1/likuimother-original.png",
+      "bounds": {
+        "left": 695,
+        "top": 81,
+        "width": 301,
+        "height": 776
+      }
+    },
+    "back": {
+      "source": "../../../npc-likuimother-classic-v1/likuimother-original.png",
+      "bounds": {
+        "left": 1175,
+        "top": 81,
+        "width": 345,
+        "height": 776
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "b0682565f45250d022393cca7e2100e23ebbdc9af2da4d4a6e75dbd12bf275e4",
+    "left": "3676297af0ffaed650bc0ff5caf38c8b7daf5c0325e5d42aa627022f22b1334f",
+    "back": "7143acdd93a6292a211010d929b0f6ef5d31056c4e39b44d8cc2e2e0f5ebcbe4"
+  },
+  "standingSheetSHA256": "6afb9f69b4ce84e11edf4351ac8967486b4fa97c078256543a61572e29d0981e",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-repair-original.png",
+    "back": "back-repair-original.png"
+  }
+}

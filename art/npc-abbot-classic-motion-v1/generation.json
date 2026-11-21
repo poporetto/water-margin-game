@@ -1,0 +1,47 @@
+{
+  "character": "npc-abbot",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-abbot-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "24cf01caf658d7ce96aa35ed370302eab7d97e71a0c361c07fb2bd6436d07d36"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "805178a923aa8bce6129b72b9ad595e6f15ea86def7801d77a3b5051d3ee0514"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "70ec53b07c749505babb2419f27ab8a594a1b5c670dbb34e9231f1607bf671d4"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "0c6e8fe67e02e4f978da13bcf414f38e8fff66d550d1d047cc4aa195a7ab3e61"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-abbot-walking.png",
+    "sha256": "652fd23853fa232d7c7d02e8f4747a4d28061e4c618c2b24329d8b9fc907eaf6"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-abbot-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false
+}

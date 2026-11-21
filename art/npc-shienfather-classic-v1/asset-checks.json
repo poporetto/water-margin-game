@@ -1,0 +1,55 @@
+{
+  "id": "npc-shienfather",
+  "name": "Old Warden Shi",
+  "nativeSource": "shienfather-original.png",
+  "nativeSha256": "eb2694e0008266533d424cdb4567ade3fa8e4de15682582c9a6839bfb4e7d634",
+  "promptSha256": "6faf5b2ddfa23b83f69f418cfa094c990a5d44ed20222b78267844f0c6b92ede",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "shienfather-front.png",
+      "sha256": "7b0cb4a99dd7acbc2a2a9040a6cbee19a62f32199841493d1ed4377f7afe0c95",
+      "bounds": [
+        53,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 12672
+    },
+    {
+      "facing": "left",
+      "file": "shienfather-left.png",
+      "sha256": "b6ac61c483112cc7dfe311008d2c09d71fd705612721e154093ffd815491b3bb",
+      "bounds": [
+        64,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 9353
+    },
+    {
+      "facing": "back",
+      "file": "shienfather-back.png",
+      "sha256": "6a70981a8ef1deb99675fdc0b0eed255c58aa9b0f091495fff3b6a5f589db8e4",
+      "bounds": [
+        53,
+        40,
+        137,
+        254
+      ],
+      "visiblePixels": 12493
+    }
+  ],
+  "sheetSha256": "842b0de07db65f97a305c6e3f36b9a519f9767af4ec132c98d44b3aace2b7368",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

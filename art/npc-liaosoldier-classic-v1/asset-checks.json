@@ -1,0 +1,55 @@
+{
+  "id": "npc-liaosoldier",
+  "name": "Liao Rider",
+  "nativeSource": "liaosoldier-original.png",
+  "nativeSha256": "ba2be287ef47aadb1017bef9c3504aaf483e6127a897bf928821a410a94e6315",
+  "promptSha256": "79858ee088d054427006b07ba4925c12289bd54ed4992fe38919d541edd162c0",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "liaosoldier-front.png",
+      "sha256": "da7d7c120c13bad752307a03151745a03ecdd2db0f799eb994937e49ee38f843",
+      "bounds": [
+        54,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 12211
+    },
+    {
+      "facing": "left",
+      "file": "liaosoldier-left.png",
+      "sha256": "ebd37367a1f1f50638629ea54084e083d55059b855c8d1b6fa8893fea5fa72fc",
+      "bounds": [
+        65,
+        40,
+        126,
+        254
+      ],
+      "visiblePixels": 9494
+    },
+    {
+      "facing": "back",
+      "file": "liaosoldier-back.png",
+      "sha256": "ae9d139a0e566e30896788ed8de64e63d15729bf6d52e33cb9824d00bb4a0500",
+      "bounds": [
+        54,
+        40,
+        136,
+        254
+      ],
+      "visiblePixels": 12112
+    }
+  ],
+  "sheetSha256": "3af56ee6612de1eba5d65330272b29532e2bee3b20c34a2bf0db8cf439d41e9a",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

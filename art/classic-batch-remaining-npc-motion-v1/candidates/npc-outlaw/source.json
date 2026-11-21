@@ -1,0 +1,42 @@
+{
+  "character": "npc-outlaw",
+  "standingPrefix": "outlaw",
+  "approved": "../../../npc-outlaw-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-outlaw-classic-v1/outlaw-original.png",
+      "bounds": {
+        "left": 130,
+        "top": 109,
+        "width": 344,
+        "height": 860
+      }
+    },
+    "left": {
+      "source": "../../../npc-outlaw-classic-v1/outlaw-original.png",
+      "bounds": {
+        "left": 601,
+        "top": 109,
+        "width": 275,
+        "height": 860
+      }
+    },
+    "back": {
+      "source": "../../../npc-outlaw-classic-v1/outlaw-original.png",
+      "bounds": {
+        "left": 987,
+        "top": 106,
+        "width": 332,
+        "height": 861
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "4bbf117025035adcfe9c83eb2cbc3898be1a73f645e11d1bea87b9180a6ece02",
+    "left": "e9e6c2cd5fa9aa009d4454d70955520fd657a46dc13635df6f21ecf9299b7990",
+    "back": "1e23436b3398ebec1e156ece99e1f13fdbf87085c63c15085b3bb75e6fb1a52a"
+  },
+  "standingSheetSHA256": "49359fae1e5dc9cb10d8dd8b520cf92e73598dba437b2bf7333a1620e20575ac",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

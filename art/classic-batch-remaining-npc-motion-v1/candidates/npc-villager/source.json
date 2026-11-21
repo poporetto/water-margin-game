@@ -1,0 +1,40 @@
+{
+  "character": "npc-villager",
+  "standingPrefix": "villager",
+  "approved": "../../../npc-villager-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-villager-classic-v1/villager-original.png",
+      "bounds": {
+        "left": 114,
+        "top": 50,
+        "width": 387,
+        "height": 924
+      }
+    },
+    "left": {
+      "source": "../../../npc-villager-classic-v1/villager-original.png",
+      "bounds": {
+        "left": 612,
+        "top": 50,
+        "width": 321,
+        "height": 924
+      }
+    },
+    "back": {
+      "source": "../../../npc-villager-classic-v1/villager-original.png",
+      "bounds": {
+        "left": 1038,
+        "top": 50,
+        "width": 381,
+        "height": 924
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "2cb5c0c7a29ebe8c52e7a614295a1c300c2e6e6dec3eb6e552bd5e3b3389ded3",
+    "left": "8d3e996f2bee7e8c2359e1a766055b0b9c54934d34b711713b3faee13568e9e9",
+    "back": "483d879e5f584867818e11d24098bd5248390c1e6be1cd2fe12e11d98fa43359"
+  },
+  "standingSheetSHA256": "36f54f9ef7f5a7bb182392c5f7881189804cc35afaeec353aa49fd4a2e892d5d"
+}

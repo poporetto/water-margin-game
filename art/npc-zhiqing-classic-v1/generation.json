@@ -1,0 +1,24 @@
+{
+  "character": "npc-zhiqing",
+  "name": "Abbot Zhiqing",
+  "method": "built-in imagegen whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "promptSha256": "cde72e275e661c3d44109afbd620a359db5bfb88ac5f07503f43b20ae438b89c",
+  "nativeSource": "zhiqing-original.png",
+  "nativeSha256": "db22fb68daea4b875d85c967f9f04f0a7bce2566dca39a1efff4bc84b9847c05",
+  "portraitReference": "assets/portraits/zhiqing-expressions.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral",
+  "targetHeight": 216,
+  "frame": [
+    192,
+    256
+  ],
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "status": "packed-review-ready; root visual/source/game checks passed",
+  "review": "Standing candidate only; no walking or production installation."
+}

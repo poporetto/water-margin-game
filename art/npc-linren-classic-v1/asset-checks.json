@@ -1,0 +1,55 @@
+{
+  "id": "npc-linren",
+  "name": "Lin Ren",
+  "nativeSource": "linren-original.png",
+  "nativeSha256": "6a267edb246d9e41d9749b3150117376a97ad2d0bd9dcf6ea03087057a49192a",
+  "promptSha256": "c639d6ae492ffe86e0923f0c79422ffa99585805b12cf52c10b2b8ab6cb1ee56",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "linren-front.png",
+      "sha256": "386f565da606c4b915612df08915ca461ca8273b0d5b053fbf6ae920d6fb8192",
+      "bounds": [
+        49,
+        39,
+        141,
+        254
+      ],
+      "visiblePixels": 12980
+    },
+    {
+      "facing": "left",
+      "file": "linren-left.png",
+      "sha256": "96d7d4e2d2bab809776cf3653792d950140f5924881c00448b92943f7f662cd7",
+      "bounds": [
+        65,
+        40,
+        125,
+        254
+      ],
+      "visiblePixels": 9704
+    },
+    {
+      "facing": "back",
+      "file": "linren-back.png",
+      "sha256": "4561816afbb8e0e8d2076caac1ce80dff68282de38b9b294575b1379dde56e01",
+      "bounds": [
+        50,
+        40,
+        141,
+        254
+      ],
+      "visiblePixels": 12649
+    }
+  ],
+  "sheetSha256": "8588b2275a5cd67cd67b52db86c4988cc4dcbe16b037617aeb5c0264813c73c5",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "method": "built-in image_gen",
+  "prompt": "prompt-v2.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-60a83970-1a3b-4a91-8100-8fd02381f116.png",
+  "sha256": "d773c5db8558f894c266548d681504dc56f5dc9739978cd0ae42ab86dc053bdb",
+  "inputs": [
+    "../leiheng-classic-v1/leiheng-original.png",
+    "../songjiang-style-variations-v8/variant-a-original.png"
+  ],
+  "change": "Head/cap 12% smaller; body same size"
+}

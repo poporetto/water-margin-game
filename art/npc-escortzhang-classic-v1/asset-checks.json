@@ -1,0 +1,55 @@
+{
+  "id": "npc-escortzhang",
+  "name": "Escort Zhang Qian",
+  "nativeSource": "escortzhang-original.png",
+  "nativeSha256": "e53a09a92ed63e5d6a051c5ca4f36bce17b51e9c3655f3a4dbc7a6e863c30193",
+  "promptSha256": "8d962c261342277fc208d2ecb5cb80f6aa3c246bea4871c53ed5c553b21013e4",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "escortzhang-front.png",
+      "sha256": "ee86720b2ecb2b505dfc521d221c57d36484c9b1bf4850c2911c6ca3720fafc7",
+      "bounds": [
+        54,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 12708
+    },
+    {
+      "facing": "left",
+      "file": "escortzhang-left.png",
+      "sha256": "755bc78b1ce884fe6107342c3f91320ada527876ae4f23e847c46ac4b96d6067",
+      "bounds": [
+        63,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 10733
+    },
+    {
+      "facing": "back",
+      "file": "escortzhang-back.png",
+      "sha256": "e4878bced3357e636d0c5876f8a8ad337bbf14581e3ba09d16c6935ce2403caa",
+      "bounds": [
+        55,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 12915
+    }
+  ],
+  "sheetSha256": "76d4abcfbc74c58acc3b87250834f534cb4c44148e07d274a642079269218f27",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

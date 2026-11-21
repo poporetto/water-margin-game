@@ -1,0 +1,55 @@
+{
+  "id": "npc-tongguan",
+  "name": "Tong Guan",
+  "nativeSource": "tongguan-original.png",
+  "nativeSha256": "3b9c90c7f748c4d6fcc94e550166f69dbf22b4af9dde120adbb7d19dc37fd8db",
+  "promptSha256": "c5d991d22c6b5084298db5c98f823a65bc7dc5a0046998d85deba453a2c67482",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "tongguan-front.png",
+      "sha256": "3c67da7b588122854c2c69747383e230953407f17b07a7fe899dbb0e751419a4",
+      "bounds": [
+        55,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11814
+    },
+    {
+      "facing": "left",
+      "file": "tongguan-left.png",
+      "sha256": "c24e0d0e57fee1ad7a4fbcf684b8e61d661979b7e8e3e0278954ad25f4e5c433",
+      "bounds": [
+        66,
+        39,
+        125,
+        254
+      ],
+      "visiblePixels": 9172
+    },
+    {
+      "facing": "back",
+      "file": "tongguan-back.png",
+      "sha256": "32a9efa1a637358da6c3c1bdd50c40087007deca09c5f40f31cd0414ed85b191",
+      "bounds": [
+        53,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 11971
+    }
+  ],
+  "sheetSha256": "5ccb26552925d9d42306851b60b8991e514ce6746723c8da28d46538b227d353",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

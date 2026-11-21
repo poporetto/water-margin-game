@@ -1,0 +1,33 @@
+{
+  "character": "guosheng",
+  "approved": "../guosheng-classic-v1",
+  "native": {
+    "front": {
+      "source": "../guosheng-classic-v1/guosheng-original.png",
+      "bounds": {
+        "left": 303,
+        "top": 67,
+        "width": 313,
+        "height": 755
+      }
+    },
+    "left": {
+      "source": "../guosheng-classic-v1/guosheng-original.png",
+      "bounds": {
+        "left": 747,
+        "top": 63,
+        "width": 322,
+        "height": 759
+      }
+    },
+    "back": {
+      "source": "../guosheng-classic-v1/guosheng-original.png",
+      "bounds": {
+        "left": 1158,
+        "top": 65,
+        "width": 313,
+        "height": 757
+      }
+    }
+  }
+}

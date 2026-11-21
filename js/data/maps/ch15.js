@@ -11,7 +11,7 @@
   h.rect(21, 1, 4, 36, '='); h.rect(1, 18, 44, 2, '=');
   for (var x = 1; x < 45; x++) h.set(x, 13, '~'); h.rect(21, 13, 4, 1, 'B');      // the canal, and the bridge where Lu Zhishen waited
   var hall = h.house(5, 3, 14, 6, { roof: 'Z', wall: 'R', door: 7 }); h.set(4, 8, 'L'); h.set(19, 8, 'L'); h.rect(hall.x - 1, 9, 2, 4, '='); h.hline(hall.x, 20, 12, '=');   // (paved the width of the hall's double door)
-  var jail = h.house(29, 3, 11, 6, { roof: 'v', wall: '#', door: 5 }); h.vline(jail.x, 9, 12, '='); h.hline(25, jail.x, 12, '=');
+  var jail = h.house(29, 3, 11, 6, { roof: 'v', wall: '▤', door: 5 }); h.vline(jail.x, 9, 12, '='); h.hline(25, jail.x, 12, '=');
   var inn = h.house(5, 22, 9, 5, { roof: 'z', door: 4, windows: [1, 7] });
   h.house(29, 22, 8, 5, { roof: '^', door: false, windows: [2, 5] }); h.house(5, 29, 7, 4, { roof: '^', door: false, windows: [3] }); h.house(30, 29, 9, 4, { roof: 'z', door: false, windows: [2, 6] });
   h.scatter('T', 0.04, 531, '.', [1, 1, 44, 35]); L.clearAround(h, '=', 'T', '.');
@@ -68,7 +68,7 @@
   // ---------------- Zengtou ----------------
   var z = L.grid(52, 40, '.');
   z.rect(0, 30, 52, 10, '.'); z.rect(0, 34, 52, 2, ':');                       // the Liangshan camp to the south
-  [[6, 31], [12, 31], [38, 31], [44, 31], [6, 37], [44, 37]].forEach(function (p) { z.set(p[0], p[1], 'V'); }); z.set(24, 31, 'Y'); z.set(28, 31, 'Y');
+  [[6, 31], [12, 31], [38, 31], [44, 31], [6, 37], [44, 37]].forEach(function (p) { z.set(p[0], p[1], 'V'); });
   z.frame(14, 2, 26, 18, '#'); z.rect(26, 19, 2, 1, 'G');                      // the walled market town of the Zeng family
   var zhall = z.house(19, 4, 16, 6, { roof: 'Z', wall: 'R', door: 8 }); z.rect(26, 10, 2, 9, '=');
   z.house(16, 12, 6, 4, { roof: '^', door: false, windows: [2] }); z.house(32, 12, 6, 4, { roof: '^', door: false, windows: [3] });
@@ -80,6 +80,7 @@
   z.scatter('T', 0.4, 536, '.', [0, 20, 26, 10]); z.scatter('T', 0.25, 537, '.', [0, 0, 14, 8]); z.scatter('T', 0.06, 538, '.', [40, 0, 12, 30]);
   L.clearAround(z, ':', 'T', '.');
   WM.defMap('zengtou', { name: 'Zengtou', theme: 'spring', music: 'tense', rows: z.rows(), spawn: [26, 35], battleBg: 'field',
+    buildingArt: [{ x: 3, y: fahua.y - 3, w: 8, h: 4, sheet: 'fahuaHall' }],
     exits: [WM.toWorld('zengtou', 0, 34, 1, 2)] });
   var zi = L.grid(30, 10, 'x'); var zR = { hall: zi.room(1, 1, 16, 9, { floor: 'N' }), fahua: zi.room(18, 1, 10, 8, { floor: 'N' }) };
   zi.stamp(2, 3, ['h...&&....&&..', '....AA....AA..', '..t...........']);

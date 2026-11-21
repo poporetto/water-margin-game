@@ -1,0 +1,26 @@
+{
+  "character": "npc-zhizhen",
+  "name": "Abbot Zhizhen",
+  "method": "built-in imagegen whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "promptSha256": "45bc0658d2b06ea16463cc6651d7de1a2963800a837e100f2e737aedcc31a6e6",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1d1e4-acfe-7740-b7f3-519c750b9267/exec-d1b794ff-ce59-49e6-8afb-1a4632adfbb9.png",
+  "nativeSource": "zhizhen-original.png",
+  "nativeSha256": "2b8d61bde20e826d348f1eb3f10d1efcd51fd73bfb7cabc2c1ce305ece4d8bc3",
+  "portraitReference": "assets/portraits/zhizhen-expressions.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral, supplied as /private/tmp/songjiang-neutral-actual.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "descriptionSource": "js/data/story/ch02_flowerymonk.js",
+  "targetHeight": 216,
+  "frame": [
+    192,
+    256
+  ],
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "status": "packed-review-ready; worker checks passed, independent parent review pending",
+  "review": "Standing candidate only; no user approval, right view, animation, battle or production installation."
+}

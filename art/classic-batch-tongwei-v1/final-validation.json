@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "checkedAt": "2026-10-31T21:30:23.732871+00:00",
+  "standingDesigns": 20,
+  "directionalViews": 60,
+  "previousWalkingSetsUnchanged": 74,
+  "selectorEntries": 94,
+  "nativeRGBAUnchanged": true,
+  "losslessStandingAtlases": true,
+  "transparentBackgrounds": true,
+  "noFrameClipping": true,
+  "parentVisualReview": true,
+  "browserErrors": [],
+  "productionInstalled": false,
+  "evidence": [
+    "parent-review.json",
+    "packing-audit.json",
+    "browser-checks.json",
+    "previous-roster-sha256.json"
+  ]
+}

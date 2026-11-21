@@ -1,0 +1,44 @@
+{
+  "character": "tanglong",
+  "standingPrefix": "tanglong",
+  "approved": "../../../tanglong-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../tanglong-classic-v1/tanglong-original.png",
+      "bounds": {
+        "left": 248,
+        "top": 51,
+        "width": 356,
+        "height": 798
+      }
+    },
+    "left": {
+      "source": "../../../tanglong-classic-v1/tanglong-original.png",
+      "bounds": {
+        "left": 774,
+        "top": 51,
+        "width": 226,
+        "height": 798
+      }
+    },
+    "back": {
+      "source": "../../../tanglong-classic-v1/tanglong-original.png",
+      "bounds": {
+        "left": 1173,
+        "top": 51,
+        "width": 344,
+        "height": 798
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "43ae8da43384f7e42eb1c037118a7ac968b8f8caedad3009f820bc0306f3d4d9",
+    "left": "583bba949e3a80b07c4abc01a61ceb337b2761cff30ab5ca9985358b0de67e83",
+    "back": "7bcba06b1213edcff235356651cb05c29ab1d18270e85a822d875590644afc10"
+  },
+  "standingSheetSHA256": "5b667c07c948313838a1b482b98c094d2cea5f96af183a140fc65228ab041f10",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-revision-original.png"
+  }
+}

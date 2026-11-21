@@ -1,0 +1,23 @@
+{
+  "character": "cuilian",
+  "status": "packed-review-ready",
+  "observed": "Initial viewer haze suspicion disproved by alpha-aware game/pale-background composites. Existing artwork retained.",
+  "existingFilesSha256": {
+    "cuilian-turnaround.png": "a7f973694633b0ce8b94e18ea2dd07a153cceef9054ed2a931a53c40cd720805",
+    "pack.cjs": "f923d29ba4480a539e412bac8b31ae8b308473e64c41018d113bcbbdbd8d0c01",
+    "cuilian-review-sheet.png": "ae9810fac9425382652524c5426cae890ab7a374f2c0f127d8f4f8994ed4a219",
+    "prompt-v1.txt": "581e137d3b7f94a6cd3143f5fdb49fa62a9b0c09fa68aec1b8c4dfba5ee0e5b7",
+    "packing.json": "6a6794b2f2f113f4d52e0d6609c8f37e71ef77c4c086f2cc3fd7a43b019237db",
+    "cuilian-left.png": "0311d0fe58e98a6c959ae62da4de166cf1fab68bc24209cac9e625903fbd730d",
+    "cuilian-front.png": "245b8eb79765d01a1e1112717d60ab08abd50ba1530eb77ae322611a769d74f0",
+    "cuilian-original.png": "6ebc5805d67778f7d097c44dbe656b8a261840e87615781c2209402a08c96933",
+    "cuilian-back.png": "74fc0d6b6fa45d928a2c21fb21016d7a5c69eb95de3a403e7dbe08dfe4b2cee0",
+    "check-assets.cjs": "0724051b63ca87d4e3a6427e59d4e806bbf564802fb5fbe577f6584c58fb82f5"
+  },
+  "nativeSource": "cuilian-original.png",
+  "preservedAllExistingArtwork": true,
+  "pendingPrompt": "Unused historical prompt-v3-clean-alpha-pending.txt; no native correction needed.",
+  "generationBlocker": "Built-in imagegen usage_limit_reached; no retries or fallback.",
+  "validation": "check-assets.cjs passed; source-tuple membership and frozen PNG hashes passed; see alpha-review.json. Parent review pending.",
+  "approval": "Review candidate only; not approved or installed."
+}

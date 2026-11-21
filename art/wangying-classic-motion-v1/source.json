@@ -1,0 +1,33 @@
+{
+  "character": "wangying",
+  "approved": "../wangying-classic-v1",
+  "native": {
+    "front": {
+      "source": "../wangying-classic-v1/wangying-original.png",
+      "bounds": {
+        "left": 279,
+        "top": 106,
+        "width": 323,
+        "height": 721
+      }
+    },
+    "left": {
+      "source": "../wangying-classic-v1/wangying-original.png",
+      "bounds": {
+        "left": 778,
+        "top": 106,
+        "width": 236,
+        "height": 721
+      }
+    },
+    "back": {
+      "source": "../wangying-classic-v1/wangying-original.png",
+      "bounds": {
+        "left": 1164,
+        "top": 106,
+        "width": 319,
+        "height": 721
+      }
+    }
+  }
+}

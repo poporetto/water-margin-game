@@ -1,0 +1,27 @@
+{
+  "status": "worker-packed-review-passed",
+  "rows": {
+    "front": {
+      "head": "Straight frontal angle and calm expression retained; warm-face widths41/38/42px, no broad alternate cheek or turn.",
+      "tone": "Olive fabric medians98/95/65,101/97/69,102/98/68; close material family and muted trim.",
+      "gait": "A viewer-left boot/right fist, B viewer-right boot/left fist; correct opposition."
+    },
+    "left": {
+      "head": "Consistent left profile, original topknot and hair; minor natural bob.",
+      "tone": "Imagegen tone revision reduces initial yellow/bright cloth impression. Fabric medians93/90/62,98/94/68,103/99/71 vary with visible fold/panel coverage; muted olive remains coherent in packed comparison.",
+      "gait": "Near arm trails in A/leads in B; near/far knee and boot depth exchanges."
+    },
+    "right": {
+      "head": "Authored right neutral repaired to original side breadth; warm-face widths30/33/32px, neutral torso now closer to strides.",
+      "tone": "Authored neutral tone repaired through imagegen only. Fabric medians93/90/71,94/90/63,97/93/64; no bright neutral flash.",
+      "gait": "Neutral looks right, moving near arms trail/lead with opposite leg depth."
+    },
+    "back": {
+      "head": "Straight rear head and hair remain coherent across cycle; no plume-based anchor.",
+      "tone": "Olive medians97/94/64,98/94/65,101/97/66; original muted family retained.",
+      "gait": "Left/right soles and counter-arms clearly exchange."
+    }
+  },
+  "sampling": "Validator proves every generated visible frame and master RGBA tuple exists in its selected original native; no premultiplication/recolouring/palette changes in packing.",
+  "note": "Material masks are approximate and depend on pose coverage; visual parent review remains required before integration."
+}

@@ -1,0 +1,55 @@
+{
+  "character": "npc-zhizhen",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-zhizhen-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "0efe7176a86c80d242b730a49a8c8e8d9348110fad9fe79297502bd13371ded5"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "e0bb21ba6f00a74ca4ad606e3c8e2a71681e4c360c5fa7cefd7e94ea861b14c7"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "bb6d5311c9c834cf42abf62253ff76a6aed27ad3a40fe0b345e1f0a5694adeb7"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "cf9dfa09329fd9fec994ceff9f1c667bfd9fd9ce7fa92fb24ff59a440d7b90e9"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-zhizhen-walking.png",
+    "sha256": "519f9b120531aa188f533956f12e5ef1ab5037a60e01b584b0f6a2d7e3886086"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-zhizhen-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "backOppositePhaseCorrection": {
+    "prompt": "back-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "back-raw-before-opposite-phase.png"
+  },
+  "backCleanCorrection": {
+    "prompt": "back-clean-correction-prompt.txt",
+    "preservedInitialRaw": "back-raw-before-clean-correction.png"
+  }
+}

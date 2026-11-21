@@ -1,0 +1,18 @@
+{
+  "selectedPrompt": "prompt-v1.txt",
+  "tool": "built-in image_gen",
+  "outputPath": "art/liyun-classic-v1/liyun-original.png",
+  "outputSha256": "0763cf93b6eccbf40bb339a1c330ae2f2d901d59023be86ee07a2999e0d088a0",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-63cccc8c-43db-4b7c-85e4-5917400dcd7a.png",
+  "references": [
+    "assets/portraits/liyun-expressions.png",
+    "art/songjiang-style-variations-v8/variant-a-original.png"
+  ],
+  "portraitDerivedNotes": "Green-eyed constable in dark iron helmet with bronze medallion, olive scarf and detailed grey/bronze armour, short beard.",
+  "name": "Li Yun",
+  "nativeSource": "liyun-original.png",
+  "portrait": "assets/portraits/liyun-expressions.png",
+  "descriptionSource": "js/data/chars.js",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

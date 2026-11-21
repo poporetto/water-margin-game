@@ -1,0 +1,33 @@
+{
+  "character": "duqian",
+  "approved": "../duqian-classic-v1",
+  "native": {
+    "front": {
+      "source": "../duqian-classic-v1/duqian-original.png",
+      "bounds": {
+        "left": 242,
+        "top": 73,
+        "width": 359,
+        "height": 782
+      }
+    },
+    "left": {
+      "source": "../duqian-classic-v1/duqian-original.png",
+      "bounds": {
+        "left": 759,
+        "top": 72,
+        "width": 263,
+        "height": 783
+      }
+    },
+    "back": {
+      "source": "../duqian-classic-v1/duqian-original.png",
+      "bounds": {
+        "left": 1174,
+        "top": 72,
+        "width": 357,
+        "height": 783
+      }
+    }
+  }
+}

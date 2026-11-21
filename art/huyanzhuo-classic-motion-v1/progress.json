@@ -1,0 +1,24 @@
+{
+  "character": "huyanzhuo",
+  "status": "review-ready",
+  "standingNeutralsFrozen": true,
+  "rawDirections": [
+    "front",
+    "left",
+    "right",
+    "back"
+  ],
+  "remaining": [],
+  "correctionPending": [],
+  "notes": "Front B pose-first correction with plain navy cape selected; initial A retained. LeftB4px natural horizontal sway preserves entire cape and original body scale. No production installation.",
+  "visualQA": {
+    "native": true,
+    "packed": true,
+    "opposingArmsAndLegs": true,
+    "frontHeadStraight": true,
+    "headBodyScaleCompared": true,
+    "materialTonesCompared": true,
+    "cleanAlpha": true,
+    "parentGameBackgroundPassed": true
+  }
+}

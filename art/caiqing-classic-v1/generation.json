@@ -1,0 +1,22 @@
+{
+  "selectedPrompt": "prompt-v2-transparent.txt",
+  "tool": "built-in image_gen",
+  "outputPath": "art/caiqing-classic-v1/caiqing-original.png",
+  "outputSha256": "580e8fdc822e5256f4ae255eaa5878fa4ab6f9fa2c42679d05f595fe3bb18cfd",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-9af6eaa9-8df3-4af3-83ef-05bb6e0b1c36.png",
+  "references": [
+    "assets/portraits/caiqing-expressions.png",
+    "art/songjiang-style-variations-v8/variant-a-original.png"
+  ],
+  "portraitDerivedNotes": "Youthful clean-shaven executioner; burgundy scarf and single pink flower at anatomical right ear, muted red/ivory robes; distinct from bearded Cai Fu.",
+  "name": "Cai Qing",
+  "nativeSource": "caiqing-original.png",
+  "portrait": "assets/portraits/caiqing-expressions.png",
+  "descriptionSource": "js/data/chars.js",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa",
+  "initialNativeSource": "caiqing-original-initial.png",
+  "initialNativeSha256": "e441ce9966e1baf2b9bfc149f7e466489bbf6daa911aae57575a983e2617ed6c",
+  "note": "Fresh clean transparent whole strip from portrait and originalClassic style; earlier matte attempts retained.",
+  "previousAlphaAttempt": "caiqing-original-alpha-attempt.png"
+}

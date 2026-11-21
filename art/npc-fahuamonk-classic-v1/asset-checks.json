@@ -1,0 +1,55 @@
+{
+  "id": "npc-fahuamonk",
+  "name": "Monk of the Fahua Temple",
+  "nativeSource": "fahuamonk-original.png",
+  "nativeSha256": "f51b4b5b6b6f6fe0bbc684709e79e222d5220eab840911c2152eeff5372945ad",
+  "promptSha256": "ac9709bca3bc96ba4c4c215394a6aca64d92384f8319917dfb028d4049493093",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "fahuamonk-front.png",
+      "sha256": "9efa521265b80c1575b6c87a0b143565db5a96d53e692219a4623064ab42d58c",
+      "bounds": [
+        47,
+        39,
+        143,
+        254
+      ],
+      "visiblePixels": 13951
+    },
+    {
+      "facing": "left",
+      "file": "fahuamonk-left.png",
+      "sha256": "5a1a2fcba48d1f688df002c7a68d063eb055e85547cd87b7c38e445fc34564d5",
+      "bounds": [
+        64,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 10749
+    },
+    {
+      "facing": "back",
+      "file": "fahuamonk-back.png",
+      "sha256": "149161cb725f8cbe2bd409747bbb89b9738da84fce1509b72aee1989b9bb3fa3",
+      "bounds": [
+        47,
+        39,
+        144,
+        254
+      ],
+      "visiblePixels": 13879
+    }
+  ],
+  "sheetSha256": "7b67153b9e1d3c6c264023a591bffade348b082d9cd86a537d98fbe741090540",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

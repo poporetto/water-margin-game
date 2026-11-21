@@ -1,0 +1,184 @@
+{
+  "frame": [
+    192,
+    256
+  ],
+  "sheet": [
+    576,
+    1024
+  ],
+  "losslessPacking": true,
+  "checks": [
+    {
+      "direction": "front",
+      "exactApprovedNeutral": true,
+      "distinctFrames": true,
+      "noClipping": true,
+      "stats": [
+        {
+          "bounds": {
+            "left": 41,
+            "right": 150,
+            "top": 14,
+            "bottom": 253
+          },
+          "opaque": 16310,
+          "skinLuma": 116.68279999999999,
+          "darkMaterialLuma": 32.1994
+        },
+        {
+          "bounds": {
+            "left": 41,
+            "right": 153,
+            "top": 12,
+            "bottom": 252
+          },
+          "opaque": 15994,
+          "skinLuma": 119.42699999999999,
+          "darkMaterialLuma": 31.769
+        },
+        {
+          "bounds": {
+            "left": 39,
+            "right": 153,
+            "top": 12,
+            "bottom": 252
+          },
+          "opaque": 16107,
+          "skinLuma": 119.3096,
+          "darkMaterialLuma": 31.4722
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "exactApprovedNeutral": true,
+      "distinctFrames": true,
+      "noClipping": true,
+      "stats": [
+        {
+          "bounds": {
+            "left": 55,
+            "right": 135,
+            "top": 12,
+            "bottom": 253
+          },
+          "opaque": 12757,
+          "skinLuma": 121.17219999999999,
+          "darkMaterialLuma": 31.694
+        },
+        {
+          "bounds": {
+            "left": 21,
+            "right": 169,
+            "top": 12,
+            "bottom": 252
+          },
+          "opaque": 17201,
+          "skinLuma": 110.56719999999999,
+          "darkMaterialLuma": 31.7254
+        },
+        {
+          "bounds": {
+            "left": 42,
+            "right": 184,
+            "top": 12,
+            "bottom": 252
+          },
+          "opaque": 17276,
+          "skinLuma": 118.53739999999999,
+          "darkMaterialLuma": 32.1586
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "exactApprovedNeutral": false,
+      "distinctFrames": true,
+      "noClipping": true,
+      "stats": [
+        {
+          "bounds": {
+            "left": 50,
+            "right": 135,
+            "top": 12,
+            "bottom": 252
+          },
+          "opaque": 13770,
+          "skinLuma": 112.94259999999998,
+          "darkMaterialLuma": 30.4802
+        },
+        {
+          "bounds": {
+            "left": 28,
+            "right": 167,
+            "top": 13,
+            "bottom": 252
+          },
+          "opaque": 17317,
+          "skinLuma": 110.33919999999999,
+          "darkMaterialLuma": 29.2034
+        },
+        {
+          "bounds": {
+            "left": 27,
+            "right": 171,
+            "top": 14,
+            "bottom": 252
+          },
+          "opaque": 17111,
+          "skinLuma": 115.00039999999998,
+          "darkMaterialLuma": 29.484199999999998
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "exactApprovedNeutral": true,
+      "distinctFrames": true,
+      "noClipping": true,
+      "stats": [
+        {
+          "bounds": {
+            "left": 41,
+            "right": 150,
+            "top": 12,
+            "bottom": 253
+          },
+          "opaque": 16414,
+          "skinLuma": 92.3694,
+          "darkMaterialLuma": 33.53
+        },
+        {
+          "bounds": {
+            "left": 34,
+            "right": 152,
+            "top": 10,
+            "bottom": 252
+          },
+          "opaque": 16176,
+          "skinLuma": 103.166,
+          "darkMaterialLuma": 34.1192
+        },
+        {
+          "bounds": {
+            "left": 40,
+            "right": 158,
+            "top": 11,
+            "bottom": 253
+          },
+          "opaque": 17040,
+          "skinLuma": 106.5754,
+          "darkMaterialLuma": 36.592999999999996
+        }
+      ]
+    }
+  ],
+  "manualReview": [
+    "Four facing directions; three distinct full frames",
+    "Alternating near arm and leg depth",
+    "Native colour family retained without quantization or recolouring",
+    "Head/torso visual scale compared against approved neutral"
+  ],
+  "note": "Material medians approximate due to pose-dependent sampling. Natural small bob allowed."
+}

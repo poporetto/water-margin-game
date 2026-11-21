@@ -1,0 +1,55 @@
+{
+  "id": "npc-liruilan",
+  "name": "Li Ruilan",
+  "nativeSource": "liruilan-original.png",
+  "nativeSha256": "c4a23324a698804aa66d05f8d8d8a5da009a2ef48c5a607c2f06034f0f5d39ba",
+  "promptSha256": "03425010e0ec906a538d55946806e2fec3c67b0e74de750f483c5629eaeea931",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "liruilan-front.png",
+      "sha256": "30d8752b858bec04724b5ce6b9113242593b218f4c7012e8182a58d9550e1414",
+      "bounds": [
+        57,
+        39,
+        133,
+        254
+      ],
+      "visiblePixels": 11590
+    },
+    {
+      "facing": "left",
+      "file": "liruilan-left.png",
+      "sha256": "cba04aa252380feac963f3d36900f1ff9d21fefd80c92b83ad91018bfa415645",
+      "bounds": [
+        65,
+        39,
+        125,
+        254
+      ],
+      "visiblePixels": 9286
+    },
+    {
+      "facing": "back",
+      "file": "liruilan-back.png",
+      "sha256": "14517038571de5a2923512cebf5a5f9552f06424a5b6f517cd36b3c0315a2c8f",
+      "bounds": [
+        58,
+        39,
+        134,
+        254
+      ],
+      "visiblePixels": 11481
+    }
+  ],
+  "sheetSha256": "d2d81fa5a2912600acbe8b0e476906848e95cc7f7b47f3dda245c91585595647",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

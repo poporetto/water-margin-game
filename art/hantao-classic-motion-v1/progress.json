@@ -1,0 +1,11 @@
+{
+  "character": "hantao",
+  "status": "review-ready",
+  "directions": {
+    "front": {"status":"native-generated","correction":"full-frame front B arm phase"},
+    "left": {"status":"native-generated"},
+    "right": {"status":"native-generated"},
+    "back": {"status":"native-generated"}
+  },
+  "review": "Parent visual and four-direction browser checks passed on 2026-10-27; local native RGBA and exact-neutral validation passed."
+}

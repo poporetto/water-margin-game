@@ -1,0 +1,33 @@
+{
+  "character": "lizhong",
+  "approved": "../lizhong-classic-v1",
+  "native": {
+    "front": {
+      "source": "../lizhong-classic-v1/lizhong-original.png",
+      "bounds": {
+        "left": 247,
+        "top": 90,
+        "width": 362,
+        "height": 746
+      }
+    },
+    "left": {
+      "source": "../lizhong-classic-v1/lizhong-original.png",
+      "bounds": {
+        "left": 775,
+        "top": 90,
+        "width": 235,
+        "height": 746
+      }
+    },
+    "back": {
+      "source": "../lizhong-classic-v1/lizhong-original.png",
+      "bounds": {
+        "left": 1159,
+        "top": 90,
+        "width": 361,
+        "height": 746
+      }
+    }
+  }
+}

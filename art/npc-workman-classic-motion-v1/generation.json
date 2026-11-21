@@ -1,0 +1,51 @@
+{
+  "character": "npc-workman",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-workman-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "43172392956cc801603506e908ca56a14c50a83b16e96be79b5791a57bdda942"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "db05408d45c12672b3bc39ef12cbd9dc0acdcfb3b3a5e82463e30581adcb709f"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "bd352ea00fca9475e48f4878c04a653bd479f2c962fcabe2379cd3c568fc3d5d"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "8a7858352975d16fed581fdef100bdc136f1e1410d71c4c1b33451bf50e7386e"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-workman-walking.png",
+    "sha256": "679ddd675a43c92791db32d1d4da504ba701057adcd1e6d32bd29befd699de13"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-workman-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "rightNeutralCorrection": {
+    "prompt": "right-neutral-correction-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-neutral-correction.png"
+  }
+}

@@ -1,0 +1,2089 @@
+{
+  "status": "static-review-ready",
+  "gallery": "../classic-static-combat-v1/index.html",
+  "art": "One transparent static pose per distinct design. Reuse exact look definitions across enemy aliases.",
+  "beasts": [
+    {
+      "id": "wolf",
+      "name": "Grey Wolf",
+      "sprite": {
+        "kind": "beast",
+        "art": "wolf"
+      }
+    },
+    {
+      "id": "wolf2",
+      "name": "Mountain Wolf",
+      "sprite": {
+        "kind": "beast",
+        "art": "wolf",
+        "params": {
+          "body": "#5a5a62"
+        }
+      }
+    },
+    {
+      "id": "boar",
+      "name": "Wild Boar",
+      "sprite": {
+        "kind": "beast",
+        "art": "boar"
+      }
+    },
+    {
+      "id": "boar2",
+      "name": "Tusked Boar",
+      "sprite": {
+        "kind": "beast",
+        "art": "boar"
+      }
+    },
+    {
+      "id": "snake",
+      "name": "Mountain Viper",
+      "sprite": {
+        "kind": "beast",
+        "art": "snake"
+      }
+    },
+    {
+      "id": "snake2",
+      "name": "Green Python",
+      "sprite": {
+        "kind": "beast",
+        "art": "snake",
+        "params": {
+          "body": "#2a7a3a"
+        }
+      }
+    },
+    {
+      "id": "eagle",
+      "name": "Mountain Hawk",
+      "sprite": {
+        "kind": "beast",
+        "art": "eagle"
+      }
+    },
+    {
+      "id": "bear",
+      "name": "Black Bear",
+      "sprite": {
+        "kind": "beast",
+        "art": "bear"
+      }
+    },
+    {
+      "id": "monkey",
+      "name": "Gibbon",
+      "sprite": {
+        "kind": "beast",
+        "art": "monkey"
+      }
+    },
+    {
+      "id": "bat",
+      "name": "Cave Bat",
+      "sprite": {
+        "kind": "beast",
+        "art": "bat"
+      }
+    },
+    {
+      "id": "ghostfire",
+      "name": "Wandering Ghost-Fire",
+      "sprite": {
+        "kind": "beast",
+        "art": "spirit"
+      }
+    },
+    {
+      "id": "crocodile",
+      "name": "River Crocodile",
+      "sprite": {
+        "kind": "beast",
+        "art": "crocodile"
+      }
+    },
+    {
+      "id": "toad",
+      "name": "Marsh Toad",
+      "sprite": {
+        "kind": "beast",
+        "art": "toad"
+      }
+    },
+    {
+      "id": "tiger",
+      "name": "Tiger",
+      "sprite": {
+        "kind": "beast",
+        "art": "tiger"
+      }
+    },
+    {
+      "id": "jy_tiger",
+      "name": "Tiger of Jingyang Ridge",
+      "sprite": {
+        "kind": "beast",
+        "art": "tiger"
+      }
+    },
+    {
+      "id": "tiger_cub",
+      "name": "Tiger Cub",
+      "sprite": {
+        "kind": "beast",
+        "art": "tiger",
+        "params": {
+          "body": "#e8b060"
+        }
+      }
+    },
+    {
+      "id": "yi_tiger",
+      "name": "White-Browed Tiger",
+      "sprite": {
+        "kind": "beast",
+        "art": "tiger",
+        "params": {
+          "body": "#c87a2a"
+        }
+      }
+    },
+    {
+      "id": "n_wolf",
+      "name": "Northern Wolf",
+      "sprite": {
+        "kind": "beast",
+        "art": "wolf",
+        "params": {
+          "body": "#8a8a8a"
+        }
+      }
+    },
+    {
+      "id": "n_bear",
+      "name": "Mountain Bear",
+      "sprite": {
+        "kind": "beast",
+        "art": "bear"
+      }
+    },
+    {
+      "id": "dz_tiger",
+      "name": "Tiger of Dengzhou Hill",
+      "sprite": {
+        "kind": "beast",
+        "art": "tiger"
+      }
+    },
+    {
+      "id": "well_bat",
+      "name": "Well Bat",
+      "sprite": {
+        "kind": "beast",
+        "art": "bat"
+      }
+    }
+  ],
+  "humanEnemies": [
+    {
+      "id": "bandit",
+      "name": "Mountain Bandit",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "headband",
+          "band": "#7a2a1a",
+          "body": "#5a4a3a",
+          "trim": "#3a2a1a",
+          "beard": "stubble",
+          "weapon": "dao"
+        }
+      }
+    },
+    {
+      "id": "bandit2",
+      "name": "Bandit Brute",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#b8804e",
+          "hairStyle": "wild",
+          "body": "#4a3a2a",
+          "trim": "#7a2a1a",
+          "beard": "full",
+          "weapon": "axes",
+          "build": "big"
+        }
+      }
+    },
+    {
+      "id": "banditArcher",
+      "name": "Bandit Archer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "headband",
+          "band": "#3a5a2a",
+          "body": "#4a5a3a",
+          "trim": "#3a2a1a",
+          "weapon": "bow"
+        }
+      }
+    },
+    {
+      "id": "thug",
+      "name": "Street Tough",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "topknot",
+          "body": "#6a5a6a",
+          "trim": "#3a2a3a",
+          "chest": true,
+          "weapon": "fists"
+        }
+      }
+    },
+    {
+      "id": "roadbandit",
+      "name": "Highwayman",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "headband",
+          "band": "#7a2a1a",
+          "body": "#5a4a3a",
+          "trim": "#3a2a1a",
+          "beard": "stubble",
+          "weapon": "dao"
+        }
+      }
+    },
+    {
+      "id": "roadbrute",
+      "name": "Highway Brute",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#b8804e",
+          "hairStyle": "wild",
+          "body": "#4a3a2a",
+          "trim": "#7a2a1a",
+          "beard": "full",
+          "weapon": "axes",
+          "build": "big"
+        }
+      }
+    },
+    {
+      "id": "roadarcher",
+      "name": "Highway Archer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "headband",
+          "band": "#3a5a2a",
+          "body": "#4a5a3a",
+          "trim": "#3a2a1a",
+          "weapon": "bow"
+        }
+      }
+    },
+    {
+      "id": "soldier",
+      "name": "Government Soldier",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "archer",
+      "name": "Government Archer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a3a2a",
+          "trim": "#c8b890",
+          "weapon": "bow"
+        }
+      }
+    },
+    {
+      "id": "constable",
+      "name": "Yamen Runner",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "scarf",
+          "band": "#1a1a1a",
+          "body": "#2a2a2a",
+          "trim": "#c8302a",
+          "weapon": "dao"
+        }
+      }
+    },
+    {
+      "id": "soldier2",
+      "name": "Garrison Soldier",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "archer2",
+      "name": "Garrison Archer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a3a2a",
+          "trim": "#c8b890",
+          "weapon": "bow"
+        }
+      }
+    },
+    {
+      "id": "officer2",
+      "name": "Garrison Officer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "helmet",
+          "helmColor": "#8a7a3a",
+          "tassel": "#c8302a",
+          "body": "#6a2a2a",
+          "trim": "#d8b36a",
+          "weapon": "saber",
+          "beard": "short"
+        }
+      }
+    },
+    {
+      "id": "soldier3",
+      "name": "Imperial Soldier",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "archer3",
+      "name": "Imperial Archer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a3a2a",
+          "trim": "#c8b890",
+          "weapon": "bow"
+        }
+      }
+    },
+    {
+      "id": "officer3",
+      "name": "Imperial Officer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "helmet",
+          "helmColor": "#8a7a3a",
+          "tassel": "#c8302a",
+          "body": "#6a2a2a",
+          "trim": "#d8b36a",
+          "weapon": "saber",
+          "beard": "short"
+        }
+      }
+    },
+    {
+      "id": "soldier4",
+      "name": "Palace Guard",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "archer4",
+      "name": "Palace Archer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a3a2a",
+          "trim": "#c8b890",
+          "weapon": "bow"
+        }
+      }
+    },
+    {
+      "id": "officer4",
+      "name": "Guard Commander",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "helmet",
+          "helmColor": "#8a7a3a",
+          "tassel": "#c8302a",
+          "body": "#6a2a2a",
+          "trim": "#d8b36a",
+          "weapon": "saber",
+          "beard": "short"
+        }
+      }
+    },
+    {
+      "id": "chenda_bandit",
+      "name": "Shaohua Bandit",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "headband",
+          "band": "#7a2a1a",
+          "body": "#5a4a3a",
+          "trim": "#3a2a1a",
+          "beard": "stubble",
+          "weapon": "dao"
+        }
+      }
+    },
+    {
+      "id": "chenda_archer",
+      "name": "Shaohua Archer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "headband",
+          "band": "#3a5a2a",
+          "body": "#4a5a3a",
+          "trim": "#3a2a1a",
+          "weapon": "bow"
+        }
+      }
+    },
+    {
+      "id": "county_runner",
+      "name": "County Constable",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "scarf",
+          "band": "#1a1a1a",
+          "body": "#2a2a2a",
+          "trim": "#c8302a",
+          "weapon": "dao"
+        }
+      }
+    },
+    {
+      "id": "county_archer",
+      "name": "County Archer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a3a2a",
+          "trim": "#c8b890",
+          "weapon": "bow"
+        }
+      }
+    },
+    {
+      "id": "liji_boss",
+      "name": "Li Ji",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "headband",
+          "band": "#5a4a2a",
+          "body": "#6a5a3a",
+          "trim": "#8a6a4a",
+          "weapon": "bow",
+          "beard": "stubble",
+          "eyes": "narrow",
+          "face": "narrow"
+        }
+      }
+    },
+    {
+      "id": "duty_boss",
+      "name": "Duty Officer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "scarf",
+          "band": "#1a1a1a",
+          "body": "#2a2a2a",
+          "trim": "#c8302a",
+          "weapon": "dao",
+          "beard": "short"
+        }
+      }
+    },
+    {
+      "id": "wutai_monk",
+      "name": "Monk of Wutai",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#e8b48a",
+          "hairStyle": "bald",
+          "body": "#7a6a4a",
+          "trim": "#c8a060",
+          "weapon": "staff"
+        }
+      }
+    },
+    {
+      "id": "wutai_monk2",
+      "name": "Wutai Warrior-Monk",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "bald",
+          "body": "#5a3a2a",
+          "trim": "#8a6a3a",
+          "weapon": "staff"
+        }
+      }
+    },
+    {
+      "id": "peach_bandit",
+      "name": "Peach Blossom Bandit",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "headband",
+          "band": "#7a2a1a",
+          "body": "#5a4a3a",
+          "trim": "#3a2a1a",
+          "beard": "stubble",
+          "weapon": "dao"
+        }
+      }
+    },
+    {
+      "id": "zhoutong_boss",
+      "name": "Zhou Tong",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "topknot",
+          "beard": "stubble",
+          "body": "#7a3a3a",
+          "trim": "#c8a040",
+          "weapon": "spear",
+          "face": "round"
+        }
+      }
+    },
+    {
+      "id": "cui_boss",
+      "name": "Cui Daocheng",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "bald",
+          "beard": "full",
+          "body": "#3a2a2a",
+          "trim": "#8a6a3a",
+          "build": "big",
+          "weapon": "dao",
+          "face": "square",
+          "eyes": "fierce",
+          "fierce": true
+        }
+      }
+    },
+    {
+      "id": "qiu_boss",
+      "name": "Qiu Xiaoyi",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#e0b090",
+          "hairStyle": "daoist",
+          "crown": "#3a3a3a",
+          "beard": "short",
+          "body": "#2a3a2a",
+          "trim": "#8a3a2a",
+          "weapon": "sword",
+          "face": "long",
+          "eyes": "sharp"
+        }
+      }
+    },
+    {
+      "id": "cui_strong",
+      "name": "Cui Daocheng",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "bald",
+          "beard": "full",
+          "body": "#3a2a2a",
+          "trim": "#8a6a3a",
+          "build": "big",
+          "weapon": "dao",
+          "face": "square",
+          "eyes": "fierce",
+          "fierce": true
+        }
+      }
+    },
+    {
+      "id": "qiu_strong",
+      "name": "Qiu Xiaoyi",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#e0b090",
+          "hairStyle": "daoist",
+          "crown": "#3a3a3a",
+          "beard": "short",
+          "body": "#2a3a2a",
+          "trim": "#8a3a2a",
+          "weapon": "sword",
+          "face": "long",
+          "eyes": "sharp"
+        }
+      }
+    },
+    {
+      "id": "rascal",
+      "name": "Garden Rascal",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "topknot",
+          "body": "#6a5a6a",
+          "trim": "#3a2a3a",
+          "chest": true,
+          "weapon": "fists"
+        }
+      }
+    },
+    {
+      "id": "luqian_foe",
+      "name": "Lu Qian",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#e8b48a",
+          "hairStyle": "scarf",
+          "band": "#2a2a3a",
+          "body": "#4a3a5a",
+          "trim": "#c8b890",
+          "face": "long",
+          "eyes": "narrow",
+          "brows": "angled"
+        }
+      }
+    },
+    {
+      "id": "fuan_foe",
+      "name": "Fu An",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#e8b48a",
+          "hairStyle": "scarf",
+          "band": "#5a2a1a",
+          "body": "#6a4a3a",
+          "trim": "#c8b890",
+          "face": "narrow",
+          "eyes": "narrow"
+        }
+      }
+    },
+    {
+      "id": "overseer_foe",
+      "name": "Overseer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "scarf",
+          "band": "#2a2a2a",
+          "beard": "short",
+          "body": "#4a4a3a",
+          "trim": "#8a6a4a",
+          "face": "narrow",
+          "eyes": "narrow"
+        }
+      }
+    },
+    {
+      "id": "escort_soldier",
+      "name": "Escort Soldier",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "denglong_boss",
+      "name": "Deng Long",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "bald",
+          "beard": "full",
+          "body": "#3a2a2a",
+          "trim": "#8a3a2a",
+          "build": "big",
+          "weapon": "staff",
+          "face": "square",
+          "eyes": "fierce",
+          "fierce": true
+        }
+      }
+    },
+    {
+      "id": "erlong_monk",
+      "name": "Erlong Bandit-Monk",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "bald",
+          "body": "#5a3a2a",
+          "trim": "#8a6a3a",
+          "weapon": "staff"
+        }
+      }
+    },
+    {
+      "id": "ximen_boss",
+      "name": "Ximen Qing",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#f0c49a",
+          "hairStyle": "scarf",
+          "band": "#6a2a6a",
+          "body": "#8a3a8a",
+          "trim": "#e8c060",
+          "face": "long",
+          "eyes": "narrow",
+          "brows": "angled",
+          "beard": "mustache"
+        }
+      }
+    },
+    {
+      "id": "ximen_guard",
+      "name": "Ximen's Bodyguard",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "topknot",
+          "body": "#6a5a6a",
+          "trim": "#3a2a3a",
+          "chest": true,
+          "weapon": "fists"
+        }
+      }
+    },
+    {
+      "id": "jiang_boss",
+      "name": "Jiang the Door God",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c88a6a",
+          "hairStyle": "wild",
+          "hair": "#1a1a1a",
+          "beard": "full",
+          "body": "#e8e0d0",
+          "trim": "#5a3a2a",
+          "build": "big",
+          "chest": true,
+          "face": "square",
+          "eyes": "round",
+          "fierce": true
+        }
+      }
+    },
+    {
+      "id": "jiang_man",
+      "name": "Happy Forest Tough",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "topknot",
+          "body": "#6a5a6a",
+          "trim": "#3a2a3a",
+          "chest": true,
+          "weapon": "fists"
+        }
+      }
+    },
+    {
+      "id": "escort_killer",
+      "name": "Hired Killer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "headband",
+          "band": "#7a2a1a",
+          "body": "#5a4a3a",
+          "trim": "#3a2a1a",
+          "beard": "stubble",
+          "weapon": "dao"
+        }
+      }
+    },
+    {
+      "id": "escort_guard",
+      "name": "Crooked Escort",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "scarf",
+          "band": "#1a1a1a",
+          "body": "#2a2a2a",
+          "trim": "#c8302a",
+          "weapon": "dao"
+        }
+      }
+    },
+    {
+      "id": "zhangdu_boss",
+      "name": "Commander Zhang",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#f0c49a",
+          "hairStyle": "helmet",
+          "helmColor": "#8a7a3a",
+          "tassel": "#c8302a",
+          "beard": "long",
+          "body": "#6a1a1a",
+          "trim": "#d8b36a",
+          "face": "long",
+          "eyes": "narrow"
+        }
+      }
+    },
+    {
+      "id": "zhangtuan_boss",
+      "name": "Militia Captain Zhang",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#e0a880",
+          "hairStyle": "helmet",
+          "helmColor": "#5a5a6a",
+          "beard": "short",
+          "body": "#3a3a5a",
+          "trim": "#c8b890"
+        }
+      }
+    },
+    {
+      "id": "jiang_boss2",
+      "name": "Jiang the Door God",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c88a6a",
+          "hairStyle": "wild",
+          "hair": "#1a1a1a",
+          "beard": "full",
+          "body": "#e8e0d0",
+          "trim": "#5a3a2a",
+          "build": "big",
+          "chest": true,
+          "face": "square",
+          "eyes": "round",
+          "fierce": true
+        }
+      }
+    },
+    {
+      "id": "daoist_boss",
+      "name": "Daoist of Centipede Ridge",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#e0b090",
+          "hairStyle": "daoist",
+          "crown": "#5a3a5a",
+          "beard": "short",
+          "body": "#4a2a4a",
+          "trim": "#c8a040",
+          "weapon": "sword",
+          "face": "long",
+          "eyes": "sharp"
+        }
+      }
+    },
+    {
+      "id": "daoist_boy",
+      "name": "Daoist Acolyte",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#e8b48a",
+          "hairStyle": "topknot",
+          "body": "#4a2a4a",
+          "trim": "#c8a040",
+          "weapon": "sword",
+          "build": "small"
+        }
+      }
+    },
+    {
+      "id": "qz_soldier",
+      "name": "Qingzhou Soldier",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "qz_archer",
+      "name": "Qingzhou Archer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a3a2a",
+          "trim": "#c8b890",
+          "weapon": "bow"
+        }
+      }
+    },
+    {
+      "id": "liugao_guard",
+      "name": "Liu Gao's Guard",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "scarf",
+          "band": "#1a1a1a",
+          "body": "#2a2a2a",
+          "trim": "#c8302a",
+          "weapon": "dao"
+        }
+      }
+    },
+    {
+      "id": "huangxin_boss",
+      "name": "Huang Xin",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "helmet",
+          "helmColor": "#8a7a3a",
+          "beard": "short",
+          "body": "#5a4a2a",
+          "trim": "#d8b36a",
+          "weapon": "saber",
+          "face": "square"
+        }
+      }
+    },
+    {
+      "id": "liugao_boss",
+      "name": "Liu Gao",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#f0c49a",
+          "hairStyle": "futou",
+          "beard": "mustache",
+          "body": "#3a2a5a",
+          "trim": "#c8b890",
+          "face": "long",
+          "eyes": "narrow",
+          "brows": "angled"
+        }
+      }
+    },
+    {
+      "id": "jy_tough",
+      "name": "Jieyang Tough",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "topknot",
+          "body": "#6a5a6a",
+          "trim": "#3a2a3a",
+          "chest": true,
+          "weapon": "fists"
+        }
+      }
+    },
+    {
+      "id": "jz_guard",
+      "name": "Jiangzhou Guard",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "jz_archer",
+      "name": "Jiangzhou Archer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a3a2a",
+          "trim": "#c8b890",
+          "weapon": "bow"
+        }
+      }
+    },
+    {
+      "id": "jz_officer",
+      "name": "Execution Officer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "helmet",
+          "helmColor": "#8a7a3a",
+          "tassel": "#c8302a",
+          "body": "#6a2a2a",
+          "trim": "#d8b36a",
+          "weapon": "saber",
+          "beard": "short"
+        }
+      }
+    },
+    {
+      "id": "huang_guard",
+      "name": "Huang's Retainer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "scarf",
+          "band": "#1a1a1a",
+          "body": "#2a2a2a",
+          "trim": "#c8302a",
+          "weapon": "dao"
+        }
+      }
+    },
+    {
+      "id": "huang_boss",
+      "name": "Huang Wenbing",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#f0c49a",
+          "hairStyle": "scarf",
+          "band": "#1a1a2a",
+          "beard": "mustache",
+          "body": "#3a4a3a",
+          "trim": "#c8b890",
+          "face": "long",
+          "eyes": "narrow",
+          "brows": "angled"
+        }
+      }
+    },
+    {
+      "id": "zhao_constable",
+      "name": "Yuncheng Constable",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "scarf",
+          "band": "#1a1a1a",
+          "body": "#2a2a2a",
+          "trim": "#c8302a",
+          "weapon": "dao"
+        }
+      }
+    },
+    {
+      "id": "ligui_foe",
+      "name": "Li Gui",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#5a4a3a",
+          "hairStyle": "wild",
+          "hair": "#0e0a08",
+          "body": "#2a2a2a",
+          "trim": "#5a3a2a",
+          "weapon": "axes",
+          "face": "square",
+          "eyes": "narrow"
+        }
+      }
+    },
+    {
+      "id": "n_bandit",
+      "name": "Hill Bandit",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "headband",
+          "band": "#7a2a1a",
+          "body": "#5a4a3a",
+          "trim": "#3a2a1a",
+          "beard": "stubble",
+          "weapon": "dao"
+        }
+      }
+    },
+    {
+      "id": "n_archer",
+      "name": "Hill Archer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "headband",
+          "band": "#3a5a2a",
+          "body": "#4a5a3a",
+          "trim": "#3a2a1a",
+          "weapon": "bow"
+        }
+      }
+    },
+    {
+      "id": "jz_tough",
+      "name": "Zhang Bao's Crony",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "topknot",
+          "body": "#6a5a6a",
+          "trim": "#3a2a3a",
+          "chest": true,
+          "weapon": "fists"
+        }
+      }
+    },
+    {
+      "id": "zhangbao_foe",
+      "name": "Zhang Bao",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "headband",
+          "band": "#5a2a1a",
+          "body": "#5a4a2a",
+          "trim": "#2a1a0a",
+          "beard": "stubble",
+          "build": "big",
+          "face": "square",
+          "eyes": "narrow"
+        }
+      }
+    },
+    {
+      "id": "zhu_waiter",
+      "name": "Inn Hand",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "topknot",
+          "body": "#6a5a6a",
+          "trim": "#3a2a3a",
+          "chest": true,
+          "weapon": "fists"
+        }
+      }
+    },
+    {
+      "id": "zhu_hook",
+      "name": "Zhu Village Hook-Man",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "zhu_rider",
+      "name": "Zhu Village Rider",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "zj_ambush",
+      "name": "Zhu Village Spearman",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "zj_archer",
+      "name": "Zhu Village Archer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a3a2a",
+          "trim": "#c8b890",
+          "weapon": "bow"
+        }
+      }
+    },
+    {
+      "id": "zj_guard",
+      "name": "Zhu Manor Guard",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "dz_guard",
+      "name": "Dengzhou Jailer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "scarf",
+          "band": "#1a1a1a",
+          "body": "#2a2a2a",
+          "trim": "#c8302a",
+          "weapon": "dao"
+        }
+      }
+    },
+    {
+      "id": "baoji_foe",
+      "name": "Bao Ji",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "scarf",
+          "band": "#1a1a1a",
+          "beard": "full",
+          "body": "#2a2a2a",
+          "trim": "#8a1a1a",
+          "weapon": "dao",
+          "build": "big",
+          "face": "square",
+          "eyes": "narrow"
+        }
+      }
+    },
+    {
+      "id": "yin_thug",
+      "name": "Yin Tianxi's Bully",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "topknot",
+          "body": "#6a5a6a",
+          "trim": "#3a2a3a",
+          "chest": true,
+          "weapon": "fists"
+        }
+      }
+    },
+    {
+      "id": "yin_boss",
+      "name": "Yin Tianxi",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#f6dcc4",
+          "hairStyle": "futou",
+          "body": "#8a2a6a",
+          "trim": "#f0d8a0",
+          "face": "narrow",
+          "eyes": "sharp",
+          "lips": "#c86060"
+        }
+      }
+    },
+    {
+      "id": "gunner",
+      "name": "Ling Zhen's Bombardier",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "lingzhen_foe",
+      "name": "Ling Zhen",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "helmet",
+          "helmColor": "#3a3a3a",
+          "beard": "full",
+          "body": "#4a3a2a",
+          "trim": "#c8302a",
+          "build": "big",
+          "weapon": "none",
+          "face": "round",
+          "eyes": "round"
+        }
+      }
+    },
+    {
+      "id": "qz_guard",
+      "name": "Qingzhou Guard",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "qz_archer2",
+      "name": "Qingzhou Archer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a3a2a",
+          "trim": "#c8b890",
+          "weapon": "bow"
+        }
+      }
+    },
+    {
+      "id": "hz_guard",
+      "name": "Huazhou Guard",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "hz_jailer",
+      "name": "Huazhou Jailer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "scarf",
+          "band": "#1a1a1a",
+          "body": "#2a2a2a",
+          "trim": "#c8302a",
+          "weapon": "dao"
+        }
+      }
+    },
+    {
+      "id": "xiang_foe",
+      "name": "Xiang Chong",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "headband",
+          "band": "#5a2a1a",
+          "beard": "short",
+          "body": "#5a3a1a",
+          "trim": "#c8a040",
+          "weapon": "shield",
+          "face": "square"
+        }
+      }
+    },
+    {
+      "id": "ligun_foe",
+      "name": "Li Gun",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "headband",
+          "band": "#2a4a2a",
+          "beard": "stubble",
+          "body": "#3a4a2a",
+          "trim": "#c8a040",
+          "weapon": "shield",
+          "face": "square"
+        }
+      }
+    },
+    {
+      "id": "zt_spear",
+      "name": "Zengtou Spearman",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "zt_archer",
+      "name": "Zengtou Archer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a3a2a",
+          "trim": "#c8b890",
+          "weapon": "bow"
+        }
+      }
+    },
+    {
+      "id": "lu_liutang",
+      "name": "Liu Tang",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hair": "#a8301a",
+          "hairStyle": "wild",
+          "beard": "stubble",
+          "beardColor": "#a8301a",
+          "body": "#3a3a2a",
+          "trim": "#7a2a1a",
+          "weapon": "halberd",
+          "mark": "scar",
+          "face": "square",
+          "eyes": "round",
+          "fierce": true
+        }
+      }
+    },
+    {
+      "id": "lu_muhong",
+      "name": "Mu Hong",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "topknot",
+          "beard": "short",
+          "body": "#6a4a3a",
+          "trim": "#c8b890",
+          "weapon": "spear",
+          "face": "square",
+          "eyes": "sharp"
+        }
+      }
+    },
+    {
+      "id": "lu_liying",
+      "name": "Li Ying",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#e8b48a",
+          "hairStyle": "scarf",
+          "band": "#3a3a3a",
+          "beard": "short",
+          "body": "#4a5a3a",
+          "trim": "#c8b890",
+          "weapon": "spear",
+          "face": "square",
+          "eyes": "sharp"
+        }
+      }
+    },
+    {
+      "id": "dm_guard",
+      "name": "Daming Guard",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "dm_jailer",
+      "name": "Daming Jailer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "scarf",
+          "band": "#1a1a1a",
+          "body": "#2a2a2a",
+          "trim": "#c8302a",
+          "weapon": "dao"
+        }
+      }
+    },
+    {
+      "id": "zhangwang_foe",
+      "name": "Zhang Wang",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#a8784e",
+          "hairStyle": "headband",
+          "band": "#2a2a2a",
+          "beard": "stubble",
+          "body": "#3a3a3a",
+          "trim": "#5a4a3a",
+          "weapon": "dao",
+          "face": "square",
+          "eyes": "narrow"
+        }
+      }
+    },
+    {
+      "id": "sunwu_foe",
+      "name": "Sun Wu",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#d8a070",
+          "hairStyle": "topknot",
+          "body": "#6a5a6a",
+          "trim": "#3a2a3a",
+          "chest": true,
+          "weapon": "fists"
+        }
+      }
+    },
+    {
+      "id": "lz_soldier",
+      "name": "Lingzhou Soldier",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "lz_fire",
+      "name": "Divine Fire Trooper",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#c8302a",
+          "tassel": "#ffb040",
+          "body": "#c83a1a",
+          "trim": "#ffd040",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "zt_guard",
+      "name": "Zeng Family Guard",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "zhangqing_foe",
+      "name": "Zhang Qing",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#e8b48a",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a7a",
+          "tassel": "#5a8ac8",
+          "beard": "none",
+          "body": "#3a6a8a",
+          "trim": "#c8c0a0",
+          "weapon": "stones",
+          "face": "oval",
+          "eyes": "sharp"
+        }
+      }
+    },
+    {
+      "id": "gongwang_foe",
+      "name": "Gong Wang",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#5a5a3a",
+          "beard": "short",
+          "body": "#5a5a3a",
+          "trim": "#c8b890",
+          "weapon": "spear",
+          "mark": "tattooFace",
+          "face": "square"
+        }
+      }
+    },
+    {
+      "id": "dingdesun_foe",
+      "name": "Ding Desun",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#3a5a3a",
+          "beard": "stubble",
+          "body": "#3a5a3a",
+          "trim": "#c8b890",
+          "weapon": "fork",
+          "mark": "scar",
+          "face": "square"
+        }
+      }
+    },
+    {
+      "id": "kf_guard",
+      "name": "Palace Guard",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "niutou_bandit",
+      "name": "Niutou Bandit",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#b8804e",
+          "hairStyle": "wild",
+          "body": "#4a3a2a",
+          "trim": "#7a2a1a",
+          "beard": "full",
+          "weapon": "axes",
+          "build": "big"
+        }
+      }
+    },
+    {
+      "id": "wangjiang_foe",
+      "name": "Wang Jiang",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "headband",
+          "band": "#7a2a1a",
+          "body": "#5a4a3a",
+          "trim": "#3a2a1a",
+          "beard": "stubble",
+          "weapon": "dao"
+        }
+      }
+    },
+    {
+      "id": "donghai_foe",
+      "name": "Dong Hai",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#b8804e",
+          "hairStyle": "wild",
+          "body": "#4a3a2a",
+          "trim": "#7a2a1a",
+          "beard": "full",
+          "weapon": "axes",
+          "build": "big"
+        }
+      }
+    },
+    {
+      "id": "gaofleet",
+      "name": "Marine of the Sea-Eel Ships",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#6a6a72",
+          "tassel": "#c8302a",
+          "body": "#8a2a2a",
+          "trim": "#c8b890",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "liao_rider",
+      "name": "Liao Rider",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#e0b090",
+          "hairStyle": "helmet",
+          "helmColor": "#4a4a52",
+          "tassel": "#2a6a8a",
+          "body": "#2a5a7a",
+          "trim": "#e8e0c0",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "liao_archer",
+      "name": "Liao Horse-Archer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#e0b090",
+          "hairStyle": "helmet",
+          "helmColor": "#4a4a52",
+          "tassel": "#2a6a8a",
+          "body": "#2a5a7a",
+          "trim": "#e8e0c0",
+          "weapon": "bow"
+        }
+      }
+    },
+    {
+      "id": "aliqi_foe",
+      "name": "Ali Qi",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#e0b090",
+          "hairStyle": "helmet",
+          "helmColor": "#d8b040",
+          "tassel": "#2a6a8a",
+          "body": "#7a2a2a",
+          "trim": "#e8e0c0",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "qiao_foe",
+      "name": "Qiao Daoqing",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#e8c0a0",
+          "hairStyle": "daoist",
+          "beard": "long",
+          "beardColor": "#2a2a2a",
+          "body": "#3a2a4a",
+          "trim": "#c8302a",
+          "weapon": "sword",
+          "face": "long",
+          "eyes": "sharp"
+        }
+      }
+    },
+    {
+      "id": "paper_soldier",
+      "name": "Paper Soldier",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#f0f0e8",
+          "hairStyle": "helmet",
+          "helmColor": "#e8e8e0",
+          "tassel": "#c8302a",
+          "body": "#f0ece0",
+          "trim": "#c8302a",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "south_spear",
+      "name": "Southern Spearman",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#5a5a62",
+          "tassel": "#e8c840",
+          "body": "#5a3a6a",
+          "trim": "#e8c860",
+          "weapon": "spear"
+        }
+      }
+    },
+    {
+      "id": "south_archer",
+      "name": "Southern Archer",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#5a5a62",
+          "tassel": "#e8c840",
+          "body": "#5a3a6a",
+          "trim": "#e8c860",
+          "weapon": "bow"
+        }
+      }
+    },
+    {
+      "id": "fangmao_foe",
+      "name": "Fang Mao",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#e8c0a0",
+          "hairStyle": "helmet",
+          "helmColor": "#d8b040",
+          "tassel": "#c8302a",
+          "body": "#7a2a2a",
+          "trim": "#e8c860",
+          "weapon": "spear",
+          "face": "round"
+        }
+      }
+    },
+    {
+      "id": "pangwanchun_foe",
+      "name": "Pang Wanchun",
+      "sprite": {
+        "kind": "human",
+        "look": {
+          "skin": "#c8905e",
+          "hairStyle": "helmet",
+          "helmColor": "#5a5a62",
+          "tassel": "#e8c840",
+          "body": "#2a5a3a",
+          "trim": "#e8c860",
+          "weapon": "bow"
+        }
+      }
+    }
+  ],
+  "fieldBeastTemplates": [
+    "tiger",
+    "wolf",
+    "boar",
+    "snake",
+    "bear",
+    "eagle",
+    "monkey",
+    "bat",
+    "spirit",
+    "demonqi",
+    "crocodile",
+    "horse",
+    "toad",
+    "oxboy",
+    "golem"
+  ]
+}

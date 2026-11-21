@@ -1,0 +1,26 @@
+{
+  "character": "songwan",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "review-ready",
+      "source": "front-raw.png"
+    },
+    "left": {
+      "status": "review-ready",
+      "source": "left-raw.png"
+    },
+    "right": {
+      "status": "review-ready",
+      "source": "right-raw.png"
+    },
+    "back": {
+      "status": "review-ready",
+      "source": "back-raw.png"
+    }
+  },
+  "colourOnlyAuthorization": true,
+  "colourCorrection": "colour-correction.json",
+  "validation": "validation.json",
+  "review": "Root packed/game and independent source/colour/alpha/neutrals/lossless audit passed. Front/back opposite gait, profile near-arm phases, right-facing view and 244px standing landmark scale passed. Frozen for publication."
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-yanpoxi",
+  "name": "Yan Poxi",
+  "nativeSource": "yanpoxi-original.png",
+  "nativeSha256": "b4d424eec8c11e435e6cf1c1c98d4fe6285aac371ce069a3108a19845be74569",
+  "promptSha256": "4e2d3633386958ccb448e8ee8567c3d9e49527d7d61666beef6bb335fe20d8a3",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "yanpoxi-front.png",
+      "sha256": "505d418a8c4f34f92c8811140a4f6210e55b584bb593c8f0491b8566bbc790ca",
+      "bounds": [
+        57,
+        39,
+        133,
+        254
+      ],
+      "visiblePixels": 11934
+    },
+    {
+      "facing": "left",
+      "file": "yanpoxi-left.png",
+      "sha256": "bcd5642f6c47a17dd90db0e47e94ba47c6f5b126647976fee6097ee4960fc7cd",
+      "bounds": [
+        61,
+        39,
+        129,
+        254
+      ],
+      "visiblePixels": 10087
+    },
+    {
+      "facing": "back",
+      "file": "yanpoxi-back.png",
+      "sha256": "b4bf336034c297640519c19aae7e6fd4fc935fce1ce48888a6f453808951d989",
+      "bounds": [
+        56,
+        39,
+        134,
+        254
+      ],
+      "visiblePixels": 12077
+    }
+  ],
+  "sheetSha256": "ce6a4a47d7b323c50b9a99fa78c9fa6ad736321eb4bf419dae3e6143e16429f0",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

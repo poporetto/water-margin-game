@@ -1,0 +1,55 @@
+{
+  "id": "npc-boatman",
+  "name": "Boatman",
+  "nativeSource": "boatman-original.png",
+  "nativeSha256": "4cd8855b915ce7335636f0bdfc63173e01a0c3b8f5f508e6a6eb5ada95ddc18f",
+  "promptSha256": "6a0f7e62e09e79703afb56a6fd993229c36c346c6cd6339c38484364d9926cad",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "boatman-front.png",
+      "sha256": "38ae4e86d2bf211e321ab9764ebe07053f30f5729a9fcef1079ec384f934d484",
+      "bounds": [
+        54,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 12635
+    },
+    {
+      "facing": "left",
+      "file": "boatman-left.png",
+      "sha256": "ac906f1c2fad167cdaa00c1e5c4294e3f4f12cfe0cf3213bbbb6422c4db57fc8",
+      "bounds": [
+        59,
+        39,
+        132,
+        254
+      ],
+      "visiblePixels": 10472
+    },
+    {
+      "facing": "back",
+      "file": "boatman-back.png",
+      "sha256": "d9172dc59266314aa2b6805158f7f2e6306780c9cd0ec7f4c88c9f4dd9f48821",
+      "bounds": [
+        55,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 12637
+    }
+  ],
+  "sheetSha256": "affd50e0f4b2d039e0f65e9fd2ab28f3f9bd0c1849c4e17fb1cf0231e47e5589",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

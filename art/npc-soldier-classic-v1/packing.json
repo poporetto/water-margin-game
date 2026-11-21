@@ -1,0 +1,43 @@
+{
+  "scale": 0.25,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "soldier",
+      "source": "soldier-original.png",
+      "bounds": [
+        {
+          "left": 125,
+          "top": 113,
+          "width": 350,
+          "height": 864
+        },
+        {
+          "left": 591,
+          "top": 120,
+          "width": 276,
+          "height": 857
+        },
+        {
+          "left": 972,
+          "top": 113,
+          "width": 352,
+          "height": 864
+        }
+      ],
+      "sourceSize": [
+        1448,
+        1086
+      ]
+    }
+  ]
+}

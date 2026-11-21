@@ -1,0 +1,66 @@
+{
+  "authorization": {
+    "date": "2026-10-26",
+    "quote": "Yes—use colour-only correction for this batch",
+    "scope": "new20 walking batch"
+  },
+  "method": "continuous brown leather material-only matching; original native/master retained",
+  "frames": [
+    {
+      "file": "front-2.png",
+      "before": "pre-colour/front-2.png",
+      "beforeSha256": "8e1453c41fe768a3fbf942af361698b2b8a1015cd2e0f9e310773bc9aed64e70",
+      "afterSha256": "f5ee71f610c3c3b734f45139e315097e8f44f87baafd6937497bee478a697f60",
+      "material": "brown leather coat and stitched panel only",
+      "transform": {
+        "method": "continuous channel gain with soft brown chroma/luminance weighting",
+        "factors": [
+          0.86,
+          0.92,
+          0.975
+        ],
+        "zones": [
+          [
+            69,
+            104,
+            118,
+            144
+          ],
+          [
+            75,
+            144,
+            137,
+            211
+          ]
+        ],
+        "protected": {
+          "alpha": true,
+          "transparentRGB": true,
+          "LabLightnessAtMost": 8,
+          "nearBlackMax": 50,
+          "skinGreenAtLeast": 92,
+          "ivory": true
+        },
+        "noPaletteReduction": true
+      },
+      "beforeMaterial": {
+        "fixedSamplePixels": 1270,
+        "medianRGB": [
+          129,
+          71,
+          40
+        ]
+      },
+      "afterMaterial": {
+        "fixedSamplePixels": 1270,
+        "medianRGB": [
+          112,
+          65,
+          39
+        ]
+      },
+      "changedPixels": 1618,
+      "geometryUnchanged": true
+    }
+  ]
+}

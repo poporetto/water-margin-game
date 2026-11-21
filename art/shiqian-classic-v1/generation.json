@@ -1,0 +1,22 @@
+{
+  "character": "shiqian",
+  "name": "Shi Qian",
+  "status": "review-ready",
+  "method": "built-in imagegen",
+  "portrait": "assets/portraits/shiqian-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "nativeSource": "shiqian-original.png",
+  "selectedPrompt": "prompt-v1.txt",
+  "targetHeight": 204,
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a168c3-6dda-7072-8623-03cd1ffaae97/exec-9ee64bcc-f02d-4e6a-9013-7c17b3d1368c.png",
+  "visualQA": {
+    "nativeAndPacked": true,
+    "frontFaceForward": true,
+    "leftProfileBackChecked": true,
+    "identityCostumeBuildChecked": true,
+    "cleanAlphaNoHaze": true,
+    "asymmetry": "portrait ornaments retained",
+    "standingOnly": true,
+    "bodyScale": "204px target including headwear; Shi Qian intentionally short"
+  }
+}

@@ -1,0 +1,948 @@
+{
+  "group": "tongweitwenty",
+  "stage": "walking-in-progress",
+  "characters": [
+    {
+      "id": "tongwei",
+      "name": "Tong Wei",
+      "standing": "tongwei-classic-v1",
+      "motion": "tongwei-classic-motion-v1",
+      "worker": "prepare_next_twenty",
+      "neutralSHA256": {
+        "front": "48bddc474c73c70b1526758b5f7fc2c7076386d8aa0abcb25493583bf5b430fa",
+        "left": "56268b7dcdd8bb98d0b1241d071f8fe256b9199315885e95929c03ac0b1706c7",
+        "back": "be2a7558f5ce5cf8605f986e28cadc9c183defe890f358035e7ba7b242fb978a"
+      },
+      "native": {
+        "front": {
+          "source": "art/tongwei-classic-v1/tongwei-original.png",
+          "sha256": "835ff7383c765e67e41d73be6e40bfe0d81d810f70a8f3b710c67c2844993162",
+          "bounds": {
+            "left": 221,
+            "top": 80,
+            "width": 351,
+            "height": 779
+          },
+          "standingScale": 0.2926829268292683
+        },
+        "left": {
+          "source": "art/tongwei-classic-v1/tongwei-original.png",
+          "sha256": "835ff7383c765e67e41d73be6e40bfe0d81d810f70a8f3b710c67c2844993162",
+          "bounds": {
+            "left": 750,
+            "top": 80,
+            "width": 309,
+            "height": 779
+          },
+          "standingScale": 0.2926829268292683
+        },
+        "back": {
+          "source": "art/tongwei-classic-v1/tongwei-original.png",
+          "sha256": "835ff7383c765e67e41d73be6e40bfe0d81d810f70a8f3b710c67c2844993162",
+          "bounds": {
+            "left": 1199,
+            "top": 80,
+            "width": 354,
+            "height": 779
+          },
+          "standingScale": 0.2926829268292683
+        }
+      }
+    },
+    {
+      "id": "tongmeng",
+      "name": "Tong Meng",
+      "standing": "tongmeng-classic-v1",
+      "motion": "tongmeng-classic-motion-v1",
+      "worker": "prepare_next_twenty",
+      "neutralSHA256": {
+        "front": "032fb65a013ea20f262870b90b24374834d0fcc41416aaeb192d48492b19a007",
+        "left": "1b4b2b62f3ccda40aded8d88cf9b8d01e28422ffd395e481e9e736b5dd1ae0b1",
+        "back": "a2f9288c5d4ff390f150b51cc10438efe0cbbf6f4fac9dfdb5948c7727eb7279"
+      },
+      "native": {
+        "front": {
+          "source": "art/tongmeng-classic-v1/tongmeng-original.png",
+          "sha256": "5188dbe3755f4dcb49c3bc930651383ac97ca0073e5e38f1a5fd891c07350fc5",
+          "bounds": {
+            "left": 200,
+            "top": 33,
+            "width": 391,
+            "height": 822
+          },
+          "standingScale": 0.2773722627737226
+        },
+        "left": {
+          "source": "art/tongmeng-classic-v1/tongmeng-original.png",
+          "sha256": "5188dbe3755f4dcb49c3bc930651383ac97ca0073e5e38f1a5fd891c07350fc5",
+          "bounds": {
+            "left": 763,
+            "top": 37,
+            "width": 309,
+            "height": 818
+          },
+          "standingScale": 0.2773722627737226
+        },
+        "back": {
+          "source": "art/tongmeng-classic-v1/tongmeng-original.png",
+          "sha256": "5188dbe3755f4dcb49c3bc930651383ac97ca0073e5e38f1a5fd891c07350fc5",
+          "bounds": {
+            "left": 1189,
+            "top": 33,
+            "width": 381,
+            "height": 822
+          },
+          "standingScale": 0.2773722627737226
+        }
+      }
+    },
+    {
+      "id": "mengkang",
+      "name": "Meng Kang",
+      "standing": "mengkang-classic-v1",
+      "motion": "mengkang-classic-motion-v1",
+      "worker": "prepare_next_twenty",
+      "neutralSHA256": {
+        "front": "130f815dd9d8a7dda4b4e48dbecb10be13318879ea3bb9644247b5ef755cb12f",
+        "left": "99d411d8b63179a81470b91511dcf088180ad6ca11887e1bc61dc0a0f00d6b9f",
+        "back": "ca8c478b7e54db965bdff14d564f7884e577b53d065c74734cef999867413ffa"
+      },
+      "native": {
+        "front": {
+          "source": "art/mengkang-classic-v1/mengkang-original.png",
+          "sha256": "93639d44c8764b16aecd2463111fde43676671dc4b06adf7ad2ea40d9dbd2947",
+          "bounds": {
+            "left": 259,
+            "top": 56,
+            "width": 356,
+            "height": 793
+          },
+          "standingScale": 0.2871536523929471
+        },
+        "left": {
+          "source": "art/mengkang-classic-v1/mengkang-original.png",
+          "sha256": "93639d44c8764b16aecd2463111fde43676671dc4b06adf7ad2ea40d9dbd2947",
+          "bounds": {
+            "left": 760,
+            "top": 57,
+            "width": 295,
+            "height": 794
+          },
+          "standingScale": 0.2871536523929471
+        },
+        "back": {
+          "source": "art/mengkang-classic-v1/mengkang-original.png",
+          "sha256": "93639d44c8764b16aecd2463111fde43676671dc4b06adf7ad2ea40d9dbd2947",
+          "bounds": {
+            "left": 1159,
+            "top": 56,
+            "width": 357,
+            "height": 794
+          },
+          "standingScale": 0.2871536523929471
+        }
+      }
+    },
+    {
+      "id": "houjian",
+      "name": "Hou Jian",
+      "standing": "houjian-classic-v1",
+      "motion": "houjian-classic-motion-v1",
+      "worker": "prepare_next_twenty",
+      "neutralSHA256": {
+        "front": "fb35ed1dda13081665b8e5523dcf60f4588bf50c69031cf2c8d48d17dba79231",
+        "left": "969e6c461e103e2a081b86a3f8df716c2a05fcc4302db6456b21e914dace41d0",
+        "back": "927091b4b0511a4b8ab19d18687da7a9f5985e7c49874c65dd221bf0a42cde8f"
+      },
+      "native": {
+        "front": {
+          "source": "art/houjian-classic-v1/houjian-original.png",
+          "sha256": "412f7e1ee37086ee05a8425571a4c4b7a513da3f9e9fbb23910cdaaf3d7f9e7f",
+          "bounds": {
+            "left": 264,
+            "top": 64,
+            "width": 336,
+            "height": 783
+          },
+          "standingScale": 0.29118773946360155
+        },
+        "left": {
+          "source": "art/houjian-classic-v1/houjian-original.png",
+          "sha256": "412f7e1ee37086ee05a8425571a4c4b7a513da3f9e9fbb23910cdaaf3d7f9e7f",
+          "bounds": {
+            "left": 771,
+            "top": 71,
+            "width": 228,
+            "height": 776
+          },
+          "standingScale": 0.29118773946360155
+        },
+        "back": {
+          "source": "art/houjian-classic-v1/houjian-original.png",
+          "sha256": "412f7e1ee37086ee05a8425571a4c4b7a513da3f9e9fbb23910cdaaf3d7f9e7f",
+          "bounds": {
+            "left": 1176,
+            "top": 64,
+            "width": 334,
+            "height": 783
+          },
+          "standingScale": 0.29118773946360155
+        }
+      }
+    },
+    {
+      "id": "chenda",
+      "name": "Chen Da",
+      "standing": "chenda-classic-v1",
+      "motion": "chenda-classic-motion-v1",
+      "worker": "prepare_next_twenty",
+      "neutralSHA256": {
+        "front": "328b20777315e08dfaccabb8ddee488564975e063e2947e80f4852b934169ddf",
+        "left": "1f93e2653a1612d7e259ca04c686acce18077cf3485ed1d2bb20fe092e5a3d01",
+        "back": "a0ee0654b659b3677af6a0b1423067de11d3ad3dc72cebd9849d9469b0aedc95"
+      },
+      "native": {
+        "front": {
+          "source": "art/chenda-classic-v1/chenda-original.png",
+          "sha256": "339ae8b9019f0a8e7f6b05a7cad76b53d050dd67a45b7702f4bf7a612861705d",
+          "bounds": {
+            "left": 208,
+            "top": 71,
+            "width": 412,
+            "height": 767
+          },
+          "standingScale": 0.2964889466840052
+        },
+        "left": {
+          "source": "art/chenda-classic-v1/chenda-original.png",
+          "sha256": "339ae8b9019f0a8e7f6b05a7cad76b53d050dd67a45b7702f4bf7a612861705d",
+          "bounds": {
+            "left": 754,
+            "top": 73,
+            "width": 285,
+            "height": 769
+          },
+          "standingScale": 0.2964889466840052
+        },
+        "back": {
+          "source": "art/chenda-classic-v1/chenda-original.png",
+          "sha256": "339ae8b9019f0a8e7f6b05a7cad76b53d050dd67a45b7702f4bf7a612861705d",
+          "bounds": {
+            "left": 1175,
+            "top": 73,
+            "width": 403,
+            "height": 765
+          },
+          "standingScale": 0.2964889466840052
+        }
+      }
+    },
+    {
+      "id": "yangchun",
+      "name": "Yang Chun",
+      "standing": "yangchun-classic-v2",
+      "motion": "yangchun-classic-motion-v1",
+      "worker": "prepare_next_twenty",
+      "neutralSHA256": {
+        "front": "918f5b20ac8737da24a1b5d3a0dfeab943edc31726da9795a62c80bfa8dd6bb0",
+        "left": "02cf778f8d8a9342f5d171e5926abbb63021c3baf3bf404d31b6f728711d2255",
+        "back": "44f24ff6d3f03690724877f535121d00e86e2852b69e432e0376390661fb1a5d"
+      },
+      "native": {
+        "front": {
+          "source": "art/yangchun-classic-v2/yangchun-original.png",
+          "sha256": "b19de83c026978fb483325caee8e1ef702ef0247238332c44de7c59dd896ab14",
+          "bounds": {
+            "left": 250,
+            "top": 76,
+            "width": 362,
+            "height": 770
+          },
+          "standingScale": 0.29726205997392435
+        },
+        "left": {
+          "source": "art/yangchun-classic-v1/yangchun-original.png",
+          "sha256": "dfa4a8fa109d97afa360789c65c56eb3e6a137c96e7f2a6223a3226f58d08311",
+          "bounds": {
+            "left": 769,
+            "top": 78,
+            "width": 275,
+            "height": 767
+          },
+          "standingScale": 0.29726205997392435
+        },
+        "back": {
+          "source": "art/yangchun-classic-v1/yangchun-original.png",
+          "sha256": "dfa4a8fa109d97afa360789c65c56eb3e6a137c96e7f2a6223a3226f58d08311",
+          "bounds": {
+            "left": 1167,
+            "top": 78,
+            "width": 351,
+            "height": 766
+          },
+          "standingScale": 0.29726205997392435
+        }
+      }
+    },
+    {
+      "id": "zhengtianshou",
+      "name": "Zheng Tianshou",
+      "standing": "zhengtianshou-classic-v1",
+      "motion": "zhengtianshou-classic-motion-v1",
+      "worker": "prepare_next_twenty",
+      "neutralSHA256": {
+        "front": "39e4dca997366b7a78d5c04304c9b5f91bca59c30d50a72b0600f84dbcf989e9",
+        "left": "2e86505a52fdb8071a75fa09ad9d4715694123203b31217a97aaf48d1247aa9d",
+        "back": "8640d63a0853b3a5322113fcab4f4b49b1263405e43f119297cedee8b21900a2"
+      },
+      "native": {
+        "front": {
+          "source": "art/zhengtianshou-classic-v1/zhengtianshou-original.png",
+          "sha256": "ee39157e93cc73b3370781b9e8757f1b9abc6f713daf86607e9f5b3c705ec38a",
+          "bounds": {
+            "left": 234,
+            "top": 22,
+            "width": 362,
+            "height": 837
+          },
+          "standingScale": 0.2720763723150358
+        },
+        "left": {
+          "source": "art/zhengtianshou-classic-v1/zhengtianshou-original.png",
+          "sha256": "ee39157e93cc73b3370781b9e8757f1b9abc6f713daf86607e9f5b3c705ec38a",
+          "bounds": {
+            "left": 744,
+            "top": 26,
+            "width": 324,
+            "height": 833
+          },
+          "standingScale": 0.2720763723150358
+        },
+        "back": {
+          "source": "art/zhengtianshou-classic-v1/zhengtianshou-original.png",
+          "sha256": "ee39157e93cc73b3370781b9e8757f1b9abc6f713daf86607e9f5b3c705ec38a",
+          "bounds": {
+            "left": 1181,
+            "top": 21,
+            "width": 347,
+            "height": 838
+          },
+          "standingScale": 0.2720763723150358
+        }
+      }
+    },
+    {
+      "id": "taozongwang",
+      "name": "Tao Zongwang",
+      "standing": "taozongwang-classic-v1",
+      "motion": "taozongwang-classic-motion-v1",
+      "worker": "finish_armour_proportions",
+      "neutralSHA256": {
+        "front": "201297306439e225a90bd6154b04318e7689978abd7e33ba02ad4b580c1c9ceb",
+        "left": "b7bafed61ddfc65f2efc216d8abd716432b1734a5149912b073888dc6d9a93a2",
+        "back": "612b79e170f68ea39a58b970eb03ffcc6bdd73f9b928e3ae96cba37013215368"
+      },
+      "native": {
+        "front": {
+          "source": "art/taozongwang-classic-v1/taozongwang-original.png",
+          "sha256": "0a6e342f895c119a5548a0cadb1bd2c4bd7d148f1b69a29c7d16afd4470e2630",
+          "bounds": {
+            "left": 294,
+            "top": 85,
+            "width": 321,
+            "height": 735
+          },
+          "standingScale": 0.33197278911564626
+        },
+        "left": {
+          "source": "art/taozongwang-classic-v1/taozongwang-original.png",
+          "sha256": "0a6e342f895c119a5548a0cadb1bd2c4bd7d148f1b69a29c7d16afd4470e2630",
+          "bounds": {
+            "left": 781,
+            "top": 85,
+            "width": 223,
+            "height": 735
+          },
+          "standingScale": 0.33197278911564626
+        },
+        "back": {
+          "source": "art/taozongwang-classic-v1/taozongwang-original.png",
+          "sha256": "0a6e342f895c119a5548a0cadb1bd2c4bd7d148f1b69a29c7d16afd4470e2630",
+          "bounds": {
+            "left": 1158,
+            "top": 87,
+            "width": 319,
+            "height": 733
+          },
+          "standingScale": 0.33197278911564626
+        }
+      }
+    },
+    {
+      "id": "songqing",
+      "name": "Song Qing",
+      "standing": "songqing-classic-v1",
+      "motion": "songqing-classic-motion-v1",
+      "worker": "finish_armour_proportions",
+      "neutralSHA256": {
+        "front": "011b4b765c4ce7065c7f54ba604b37f63c4c84704718a12f3aea45eed7f5ba52",
+        "left": "9b37cfc9af211040ce73fb409d9af53108db6ab86166b35c0ab2813c73a9bbe4",
+        "back": "2d05d3e72f9866b80371242ff0a480d1211cf2b70861b017d15ef2c50adecb50"
+      },
+      "native": {
+        "front": {
+          "source": "art/songqing-classic-v1/songqing-original.png",
+          "sha256": "0387dc7ff321c8e303ab05658c2702bbccfe626471d5725c5169ab122163fd21",
+          "bounds": {
+            "left": 307,
+            "top": 92,
+            "width": 299,
+            "height": 717
+          },
+          "standingScale": 0.3179916317991632
+        },
+        "left": {
+          "source": "art/songqing-classic-v1/songqing-original.png",
+          "sha256": "0387dc7ff321c8e303ab05658c2702bbccfe626471d5725c5169ab122163fd21",
+          "bounds": {
+            "left": 788,
+            "top": 92,
+            "width": 209,
+            "height": 717
+          },
+          "standingScale": 0.3179916317991632
+        },
+        "back": {
+          "source": "art/songqing-classic-v1/songqing-original.png",
+          "sha256": "0387dc7ff321c8e303ab05658c2702bbccfe626471d5725c5169ab122163fd21",
+          "bounds": {
+            "left": 1167,
+            "top": 92,
+            "width": 298,
+            "height": 717
+          },
+          "standingScale": 0.3179916317991632
+        }
+      }
+    },
+    {
+      "id": "yuehe",
+      "name": "Yue He",
+      "standing": "yuehe-classic-v1",
+      "motion": "yuehe-classic-motion-v1",
+      "worker": "finish_armour_proportions",
+      "neutralSHA256": {
+        "front": "c5d1e2d6a431aeae281e85730773ecef9cf06c01b5afe5b064375d316d46a48c",
+        "left": "09d5c1a9a857c6fb6d993ad8b1ea2b4b6987181e07a014e7a28dc931a939a96d",
+        "back": "46fdbb8848b1bd40efecc962ca3ce04aeae47b87482e8ffa62a1d5cffecf10ad"
+      },
+      "native": {
+        "front": {
+          "source": "art/yuehe-classic-v1/yuehe-original.png",
+          "sha256": "3ba779a416163d628f922ecbc110bd015aaf4175f5de6a42fa0c5f2b84380886",
+          "bounds": {
+            "left": 297,
+            "top": 71,
+            "width": 315,
+            "height": 746
+          },
+          "standingScale": 0.30563002680965146
+        },
+        "left": {
+          "source": "art/yuehe-classic-v1/yuehe-original.png",
+          "sha256": "3ba779a416163d628f922ecbc110bd015aaf4175f5de6a42fa0c5f2b84380886",
+          "bounds": {
+            "left": 770,
+            "top": 71,
+            "width": 235,
+            "height": 746
+          },
+          "standingScale": 0.30563002680965146
+        },
+        "back": {
+          "source": "art/yuehe-classic-v1/yuehe-original.png",
+          "sha256": "3ba779a416163d628f922ecbc110bd015aaf4175f5de6a42fa0c5f2b84380886",
+          "bounds": {
+            "left": 1162,
+            "top": 71,
+            "width": 315,
+            "height": 746
+          },
+          "standingScale": 0.30563002680965146
+        }
+      }
+    },
+    {
+      "id": "gongwang",
+      "name": "Gong Wang",
+      "standing": "gongwang-classic-v1",
+      "motion": "gongwang-classic-motion-v1",
+      "worker": "finish_armour_proportions",
+      "neutralSHA256": {
+        "front": "925f02edbd9642d8e7b1f2464f61f42ad3d5b777c31fd029c9807f18a8e951fc",
+        "left": "f01a047cefaa336d036b804dc4bda288701d7420cc833437376fc6a84cc17e8c",
+        "back": "e77d84c5f93e21da6d56a8aa851a0e38da911179b7d7d383fdbd2342311c5739"
+      },
+      "native": {
+        "front": {
+          "source": "art/gongwang-classic-v1/gongwang-original.png",
+          "sha256": "54d45ce4cfe4738493698cf462d3f556335b65b52fe9fa8d0a70b0d979a1daeb",
+          "bounds": {
+            "left": 230,
+            "top": 57,
+            "width": 393,
+            "height": 786
+          },
+          "standingScale": 0.289707750952986
+        },
+        "left": {
+          "source": "art/gongwang-classic-v1/gongwang-original.png",
+          "sha256": "54d45ce4cfe4738493698cf462d3f556335b65b52fe9fa8d0a70b0d979a1daeb",
+          "bounds": {
+            "left": 772,
+            "top": 64,
+            "width": 250,
+            "height": 781
+          },
+          "standingScale": 0.289707750952986
+        },
+        "back": {
+          "source": "art/gongwang-classic-v1/gongwang-original.png",
+          "sha256": "54d45ce4cfe4738493698cf462d3f556335b65b52fe9fa8d0a70b0d979a1daeb",
+          "bounds": {
+            "left": 1154,
+            "top": 58,
+            "width": 390,
+            "height": 787
+          },
+          "standingScale": 0.289707750952986
+        }
+      }
+    },
+    {
+      "id": "dingdesun",
+      "name": "Ding Desun",
+      "standing": "dingdesun-classic-v1",
+      "motion": "dingdesun-classic-motion-v1",
+      "worker": "finish_armour_proportions",
+      "neutralSHA256": {
+        "front": "eee680d14f368455897f6436470d5c31f1e1a1ae3fc7bc7256a10955a2201f69",
+        "left": "6d83f249d2927b286f963d6dd74125d4661e9307e1163294fa8e5e7dba12909e",
+        "back": "1301f30411de89908f62e615564a967b3e62c66898b458b7962adee501723156"
+      },
+      "native": {
+        "front": {
+          "source": "art/dingdesun-classic-v1/dingdesun-original.png",
+          "sha256": "dd47c11da179d205a14791dcc9c6c14579966993b75abbbf339b1f5aaa2d8abd",
+          "bounds": {
+            "left": 311,
+            "top": 85,
+            "width": 304,
+            "height": 742
+          },
+          "standingScale": 0.30727762803234504
+        },
+        "left": {
+          "source": "art/dingdesun-classic-v1/dingdesun-original.png",
+          "sha256": "dd47c11da179d205a14791dcc9c6c14579966993b75abbbf339b1f5aaa2d8abd",
+          "bounds": {
+            "left": 776,
+            "top": 85,
+            "width": 232,
+            "height": 742
+          },
+          "standingScale": 0.30727762803234504
+        },
+        "back": {
+          "source": "art/dingdesun-classic-v1/dingdesun-original.png",
+          "sha256": "dd47c11da179d205a14791dcc9c6c14579966993b75abbbf339b1f5aaa2d8abd",
+          "bounds": {
+            "left": 1158,
+            "top": 85,
+            "width": 305,
+            "height": 742
+          },
+          "standingScale": 0.30727762803234504
+        }
+      }
+    },
+    {
+      "id": "muchun",
+      "name": "Mu Chun",
+      "standing": "muchun-classic-v1",
+      "motion": "muchun-classic-motion-v1",
+      "worker": "finish_armour_proportions",
+      "neutralSHA256": {
+        "front": "df131a748732c6afea84783a6700d226f10c11170d9bb0332f9d8c94020ff4a2",
+        "left": "d661c8c96ff8d59a2fa3a87dc85b8d76d9966fd33641d1bd99fe22e18ae41640",
+        "back": "99f5dc09bea0979a601ad385408562a45a123e63968625b7ee1e464cd4c52f92"
+      },
+      "native": {
+        "front": {
+          "source": "art/muchun-classic-v1/muchun-original.png",
+          "sha256": "997c0414349f12cb9a9af64644463a504f74c662e67ef1e2d452d23ecaae1226",
+          "bounds": {
+            "left": 308,
+            "top": 83,
+            "width": 291,
+            "height": 735
+          },
+          "standingScale": 0.30978260869565216
+        },
+        "left": {
+          "source": "art/muchun-classic-v1/muchun-original.png",
+          "sha256": "997c0414349f12cb9a9af64644463a504f74c662e67ef1e2d452d23ecaae1226",
+          "bounds": {
+            "left": 774,
+            "top": 82,
+            "width": 236,
+            "height": 736
+          },
+          "standingScale": 0.30978260869565216
+        },
+        "back": {
+          "source": "art/muchun-classic-v1/muchun-original.png",
+          "sha256": "997c0414349f12cb9a9af64644463a504f74c662e67ef1e2d452d23ecaae1226",
+          "bounds": {
+            "left": 1175,
+            "top": 83,
+            "width": 291,
+            "height": 734
+          },
+          "standingScale": 0.30978260869565216
+        }
+      }
+    },
+    {
+      "id": "caozheng",
+      "name": "Cao Zheng",
+      "standing": "caozheng-classic-v1",
+      "motion": "caozheng-classic-motion-v1",
+      "worker": "finish_armour_proportions",
+      "neutralSHA256": {
+        "front": "c3b4b146daa93672cd3c790aed51b0278e95664a0c05da77f63e5a6862abc594",
+        "left": "ba175b42a9c840eb007a80948fc7c1d3f54564ecba13f7314e69dfe1c1f37e70",
+        "back": "8d2ad702c1b80e1c28b43c1fe8805ce9dabd8b802dff4a12cecb02ee5d1ca64c"
+      },
+      "native": {
+        "front": {
+          "source": "art/caozheng-classic-v1/caozheng-original.png",
+          "sha256": "96f5bac80f9b21ec133e08d050c95c41033cf870669ca09c8ae3042037bf6450",
+          "bounds": {
+            "left": 286,
+            "top": 82,
+            "width": 356,
+            "height": 724
+          },
+          "standingScale": 0.3370165745856354
+        },
+        "left": {
+          "source": "art/caozheng-classic-v1/caozheng-original.png",
+          "sha256": "96f5bac80f9b21ec133e08d050c95c41033cf870669ca09c8ae3042037bf6450",
+          "bounds": {
+            "left": 785,
+            "top": 83,
+            "width": 216,
+            "height": 722
+          },
+          "standingScale": 0.3370165745856354
+        },
+        "back": {
+          "source": "art/caozheng-classic-v1/caozheng-original.png",
+          "sha256": "96f5bac80f9b21ec133e08d050c95c41033cf870669ca09c8ae3042037bf6450",
+          "bounds": {
+            "left": 1134,
+            "top": 83,
+            "width": 356,
+            "height": 723
+          },
+          "standingScale": 0.3370165745856354
+        }
+      }
+    },
+    {
+      "id": "songwan",
+      "name": "Song Wan",
+      "standing": "songwan-classic-v1",
+      "motion": "songwan-classic-motion-v1",
+      "worker": "finish_three_proportions",
+      "neutralSHA256": {
+        "front": "26a52a64d7bda95e88cbf30d1221b9c4d11860e033225ec33d30c8265fd7fd06",
+        "left": "fd6410947548aebeb25a5cca40676551012fef99f52de4e297e6d3a3bff65f79",
+        "back": "0931c0df1e60363a08874b2239cee6f601ef600802fa176194d5dcaf670a9adf"
+      },
+      "native": {
+        "front": {
+          "source": "art/songwan-classic-v1/songwan-original.png",
+          "sha256": "525d195728753ddf832ade91cd74df6448782193ea789c07dc58738d20109b4a",
+          "bounds": {
+            "left": 222,
+            "top": 65,
+            "width": 427,
+            "height": 781
+          },
+          "standingScale": 0.31241997439180536
+        },
+        "left": {
+          "source": "art/songwan-classic-v1/songwan-original.png",
+          "sha256": "525d195728753ddf832ade91cd74df6448782193ea789c07dc58738d20109b4a",
+          "bounds": {
+            "left": 760,
+            "top": 84,
+            "width": 250,
+            "height": 763
+          },
+          "standingScale": 0.31241997439180536
+        },
+        "back": {
+          "source": "art/songwan-classic-v1/songwan-original.png",
+          "sha256": "525d195728753ddf832ade91cd74df6448782193ea789c07dc58738d20109b4a",
+          "bounds": {
+            "left": 1127,
+            "top": 82,
+            "width": 426,
+            "height": 765
+          },
+          "standingScale": 0.31241997439180536
+        }
+      }
+    },
+    {
+      "id": "duqian",
+      "name": "Du Qian",
+      "standing": "duqian-classic-v1",
+      "motion": "duqian-classic-motion-v1",
+      "worker": "finish_three_proportions",
+      "neutralSHA256": {
+        "front": "637feff12fc6fc5f968eca308a26c1b309836cdd5dfd265e694419eb0443f521",
+        "left": "3a9c14aae73cd0f9e8a346c314c55a8d456fa3b4050a538be57d295c3e5fdacf",
+        "back": "ecac9983296a8b683d123bb84bd84533503e3922bddcb2759e4f48fc51fc6004"
+      },
+      "native": {
+        "front": {
+          "source": "art/duqian-classic-v1/duqian-original.png",
+          "sha256": "d9b14e23da6cbe58543ce794a893b12917d43fcb2484dd49d7717d98e631afe8",
+          "bounds": {
+            "left": 242,
+            "top": 73,
+            "width": 359,
+            "height": 782
+          },
+          "standingScale": 0.3116219667943806
+        },
+        "left": {
+          "source": "art/duqian-classic-v1/duqian-original.png",
+          "sha256": "d9b14e23da6cbe58543ce794a893b12917d43fcb2484dd49d7717d98e631afe8",
+          "bounds": {
+            "left": 759,
+            "top": 72,
+            "width": 263,
+            "height": 783
+          },
+          "standingScale": 0.3116219667943806
+        },
+        "back": {
+          "source": "art/duqian-classic-v1/duqian-original.png",
+          "sha256": "d9b14e23da6cbe58543ce794a893b12917d43fcb2484dd49d7717d98e631afe8",
+          "bounds": {
+            "left": 1174,
+            "top": 72,
+            "width": 357,
+            "height": 783
+          },
+          "standingScale": 0.3116219667943806
+        }
+      }
+    },
+    {
+      "id": "xueyong",
+      "name": "Xue Yong",
+      "standing": "xueyong-classic-v1",
+      "motion": "xueyong-classic-motion-v1",
+      "worker": "finish_three_proportions",
+      "neutralSHA256": {
+        "front": "e19a50cf73a267d3020dd2f7daba49b3be57334818d52487220a87dce862873d",
+        "left": "ac16898d7fbe5f720ad03e7598bb08c8545e34686eb439b96c6b9b0eeda5150c",
+        "back": "83dd0a1d4baa042fd7d2b617d52538c21f66702e5a7124cf5daeef5f6df8edc8"
+      },
+      "native": {
+        "front": {
+          "source": "art/xueyong-classic-v1/xueyong-original.png",
+          "sha256": "4aeb4e25e628a2a3173f4d3c353eab6f42df88a3adb8ab72fea6dae3ad18f9a9",
+          "bounds": {
+            "left": 275,
+            "top": 79,
+            "width": 344,
+            "height": 751
+          },
+          "standingScale": 0.303595206391478
+        },
+        "left": {
+          "source": "art/xueyong-classic-v1/xueyong-original.png",
+          "sha256": "4aeb4e25e628a2a3173f4d3c353eab6f42df88a3adb8ab72fea6dae3ad18f9a9",
+          "bounds": {
+            "left": 776,
+            "top": 79,
+            "width": 220,
+            "height": 751
+          },
+          "standingScale": 0.303595206391478
+        },
+        "back": {
+          "source": "art/xueyong-classic-v1/xueyong-original.png",
+          "sha256": "4aeb4e25e628a2a3173f4d3c353eab6f42df88a3adb8ab72fea6dae3ad18f9a9",
+          "bounds": {
+            "left": 1167,
+            "top": 79,
+            "width": 353,
+            "height": 751
+          },
+          "standingScale": 0.303595206391478
+        }
+      }
+    },
+    {
+      "id": "shien",
+      "name": "Shi En",
+      "standing": "shien-classic-v1",
+      "motion": "shien-classic-motion-v1",
+      "worker": "finish_three_proportions",
+      "neutralSHA256": {
+        "front": "902f9a5f3831c95e4fb03052fa5dc1f4e21818947df0798e7c3dc9b91a53817f",
+        "left": "a6b8a6b442b770b96fc48fa7c5692a51ae370f6da72a8fa867fc666edfdb491c",
+        "back": "0e56a3b916f0a7e290f9c7d0c63231f588c5d7ecc19d06e2597cc24470d2b831"
+      },
+      "native": {
+        "front": {
+          "source": "art/shien-classic-v1/shien-original.png",
+          "sha256": "18c17900b7b0fa4aefa4e478da77d38fa04fd39e7dc3f9e10fba39d30bed96f6",
+          "bounds": {
+            "left": 272,
+            "top": 85,
+            "width": 311,
+            "height": 747
+          },
+          "standingScale": 0.3048128342245989
+        },
+        "left": {
+          "source": "art/shien-classic-v1/shien-original.png",
+          "sha256": "18c17900b7b0fa4aefa4e478da77d38fa04fd39e7dc3f9e10fba39d30bed96f6",
+          "bounds": {
+            "left": 742,
+            "top": 85,
+            "width": 280,
+            "height": 747
+          },
+          "standingScale": 0.3048128342245989
+        },
+        "back": {
+          "source": "art/shien-classic-v1/shien-original.png",
+          "sha256": "18c17900b7b0fa4aefa4e478da77d38fa04fd39e7dc3f9e10fba39d30bed96f6",
+          "bounds": {
+            "left": 1191,
+            "top": 84,
+            "width": 311,
+            "height": 748
+          },
+          "standingScale": 0.3048128342245989
+        }
+      }
+    },
+    {
+      "id": "lizhong",
+      "name": "Li Zhong",
+      "standing": "lizhong-classic-v1",
+      "motion": "lizhong-classic-motion-v1",
+      "worker": "finish_three_proportions",
+      "neutralSHA256": {
+        "front": "4746880a4028cb8c57a9427c9b11ac43d83857e09354691662ed686bc2d51fc8",
+        "left": "d5241809c5b5d56d96a8c15a60dc881e746d9f3485a693dae56e260a57884c39",
+        "back": "5d1e2c61fba016943176abde8b774aa8d4830350180e982d4abaeff6516628cd"
+      },
+      "native": {
+        "front": {
+          "source": "art/lizhong-classic-v1/lizhong-original.png",
+          "sha256": "188f21d49e3e8c1a6ecc08a8666560cae466602d813cfccf0efa8ae6a9f5b178",
+          "bounds": {
+            "left": 247,
+            "top": 90,
+            "width": 362,
+            "height": 746
+          },
+          "standingScale": 0.30563002680965146
+        },
+        "left": {
+          "source": "art/lizhong-classic-v1/lizhong-original.png",
+          "sha256": "188f21d49e3e8c1a6ecc08a8666560cae466602d813cfccf0efa8ae6a9f5b178",
+          "bounds": {
+            "left": 775,
+            "top": 90,
+            "width": 235,
+            "height": 746
+          },
+          "standingScale": 0.30563002680965146
+        },
+        "back": {
+          "source": "art/lizhong-classic-v1/lizhong-original.png",
+          "sha256": "188f21d49e3e8c1a6ecc08a8666560cae466602d813cfccf0efa8ae6a9f5b178",
+          "bounds": {
+            "left": 1159,
+            "top": 90,
+            "width": 361,
+            "height": 746
+          },
+          "standingScale": 0.30563002680965146
+        }
+      }
+    },
+    {
+      "id": "zhoutong",
+      "name": "Zhou Tong",
+      "standing": "zhoutong-classic-v2",
+      "motion": "zhoutong-classic-motion-v1",
+      "worker": "finish_three_proportions",
+      "neutralSHA256": {
+        "front": "3e37a768f7ae48b9ec11ae1514b2345e93ca1d4bbf474d8a97b046887a5fdfd0",
+        "left": "16cd1ce80c6b782e534fa2de209aedaf3afdd90092082232506cc618745087b2",
+        "back": "70310251983e49d678bc17195c2e7160555a4aa5c5368dced7fc3fe4e847bcbf"
+      },
+      "native": {
+        "front": {
+          "source": "art/zhoutong-classic-v2/zhoutong-original.png",
+          "sha256": "f484464370b37c4491bf495295ed42680a9341215079d8f57c4eecdcbabbad8e",
+          "bounds": {
+            "left": 175,
+            "top": 47,
+            "width": 443,
+            "height": 815
+          },
+          "standingScale": 0.2814814814814815
+        },
+        "left": {
+          "source": "art/zhoutong-classic-v1/zhoutong-original.png",
+          "sha256": "1835807982241f68d230dff736c19f9ea5c2e563b3ec543feea2d59521bd5684",
+          "bounds": {
+            "left": 729,
+            "top": 55,
+            "width": 393,
+            "height": 807
+          },
+          "standingScale": 0.2814814814814815
+        },
+        "back": {
+          "source": "art/zhoutong-classic-v1/zhoutong-original.png",
+          "sha256": "1835807982241f68d230dff736c19f9ea5c2e563b3ec543feea2d59521bd5684",
+          "bounds": {
+            "left": 1158,
+            "top": 55,
+            "width": 453,
+            "height": 806
+          },
+          "standingScale": 0.2814814814814815
+        }
+      }
+    }
+  ],
+  "request": "User explicitly selected Animate all20 with Sol medium",
+  "approved": "2026-11-01"
+}

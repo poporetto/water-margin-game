@@ -58,7 +58,7 @@
   d.rect(19, 20, 18, 2, '='); d.rect(27, 13, 3, 20, '=');
   // (the yamen and the prison stand a step clear of the city wall, so their walls don't run into it)
   var yamen = d.house(20, 14, 7, 5, { roof: 'Z', wall: 'R', door: 3 });
-  var jail = d.house(31, 14, 5, 5, { roof: 'v', wall: '#', door: 2 });
+  var jail = d.house(31, 14, 5, 5, { roof: 'v', wall: '▤', door: 2 });
   d.house(20, 24, 6, 4, { roof: 'z', door: false, windows: [2] }); d.house(31, 25, 5, 4, { roof: 'z', door: false, windows: [2] });
   var gdt = d.house(40, 16, 7, 4, { roof: 'z', door: 3, windows: [1, 5] }); d.set(39, 17, 'J');   // Gu Dasao's tavern, outside the east gate, its door on the road
   d.rect(38, 20, 10, 3, ':');

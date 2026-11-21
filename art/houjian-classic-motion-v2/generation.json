@@ -1,0 +1,180 @@
+{
+  "character": "houjian",
+  "method": "built-in imagegen complete directional strips plus whole-frame phase edits",
+  "approvedInputs": {
+    "character": "houjian",
+    "approved": "../houjian-classic-v1",
+    "native": {
+      "front": {
+        "source": "../houjian-classic-v1/houjian-original.png",
+        "bounds": {
+          "left": 264,
+          "top": 64,
+          "width": 336,
+          "height": 783
+        }
+      },
+      "left": {
+        "source": "../houjian-classic-v1/houjian-original.png",
+        "bounds": {
+          "left": 771,
+          "top": 71,
+          "width": 228,
+          "height": 776
+        }
+      },
+      "back": {
+        "source": "../houjian-classic-v1/houjian-original.png",
+        "bounds": {
+          "left": 1176,
+          "top": 64,
+          "width": 334,
+          "height": 783
+        }
+      }
+    }
+  },
+  "selected": [
+    {
+      "direction": "front",
+      "frames": [
+        {
+          "column": 0,
+          "file": "front-0.png",
+          "sha256": "fb35ed1dda13081665b8e5523dcf60f4588bf50c69031cf2c8d48d17dba79231",
+          "nativeSource": "front-raw.png",
+          "exactApprovedNeutral": true,
+          "source": "../houjian-classic-v1/houjian-front.png",
+          "nativeMasterSource": "front-seed.png"
+        },
+        {
+          "column": 1,
+          "file": "front-1.png",
+          "sha256": "97ed27f4899177179cb5d0d98b47161a549fceaa927c14ad8cedd34bdbfc51cc",
+          "nativeSource": "front-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "front-phase-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-920fbf5a-e2e6-4d2a-98be-437d29eb8a5b.png",
+          "nativeSha256": "be69d770a08b4a6839ddf121fd14d650de5e1260e848a96f37b6627edcfdf275"
+        },
+        {
+          "column": 2,
+          "file": "front-2.png",
+          "sha256": "b201b1b0eeac16dc17278ce3992ea8ee32d03ddb3a542d91012fd7bbcc4f7124",
+          "nativeSource": "front-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "front-phase-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-920fbf5a-e2e6-4d2a-98be-437d29eb8a5b.png",
+          "nativeSha256": "be69d770a08b4a6839ddf121fd14d650de5e1260e848a96f37b6627edcfdf275"
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "frames": [
+        {
+          "column": 0,
+          "file": "left-0.png",
+          "sha256": "969e6c461e103e2a081b86a3f8df716c2a05fcc4302db6456b21e914dace41d0",
+          "nativeSource": "left-raw.png",
+          "exactApprovedNeutral": true,
+          "source": "../houjian-classic-v1/houjian-left.png",
+          "nativeMasterSource": "left-seed.png"
+        },
+        {
+          "column": 1,
+          "file": "left-1.png",
+          "sha256": "75b41447d30c5c6921c9cf46ee08bb6b2dec751b6965867047e1ab43eef679e1",
+          "nativeSource": "left-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "left-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-bb6bf5a5-e5b7-4dab-beb2-287634674fdd.png",
+          "nativeSha256": "11c982b40eab8b3c7323a01a1c6606ffbb8671cf90fe03bf34664c6545113c44"
+        },
+        {
+          "column": 2,
+          "file": "left-2.png",
+          "sha256": "9514c8b501d3be446744ca4b1230262a53a47bfbe77c17ffc8b1734b778b70ca",
+          "nativeSource": "left-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "left-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-bb6bf5a5-e5b7-4dab-beb2-287634674fdd.png",
+          "nativeSha256": "11c982b40eab8b3c7323a01a1c6606ffbb8671cf90fe03bf34664c6545113c44"
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "frames": [
+        {
+          "column": 0,
+          "file": "right-0.png",
+          "sha256": "a685055bc6179e2580bbdea5890591a5da8e3e6ed9901c395d58a33a4d73e698",
+          "nativeSource": "right-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-leg-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-589080e7-911d-4e83-94a7-ec64dc125ad3.png",
+          "nativeSha256": "eb7e88fb5732a9f06cb2f5e2f43a8d0e60580eddfd18cf7bc318e0fb928c327c"
+        },
+        {
+          "column": 1,
+          "file": "right-1.png",
+          "sha256": "eeefa278364e3f69cff74251be56a4dc2040a6191a223fe03295373b600bb71f",
+          "nativeSource": "right-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-leg-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-589080e7-911d-4e83-94a7-ec64dc125ad3.png",
+          "nativeSha256": "eb7e88fb5732a9f06cb2f5e2f43a8d0e60580eddfd18cf7bc318e0fb928c327c"
+        },
+        {
+          "column": 2,
+          "file": "right-2.png",
+          "sha256": "adaefee0c663ea0f5cd00aa97a6274346cc8899b24f3e157121e89ab435612c9",
+          "nativeSource": "right-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-leg-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-589080e7-911d-4e83-94a7-ec64dc125ad3.png",
+          "nativeSha256": "eb7e88fb5732a9f06cb2f5e2f43a8d0e60580eddfd18cf7bc318e0fb928c327c"
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "frames": [
+        {
+          "column": 0,
+          "file": "back-0.png",
+          "sha256": "927091b4b0511a4b8ab19d18687da7a9f5985e7c49874c65dd221bf0a42cde8f",
+          "nativeSource": "back-raw.png",
+          "exactApprovedNeutral": true,
+          "source": "../houjian-classic-v1/houjian-back.png",
+          "nativeMasterSource": "back-seed.png"
+        },
+        {
+          "column": 1,
+          "file": "back-1.png",
+          "sha256": "6009cbf20514e1ed6e6b4f91362d92d03bb48563749ddb52cee7e44cb0f5a2c1",
+          "nativeSource": "back-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "back-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-03ac53d8-0963-4d45-b6f1-9d978452fbdc.png",
+          "nativeSha256": "156a56a4260c077287f9511a633ffa0c9bec3825f8ae3154a2239da5e2a68769"
+        },
+        {
+          "column": 2,
+          "file": "back-2.png",
+          "sha256": "a3076c6b8a55d74b6f3f7c1f79f636a877b4b6be916ddc50c3e480499defa3d9",
+          "nativeSource": "back-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "back-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-03ac53d8-0963-4d45-b6f1-9d978452fbdc.png",
+          "nativeSha256": "156a56a4260c077287f9511a633ffa0c9bec3825f8ae3154a2239da5e2a68769"
+        }
+      ]
+    }
+  ],
+  "neutralPolicy": "Exact approved front/left/back PNGs frozen; separately authored right; no head/body splicing; any explicitly authorized colour-only final corrections recorded separately.",
+  "packing": "Direct nearest raw RGBA tuple sampling; byte-copy atlas; stable face/helmet registration; no plume anchoring or width cap.",
+  "colourCorrection": "colour-correction.json",
+  "revisionBaseline": "../houjian-classic-motion-v1"
+}

@@ -1,0 +1,80 @@
+{
+  "checkedAt": "2026-11-04T06:03:09.000Z",
+  "results": [
+    {
+      "id": "dingdesun",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "c84c6c4e5da830c03689782e8cb8d2b960010390e39375cb29e3b1d5bbfd45f8",
+          "source": "front-raw.png",
+          "visiblePixels": 14685,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "188e0f153948bee63a391374076fbc13b7c103d44bbaf6fe7e93c169faa7ff22",
+          "source": "front-raw.png",
+          "visiblePixels": 14358,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "d83502cad0ce03504aeecaaa1f3a7f9951fe599fbe38744c204562e477bf1cc4",
+          "source": "left-raw.png",
+          "visiblePixels": 15878,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "ec1a072c35b05d801a28e2480ca3e28ac7b43f4ae96854b84404b05b584b2848",
+          "source": "left-raw.png",
+          "visiblePixels": 15121,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "0658405b4f570030089843b1af9c310abac536e0532fe80df469ff271bc31a50",
+          "source": "right-raw.png",
+          "visiblePixels": 12689,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "1488ba3fd3415d6d36fe9137986a34f2bdee5d27b3866eefe41a1065dc4d8407",
+          "source": "right-raw.png",
+          "visiblePixels": 16553,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "217297b6e0a48c1608d692dc833d3564c61cfdd1b2b4c1c6164b0dc3598fc4f8",
+          "source": "right-raw.png",
+          "visiblePixels": 15992,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "515ea8b7acb6e58d1366d09c36c7c1dc09565618d0d0ebc1be3a65142aa97244",
+          "source": "back-raw.png",
+          "visiblePixels": 14706,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "8f00f51f898b155d0c8acc196b64bb07382c488a69594aebfeec4168f90bf918",
+          "source": "back-raw.png",
+          "visiblePixels": 14748,
+          "exactNativeRGBATuples": true
+        }
+      ],
+      "completeExports": true,
+      "losslessAtlasCells": 12
+    }
+  ]
+}

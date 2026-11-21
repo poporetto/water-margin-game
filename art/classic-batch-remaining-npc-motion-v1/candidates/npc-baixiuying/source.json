@@ -1,0 +1,42 @@
+{
+  "character": "npc-baixiuying",
+  "standingPrefix": "baixiuying",
+  "approved": "../../../npc-baixiuying-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-baixiuying-classic-v1/baixiuying-original.png",
+      "bounds": {
+        "left": 87,
+        "top": 98,
+        "width": 348,
+        "height": 900
+      }
+    },
+    "left": {
+      "source": "../../../npc-baixiuying-classic-v1/baixiuying-original.png",
+      "bounds": {
+        "left": 569,
+        "top": 98,
+        "width": 294,
+        "height": 900
+      }
+    },
+    "back": {
+      "source": "../../../npc-baixiuying-classic-v1/baixiuying-original.png",
+      "bounds": {
+        "left": 1007,
+        "top": 98,
+        "width": 329,
+        "height": 900
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "b7f5045f5099523cde2f7298f3fc847320aa1a3aa5a812492dea910e72fa20d2",
+    "left": "72553f914ba818bf3ea74fc944c16fa575124c0ba79b4772cbe606c027c07dc9",
+    "back": "8f2716fa9fa37dcc6669584c0f2c5ba5a68e75ef4bbe6b95511eb31e0c60bb4d"
+  },
+  "standingSheetSHA256": "05bfde0015348c1aab83b2052eb671e5f6411a74ef484520d0de30b60fdb0b95",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

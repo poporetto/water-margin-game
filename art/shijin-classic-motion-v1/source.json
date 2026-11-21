@@ -1,0 +1,33 @@
+{
+  "character": "shijin",
+  "approved": "../shijin-classic-v1",
+  "native": {
+    "front": {
+      "source": "../shijin-classic-v1/shijin-original.png",
+      "bounds": {
+        "left": 225,
+        "top": 58,
+        "width": 371,
+        "height": 788
+      }
+    },
+    "left": {
+      "source": "../shijin-classic-v1/shijin-original.png",
+      "bounds": {
+        "left": 767,
+        "top": 72,
+        "width": 268,
+        "height": 777
+      }
+    },
+    "back": {
+      "source": "../shijin-classic-v1/shijin-original.png",
+      "bounds": {
+        "left": 1177,
+        "top": 67,
+        "width": 366,
+        "height": 779
+      }
+    }
+  }
+}

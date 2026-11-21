@@ -1,0 +1,55 @@
+{
+  "id": "npc-hejiu",
+  "name": "He Jiu",
+  "nativeSource": "hejiu-original.png",
+  "nativeSha256": "eb6fcc3144ed6b65e20a9fb802fd01aad917fbbb4190680e78454a689753c52e",
+  "promptSha256": "57ce8809cdc7af1f231c0bf909593c01a2874e6ffd3ef02bfd685453c7b330dd",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "hejiu-front.png",
+      "sha256": "85d06da86e8e54922407cc75a5ddb03121356998b9d809d77d37d7f5ab524573",
+      "bounds": [
+        54,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 11958
+    },
+    {
+      "facing": "left",
+      "file": "hejiu-left.png",
+      "sha256": "368ddefe6353aa2264855ed21e1336c58db3a415a740813319294250c36c7487",
+      "bounds": [
+        65,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 9798
+    },
+    {
+      "facing": "back",
+      "file": "hejiu-back.png",
+      "sha256": "ab9791c8a3bcb9cdf2a397e11221ed8257fedacedc27aec08ee8111411e9bcf9",
+      "bounds": [
+        53,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12155
+    }
+  ],
+  "sheetSha256": "85a4aaf2a1bffbf795aa2056fd5c0514280346b8e108a25c913842dcfc6e8d90",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

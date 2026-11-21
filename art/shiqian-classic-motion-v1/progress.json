@@ -1,0 +1,39 @@
+{
+  "character": "shiqian",
+  "status": "review-ready",
+  "directions": {
+    "left": {
+      "status": "reviewed",
+      "sha256": "ef1ef59a20ba169be3e989fde49e1d7b2e6b76642ecdc01ee50844796a788403"
+    },
+    "front": {
+      "status": "reviewed",
+      "sha256": "8c70f11fc1b45c4fe63360e8c4141a43e0e5383ad106d42a856b77b83336a1bc"
+    },
+    "right": {
+      "status": "reviewed",
+      "sha256": "e92a56fe5e0571db3ee1688783f47dae57f31293334dc15d0eda90e79ff65820"
+    },
+    "back": {
+      "status": "reviewed",
+      "sha256": "62233ccced169c18f3de216186525d4d16c9cefae84af9d21aeeb9fc8bd5d58a"
+    }
+  },
+  "visualQA": {
+    "native": true,
+    "packed": true,
+    "directions": [
+      "front",
+      "left",
+      "right",
+      "back"
+    ],
+    "checks": [
+      "opposing arm and leg phases",
+      "same identity and head/body proportions",
+      "original material hue and luminance family",
+      "visible alpha clean and silhouettes unclipped",
+      "exact original front/left/back neutral PNGs"
+    ]
+  }
+}

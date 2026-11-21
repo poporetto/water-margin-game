@@ -1,0 +1,181 @@
+{
+  "authorization": "../classic-batch-peixuan-motion-v1/colour-authorization.json",
+  "frames": [
+    {
+      "file": "front-2.png",
+      "before": "pre-colour-v1/front-2.png",
+      "beforeSha256": "82cd8f76f5fbf8fbd782560b1026dc4c6c9171cc87878c1535b6b17dfd3fd4bf",
+      "afterSha256": "b044753dd6998ad7b4d68008716ae3a911326c8dd40fa12e3770f652d3c18a00",
+      "changedPixels": 2636,
+      "sourceQuantiles": [
+        [
+          89,
+          135,
+          229
+        ],
+        [
+          44,
+          72,
+          137
+        ],
+        [
+          15,
+          26,
+          38
+        ]
+      ],
+      "targetQuantiles": [
+        [
+          89.5,
+          134.5,
+          208
+        ],
+        [
+          48,
+          78,
+          134.5
+        ],
+        [
+          14.5,
+          25.5,
+          44.5
+        ]
+      ],
+      "method": "70% continuous shoulder/chest gold quantile matching to neutral/A average, bounded to 10 RGB/channel before soft masking",
+      "alphaTransparentRGBDarkOutlinesPreserved": true,
+      "pixelPositionsPreserved": true
+    },
+    {
+      "file": "left-2.png",
+      "before": "pre-colour-v1/left-2.png",
+      "beforeSha256": "e8cf9124001ab3afe104ef436e6c8b5d1e83e64fdd4e1deacab4cb7c66ccb0e2",
+      "afterSha256": "e6ecffc6fa7627470657bf29df8de276c78aa83287b90e82c2b6466f06b70479",
+      "changedPixels": 2185,
+      "sourceQuantiles": [
+        [
+          91,
+          140,
+          218
+        ],
+        [
+          48,
+          79,
+          130
+        ],
+        [
+          11,
+          23,
+          38
+        ]
+      ],
+      "targetQuantiles": [
+        [
+          91,
+          136.5,
+          204.5
+        ],
+        [
+          50.5,
+          79.5,
+          125.5
+        ],
+        [
+          14,
+          25,
+          42.5
+        ]
+      ],
+      "method": "70% continuous shoulder/chest gold quantile matching to neutral/A average, bounded to 10 RGB/channel before soft masking",
+      "alphaTransparentRGBDarkOutlinesPreserved": true,
+      "pixelPositionsPreserved": true
+    },
+    {
+      "file": "right-2.png",
+      "before": "pre-colour-v1/right-2.png",
+      "beforeSha256": "08382ce9b7a8a85758898d2b922d9e27b90f0545bf4929c42c186da92db1c58f",
+      "afterSha256": "a10321b2b483df5ec77cb17717f9efb69823a8d413983e2e460446fbd56d6651",
+      "changedPixels": 2340,
+      "sourceQuantiles": [
+        [
+          96,
+          158,
+          239
+        ],
+        [
+          52,
+          91,
+          150
+        ],
+        [
+          15,
+          29,
+          45
+        ]
+      ],
+      "targetQuantiles": [
+        [
+          94,
+          145.5,
+          218.5
+        ],
+        [
+          52.5,
+          87,
+          139
+        ],
+        [
+          14,
+          29,
+          49.5
+        ]
+      ],
+      "method": "70% continuous shoulder/chest gold quantile matching to neutral/A average, bounded to 10 RGB/channel before soft masking",
+      "alphaTransparentRGBDarkOutlinesPreserved": true,
+      "pixelPositionsPreserved": true
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour-v1/back-2.png",
+      "beforeSha256": "10c0577b6515782350209033fd4b02a226eabead7bb961091a1c92aaf06effe6",
+      "afterSha256": "79653460a5dca6652eef91f3d54128b6e8126926e14fcf3031993c0f614296aa",
+      "changedPixels": 3266,
+      "sourceQuantiles": [
+        [
+          94,
+          144,
+          186
+        ],
+        [
+          50,
+          83,
+          106
+        ],
+        [
+          15,
+          31,
+          39
+        ]
+      ],
+      "targetQuantiles": [
+        [
+          93,
+          140.5,
+          178
+        ],
+        [
+          53,
+          84.5,
+          111.5
+        ],
+        [
+          16.5,
+          30,
+          39
+        ]
+      ],
+      "method": "70% continuous shoulder/chest gold quantile matching to neutral/A average, bounded to 10 RGB/channel before soft masking",
+      "alphaTransparentRGBDarkOutlinesPreserved": true,
+      "pixelPositionsPreserved": true
+    }
+  ]
+}

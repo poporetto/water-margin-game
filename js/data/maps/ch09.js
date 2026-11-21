@@ -45,7 +45,7 @@
   g.hline(0, 55, 35, 's'); g.hline(0, 55, 34, '#'); g.rect(26, 34, 4, 1, 'G');
   g.rect(26, 2, 4, 32, '='); g.rect(2, 18, 52, 3, '=');
   var prefect = g.house(4, 4, 14, 6, { roof: 'Z', wall: 'R', door: 7 }); g.set(3, 9, 'L'); g.set(18, 9, 'L');
-  var prison = g.house(32, 4, 11, 6, { roof: 'v', wall: '#', door: 5 });
+  var prison = g.house(32, 4, 11, 6, { roof: 'v', wall: '▤', door: 5 });
   var daizong = g.house(12, 12, 8, 4, { roof: '^', door: 4, windows: [1, 6] });
   var tower = g.house(44, 3, 10, 8, { roof: 'v', door: 5, windows: [1, 8], windowsUpper: [2, 7] });   // Xunyang Tower
   g.set(43, 8, 'L');

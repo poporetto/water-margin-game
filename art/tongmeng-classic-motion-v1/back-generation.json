@@ -1,0 +1,13 @@
+{
+  "tool": "built-in imagegen",
+  "prompt": "back-leg-final-prompt.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-90cf8fe6-3c85-4edc-adb3-8d138cfae638.png",
+  "nativeSha256": "508f3eb59544d3798f73d29093db98541ffb29598a44ee887b65dc4255b63d42",
+  "editTarget": "back-arms-raw.png",
+  "priorGeneration": "back-arms-generation.json",
+  "referenceRoles": [
+    "previous whole back strip: edit target",
+    "approved Tong Wei lowerbody guide: pose only",
+    "Tong Meng native standing: identity/costume/proportion"
+  ]
+}

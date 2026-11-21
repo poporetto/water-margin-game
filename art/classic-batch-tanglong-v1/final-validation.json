@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "checkedAt": "2026-11-12T03:24:44.226535+00:00",
+  "standingDesigns": 20,
+  "standingViews": 60,
+  "revisedProportions": [
+    "gudasao",
+    "zhangqing2",
+    "sunerniang",
+    "wangdingliu",
+    "yubaosi",
+    "duanjingzhu",
+    "qiongying"
+  ],
+  "nativeRGBAAudit": "packing-audit.json",
+  "visualReview": "parent-review.json",
+  "gameBrowserCheck": "browser-checks.json",
+  "previous94SheetsAndEntriesPreserved": true,
+  "allCharacterSelectorCount": 114,
+  "browserErrors": [],
+  "walkingApproved": false,
+  "productionInstalled": false,
+  "latestProportionRefinement": "../classic-batch-tanglong-refinement-v3/final-validation.json",
+  "latestRevisedCharacters": {
+    "shiyong": "shiyong-classic-v2",
+    "gudasao": "gudasao-classic-v3",
+    "yubaosi": "yubaosi-classic-v4",
+    "duanjingzhu": "duanjingzhu-classic-v4",
+    "qiongying": "qiongying-classic-v3"
+  },
+  "userApprovalPending": true
+}

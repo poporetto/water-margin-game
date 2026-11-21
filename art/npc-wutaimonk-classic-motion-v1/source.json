@@ -1,0 +1,41 @@
+{
+  "character": "npc-wutaimonk",
+  "standingPrefix": "wutaimonk",
+  "approved": "../npc-wutaimonk-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-wutaimonk-classic-v1/wutaimonk-original.png",
+      "bounds": {
+        "left": 86,
+        "top": 127,
+        "width": 367,
+        "height": 844
+      }
+    },
+    "left": {
+      "source": "../npc-wutaimonk-classic-v1/wutaimonk-original.png",
+      "bounds": {
+        "left": 561,
+        "top": 127,
+        "width": 290,
+        "height": 845
+      }
+    },
+    "back": {
+      "source": "../npc-wutaimonk-classic-v1/wutaimonk-original.png",
+      "bounds": {
+        "left": 965,
+        "top": 127,
+        "width": 347,
+        "height": 844
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "72b20bab8b15b80ffc8a8caea76641780a7819a38c66fca323d10b4cbd191163",
+    "left": "0c8de99be2653c2306d3dacf25f4e214f1bd961f644716a4c4c39927a3622d68",
+    "back": "d23b5bdd2e80b6bebd8d23fd27de2da136ff2fc342cb576b6d488c3891021d60"
+  },
+  "standingSheetSHA256": "3468a61cf69817da83116cfdabbf7269231373eed54350e5fd83e062c9709de8",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/wutaimonk-expressions.png"
+}

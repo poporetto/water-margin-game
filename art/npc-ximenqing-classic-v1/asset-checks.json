@@ -1,0 +1,55 @@
+{
+  "id": "npc-ximenqing",
+  "name": "Ximen Qing",
+  "nativeSource": "ximenqing-original.png",
+  "nativeSha256": "ccd11715fa695d8d4b5ce6a466a2bc8882897a40a2ebee6d3faa198d838e9b80",
+  "promptSha256": "88a0eb57c98e6f7bb8a12d55d808d947f242fd8d141db04b7020d09036b98a35",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "ximenqing-front.png",
+      "sha256": "b9b3e2e2b87b8f72d974e84e94343ee898ee08605bb23338a04169af03ea0f5f",
+      "bounds": [
+        55,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11630
+    },
+    {
+      "facing": "left",
+      "file": "ximenqing-left.png",
+      "sha256": "af78cd300bba101222357e77c1349f1e35fb2429867615cb1f73d144b371a073",
+      "bounds": [
+        65,
+        39,
+        125,
+        254
+      ],
+      "visiblePixels": 8977
+    },
+    {
+      "facing": "back",
+      "file": "ximenqing-back.png",
+      "sha256": "81a0820fffc95cc8161a75855f1aab6915ba6a16659c7c747d9dc41760277e00",
+      "bounds": [
+        55,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11606
+    }
+  ],
+  "sheetSha256": "63491d0db6a5294f29514b13908eef06970ec4c640ba44214571bf6bfb607e1c",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

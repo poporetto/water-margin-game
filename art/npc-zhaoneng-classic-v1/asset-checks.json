@@ -1,0 +1,55 @@
+{
+  "id": "npc-zhaoneng",
+  "name": "Constable Zhao",
+  "nativeSource": "zhaoneng-original.png",
+  "nativeSha256": "5b903f4335c11e49be7b2db54c3a796cb7c74c096664401f55e42836b12cb4ce",
+  "promptSha256": "48cc71808c4f0c7e3033f7dfc4fdb901aafa1d32f8047e207a374e39aab9d25f",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "zhaoneng-front.png",
+      "sha256": "1dbefa2b79635af04c97177fc292a8758db91d5d9f563e247540473458249dd4",
+      "bounds": [
+        56,
+        39,
+        134,
+        254
+      ],
+      "visiblePixels": 11338
+    },
+    {
+      "facing": "left",
+      "file": "zhaoneng-left.png",
+      "sha256": "40f130472a5cd5fcac14dee6072bf6cde51478e9cc6f3872a88bc4146ddb07be",
+      "bounds": [
+        64,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 8842
+    },
+    {
+      "facing": "back",
+      "file": "zhaoneng-back.png",
+      "sha256": "1686e401e871f1b26b8b252df8a8bb97887249683472cf618e44fff11752c3ff",
+      "bounds": [
+        56,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 11173
+    }
+  ],
+  "sheetSha256": "40541590678569dea79dff6297fffbdb619adda2aa53e6c1cb4ccbb8df60c548",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

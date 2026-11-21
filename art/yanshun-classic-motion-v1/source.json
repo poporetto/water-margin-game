@@ -1,0 +1,33 @@
+{
+  "character": "yanshun",
+  "approved": "../yanshun-classic-v1",
+  "native": {
+    "front": {
+      "source": "../yanshun-classic-v1/yanshun-original.png",
+      "bounds": {
+        "left": 238,
+        "top": 46,
+        "width": 414,
+        "height": 795
+      }
+    },
+    "left": {
+      "source": "../yanshun-classic-v1/yanshun-original.png",
+      "bounds": {
+        "left": 761,
+        "top": 59,
+        "width": 277,
+        "height": 784
+      }
+    },
+    "back": {
+      "source": "../yanshun-classic-v1/yanshun-original.png",
+      "bounds": {
+        "left": 1124,
+        "top": 46,
+        "width": 413,
+        "height": 797
+      }
+    }
+  }
+}

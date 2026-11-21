@@ -1,0 +1,112 @@
+{
+  "checkedAt": "2026-10-30T20:15:55.973Z",
+  "results": [
+    {
+      "id": "malin",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "5960398487ff9e217f855f91916036d233b74b7c927fc024bb64957e5f983360",
+          "source": "front-raw.png",
+          "visiblePixels": 16554,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "b3931f5406b6f2b6c62e15cce9abafcb552c08625d5d14e6e14edb4c39c00589",
+          "source": "front-raw.png",
+          "visiblePixels": 17065,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "4a491b342e1fcce4bd11198093f232ad844871c657e2535bde30689a54c7ed7b",
+          "source": "left-raw.png",
+          "visiblePixels": 17371,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "faf8b193330af0888cf896a010c50460232c0fec46002e02562d01a8d6386650",
+          "source": "left-raw.png",
+          "visiblePixels": 18292,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "46463b8901c7daac711495f6372d2e1660feaa418364396807dbc9fef24b6206",
+          "source": "right-raw.png",
+          "visiblePixels": 14208,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "61d70f6bdfeec972e9c949e840b3454e0bc591e5ace39f10a5ddcc9627c2d475",
+          "source": "right-raw.png",
+          "visiblePixels": 16968,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/right-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "2dfcd217a2bd3eb0a97366a8baf3f033044ba8184421745f6d1f9f0a673ed620",
+          "source": "right-raw.png",
+          "visiblePixels": 17388,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/right-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "84dce1a41296034bbb3dab0781645e3e5001263e9240a64051fd2eb9a0c09622",
+          "source": "back-raw.png",
+          "visiblePixels": 16925,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "ad6276b40d59a53fbf12b7612a639fc30c8ff043f09df79bec1a8a1884a40cd3",
+          "source": "back-raw.png",
+          "visiblePixels": 16519,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        }
+      ],
+      "completeExports": true,
+      "losslessAtlasCells": 12
+    }
+  ]
+}

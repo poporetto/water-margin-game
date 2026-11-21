@@ -1,0 +1,42 @@
+{
+  "character": "npc-shiwengong",
+  "standingPrefix": "shiwengong",
+  "approved": "../../../npc-shiwengong-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-shiwengong-classic-v1/shiwengong-original.png",
+      "bounds": {
+        "left": 125,
+        "top": 48,
+        "width": 413,
+        "height": 826
+      }
+    },
+    "left": {
+      "source": "../../../npc-shiwengong-classic-v1/shiwengong-original.png",
+      "bounds": {
+        "left": 643,
+        "top": 48,
+        "width": 366,
+        "height": 826
+      }
+    },
+    "back": {
+      "source": "../../../npc-shiwengong-classic-v1/shiwengong-original.png",
+      "bounds": {
+        "left": 1172,
+        "top": 48,
+        "width": 412,
+        "height": 825
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "ca95c0fa584a6c0e092b1788b687848358f1383a8d2adb173d704e77021b763f",
+    "left": "829f74a85cbc1cbf058cedc3a15ad820de5fb54ec94afe7df19afcdaabedfecd",
+    "back": "2da2a5f5da5763831e37b402036db2a3f1f5866cbf1e336b47026fc1d8fbd553"
+  },
+  "standingSheetSHA256": "371d57afeb5926443b435c4c4f3c87d0cb7f2b2a27e62c86a983ff5f76f7fea5",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

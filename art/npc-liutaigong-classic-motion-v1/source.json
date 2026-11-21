@@ -1,0 +1,41 @@
+{
+  "character": "npc-liutaigong",
+  "standingPrefix": "liutaigong",
+  "approved": "../npc-liutaigong-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-liutaigong-classic-v1/liutaigong-original.png",
+      "bounds": {
+        "left": 120,
+        "top": 116,
+        "width": 367,
+        "height": 890
+      }
+    },
+    "left": {
+      "source": "../npc-liutaigong-classic-v1/liutaigong-original.png",
+      "bounds": {
+        "left": 589,
+        "top": 116,
+        "width": 270,
+        "height": 890
+      }
+    },
+    "back": {
+      "source": "../npc-liutaigong-classic-v1/liutaigong-original.png",
+      "bounds": {
+        "left": 961,
+        "top": 116,
+        "width": 368,
+        "height": 890
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "803257e8f543041a55fa9db497ae4fa150edcfa85f5180a2ce2ea60dec95c27f",
+    "left": "616e15a34bd05775af440dd4f7fb33ae602e847474e6bafeb5d2b97305c2dae5",
+    "back": "62dcaa4464c962c6ced973d2c523e1c795a65050e3e8a230884225b3ceff755e"
+  },
+  "standingSheetSHA256": "5b15a6c4c387d209ea7741fa1c5948199849ec497485fd172b3c1f4fa8c0d409",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/liutaigong-expressions.png"
+}

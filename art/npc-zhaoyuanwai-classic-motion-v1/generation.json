@@ -1,0 +1,68 @@
+{
+  "character": "npc-zhaoyuanwai",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-zhaoyuanwai-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "05628dfce43ef3c7e2f41051f8d88f009c79a835f97a5a1874770de0d7b3f917"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "3b42de4d290c9936bf43104d3ee2f207ee4638e8df73451412eeb5bc0c3d7f44"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "07d68c5cd87bc89315219a7c33b38f756b9890373ba75b66851e5a5757ec9323"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "390a5e1e1443457bf10cf00fc91843391eb7f0c75c5d70ee2c89c66301b96ba0"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-zhaoyuanwai-walking.png",
+    "sha256": "ec0b9e97c5b4ddb64351c47d457855f69cddbcd4e2e4bb7582f58833e4e08072"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-zhaoyuanwai-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "rightNeutralCorrection": {
+    "prompt": "right-neutral-correction-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-neutral-correction.png"
+  },
+  "leftOppositePhaseCorrection": {
+    "prompt": "left-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "left-raw-before-opposite-phase.png"
+  },
+  "rightOppositePhaseCorrection": {
+    "prompt": "right-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-opposite-phase.png"
+  },
+  "rightRearHeelCorrection": {
+    "prompt": "right-rear-heel-single-prompt.txt",
+    "authoredPose": "right-rear-heel-single-before-head-correction.png",
+    "headScalePrompt": "right-head-scale-correction-prompt.txt",
+    "finalAuthoredPose": "right-rear-heel-single-raw.png",
+    "preservedOriginalStrip": "right-raw-before-rear-heel-composite.png",
+    "compositionScript": "compose-right-opposite.cjs",
+    "compositionReport": "right-rear-heel-composite.json"
+  }
+}

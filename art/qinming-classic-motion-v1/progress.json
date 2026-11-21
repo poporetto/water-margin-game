@@ -1,0 +1,39 @@
+{
+  "character": "qinming",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "reviewed",
+      "sha256": "9a356db4343ca828a7ffcdd544acc90064b3037e2fe2672b2e69151106074e3a"
+    },
+    "left": {
+      "status": "reviewed",
+      "sha256": "6ef895a8207608472e56e7f9d42e1dbc4c40eea0859ab57bf217d5bf9545ac50"
+    },
+    "back": {
+      "status": "reviewed",
+      "sha256": "d8aefc807ee70dd19bd31b1cf77333b07e44432405ff551b1938af0374289cbc"
+    },
+    "right": {
+      "status": "reviewed",
+      "sha256": "10f7d1f3d90424cbf518b826a9ef41d787baf0f45536fd64e988ed1be84f09fc"
+    }
+  },
+  "visualQA": {
+    "native": true,
+    "packed": true,
+    "directions": [
+      "front",
+      "left",
+      "right",
+      "back"
+    ],
+    "checks": [
+      "opposing arm and leg phases",
+      "same identity and head/body proportions",
+      "original material hue and luminance family",
+      "visible alpha clean and silhouettes unclipped",
+      "exact original front/left/back neutral PNGs"
+    ]
+  }
+}

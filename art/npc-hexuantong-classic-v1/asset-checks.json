@@ -1,0 +1,55 @@
+{
+  "id": "npc-hexuantong",
+  "name": "He Xuantong",
+  "nativeSource": "hexuantong-original.png",
+  "nativeSha256": "0bb3cea5320ccf677ae6fe4ec1895c72d63ac729010c9bb49557617848bad57e",
+  "promptSha256": "2d6f052a3054c41d07e2ea4babb1cb8e3b40861e621ae4646fbdfb1dbaec5c91",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "hexuantong-front.png",
+      "sha256": "10daf1c5d6d622ec78e8cac3d22635b58891e03e1ae9049ca4a5f0cc36c9b351",
+      "bounds": [
+        53,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12211
+    },
+    {
+      "facing": "left",
+      "file": "hexuantong-left.png",
+      "sha256": "a68f73e8db0b9dca03b14ac17b6e8612b187a65013c58687efa0442b2aa82a00",
+      "bounds": [
+        67,
+        39,
+        123,
+        254
+      ],
+      "visiblePixels": 9673
+    },
+    {
+      "facing": "back",
+      "file": "hexuantong-back.png",
+      "sha256": "d1f2fdc099bb601b425236befdbf76e9a2ce24e760dc355b14fc75535b1688ba",
+      "bounds": [
+        54,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 12223
+    }
+  ],
+  "sheetSha256": "619756d3415e93e1a7b16015565eefa3fef641e142c9e0a13bee0b205211c476",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

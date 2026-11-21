@@ -1,0 +1,55 @@
+{
+  "id": "npc-wangfather",
+  "name": "Old Wang",
+  "nativeSource": "wangfather-original.png",
+  "nativeSha256": "9b15fb3afcf99a61e606df68e2ebbef3cd17b052f2859630c21955bd8cd002ef",
+  "promptSha256": "e80772f00b6d60ec25e092bcaf287d4fa5dc198ec18900deb6541867d3e5bfa4",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "wangfather-front.png",
+      "sha256": "c9de10bf354b03b54a42ee4f286c70dea821e2168cec09fe71fbaf582058be9a",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12461
+    },
+    {
+      "facing": "left",
+      "file": "wangfather-left.png",
+      "sha256": "205523cdc36852bf55d6ff11501f1326da597deb2f1d5815d39448cc42698717",
+      "bounds": [
+        63,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 10301
+    },
+    {
+      "facing": "back",
+      "file": "wangfather-back.png",
+      "sha256": "65fa6c1516fe06e7a88903ebfa29d8051a3529a008021e386a70ce74ffeddcce",
+      "bounds": [
+        52,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12401
+    }
+  ],
+  "sheetSha256": "38711d8b461b9a4717c087fdf6b0412738981c3b0c51a599a24a83d8e27d0a56",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

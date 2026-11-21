@@ -1,0 +1,55 @@
+{
+  "id": "npc-servant",
+  "name": "Servant",
+  "nativeSource": "servant-original.png",
+  "nativeSha256": "91efd1020ea683c41d9c78431ad637afb229e952034b6b94640973dd908a50a7",
+  "promptSha256": "012dc159860cfe8a170b0b760edec2490891e95483932e763b14d060542b7a5b",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "servant-front.png",
+      "sha256": "6368893693139deb2a68511632cb97247f65e407e32545642d70442584d99d05",
+      "bounds": [
+        54,
+        40,
+        137,
+        254
+      ],
+      "visiblePixels": 11518
+    },
+    {
+      "facing": "left",
+      "file": "servant-left.png",
+      "sha256": "0a62eba31f5016cf284c7b282f1292636bbfe198851fbbd8da3fc33f982d72c2",
+      "bounds": [
+        66,
+        40,
+        125,
+        254
+      ],
+      "visiblePixels": 9081
+    },
+    {
+      "facing": "back",
+      "file": "servant-back.png",
+      "sha256": "5f955f054cac1034bfe04349361e32af70884b69f481fe19b8bf78d218181a7e",
+      "bounds": [
+        54,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11459
+    }
+  ],
+  "sheetSha256": "6915ad079e30fc7cbc599a164b9d5820f4b1ea9ccc43cf87b6bfab051ef965f0",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

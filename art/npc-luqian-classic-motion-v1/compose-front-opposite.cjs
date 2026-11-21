@@ -1,0 +1,11 @@
+const fs=require('node:fs');
+const path=require('node:path');
+const sharp=require('sharp');
+const dir=__dirname;
+const prior=path.join(dir,'front-raw-before-opposite-composite.png');
+const authored=path.join(dir,'front-opposite-single-raw.png');
+const target=path.join(dir,'front-raw.png');
+const load=async file=>sharp(file).ensureAlpha().raw().toBuffer({resolveWithObject:true});
+function box({data,info}){let left=info.width,top=info.height,right=-1,bottom=-1;for(let y=0;y<info.height;y++)for(let x=0;x<info.width;x++)if(data[(y*info.width+x)*4+3]>=200){left=Math.min(left,x);top=Math.min(top,y);right=Math.max(right,x);bottom=Math.max(bottom,y)}if(right<0)throw Error('empty source');return{left,top,width:right-left+1,height:bottom-top+1};}
+async function nearestExact(pixels,iw,ih,ow,oh){const index=Buffer.alloc(iw*ih*3);for(let n=0;n<iw*ih;n++){index[n*3]=(n>>>16)&255;index[n*3+1]=(n>>>8)&255;index[n*3+2]=n&255;}const map=await sharp(index,{raw:{width:iw,height:ih,channels:3}}).resize(ow,oh,{kernel:'nearest',fit:'fill'}).raw().toBuffer(),out=Buffer.alloc(ow*oh*4);for(let n=0;n<ow*oh;n++){const at=(map[n*3]<<16)|(map[n*3+1]<<8)|map[n*3+2];pixels.copy(out,n*4,at*4,at*4+4)}return out;}
+(async()=>{const old=await load(prior),fresh=await load(authored),b=box(fresh);const width=old.info.width,height=old.info.height,cut=830,scale=778/b.height,fw=Math.round(b.width*scale*1.1),fh=778,x=850,y=8;if(x+fw>=width||y<0)throw Error('new pose does not fit');const crop=await sharp(fresh.data,{raw:fresh.info}).extract(b).raw().toBuffer(),small=await nearestExact(crop,b.width,b.height,fw,fh),output=Buffer.alloc(width*height*4);for(let row=0;row<height;row++)old.data.copy(output,row*width*4,row*width*4,(row*width+cut)*4);for(let row=0;row<fh;row++)small.copy(output,((y+row)*width+x)*4,row*fw*4,(row+1)*fw*4);await sharp(output,{raw:{width,height,channels:4}}).png().toFile(target);fs.writeFileSync(path.join(dir,'front-opposite-composite.json'),JSON.stringify({standingAndStrideA:prior,strideB:authored,sourceCutX:cut,newPoseBounds:b,newPosePlacement:{x,y,width:fw,height:fh},method:'exact RGBA nearest-index resize and byte-copy composition',paletteQuantization:false},null,2)+'\n');console.log(target)})().catch(e=>{console.error(e);process.exitCode=1});

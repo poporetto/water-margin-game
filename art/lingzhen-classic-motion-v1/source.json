@@ -1,0 +1,33 @@
+{
+  "character": "lingzhen",
+  "approved": "../lingzhen-classic-v1",
+  "native": {
+    "front": {
+      "source": "../lingzhen-classic-v1/lingzhen-original.png",
+      "bounds": {
+        "left": 251,
+        "top": 75,
+        "width": 384,
+        "height": 750
+      }
+    },
+    "left": {
+      "source": "../lingzhen-classic-v1/lingzhen-original.png",
+      "bounds": {
+        "left": 782,
+        "top": 75,
+        "width": 252,
+        "height": 750
+      }
+    },
+    "back": {
+      "source": "../lingzhen-classic-v1/lingzhen-original.png",
+      "bounds": {
+        "left": 1135,
+        "top": 82,
+        "width": 380,
+        "height": 743
+      }
+    }
+  }
+}

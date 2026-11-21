@@ -1,0 +1,327 @@
+{
+  "authorization": "User explicitly authorized colour-only correction for Tong Wei through Zhou Tong walking batch on 1 November 2026",
+  "sourceMaster": "Uncorrected direct-native exports saved in pre-colour-v1/",
+  "frames": [
+    {
+      "file": "front-1.png",
+      "before": "pre-colour-v1/front-1.png",
+      "beforeSha256": "cf906a4e26724eacc7cf331991688be3106bca4591382851e3d074edf9a78428",
+      "afterSha256": "6fd5c7f1469cf8257fbf16cfbce59692171d7e28c46154c13a88c3d060092c04",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "cream": [
+          0.92,
+          0.89,
+          0.79
+        ],
+        "skinHighlightGain": [
+          0.95,
+          0.91
+        ],
+        "mask": "opaque brown/cream materials in y=50..198; front facial tan only in bounded y=43..94 x=67..125; hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 5091,
+      "weightedPixels": {
+        "brown": 2728,
+        "cream": 1088
+      },
+      "protectedCounts": {
+        "transparent": 32121,
+        "dark": 5035
+      }
+    },
+    {
+      "file": "front-2.png",
+      "before": "pre-colour-v1/front-2.png",
+      "beforeSha256": "dd2928f88ae494d9c1303e67d88b042cfa62b0a36263e15e2d63f4bf779e3e2e",
+      "afterSha256": "9ec927bf0d852ee94f75373af96dc821072722bc8c7b9086114b22cea0078e74",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "cream": [
+          0.92,
+          0.89,
+          0.79
+        ],
+        "skinHighlightGain": [
+          0.95,
+          0.91
+        ],
+        "mask": "opaque brown/cream materials in y=50..198; front facial tan only in bounded y=43..94 x=67..125; hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 5204,
+      "weightedPixels": {
+        "brown": 2768,
+        "cream": 1114
+      },
+      "protectedCounts": {
+        "transparent": 32490,
+        "dark": 4985
+      }
+    },
+    {
+      "file": "left-1.png",
+      "before": "pre-colour-v1/left-1.png",
+      "beforeSha256": "cae0c2ab249881d32d79b9e5aea52969a913ec8db8fac8a0bfa29c981e3b455d",
+      "afterSha256": "248b17acceef6f3dd5b9b4c8a25071b02ab2d7360bd97fe823d28a4f00759cdf",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.84,
+          0.84,
+          0.84
+        ],
+        "cream": [
+          0.95,
+          0.94,
+          0.88
+        ],
+        "skinHighlightGain": null,
+        "mask": "opaque brown/cream materials in y=50..198; front facial tan only in bounded y=43..94 x=67..125; hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3785,
+      "weightedPixels": {
+        "brown": 2784,
+        "cream": 705
+      },
+      "protectedCounts": {
+        "transparent": 32393,
+        "dark": 6080
+      }
+    },
+    {
+      "file": "left-2.png",
+      "before": "pre-colour-v1/left-2.png",
+      "beforeSha256": "ab1a0c775aff3acca391fa5cb8b1a74f6b5c3b5e7198bd8e05206850f66826c1",
+      "afterSha256": "e2e97873a5c874a59086239cffa4f975f6daaedd4e29ff00c49c2be271b4a55b",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.84,
+          0.84,
+          0.84
+        ],
+        "cream": [
+          0.96,
+          0.95,
+          0.9
+        ],
+        "skinHighlightGain": null,
+        "mask": "opaque brown/cream materials in y=50..198; front facial tan only in bounded y=43..94 x=67..125; hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3704,
+      "weightedPixels": {
+        "brown": 2669,
+        "cream": 733
+      },
+      "protectedCounts": {
+        "transparent": 32894,
+        "dark": 6080
+      }
+    },
+    {
+      "file": "right-0.png",
+      "before": "pre-colour-v1/right-0.png",
+      "beforeSha256": "752e8e7e9a9744ca8811853e8582ce0928a4b22bdd561fa72149206fb86a49da",
+      "afterSha256": "6eca0871e9f0f578439908b96cc405c5522e55879d8b97fb5304f1e12ccece8e",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.87,
+          0.87,
+          0.87
+        ],
+        "cream": [
+          0.96,
+          0.95,
+          0.88
+        ],
+        "skinHighlightGain": null,
+        "mask": "opaque brown/cream materials in y=50..198; front facial tan only in bounded y=43..94 x=67..125; hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 2863,
+      "weightedPixels": {
+        "brown": 2003,
+        "cream": 640
+      },
+      "protectedCounts": {
+        "transparent": 34984,
+        "dark": 5069
+      }
+    },
+    {
+      "file": "right-1.png",
+      "before": "pre-colour-v1/right-1.png",
+      "beforeSha256": "9aa5af975d72a162eb49a814306041d23e3fee0aebdc2a6a56f2fc30e1c761dd",
+      "afterSha256": "3c598338b9ecd345283571f080347cbfcf4fccc852ef6df43e7015273672a3c1",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.87,
+          0.87,
+          0.87
+        ],
+        "cream": [
+          0.96,
+          0.95,
+          0.88
+        ],
+        "skinHighlightGain": null,
+        "mask": "opaque brown/cream materials in y=50..198; front facial tan only in bounded y=43..94 x=67..125; hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3962,
+      "weightedPixels": {
+        "brown": 2897,
+        "cream": 768
+      },
+      "protectedCounts": {
+        "transparent": 31005,
+        "dark": 6371
+      }
+    },
+    {
+      "file": "right-2.png",
+      "before": "pre-colour-v1/right-2.png",
+      "beforeSha256": "6d551ec9760fcabc80fc61e0281812e22fc19a40c0b5264f747ba21c3a64d676",
+      "afterSha256": "9ac97499639da40f8126a0982a8b46d7c51c56d259f0a2e4edfeec2c1cb99305",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.87,
+          0.87,
+          0.87
+        ],
+        "cream": [
+          0.96,
+          0.95,
+          0.88
+        ],
+        "skinHighlightGain": null,
+        "mask": "opaque brown/cream materials in y=50..198; front facial tan only in bounded y=43..94 x=67..125; hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3796,
+      "weightedPixels": {
+        "brown": 2640,
+        "cream": 821
+      },
+      "protectedCounts": {
+        "transparent": 31486,
+        "dark": 6521
+      }
+    },
+    {
+      "file": "back-1.png",
+      "before": "pre-colour-v1/back-1.png",
+      "beforeSha256": "c1aef8a46453349f73e5711913a025df5e2fe2a6cae15df146a4fcf0a909ec24",
+      "afterSha256": "4010ad0a523989e9910f96cdbba5c59179bec38881195655d391e9e5e7eb9ec1",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.92,
+          0.92,
+          0.92
+        ],
+        "cream": [
+          1,
+          1,
+          1
+        ],
+        "skinHighlightGain": null,
+        "mask": "opaque brown/cream materials in y=50..198; front facial tan only in bounded y=43..94 x=67..125; hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 5097,
+      "weightedPixels": {
+        "brown": 4345,
+        "cream": 525
+      },
+      "protectedCounts": {
+        "transparent": 32308,
+        "dark": 5931
+      }
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour-v1/back-2.png",
+      "beforeSha256": "1ef397f17271260b15b410faf1d5a1d4597d31d435394e7e0e681980fb3f178e",
+      "afterSha256": "6b6383564038a7e92e2114282335b1eadf8135ba86afe696873f0346ac996873",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.93,
+          0.93,
+          0.93
+        ],
+        "cream": [
+          1,
+          1,
+          1
+        ],
+        "skinHighlightGain": null,
+        "mask": "opaque brown/cream materials in y=50..198; front facial tan only in bounded y=43..94 x=67..125; hands, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 5346,
+      "weightedPixels": {
+        "brown": 4622,
+        "cream": 501
+      },
+      "protectedCounts": {
+        "transparent": 32171,
+        "dark": 5877
+      }
+    }
+  ]
+}

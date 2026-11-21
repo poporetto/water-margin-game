@@ -1,0 +1,55 @@
+{
+  "id": "npc-gaolian",
+  "name": "Gao Lian",
+  "nativeSource": "gaolian-original.png",
+  "nativeSha256": "ca38894040c064658f86d6e8f46404a73797ff22fe0d1c0469575748fd8a8d0b",
+  "promptSha256": "94f8bffe843a71bb7eb179813bc7b36fe1a1ada47724d43570ec13c9ca3f9d20",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "gaolian-front.png",
+      "sha256": "1f7bcb06edf2cb914c4802997cef2005bbe714cc74a3bbc5494b88cd313cb910",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12312
+    },
+    {
+      "facing": "left",
+      "file": "gaolian-left.png",
+      "sha256": "0e0477dd9c0b2e7ebadbb0319a899778d039481736a01b4212cb6e72b54c4d44",
+      "bounds": [
+        63,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 10038
+    },
+    {
+      "facing": "back",
+      "file": "gaolian-back.png",
+      "sha256": "a5073cca04e2c835437d8178d111e736792cb6e57ca69c61c7c90ac2e05aa587",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12225
+    }
+  ],
+  "sheetSha256": "d3dd8688a21875fe3901a16deb2270472d5339f60c2267d11e1a23b8f90573c3",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

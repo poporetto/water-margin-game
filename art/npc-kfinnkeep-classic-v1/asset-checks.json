@@ -1,0 +1,55 @@
+{
+  "id": "npc-kfinnkeep",
+  "name": "Innkeeper",
+  "nativeSource": "kfinnkeep-original.png",
+  "nativeSha256": "fce4c09d47ed298de58f7c6964d3ffb00c7dc41ff1e6f6a81d3256364911ac48",
+  "promptSha256": "4185bb35288f3fef6e67044e0c993a1acac71d07612ce81397ee500e03724b5b",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "kfinnkeep-front.png",
+      "sha256": "11d36286edd8d796eadb5bda8ac2c20bd286ba44d6e03aff7cba88b35dddb85c",
+      "bounds": [
+        43,
+        39,
+        148,
+        254
+      ],
+      "visiblePixels": 14197
+    },
+    {
+      "facing": "left",
+      "file": "kfinnkeep-left.png",
+      "sha256": "a0b2654c79e1ad2a5883ee6d8b5e3ceb7db978c1a3e5d864749f63573603e74f",
+      "bounds": [
+        62,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 10565
+    },
+    {
+      "facing": "back",
+      "file": "kfinnkeep-back.png",
+      "sha256": "6d2aa0c0251dc7f65e177d9922a2623ad9ef5c7a73ec71d89a1beb371ec60f4d",
+      "bounds": [
+        42,
+        39,
+        149,
+        254
+      ],
+      "visiblePixels": 14445
+    }
+  ],
+  "sheetSha256": "612d1d5c639686fbd4a4a4054295743d6c8aade67d310327d179f6f99d5196a9",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

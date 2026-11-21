@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "completed": 20,
+  "pending": 0,
+  "exactSourceColourViews": 60,
+  "earlierEightPreservedExactly": true,
+  "browser": {
+    "ready": [
+      "peixuan",
+      "oupeng",
+      "dengfei",
+      "yanshun",
+      "yanglin",
+      "lingzhen",
+      "jiangjing",
+      "lufang",
+      "guosheng",
+      "andaoquan",
+      "huangfuduan",
+      "wangying",
+      "baoxu",
+      "fanrui",
+      "kongming",
+      "kongliang",
+      "xiangchong",
+      "ligun",
+      "jindajian",
+      "malin"
+    ],
+    "directions": [
+      "front",
+      "left",
+      "back"
+    ],
+    "allCount": 74,
+    "errors": []
+  },
+  "generation": "built-in image_gen by Sol medium workers",
+  "productionInstalled": false
+}

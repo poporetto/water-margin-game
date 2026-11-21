@@ -1,0 +1,43 @@
+{
+  "scale": 0.23376623376623376,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "villager",
+      "source": "villager-original.png",
+      "bounds": [
+        {
+          "left": 114,
+          "top": 50,
+          "width": 387,
+          "height": 924
+        },
+        {
+          "left": 612,
+          "top": 50,
+          "width": 321,
+          "height": 924
+        },
+        {
+          "left": 1038,
+          "top": 50,
+          "width": 381,
+          "height": 924
+        }
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    }
+  ]
+}

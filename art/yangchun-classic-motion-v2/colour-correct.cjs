@@ -1,0 +1,62 @@
+const fs=require('fs'),path=require('path'),sharp=require('sharp'),crypto=require('crypto'),assert=require('assert/strict');
+const dir=__dirname,id='yangchun',directions=['front','left','right','back'];
+const files=directions.flatMap(d=>[1,2].map(c=>`${d}-${c}.png`)).concat('right-0.png');
+const sha=f=>crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex');
+const clamp=x=>Math.max(0,Math.min(255,Math.round(x)));
+const smooth=(a,b,x)=>{const t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t)};
+const raw=async f=>sharp(f).ensureAlpha().raw().toBuffer({resolveWithObject:true});
+const lightness=(r,g,b)=>{const linear=v=>(v/=255)<=.04045?v/12.92:((v+.055)/1.055)**2.4;const y=.2126*linear(r)+.7152*linear(g)+.0722*linear(b);return y>216/24389?116*Math.cbrt(y)-16:24389/27*y};
+function weights(r,g,b,a,y){
+  if(a===0||y<85||y>210||lightness(r,g,b)<=8)return{slate:0,ivory:0};
+  const rg=r/Math.max(1,g),gb=g/Math.max(1,b);
+  const skin=r>g*1.17&&g>b*1.15&&r>120?1:0;
+  const ivory=smooth(105,135,r)*smooth(100,125,g)*smooth(95,120,b)*smooth(1.005,1.035,rg)
+    *(1-smooth(1.17,1.22,rg))*smooth(.96,.99,gb)*(1-smooth(1.17,1.22,gb))*(1-skin);
+  const slate=smooth(38,55,r)*(1-smooth(150,175,r))*smooth(.94,.98,b/Math.max(1,r))
+    *smooth(.96,1,b/Math.max(1,g))*(1-ivory)*(1-skin);
+  return{slate,ivory};
+}
+const roi={slate:{x0:50,x1:145,y0:95,y1:190},ivory:{x0:60,x1:130,y0:95,y1:190}};
+function stats(p,kind){
+  const v=[[],[],[]],r0=roi[kind];
+  for(let y=r0.y0;y<r0.y1;y++)for(let x=r0.x0;x<r0.x1;x++){
+    const k=(y*192+x)*4,[r,g,b,a]=p.data.subarray(k,k+4);
+    if(a>240&&weights(r,g,b,a,y)[kind]>.8)for(let j=0;j<3;j++)v[j].push(p.data[k+j]);
+  }
+  assert(v[0].length>100,`${kind} representative material sample too small`);
+  return{pixels:v[0].length,q10q50q90RGB:v.map(a=>{a.sort((x,y)=>x-y);return[.1,.5,.9].map(q=>a[Math.floor(q*(a.length-1))])})};
+}
+function transfer(x,from,to){if(x<=from[0])return x+to[0]-from[0];if(x>=from[2])return x+to[2]-from[2];const hi=x<=from[1]?1:2,lo=hi-1;return to[lo]+(x-from[lo])*(to[hi]-to[lo])/Math.max(1,from[hi]-from[lo])}
+async function grid(rows,file){const out=Buffer.alloc(576*256*rows.length*4);for(let r=0;r<rows.length;r++)for(let c=0;c<3;c++){const p=await raw(rows[r][c]);for(let y=0;y<256;y++)p.data.copy(out,((r*256+y)*576+c*192)*4,y*192*4,(y+1)*192*4)}await sharp(out,{raw:{width:576,height:256*rows.length,channels:4}}).png().toFile(file)}
+async function main(){
+  fs.mkdirSync(path.join(dir,'pre-colour'),{recursive:true});const records=[];
+  for(const file of files){
+    const f=path.join(dir,file),before=path.join(dir,'pre-colour',file);if(!fs.existsSync(before))fs.copyFileSync(f,before);
+    const direction=file.split('-')[0],reference=direction==='right'?'left-0.png':direction+'-0.png';
+    const neutral=await raw(path.join(dir,reference)),input=await raw(before),out=Buffer.from(input.data),materials={};
+    for(const kind of ['slate','ivory'])materials[kind]={reference:stats(neutral,kind),before:stats(input,kind),representativeROI:roi[kind]};
+    let changed=0;
+    for(let y=0;y<256;y++)for(let x=0;x<192;x++){
+      const k=(y*192+x)*4,[r,g,b,a]=input.data.subarray(k,k+4),w=weights(r,g,b,a,y);
+      if(w.slate===0&&w.ivory===0)continue;
+      for(let j=0;j<3;j++){
+        let value=input.data[k+j];
+        for(const kind of ['slate','ivory'])if(w[kind]){
+          const m=materials[kind];value+=w[kind]*(transfer(input.data[k+j],m.before.q10q50q90RGB[j],m.reference.q10q50q90RGB[j])-input.data[k+j]);
+        }
+        out[k+j]=clamp(value);
+      }
+      if(!out.subarray(k,k+3).equals(input.data.subarray(k,k+3)))changed++;
+    }
+    for(let k=0;k<out.length;k+=4){const [r,g,b,a]=input.data.subarray(k,k+4);assert.equal(out[k+3],a,'Alpha changed');if(a===0||lightness(r,g,b)<=8)assert(out.subarray(k,k+4).equals(input.data.subarray(k,k+4)),'Transparent or dark pixel changed')}
+    await sharp(out,{raw:input.info}).png().toFile(f);
+    for(const kind of ['slate','ivory'])materials[kind].after=stats({data:out,info:input.info},kind);
+    records.push({file,before:'pre-colour/'+file,beforeSha256:sha(before),afterSha256:sha(f),reference,materials,changedPixels:changed,geometryUnchanged:true,alphaPreserved:true,transparentRGBPreserved:true,darkLStar8Preserved:true});
+  }
+  const rows=directions.map(d=>[0,1,2].map(c=>path.join(dir,`${d}-${c}.png`)));
+  for(let i=0;i<4;i++)await grid([rows[i]],path.join(dir,directions[i]+'-strip.png'));
+  await grid(rows,path.join(dir,id+'-walking.png'));await grid(rows.map(r=>[r[0],r[0],r[0]]),path.join(dir,id+'-standing.png'));
+  fs.writeFileSync(path.join(dir,'colour-correction.json'),JSON.stringify({authorization:'art/classic-batch-tongwei-motion-v1/colour-authorization.json',materials:'ivory robe and slate-blue trim only; skin, black hair, dark boots, alpha and exact CIELAB L*<=8 outlines protected',method:'representative central robe/trim region q10/q50/q90 continuous per-channel transfer; right row compares to approved left tone; no palette reduction',sourceMaster:'Native source colours retained in source-scale master',frames:records},null,2)+'\n');
+  console.log('Yang Chun v2 tone correction',records.map(r=>`${r.file}:${r.changedPixels}`).join(' '));
+}
+main().catch(e=>{console.error(e);process.exit(1)});

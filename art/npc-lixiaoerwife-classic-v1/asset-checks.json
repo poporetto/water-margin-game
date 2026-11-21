@@ -1,0 +1,55 @@
+{
+  "id": "npc-lixiaoerwife",
+  "name": "Li Xiaoer's Wife",
+  "nativeSource": "lixiaoerwife-original.png",
+  "nativeSha256": "5345720b919d71d97cfb51a26d187df14b3dcd20d0bbb4bcc3bc073119d7a2c1",
+  "promptSha256": "5047144880bf2f8618ad1b036126ce7ba4cf9cd47b144c01f9758a51c903758f",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "lixiaoerwife-front.png",
+      "sha256": "847d1dd19dce8f2b82f1d44741b96a264ecbbfc3c2ba6e3489183033a3fda4bc",
+      "bounds": [
+        55,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 12123
+    },
+    {
+      "facing": "left",
+      "file": "lixiaoerwife-left.png",
+      "sha256": "9e0ef83b5df43ba62daaa857fd54e3a62e3e900413ec153fa8e691240b448888",
+      "bounds": [
+        64,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 9555
+    },
+    {
+      "facing": "back",
+      "file": "lixiaoerwife-back.png",
+      "sha256": "c6853781b367733338037dee6a906a789121dccc4328d20b561d774cb2ff0347",
+      "bounds": [
+        55,
+        40,
+        136,
+        254
+      ],
+      "visiblePixels": 12000
+    }
+  ],
+  "sheetSha256": "3adbc7aaa50d4aeaddae138998e7d30b3df152917f73423ce57610bc23e922a8",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

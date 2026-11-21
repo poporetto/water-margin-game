@@ -1,0 +1,55 @@
+{
+  "id": "npc-xueba",
+  "name": "Xue Ba",
+  "nativeSource": "xueba-original.png",
+  "nativeSha256": "18e7e6863833cdcc7855d2a53ea79c05ec602a2ec8c3e7b5f46ced9302b12f96",
+  "promptSha256": "b12b238b45a906d8ef24affbda063d77ebcf9843580babd186789aeaf957248b",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "xueba-front.png",
+      "sha256": "377966691091b546359f47d336a13a2876a871907635a9839901b06f28737831",
+      "bounds": [
+        56,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 11639
+    },
+    {
+      "facing": "left",
+      "file": "xueba-left.png",
+      "sha256": "ea0515ff91589c7aae9005c3e609c5c757236db890a413b9f2b416387892a85c",
+      "bounds": [
+        62,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 9323
+    },
+    {
+      "facing": "back",
+      "file": "xueba-back.png",
+      "sha256": "ecb63e2817ce300b607413060a4525df0c0f5d80d158766d9505413a7a259af4",
+      "bounds": [
+        56,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 11571
+    }
+  ],
+  "sheetSha256": "2eded842b2dac19f57223e8b6b523ebf50daf7b28c4bf0ba42b3250b2becf4ff",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

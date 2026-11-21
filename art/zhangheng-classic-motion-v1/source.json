@@ -1,0 +1,33 @@
+{
+  "character": "zhangheng",
+  "approved": "../zhangheng-classic-v1",
+  "native": {
+    "front": {
+      "source": "../zhangheng-classic-v1/zhangheng-original.png",
+      "bounds": {
+        "left": 243,
+        "top": 71,
+        "width": 353,
+        "height": 763
+      }
+    },
+    "left": {
+      "source": "../zhangheng-classic-v1/zhangheng-original.png",
+      "bounds": {
+        "left": 757,
+        "top": 66,
+        "width": 257,
+        "height": 770
+      }
+    },
+    "back": {
+      "source": "../zhangheng-classic-v1/zhangheng-original.png",
+      "bounds": {
+        "left": 1178,
+        "top": 71,
+        "width": 352,
+        "height": 766
+      }
+    }
+  }
+}

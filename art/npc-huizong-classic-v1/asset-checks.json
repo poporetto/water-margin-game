@@ -1,0 +1,55 @@
+{
+  "id": "npc-huizong",
+  "name": "The Emperor",
+  "nativeSource": "huizong-original.png",
+  "nativeSha256": "035891fbc6b7dbee23c38aba953cdebe1a15314ac860680c7c468472f700cb08",
+  "promptSha256": "de499d6e4d19990b8725a26c8e59cb890d61491ee7f47226319078371edc26ec",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "huizong-front.png",
+      "sha256": "664f520cd88895cf7d8bbc92f942b4c1e3496a306c7f849047fa32228f0f27c3",
+      "bounds": [
+        45,
+        39,
+        145,
+        254
+      ],
+      "visiblePixels": 14501
+    },
+    {
+      "facing": "left",
+      "file": "huizong-left.png",
+      "sha256": "f8f73fd127868e6b42a6a495fa5d842cb2bc8cade5a1c6da6ed7e9bf3dcf77e3",
+      "bounds": [
+        59,
+        39,
+        131,
+        254
+      ],
+      "visiblePixels": 10284
+    },
+    {
+      "facing": "back",
+      "file": "huizong-back.png",
+      "sha256": "c881c18c8a4c3bfaf9bd49aa1c64f1e1071e6bbeba7d99fe0587eea369ce2cf4",
+      "bounds": [
+        45,
+        39,
+        145,
+        254
+      ],
+      "visiblePixels": 14257
+    }
+  ],
+  "sheetSha256": "e399386484a07b264b6ec4752653e79a0ac51ff84cca37788a609bf7a311f74a",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

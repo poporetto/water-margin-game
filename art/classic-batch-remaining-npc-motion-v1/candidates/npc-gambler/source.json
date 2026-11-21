@@ -1,0 +1,42 @@
+{
+  "character": "npc-gambler",
+  "standingPrefix": "gambler",
+  "approved": "../../../npc-gambler-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-gambler-classic-v1/gambler-original.png",
+      "bounds": {
+        "left": 135,
+        "top": 107,
+        "width": 330,
+        "height": 888
+      }
+    },
+    "left": {
+      "source": "../../../npc-gambler-classic-v1/gambler-original.png",
+      "bounds": {
+        "left": 594,
+        "top": 107,
+        "width": 251,
+        "height": 887
+      }
+    },
+    "back": {
+      "source": "../../../npc-gambler-classic-v1/gambler-original.png",
+      "bounds": {
+        "left": 994,
+        "top": 107,
+        "width": 343,
+        "height": 888
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "cbf1db5bd41e45017b60065e7577c52723ebab2e0c4c38b69e709c074a75bae6",
+    "left": "c0ee6da0fcd20d4f912a805af7a69409184de4424ef73fec52ed306f324145a2",
+    "back": "10816e00c4d44368c5d96a86ad281b43afdba531726d1573d5e8693149044256"
+  },
+  "standingSheetSHA256": "7905368e9a18246dd482bc35803b5143d740a57243cfe044d863343283a1a12a",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

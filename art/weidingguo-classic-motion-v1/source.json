@@ -1,0 +1,47 @@
+{
+  "character": "weidingguo",
+  "approved": "../weidingguo-classic-v1",
+  "native": {
+    "front": {
+      "source": "../weidingguo-classic-v1/weidingguo-original.png",
+      "bounds": {
+        "left": 260,
+        "top": 70,
+        "width": 356,
+        "height": 772
+      }
+    },
+    "left": {
+      "source": "../weidingguo-classic-v1/weidingguo-original.png",
+      "bounds": {
+        "left": 770,
+        "top": 63,
+        "width": 256,
+        "height": 779
+      }
+    },
+    "back": {
+      "source": "../weidingguo-classic-v1/weidingguo-original.png",
+      "bounds": {
+        "left": 1158,
+        "top": 70,
+        "width": 357,
+        "height": 771
+      }
+    }
+  },
+  "frozenNeutrals": {
+    "front": {
+      "file": "../weidingguo-classic-v1/weidingguo-front.png",
+      "sha256": "b1c13ed808b20df2e3d5ca25fc75ca67a5703012641875621323b5d3c3af90a1"
+    },
+    "left": {
+      "file": "../weidingguo-classic-v1/weidingguo-left.png",
+      "sha256": "0123686afbc348779ab69a560be19c72c9a83319b370bdb4ce831d8119b19a7a"
+    },
+    "back": {
+      "file": "../weidingguo-classic-v1/weidingguo-back.png",
+      "sha256": "b7e57fd48faf3d9d2ec8a29c288f99c12764ebad34ea45b1ed5946d3ddfc0752"
+    }
+  }
+}

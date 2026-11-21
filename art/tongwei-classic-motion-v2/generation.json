@@ -1,0 +1,189 @@
+{
+  "character": "tongwei",
+  "method": "built-in imagegen complete directional strips plus whole-frame phase edits",
+  "approvedInputs": {
+    "character": "tongwei",
+    "approved": "../tongwei-classic-v1",
+    "native": {
+      "front": {
+        "source": "../tongwei-classic-v1/tongwei-original.png",
+        "bounds": {
+          "left": 221,
+          "top": 80,
+          "width": 351,
+          "height": 779
+        }
+      },
+      "left": {
+        "source": "../tongwei-classic-v1/tongwei-original.png",
+        "bounds": {
+          "left": 750,
+          "top": 80,
+          "width": 309,
+          "height": 779
+        }
+      },
+      "back": {
+        "source": "../tongwei-classic-v1/tongwei-original.png",
+        "bounds": {
+          "left": 1199,
+          "top": 80,
+          "width": 354,
+          "height": 779
+        }
+      }
+    }
+  },
+  "selected": [
+    {
+      "direction": "front",
+      "frames": [
+        {
+          "column": 0,
+          "file": "front-0.png",
+          "sha256": "48bddc474c73c70b1526758b5f7fc2c7076386d8aa0abcb25493583bf5b430fa",
+          "nativeSource": "front-raw.png",
+          "exactApprovedNeutral": true,
+          "source": "../tongwei-classic-v1/tongwei-front.png",
+          "nativeMasterSource": "front-seed.png"
+        },
+        {
+          "column": 1,
+          "file": "front-1.png",
+          "sha256": "f5f50dad7596fc5f9d68f60b1f1e74da7e127af4168dba49c3f73c392d0fb3f7",
+          "nativeSource": "front-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "front-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-9ee2c814-031e-4730-a4f6-0cb97e83276d.png",
+          "nativeSha256": "c2fb6c85e368881b97a93c77fca0457a178aa486490a47985a0808abac1d9d32"
+        },
+        {
+          "column": 2,
+          "file": "front-2.png",
+          "sha256": "dc522060c231bc8572e02abc8627068245ef3b824058c8cfa9d6a04b55f6ea8e",
+          "nativeSource": "front-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "front-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-9ee2c814-031e-4730-a4f6-0cb97e83276d.png",
+          "nativeSha256": "c2fb6c85e368881b97a93c77fca0457a178aa486490a47985a0808abac1d9d32"
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "frames": [
+        {
+          "column": 0,
+          "file": "left-0.png",
+          "sha256": "56268b7dcdd8bb98d0b1241d071f8fe256b9199315885e95929c03ac0b1706c7",
+          "nativeSource": "left-raw.png",
+          "exactApprovedNeutral": true,
+          "source": "../tongwei-classic-v1/tongwei-left.png",
+          "nativeMasterSource": "left-seed.png"
+        },
+        {
+          "column": 1,
+          "file": "left-1.png",
+          "sha256": "2d89d6288cb780355ccf9f60c67f48a8556c070039778cf908fd8617fd72ba5f",
+          "nativeSource": "left-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "left-proportion-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-3deb9f53-3b30-4706-b211-d588ef6b047f.png",
+          "nativeSha256": "58e0db72703083ac764a745f59dd360387e6014bea627e3700af4c5b7935a7f8"
+        },
+        {
+          "column": 2,
+          "file": "left-2.png",
+          "sha256": "114bab330810df6e5bc916e65c4266340632e7565bbfa26ec9b7f7d7d44496e7",
+          "nativeSource": "left-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "left-proportion-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-3deb9f53-3b30-4706-b211-d588ef6b047f.png",
+          "nativeSha256": "58e0db72703083ac764a745f59dd360387e6014bea627e3700af4c5b7935a7f8"
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "frames": [
+        {
+          "column": 0,
+          "file": "right-0.png",
+          "sha256": "a4b5e685c1d4d94f7d4150238c43bb37ba27745a412595ce91cd8edeca00c51f",
+          "nativeSource": "right-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-costume-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-769b434e-1870-4c81-8e8a-42a88ad0cab8.png",
+          "nativeSha256": "a593b9aae5e5f3102b6d5c3d96888b35d38dbd91302d04a2ba203a9fb26889d7"
+        },
+        {
+          "column": 1,
+          "file": "right-1.png",
+          "sha256": "ed02587015b988b03e8b34bb42fe7c63195f1ad546c9291780af4cb1a1e97b5c",
+          "nativeSource": "right-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-costume-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-769b434e-1870-4c81-8e8a-42a88ad0cab8.png",
+          "nativeSha256": "a593b9aae5e5f3102b6d5c3d96888b35d38dbd91302d04a2ba203a9fb26889d7"
+        },
+        {
+          "column": 2,
+          "file": "right-2.png",
+          "sha256": "d97c4ba840bfadad4ba725cf29f581c50573a62d75e0314bf1216d82b9da6b42",
+          "nativeSource": "right-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-costume-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-769b434e-1870-4c81-8e8a-42a88ad0cab8.png",
+          "nativeSha256": "a593b9aae5e5f3102b6d5c3d96888b35d38dbd91302d04a2ba203a9fb26889d7"
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "frames": [
+        {
+          "column": 0,
+          "file": "back-0.png",
+          "sha256": "be2a7558f5ce5cf8605f986e28cadc9c183defe890f358035e7ba7b242fb978a",
+          "nativeSource": "back-raw.png",
+          "exactApprovedNeutral": true,
+          "source": "../tongwei-classic-v1/tongwei-back.png",
+          "nativeMasterSource": "back-seed.png"
+        },
+        {
+          "column": 1,
+          "file": "back-1.png",
+          "sha256": "1f2967715de2d33f3274a13155fc58e887903073fad84c22e09f793546a6c1c4",
+          "nativeSource": "back-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "back-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-168ece2a-8bb8-45a2-8a51-76b0d24e399d.png",
+          "nativeSha256": "de28896d1ac0832cb77a30b7204de1cad55ab3b08c3c5651dbf9980e672905b8"
+        },
+        {
+          "column": 2,
+          "file": "back-2.png",
+          "sha256": "4b469496097844906de3d9384da6ddd2212f1c73552c304cd49c5e3992efc640",
+          "nativeSource": "back-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "back-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-168ece2a-8bb8-45a2-8a51-76b0d24e399d.png",
+          "nativeSha256": "de28896d1ac0832cb77a30b7204de1cad55ab3b08c3c5651dbf9980e672905b8"
+        }
+      ]
+    }
+  ],
+  "neutralPolicy": "Exact approved front/left/back PNGs frozen; separately authored right; no head/body splicing; any explicitly authorized colour-only final corrections recorded separately.",
+  "packing": "Direct nearest raw RGBA tuple sampling; byte-copy atlas; stable face/helmet registration; no plume anchoring or width cap.",
+  "selectedNativeSourceSHA256": {
+    "front": "c2fb6c85e368881b97a93c77fca0457a178aa486490a47985a0808abac1d9d32",
+    "left": "3af4eba3e643e9f6bb7e50b0be3f98ff2f01f3bb87af1bbc76b5d5d5d42ea325",
+    "right": "a593b9aae5e5f3102b6d5c3d96888b35d38dbd91302d04a2ba203a9fb26889d7",
+    "back": "de28896d1ac0832cb77a30b7204de1cad55ab3b08c3c5651dbf9980e672905b8"
+  },
+  "revisionSources": {
+    "left": "left-prior-raw.png",
+    "right": "right-prior-raw.png"
+  },
+  "revisionBaseline": "../tongwei-classic-motion-v1"
+}

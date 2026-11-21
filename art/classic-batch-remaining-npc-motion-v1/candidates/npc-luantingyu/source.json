@@ -1,0 +1,44 @@
+{
+  "character": "npc-luantingyu",
+  "standingPrefix": "luantingyu",
+  "approved": "../../../npc-luantingyu-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-luantingyu-classic-v1/luantingyu-original.png",
+      "bounds": {
+        "left": 103,
+        "top": 107,
+        "width": 392,
+        "height": 819
+      }
+    },
+    "left": {
+      "source": "../../../npc-luantingyu-classic-v1/luantingyu-original.png",
+      "bounds": {
+        "left": 610,
+        "top": 105,
+        "width": 302,
+        "height": 821
+      }
+    },
+    "back": {
+      "source": "../../../npc-luantingyu-classic-v1/luantingyu-original.png",
+      "bounds": {
+        "left": 1028,
+        "top": 106,
+        "width": 393,
+        "height": 820
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "edd2b21ab2cdda2b85b3ee4f0003c9fa28ba4cb47f9a600b2724b465dc0b9389",
+    "left": "bb52f7eb3921c0f3a7a8e648a5f36eb200a842455bbd516c6fe7c4ecb94fc034",
+    "back": "78aadf809013812917e16b3546629bd399b56b5602c33f2ea8ab5ed336303d11"
+  },
+  "standingSheetSHA256": "6630c7a8a351ff60eba733e0d82b803a2114ddd8edec52d5e8844b65ddf06990",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-repair-original.png"
+  }
+}

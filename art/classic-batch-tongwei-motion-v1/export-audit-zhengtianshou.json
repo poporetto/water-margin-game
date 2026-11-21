@@ -1,0 +1,112 @@
+{
+  "checkedAt": "2026-11-04T06:25:19.347Z",
+  "results": [
+    {
+      "id": "zhengtianshou",
+      "exactNeutrals": [
+        "front",
+        "left",
+        "back"
+      ],
+      "frames": [
+        {
+          "file": "front-1.png",
+          "sha256": "c5b281a93b17703a61389f415e8f9cac8f3a81b8b4fba5f76057c3cd36dc43a2",
+          "source": "front-raw.png",
+          "visiblePixels": 15170,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "4f8db937f78fadec1c22bd32b2faae390e237c3d0ee020966989fd09cced1db4",
+          "source": "front-raw.png",
+          "visiblePixels": 15325,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/front-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "def69d7ed578bf585619b95fe0783375310033fc72615de44b88be3fb22be8d7",
+          "source": "left-raw.png",
+          "visiblePixels": 17342,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "07703cf954efa9716834e6d80179d43287b365b188b5b7e0b28b75b55bc60cad",
+          "source": "left-raw.png",
+          "visiblePixels": 17868,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/left-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-0.png",
+          "sha256": "6a6385112583eb94b29c1a09c7410cd0f0eb52144863f04877227d1be20cef71",
+          "source": "right-raw.png",
+          "visiblePixels": 13263,
+          "exactNativeRGBATuples": true
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "b77286b4efe54877403ddc321416ecdfd8ef04fccbfbdb61631239f3ea81bcaa",
+          "source": "right-raw.png",
+          "visiblePixels": 16025,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/right-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "2f84bf512f1b9310be67e3fa322e7926a627aceaba7e4875cb5efaa8cde6e3f8",
+          "source": "right-raw.png",
+          "visiblePixels": 15860,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/right-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "3a891d40534df18821463f61552cbd65a39b1d557a9f1ef3a00d92b0d13fc5a8",
+          "source": "back-raw.png",
+          "visiblePixels": 14906,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-1.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "fab384063ccf21746a9986d4d360d84b7c8288c36396c39d9b6c1262e2fc464d",
+          "source": "back-raw.png",
+          "visiblePixels": 14779,
+          "exactNativeRGBATuples": false,
+          "colourOnly": true,
+          "before": "pre-colour/back-2.png",
+          "beforeHasExactNativeRGBATuples": true,
+          "alphaTransparentRGBDarkOutlinesPreserved": true
+        }
+      ],
+      "completeExports": true,
+      "losslessAtlasCells": 12
+    }
+  ]
+}

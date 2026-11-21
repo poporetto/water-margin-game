@@ -1,0 +1,42 @@
+{
+  "character": "npc-hanbolong",
+  "standingPrefix": "hanbolong",
+  "approved": "../../../npc-hanbolong-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-hanbolong-classic-v1/hanbolong-original.png",
+      "bounds": {
+        "left": 243,
+        "top": 75,
+        "width": 408,
+        "height": 737
+      }
+    },
+    "left": {
+      "source": "../../../npc-hanbolong-classic-v1/hanbolong-original.png",
+      "bounds": {
+        "left": 745,
+        "top": 75,
+        "width": 273,
+        "height": 737
+      }
+    },
+    "back": {
+      "source": "../../../npc-hanbolong-classic-v1/hanbolong-original.png",
+      "bounds": {
+        "left": 1126,
+        "top": 75,
+        "width": 404,
+        "height": 737
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "258c90377108d4f9129c3269ad8d19d7c72af14e1e1194522242ae463a2b0b2d",
+    "left": "9a68d2ec7aff6c4c815c62b072dfe6f620dc16f18b185485ca2411297982955a",
+    "back": "f57f7f03ffc9b4bfb04b4083d992cd25006e1056dfb9ab9eebcdf4751688bff2"
+  },
+  "standingSheetSHA256": "fbe191272c7fcb1c8c6f6d2f238d2beec19fbfd6d1fac1ef7097bb94f2f086b4",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

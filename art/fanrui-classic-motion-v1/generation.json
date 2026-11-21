@@ -1,0 +1,52 @@
+{
+  "character": "fanrui",
+  "method": "built-in imagegen full-direction native strips; direct nearest RGBA pack, no splicing or palette reduction",
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-B-opposite-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-d59d47c4-3060-46f2-a6af-3f859a9a52e5.png",
+      "sha256": "ae7794b670c570207ce45dca2b48ad2f4ac45b8fec57c21818aeb7067f991fc1"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-B-opposite-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-8858e0b6-6457-491c-86b4-9a2a0acb3109.png",
+      "sha256": "3fc47465ed89a49b2a0a01d30ddce97684e2bdae9a65467d7351a73a84762f05"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-B-opposite-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-5d1e8f0d-7c68-42f4-918e-ae105dca02fa.png",
+      "sha256": "072dab1051d6909b1434b40d62cd19ab52a993e79c4442ce3225fa41ba3097a7"
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-B-opposite-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-e627bdd2-2946-4399-a6f6-32605cb9defc.png",
+      "sha256": "8336967f1469ca1561c38a42bb14d54bdaad6b523d66e3759a8d0de044469cb8"
+    }
+  },
+  "initial": {
+    "front": {
+      "raw": "front-raw-initial.png",
+      "prompt": "front-prompt.txt"
+    },
+    "left": {
+      "raw": "left-raw-initial.png",
+      "prompt": "left-prompt.txt"
+    },
+    "right": {
+      "raw": "right-raw-initial.png",
+      "prompt": "right-prompt.txt"
+    },
+    "back": {
+      "raw": "back-raw-initial.png",
+      "prompt": "back-prompt.txt"
+    }
+  },
+  "initialProvenance": "generation-initial.json",
+  "approvedStanding": "../fanrui-classic-v1",
+  "exactNeutrals": "neutral-hashes.json",
+  "frameSampling": "frames.json"
+}

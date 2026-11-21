@@ -1,0 +1,43 @@
+{
+  "scale": 0.2508710801393728,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "outlaw",
+      "source": "outlaw-original.png",
+      "bounds": [
+        {
+          "left": 130,
+          "top": 109,
+          "width": 344,
+          "height": 860
+        },
+        {
+          "left": 601,
+          "top": 109,
+          "width": 275,
+          "height": 860
+        },
+        {
+          "left": 987,
+          "top": 106,
+          "width": 332,
+          "height": 861
+        }
+      ],
+      "sourceSize": [
+        1448,
+        1086
+      ]
+    }
+  ]
+}

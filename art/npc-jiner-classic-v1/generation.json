@@ -1,0 +1,24 @@
+{
+  "character": "npc-jiner",
+  "name": "Jin'er",
+  "method": "built-in imagegen whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "promptSha256": "50a00257d56e783748052fda6266571a6af1cc558d9d5df5aeedf107bdc8136d",
+  "nativeSource": "jiner-original.png",
+  "nativeSha256": "22353b8f6b8db7a3d8e4d66bd9a7aebe8d1517f150dbbbfdf1065b31ee69489c",
+  "portraitReference": "assets/portraits/jiner-expressions.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral",
+  "targetHeight": 216,
+  "frame": [
+    192,
+    256
+  ],
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "status": "packed-review-ready; root visual/source/game checks passed",
+  "review": "Standing candidate only; no walking or production installation."
+}

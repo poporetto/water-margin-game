@@ -1,0 +1,55 @@
+{
+  "id": "npc-lixiaoer",
+  "name": "Li Xiaoer",
+  "nativeSource": "lixiaoer-original.png",
+  "nativeSha256": "80c40208e2f5a7266986954b52570278d61a312a68ae37132d52d43b877bfb09",
+  "promptSha256": "3f31c652ac63ed2abd91f32b5db322fd4b189de80f7a6ee04fd95e7c9e6b7c67",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "lixiaoer-front.png",
+      "sha256": "7286c782812943e9236071488bed07c4628e75c5ddfd5067583bfab85172e0dd",
+      "bounds": [
+        52,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12322
+    },
+    {
+      "facing": "left",
+      "file": "lixiaoer-left.png",
+      "sha256": "db474150250791b19041a597575625ce925094e4d771db4fa8ee1eb9a026c5d0",
+      "bounds": [
+        62,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 9729
+    },
+    {
+      "facing": "back",
+      "file": "lixiaoer-back.png",
+      "sha256": "9501e38c2d068957a2cdc59ccace91689e2553983dc203442d03dddc6782597e",
+      "bounds": [
+        53,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12230
+    }
+  ],
+  "sheetSha256": "dce7b715a9c03ba03d7e891930d9c7f47588ba859123e8d3dae279791bd557bc",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

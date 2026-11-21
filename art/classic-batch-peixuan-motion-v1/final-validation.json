@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "checkedAt": "2026-10-31T01:40:56.558069+00:00",
+  "characters": 20,
+  "directionsPerCharacter": 4,
+  "framesPerCharacter": 12,
+  "exactApprovedNeutralPNGs": 60,
+  "nativeOrAuthorizedPreColourFrames": 180,
+  "losslessAtlasCells": 240,
+  "allRosterCount": 74,
+  "allRosterRightFacingAvailable": true,
+  "browserErrors": [],
+  "productionInstalled": false,
+  "checks": [
+    "parent packed and game-background visual review",
+    "frozen neutral SHA256",
+    "native/pre-colour RGBA sampling and preserved alpha/outlines",
+    "lossless atlas and strip cell copies",
+    "reviewed sheet hash matches published",
+    "all20 frame stepping and four directions",
+    "all74 right-facing lineup"
+  ]
+}

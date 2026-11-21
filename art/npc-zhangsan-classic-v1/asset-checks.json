@@ -1,0 +1,55 @@
+{
+  "id": "npc-zhangsan",
+  "name": "Zhang San",
+  "nativeSource": "zhangsan-original.png",
+  "nativeSha256": "ef2e0853ceeb134d5c7578307010d9f69c58cafaa29cd195b3b727ffa5a46e43",
+  "promptSha256": "1a32eefd88475fd2668b0089d9cda6a130bd5e105763f7da0bb8936fbd2d7fa3",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "zhangsan-front.png",
+      "sha256": "5a7426d215d7f5e71b99ecf73d62add9c33b85bdc2f7811562f292fb7cc3ecd5",
+      "bounds": [
+        54,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 11802
+    },
+    {
+      "facing": "left",
+      "file": "zhangsan-left.png",
+      "sha256": "973ecf708c2241151ace6bdf4c0ceb97c46d1fbceba0caeebbabfe6da2bcd2f1",
+      "bounds": [
+        64,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 8844
+    },
+    {
+      "facing": "back",
+      "file": "zhangsan-back.png",
+      "sha256": "1e4fd10a31b10430e1a2f708ad6d233051288109bd7dda29db1e0e805622771f",
+      "bounds": [
+        55,
+        40,
+        136,
+        254
+      ],
+      "visiblePixels": 11352
+    }
+  ],
+  "sheetSha256": "a7a7802b74caee745f35b7dc24361c5aced0518ef35916e698a5d3a242637cd1",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

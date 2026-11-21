@@ -1,0 +1,55 @@
+{
+  "id": "npc-zhangjiaotou",
+  "name": "Instructor Zhang",
+  "nativeSource": "zhangjiaotou-original.png",
+  "nativeSha256": "06f2b09edf15841741c8dece4679fa5cd94df72348b67f725f21eef4a7ed5ec3",
+  "promptSha256": "9788717259e860de9b0859779e42d8088e8c7ff87fc0989a7f5078d694047b2f",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "zhangjiaotou-front.png",
+      "sha256": "eed037331aea2e3689f31faca7b768fb2118bdf9ccbe0cadf6d5dc5ebd4f2ce7",
+      "bounds": [
+        51,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 12370
+    },
+    {
+      "facing": "left",
+      "file": "zhangjiaotou-left.png",
+      "sha256": "0720c8d9346692d517ede6d82542518cc1023140737a5d917ad70b712b2aa047",
+      "bounds": [
+        64,
+        40,
+        126,
+        254
+      ],
+      "visiblePixels": 9742
+    },
+    {
+      "facing": "back",
+      "file": "zhangjiaotou-back.png",
+      "sha256": "e6aba318b1dd042409df494d36e61d50032f4d5c12e6163e3bda997cac575091",
+      "bounds": [
+        51,
+        40,
+        140,
+        254
+      ],
+      "visiblePixels": 12316
+    }
+  ],
+  "sheetSha256": "eff908a6c2e158c46ea74b296c1f96cc232b09219d7e64c045e4eab6fb89aab7",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

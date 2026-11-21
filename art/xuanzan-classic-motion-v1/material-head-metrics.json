@@ -1,0 +1,269 @@
+{
+  "method": "Packed-size material chroma masks below y105; scar/head assessed visually as well. Skin face box within y60..96 excludes darker beard/grey helmet.",
+  "front": [
+    {
+      "file": "front-0.png",
+      "brown": {
+        "pixels": 3298,
+        "medianRGB": [
+          99,
+          60,
+          38
+        ]
+      },
+      "silver": {
+        "pixels": 1284,
+        "medianRGB": [
+          96,
+          88,
+          85
+        ]
+      },
+      "frontFaceSkinBox": {
+        "l": 71,
+        "r": 118,
+        "t": 67,
+        "b": 94,
+        "width": 48
+      }
+    },
+    {
+      "file": "front-1.png",
+      "brown": {
+        "pixels": 2539,
+        "medianRGB": [
+          103,
+          60,
+          37
+        ]
+      },
+      "silver": {
+        "pixels": 1263,
+        "medianRGB": [
+          105,
+          98,
+          93
+        ]
+      },
+      "frontFaceSkinBox": {
+        "l": 63,
+        "r": 124,
+        "t": 63,
+        "b": 96,
+        "width": 62
+      }
+    },
+    {
+      "file": "front-2.png",
+      "brown": {
+        "pixels": 2407,
+        "medianRGB": [
+          102,
+          60,
+          38
+        ]
+      },
+      "silver": {
+        "pixels": 1306,
+        "medianRGB": [
+          107,
+          99,
+          94
+        ]
+      },
+      "frontFaceSkinBox": {
+        "l": 67,
+        "r": 121,
+        "t": 62,
+        "b": 96,
+        "width": 55
+      }
+    }
+  ],
+  "left": [
+    {
+      "file": "left-0.png",
+      "brown": {
+        "pixels": 2049,
+        "medianRGB": [
+          100,
+          60,
+          38
+        ]
+      },
+      "silver": {
+        "pixels": 697,
+        "medianRGB": [
+          100,
+          91,
+          88
+        ]
+      },
+      "frontFaceSkinBox": null
+    },
+    {
+      "file": "left-1.png",
+      "brown": {
+        "pixels": 3803,
+        "medianRGB": [
+          102,
+          61,
+          39
+        ]
+      },
+      "silver": {
+        "pixels": 729,
+        "medianRGB": [
+          108,
+          97,
+          91
+        ]
+      },
+      "frontFaceSkinBox": null
+    },
+    {
+      "file": "left-2.png",
+      "brown": {
+        "pixels": 3195,
+        "medianRGB": [
+          102,
+          62,
+          39
+        ]
+      },
+      "silver": {
+        "pixels": 806,
+        "medianRGB": [
+          105,
+          96,
+          89
+        ]
+      },
+      "frontFaceSkinBox": null
+    }
+  ],
+  "right": [
+    {
+      "file": "right-0.png",
+      "brown": {
+        "pixels": 2356,
+        "medianRGB": [
+          100,
+          61,
+          40
+        ]
+      },
+      "silver": {
+        "pixels": 703,
+        "medianRGB": [
+          101,
+          95,
+          91
+        ]
+      },
+      "frontFaceSkinBox": null
+    },
+    {
+      "file": "right-1.png",
+      "brown": {
+        "pixels": 3219,
+        "medianRGB": [
+          97,
+          60,
+          40
+        ]
+      },
+      "silver": {
+        "pixels": 850,
+        "medianRGB": [
+          103,
+          95,
+          90
+        ]
+      },
+      "frontFaceSkinBox": null
+    },
+    {
+      "file": "right-2.png",
+      "brown": {
+        "pixels": 2761,
+        "medianRGB": [
+          92,
+          58,
+          39
+        ]
+      },
+      "silver": {
+        "pixels": 558,
+        "medianRGB": [
+          102,
+          94,
+          88
+        ]
+      },
+      "frontFaceSkinBox": null
+    }
+  ],
+  "back": [
+    {
+      "file": "back-0.png",
+      "brown": {
+        "pixels": 3364,
+        "medianRGB": [
+          102,
+          62,
+          39
+        ]
+      },
+      "silver": {
+        "pixels": 1347,
+        "medianRGB": [
+          96,
+          88,
+          84
+        ]
+      },
+      "frontFaceSkinBox": null
+    },
+    {
+      "file": "back-1.png",
+      "brown": {
+        "pixels": 3448,
+        "medianRGB": [
+          110,
+          64,
+          42
+        ]
+      },
+      "silver": {
+        "pixels": 1255,
+        "medianRGB": [
+          100,
+          91,
+          87
+        ]
+      },
+      "frontFaceSkinBox": null
+    },
+    {
+      "file": "back-2.png",
+      "brown": {
+        "pixels": 3522,
+        "medianRGB": [
+          109,
+          64,
+          41
+        ]
+      },
+      "silver": {
+        "pixels": 1209,
+        "medianRGB": [
+          99,
+          92,
+          88
+        ]
+      },
+      "frontFaceSkinBox": null
+    }
+  ]
+}

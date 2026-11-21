@@ -1,0 +1,55 @@
+{
+  "id": "npc-villager2",
+  "name": "Villager",
+  "nativeSource": "villager2-original.png",
+  "nativeSha256": "22bee45d66e179fbb7dd6dca77fc26b7c477490dca9c3a4c77c443f37b5ef5e9",
+  "promptSha256": "12e5b8d1a1bbdcfc563068a146ce7d9f1717505d6842d9db5954920a21991f5f",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "villager2-front.png",
+      "sha256": "d63dc980ca33d46d82c9235205e990401c97b6ea925ed8c4dcd01e63d6f68741",
+      "bounds": [
+        56,
+        39,
+        134,
+        254
+      ],
+      "visiblePixels": 11674
+    },
+    {
+      "facing": "left",
+      "file": "villager2-left.png",
+      "sha256": "2c0a076f2c7314d07fb37a9676ce3ff09387fa7105f99f65799cc9feb78fecd7",
+      "bounds": [
+        67,
+        39,
+        123,
+        254
+      ],
+      "visiblePixels": 9235
+    },
+    {
+      "facing": "back",
+      "file": "villager2-back.png",
+      "sha256": "ddd8446820c92c7b9a02aab83765041e8d622450ecffc15392868d70299479a5",
+      "bounds": [
+        56,
+        39,
+        134,
+        254
+      ],
+      "visiblePixels": 11487
+    }
+  ],
+  "sheetSha256": "b3b1d2298466c7f4fc88eac55cea5b1b1bcc5281b0ad812c23d3baa87fa54142",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

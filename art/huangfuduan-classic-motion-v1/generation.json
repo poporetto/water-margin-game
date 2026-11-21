@@ -1,0 +1,120 @@
+{
+  "character": "huangfuduan",
+  "method": "built-in image_gen whole directional strips plus targeted whole-strip corrections",
+  "approvedStanding": "../huangfuduan-classic-v1",
+  "selected": [
+    {
+      "direction": "front",
+      "prompt": "front-prompt.txt",
+      "nativeSource": "front-raw.png",
+      "nativeSha256": "441cddbe2a74eaf9fc83be5223bf5c4ab19f7942448ed2a98ecce02f528454bf",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-1025ada2-dafa-48a4-9fd7-166162d6a17d.png",
+      "frames": [
+        {
+          "file": "front-0.png",
+          "sha256": "8c9302aeac7595beb5bf5230f1c1f96ac715fba87c01c73f3e9fc8b16bca337c",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "front-1.png",
+          "sha256": "be97ab8db2dc9ef7695306fbdc8ba725c1385382f3ff74249556bae34312073c",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "39fa9967b5466b2476f61a8b1567f250c560f1ad728ed7fa158d927a05b0cb61",
+          "exactApprovedNeutral": false,
+          "nativeSource": "front-detail-phase-raw.png",
+          "nativeSha256": "d0a59dc80bde326386d303badf196b9eee843e781711dd4ef126935026e346b7",
+          "prompt": "front-detail-phase-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-9b72c843-3132-4b3b-a32d-9f3c6c0837cf.png"
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "prompt": "left-prompt.txt",
+      "nativeSource": "left-raw.png",
+      "nativeSha256": "64ec81b1c133dc9cd0ea431fc6422ce2743638f89a3f43655fb286336c6b1ab4",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-5e89eb4c-9486-4a02-bd02-83786cf7e4d2.png",
+      "frames": [
+        {
+          "file": "left-0.png",
+          "sha256": "99671e57ebe8872bb16d025e04afcc9db5b99c382afa7486b7e30bb80d616dcb",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "1a72932412c702e237a43f924319ba8c092349310b159c44970438cea3f5e52f",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "48e283a2d16fd5e572f80cf5b2191b8cff0baaef6b7886d4f36a63e98be92ed9",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "prompt": "right-phase-prompt.txt",
+      "nativeSource": "right-raw.png",
+      "nativeSha256": "6275e27a1c37babc82d34abbe83efa5eabf359f7678473cce1646f175cf8b9bd",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-68bbca7d-5c0b-4ddc-8223-8af4d728e2fc.png",
+      "frames": [
+        {
+          "file": "right-0.png",
+          "sha256": "7a801f219ad1c36255e70317b624cd12501b34040b8c9f34700324042b167508",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "f8b3363aaa5659c978f3ceffb090b4747ce03674fced4046e3463290f3ec12da",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "245fd76a4d571360c5512578247711e5c396d256fdd18ae60626494f280eadeb",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "prompt": "back-prompt.txt",
+      "nativeSource": "back-raw.png",
+      "nativeSha256": "578392fefe1ed0dff0363f9ac9aca285c077344dbf2e26398817103343d01158",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-a0498e54-6588-448b-b0f6-72f950d32ffd.png",
+      "frames": [
+        {
+          "file": "back-0.png",
+          "sha256": "f3e3474c73e5c65bf91932e12f77e58b1a659e3dc0d3ff8da4d76b3551e2b27a",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "8463f705cb0714f8a6316bf5ef254394144909c22711bbbf4e6630e292dec184",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "764404f86ef835a52d6d98aef1cc6d1118b54fc99f4e8929c92ff8f8413219bf",
+          "exactApprovedNeutral": false
+        }
+      ]
+    }
+  ],
+  "frozenNeutralHashes": {
+    "front": "8c9302aeac7595beb5bf5230f1c1f96ac715fba87c01c73f3e9fc8b16bca337c",
+    "left": "99671e57ebe8872bb16d025e04afcc9db5b99c382afa7486b7e30bb80d616dcb",
+    "back": "f3e3474c73e5c65bf91932e12f77e58b1a659e3dc0d3ff8da4d76b3551e2b27a"
+  },
+  "packedSheetSha256": "710be2c95732c162caf62cc9942a9dfd261f3c1ac4d1fd0abf126c6c0ee07ebe",
+  "nativeMasterSha256": "0af7167a7490ccdfcbde3d5718d75dc9fb16cc7e45d0c8ef3dea02e2487ec857",
+  "unusedCandidates": [
+    "front-B-revision-raw.png",
+    "right-revision-raw.png",
+    "right-alpha-clean-raw.png"
+  ],
+  "note": "Right phase strip selected for correct direction and near-arm alternation; front B from full-detail whole-strip correction."
+}

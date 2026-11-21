@@ -1,0 +1,35 @@
+{
+  "left": {
+    "2": {
+      "file": "left-B-arm-single-raw.png",
+      "generation": "left-B-arm-single-generation.json",
+      "scaleToBase": 0.576271186440678,
+      "originalPoseHeight": 748,
+      "sourcePoseHeight": 1298,
+      "normalization": "single shared whole-body source-resolution calibration; final sampling directly from original native only",
+      "noIntermediateRasterResize": true
+    }
+  },
+  "back": {
+    "2": {
+      "file": "back-B-asymmetry-single-raw.png",
+      "generation": "back-B-asymmetry-single-generation.json",
+      "scaleToBase": 0.5797570850202429,
+      "originalPoseHeight": 716,
+      "sourcePoseHeight": 1235,
+      "normalization": "single shared whole-body source-resolution calibration; final sampling directly from original native only",
+      "noIntermediateRasterResize": true
+    }
+  },
+  "front": {
+    "2": {
+      "file": "front-B-minimal-single-raw.png",
+      "generation": "front-B-minimal-single-generation.json",
+      "scaleToBase": 0.5760299625468165,
+      "originalPoseHeight": 769,
+      "sourcePoseHeight": 1335,
+      "normalization": "single shared whole-body source-resolution calibration; final sampling directly from original native only",
+      "noIntermediateRasterResize": true
+    }
+  }
+}

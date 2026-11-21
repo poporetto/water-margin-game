@@ -1,0 +1,135 @@
+{
+  "character": "songqing",
+  "version": 2,
+  "method": "built-in image_gen whole directional three-frame strips",
+  "approvedStanding": "../songqing-classic-v1",
+  "baseline": "../songqing-classic-motion-v1",
+  "baselineSheetSha256": "c6164079f54ee9782234c0e5d94923f42de35b862a8a4a423de96610f4e434a9",
+  "selected": [
+    {
+      "direction": "front",
+      "prompt": "front-v2-prompt.txt",
+      "nativeSource": "front-raw.png",
+      "nativeSha256": "cf3747cbd005090b695a108ad71ec678d87eab61e34188705f76ac4af29ea964",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-cc6b9e1c-f442-481f-a52c-17e2f03bda97.png",
+      "baselineNative": "front-raw-v1.png",
+      "baselineNativeSha256": "04e6b89248790475312bab03287c713166cb54b50eebe056604b3d7a6292caa4",
+      "frames": [
+        {
+          "file": "front-0.png",
+          "sha256": "011b4b765c4ce7065c7f54ba604b37f63c4c84704718a12f3aea45eed7f5ba52",
+          "exactApprovedNeutral": true,
+          "preColour": null
+        },
+        {
+          "file": "front-1.png",
+          "sha256": "fc4fd1e544863c587c009c02a6e807e89f97ae7a8de6fc16436e5406d2a6da0d",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/front-1.png"
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "35b801f0a6f1b241e44055b874e8bfdcf5d077d1dcab16f25e30c5762024b79a",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/front-2.png"
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "prompt": "left-v2-prompt.txt",
+      "nativeSource": "left-raw.png",
+      "nativeSha256": "f7f6725a6e4caf6aafa52b3562930e787711de4d391944fa7e5cf4da42691b53",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-a86dcf8f-2674-4377-abd8-a474d9a1a17e.png",
+      "baselineNative": "left-raw-v1.png",
+      "baselineNativeSha256": "9e0e3c150d0b3811237ea7d4f797f770ba867e43ce15af1ee5a7a9a40a80c191",
+      "frames": [
+        {
+          "file": "left-0.png",
+          "sha256": "9b37cfc9af211040ce73fb409d9af53108db6ab86166b35c0ab2813c73a9bbe4",
+          "exactApprovedNeutral": true,
+          "preColour": null
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "b6c385983347d196f7882a54a140cfc6295538efede03ec3d06d8f555315ba95",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/left-1.png"
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "97870d8fb9fdac721355d08147fdc999774c9605b0233e9a71e8b762a5da9ee7",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/left-2.png"
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "prompt": "right-v2-prompt.txt",
+      "nativeSource": "right-raw.png",
+      "nativeSha256": "e7759ce782e0a5336a0ace2a8cfe97427cfc5cd42b398795c981d0bab4b1396f",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-ad78a18b-6fdb-447d-9842-d9fda90ebd02.png",
+      "baselineNative": "right-raw-v1.png",
+      "baselineNativeSha256": "7c9869c55c6169ed2aff3db188afd4d4f93f9a77a57c92dabeb35e91b362bec6",
+      "frames": [
+        {
+          "file": "right-0.png",
+          "sha256": "4e1936c8bd090fc04f772289bee38f922cb32f51733823369da94217c5e8406d",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/right-0.png"
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "7fdea3b9982d7e0e72487ddbf7a527637ef9807e433d090cd85731d6edca0ab0",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/right-1.png"
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "35c4e2c86736d49b6b264476b3eda72b43136ff3fd8248c4807dcfe4e53ba167",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/right-2.png"
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "prompt": "back-v2-prompt.txt",
+      "nativeSource": "back-raw.png",
+      "nativeSha256": "150ca301b21bc1ba4c8c4e274df75047fc04ebbc75498e15f561fe39c2b1499d",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-10e7a20a-0744-4674-bf88-fdb955b20002.png",
+      "baselineNative": "back-raw-v1.png",
+      "baselineNativeSha256": "ebaebf2e3ead57218385a669483cb9bfa21852d7189f7af5aa65b79a625f9be9",
+      "frames": [
+        {
+          "file": "back-0.png",
+          "sha256": "2d05d3e72f9866b80371242ff0a480d1211cf2b70861b017d15ef2c50adecb50",
+          "exactApprovedNeutral": true,
+          "preColour": null
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "0028fd0365abe99afdf2137e9f62c9469ef7ec628474e77b0bd345d82c128f18",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/back-1.png"
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "067a10a12c1c0ef2470f25016f9b85d0a83ecbe81191d33b003f154a06dbc177",
+          "exactApprovedNeutral": false,
+          "preColour": "pre-colour-v1/back-2.png"
+        }
+      ]
+    }
+  ],
+  "frozenNeutralHashes": {
+    "front": "011b4b765c4ce7065c7f54ba604b37f63c4c84704718a12f3aea45eed7f5ba52",
+    "left": "9b37cfc9af211040ce73fb409d9af53108db6ab86166b35c0ab2813c73a9bbe4",
+    "back": "2d05d3e72f9866b80371242ff0a480d1211cf2b70861b017d15ef2c50adecb50"
+  },
+  "packedSheetSha256": "7b11c28985c796743a07e33f592f2a0e08ef94bccdea82ff7648fbeeab8108c6",
+  "nativeMasterSha256": "615fd844638f38b93ffb5a51bea410e416ff76af7b03fa8d97cf42f98f7c53ef",
+  "colourCorrection": "colour-correction.json",
+  "note": "Four whole-native v2 revisions corrected front/profile skull and collar-to-belt proportions. User-authorized exclusive red/cream material correction from fresh direct-native pre-colour frames; no stacking. V1 raw/settings/precolour archived in v2 folder; v1 untouched. Final gold band highlight match and red highlight control use the same fresh pre-colour source, never chained."
+}

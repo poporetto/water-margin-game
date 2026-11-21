@@ -1,0 +1,25 @@
+{
+  "character": "xiaorang",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "native-generated",
+      "correction": "full-frame front A crossed arm phase"
+    },
+    "left": {
+      "status": "native-generated"
+    },
+    "right": {
+      "status": "native-generated"
+    },
+    "back": {
+      "status": "native-generated",
+      "correction": "full-frame back B opposite raised sole"
+    }
+  },
+  "v2Request": "Refine visible body proportions and material tones against exact standing neutrals; inherited v1 approval does not apply to v2.",
+  "v2IndependentAudit": "validation.json",
+  "colourCorrection": "colour-correction.json",
+  "preColourProvenance": "pre-colour/",
+  "reviewNote": "All four rows compared with exact directional neutral for actual face/head and collar-to-belt/torso proportions. Zhu Wu right A/B use whole native edits with opposed boot phases; Mu Hong and Xiao Rang retain existing passing geometry. Colour pass uses exclusive protected material classes and fixed anatomical regions; exact front/left/back neutrals and native RGBA provenance verified."
+}

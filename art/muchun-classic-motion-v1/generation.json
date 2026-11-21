@@ -1,0 +1,115 @@
+{
+  "character": "muchun",
+  "method": "built-in image_gen whole directional three-frame strips",
+  "approvedStanding": "../muchun-classic-v1",
+  "selected": [
+    {
+      "direction": "front",
+      "prompt": "front-alpha-revision-prompt.txt",
+      "nativeSource": "front-raw.png",
+      "nativeSha256": "fd1269ec50d0b0026dbbdf3dbfb62fe3026a0f09104ad9a51dc50068fb1f313c",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-5fbaaaf9-a6f6-4402-b97d-639322d76ed2.png",
+      "frames": [
+        {
+          "file": "front-0.png",
+          "sha256": "df131a748732c6afea84783a6700d226f10c11170d9bb0332f9d8c94020ff4a2",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "front-1.png",
+          "sha256": "cfe787649b7a7d221d31ec1cbde584e97b97b0e85676ed3c07ed5d6f4c91330c",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "28b01a04f1d2c2a5c48d932aedb09d122d8c853ab67dd05c5774435572f815d2",
+          "exactApprovedNeutral": false
+        }
+      ],
+      "initialNativeSource": "front-raw-initial.png",
+      "initialNativeSha256": "a07c88708990547a83c2252d11ba733cbe7d6477954527f72fefa571437b96c1"
+    },
+    {
+      "direction": "left",
+      "prompt": "left-prompt.txt",
+      "nativeSource": "left-raw.png",
+      "nativeSha256": "57fa94d2c9edf835bdaa0c7a7b028195d62118a1ec8991db0a311fbc8983094d",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-32a54465-7f47-42c8-b6c8-46a21862e2d4.png",
+      "frames": [
+        {
+          "file": "left-0.png",
+          "sha256": "d661c8c96ff8d59a2fa3a87dc85b8d76d9966fd33641d1bd99fe22e18ae41640",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "7f704ea58cc092562ddd37e60c818a9fedaaec8db49c72fc8f97af842d18180c",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "d1644912c806f468e4dff66cb88ea2833c4e28ee7ee9ec16cfe7a07b10f60704",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "prompt": "right-prompt.txt",
+      "nativeSource": "right-raw.png",
+      "nativeSha256": "3f4fc179e9494292164ded1e6138830e7f4244a594ea322fb5a4fa9fe2f24963",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-db5da188-5cf8-4b2d-9b6c-477ec4ec2ad1.png",
+      "frames": [
+        {
+          "file": "right-0.png",
+          "sha256": "26e79fca69117083dcfb696b30aa2518984d71cfd2f1a18874e97c12ac0093aa",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "90eca09d1663d66a5094734573dfa640f51a2ab97927e56330ab341f09e9ac79",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "a93d9b53423fe5de899874460d3e576e44b11423bea8043bd5ef7a96a3aa9f60",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "prompt": "back-prompt.txt",
+      "nativeSource": "back-raw.png",
+      "nativeSha256": "f693a7e54b6172735fda0251ba48e3e69a1983b30b45bcd62822b343ace43703",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-1c1f00cc-2748-4a63-8204-d0804d64c656.png",
+      "frames": [
+        {
+          "file": "back-0.png",
+          "sha256": "99f5dc09bea0979a601ad385408562a45a123e63968625b7ee1e464cd4c52f92",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "7e61cb6eda8aeda4ba2fd2d65f7ec62e0aaebe113be89a6737f288ac54c7965c",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "4326f4862fd95cedd6fcdfd0d181fb0bde18f8fef8a6d7df8f77277228671294",
+          "exactApprovedNeutral": false
+        }
+      ]
+    }
+  ],
+  "frozenNeutralHashes": {
+    "front": "df131a748732c6afea84783a6700d226f10c11170d9bb0332f9d8c94020ff4a2",
+    "left": "d661c8c96ff8d59a2fa3a87dc85b8d76d9966fd33641d1bd99fe22e18ae41640",
+    "back": "99f5dc09bea0979a601ad385408562a45a123e63968625b7ee1e464cd4c52f92"
+  },
+  "packedSheetSha256": "957ad3245eb6f5971dd3277fac3fe226da0faa1d075c4e7dfcf1248710bca2e2",
+  "nativeMasterSha256": "a44facd124f396552c6217c42d63fe457800af9037fdeb24fcd893fa6fbf789f",
+  "note": "Front whole-strip imagegen transparency repair; native front stride export 96% of original scale to match exact standing face width; user-authorized continuous front material and face tone matching from pre-colour direct-native exports; no stacked transforms.",
+  "scaleCalibration": "settings.json",
+  "colourCorrection": "colour-correction.json"
+}

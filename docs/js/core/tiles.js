@@ -312,7 +312,7 @@
     }
     c.fillStyle = '#a49e90';
     for (r = 0; r < 4; r++) c.fillRect(x + 1, y + r * 4, 14, 1);
-    if (m.get(tx, ty - 1) !== '#' && m.get(tx, ty - 1) !== 'G') {
+    if (m.get(tx, ty - 1) !== m.get(tx, ty) && m.get(tx, ty - 1) !== 'G') {
       px(c, x, y, S, 3, '#5d584f');
       for (var k = 0; k < 16; k += 6) { px(c, x + k + 1, y - 4, 4, 4, '#7a756a'); px(c, x + k + 1, y - 4, 4, 1, '#a49e90'); px(c, x + k + 4, y - 4, 1, 4, '#5d584f'); }   // merlons
     }
@@ -320,10 +320,10 @@
 
   // A gate in a wall that runs north-south: the run of 'G' tiles is vertical, with wall above and below it.
   function sideGate(m, tx, ty) {
-    var g = function (dx, dy) { return m.get(tx + dx, ty + dy); }, wallish = function (q) { return q === 'G' || q === '#' || q === 'R'; };
+    var g = function (dx, dy) { return m.get(tx + dx, ty + dy); }, wallish = function (q) { return q === '#' || q === 'R' || q === '▥'; };
     if (g(-1, 0) === 'G' || g(1, 0) === 'G') return false;
     var t = ty, b = ty; while (g(0, t - ty - 1) === 'G') t--; while (g(0, b - ty + 1) === 'G') b++;
-    return (t !== b || wallish(g(0, -1)) || wallish(g(0, 1))) && wallish(m.get(tx, t - 1)) && wallish(m.get(tx, b + 1)) ? { top: t, bottom: b } : false;
+    return wallish(m.get(tx, t - 1)) && wallish(m.get(tx, b + 1)) ? { top: t, bottom: b } : false;
   }
   // its floor: the road running through from side to side, the timber jambs at either end, the leaves pushed back
   function cityGateSide(c, x, y, tx, ty, m, run) {
@@ -339,29 +339,49 @@
     var lift = 10, x0 = x - 6, w = S + 12, top = ty === run.top, bot = ty === run.bottom;
     var y0 = y - lift - (top ? 6 : 0), y1 = y - lift + S;
     var shut = WM.state && WM.state.flags && WM.state.flags['shut:' + m.id];
+    var roofArt = !m.interior && m.theme !== 'world' && !(m.def && m.def.world) && SHEETS.sideGateRoof;
     // the mouths of the passage on either face of the wall: dark, or with the leaves drawn across them
     var my0 = y + (top ? 3 : 0), my1 = y + (bot ? 13 : 16);
     // (drawn last, below: they stand just outside the eaves)
     if (bot) {   // the tower's stone base, standing on the wall south of the passage
-      var by = y1 + lift - 2;
-      px(c, x - 4, by, S + 8, 14, '#8f8a80'); c.fillStyle = '#6f6a61';
-      for (var br = 3; br < 14; br += 4) c.fillRect(x - 4, by + br, S + 8, 1);
-      for (br = 0; br < 14; br += 4) for (var bx = (br % 8 ? 2 : 6); bx < S + 8; bx += 8) c.fillRect(x - 4 + bx, by + br, 1, 3);
-      px(c, x - 4, by, 1, 14, '#5d584f'); px(c, x + S + 3, by, 1, 14, '#5d584f'); px(c, x - 4, by + 13, S + 8, 1, '#5d584f');
+      var by = y + S - 2, wallArt = roofArt && SHEETS.cityWalls;
+      if (wallArt) {
+        // The exposed coping and brick face of a straight east-west rampart (mask 10).
+        var faceY = (2 + (m.theme === 'snow' ? 4 : 0)) * 24 + 10;
+        U.drawArt(c, wallArt, 2 * S, faceY, S, 14, x - 4, by, S, 14);
+        U.drawArt(c, wallArt, 2 * S, faceY, 8, 14, x + S - 4, by, 8, 14);
+      } else {
+        px(c, x - 4, by, S + 8, 14, '#8f8a80'); c.fillStyle = '#6f6a61';
+        for (var br = 3; br < 14; br += 4) c.fillRect(x - 4, by + br, S + 8, 1);
+        for (br = 0; br < 14; br += 4) for (var bx = (br % 8 ? 2 : 6); bx < S + 8; bx += 8) c.fillRect(x - 4 + bx, by + br, 1, 3);
+        px(c, x - 4, by, 1, 14, '#5d584f'); px(c, x + S + 3, by, 1, 14, '#5d584f'); px(c, x - 4, by + 13, S + 8, 1, '#5d584f');
+      }
     }
-    px(c, x0, y0, w, y1 - y0, '#55585b');
-    for (var k = x0 + 2; k < x0 + w - 1; k += 3) if (Math.abs(k - (x + 7)) > 2) px(c, k, y0, 1, y1 - y0, '#74787b');   // rows of tiles running down to east and west
-    px(c, x + 5, y0, 6, y1 - y0, '#2a2c2f'); px(c, x + 7, y0, 2, y1 - y0, '#44474b');                                   // the ridge along the wall
-    px(c, x0, y0, 2, y1 - y0, '#2a2c2f'); px(c, x0 + w - 2, y0, 2, y1 - y0, '#2a2c2f');                                 // the eaves
-    if (top) { px(c, x0, y0, w, 2, '#2a2c2f'); px(c, x0 - 2, y0 - 2, 3, 3, '#2a2c2f'); px(c, x0 + w - 1, y0 - 2, 3, 3, '#2a2c2f'); px(c, x + 5, y0 - 4, 6, 4, '#2a2c2f'); }
-    if (bot) {
-      px(c, x0, y1 - 2, w, 2, '#2a2c2f');
-      px(c, x0 + 2, y1, w - 4, lift - 2, '#8e2a20');                                                                  // the tower's red south end
-      for (var q = x0 + 3; q < x0 + w - 2; q += 4) px(c, q, y1, 1, lift - 2, '#5a1812');
-      px(c, x0 + 2, y1, w - 4, 1, '#b8a070');                                                                         // the painted beam under the eave
-      px(c, x0 - 2, y1 - 4, 3, 3, '#2a2c2f'); px(c, x0 + w - 1, y1 - 4, 3, 3, '#2a2c2f');                             // upturned corners
+    if (roofArt) {
+      if (bot) {
+        // Stretch the ridge between its fixed hipped ends to fit the gate's length.
+        var ridge = (run.bottom - run.top) * S, start = y - ridge - 22;
+        px(c, x - 4, y + 7, S + 8, 7, '#53352c');
+        px(c, x - 4, y + 12, S + 8, 2, '#2f261f');
+        U.drawArt(c, roofArt, 0, 0, 32, 14, x - 8, start, 32, 14);
+        if (ridge) U.drawArt(c, roofArt, 0, 14, 32, 16, x - 8, start + 14, 32, ridge);
+        U.drawArt(c, roofArt, 0, 30, 32, 18, x - 8, y - 8, 32, 18);
+      }
+    } else {
+      px(c, x0, y0, w, y1 - y0, '#55585b');
+      for (var k = x0 + 2; k < x0 + w - 1; k += 3) if (Math.abs(k - (x + 7)) > 2) px(c, k, y0, 1, y1 - y0, '#74787b');
+      px(c, x + 5, y0, 6, y1 - y0, '#2a2c2f'); px(c, x + 7, y0, 2, y1 - y0, '#44474b');
+      px(c, x0, y0, 2, y1 - y0, '#2a2c2f'); px(c, x0 + w - 2, y0, 2, y1 - y0, '#2a2c2f');
+      if (top) { px(c, x0, y0, w, 2, '#2a2c2f'); px(c, x0 - 2, y0 - 2, 3, 3, '#2a2c2f'); px(c, x0 + w - 1, y0 - 2, 3, 3, '#2a2c2f'); px(c, x + 5, y0 - 4, 6, 4, '#2a2c2f'); }
+      if (bot) {
+        px(c, x0, y1 - 2, w, 2, '#2a2c2f');
+        px(c, x0 + 2, y1, w - 4, lift - 2, '#8e2a20');
+        for (var q = x0 + 3; q < x0 + w - 2; q += 4) px(c, q, y1, 1, lift - 2, '#5a1812');
+        px(c, x0 + 2, y1, w - 4, 1, '#b8a070');
+        px(c, x0 - 2, y1 - 4, 3, 3, '#2a2c2f'); px(c, x0 + w - 1, y1 - 4, 3, 3, '#2a2c2f');
+      }
     }
-    [x0 - 3, x0 + w].forEach(function (mx) {
+    (roofArt ? [x - 11, x + 24] : [x0 - 3, x0 + w]).forEach(function (mx) {
       if (shut) {
         px(c, mx, my0, 3, my1 - my0, '#7a2a1c'); px(c, mx + 1, my0, 1, my1 - my0, '#9a4a32');
         if (top) px(c, mx, my0, 3, 1, '#3a1a10'); if (bot) px(c, mx, my1 - 1, 3, 1, '#3a1a10');
@@ -1167,6 +1187,7 @@
     'R': { draw: wallRed, tall: wallRedOver, solid: true, wall: true },
     '▥': { draw: wallRed, solid: true, wall: true },   // a tiled courtyard wall
     '#': { draw: wallStone, solid: true, wall: true },
+    '▤': { draw: wallStone, solid: true, wall: true },  // masonry facade under a building's roof
     // the tower over the passage hides anyone in the passage or on the road behind it (sorted after its own row)
     'G': { draw: cityGate, tall: cityGateOver, sortDy: 17, sortAt: function (m, tx, ty) { var g = sideGate(m, tx, ty); return g ? (g.bottom + 2) * S : null; } },   // (a side gate's tower sorts below its stone base)
     'D': { draw: door },
@@ -1308,7 +1329,9 @@
     map._worldSymbols = worldSymbols(map);
     var terrain=T.worldTerrainLayout(map);
     for (var ty = 0; ty < h; ty++) for (var tx = 0; tx < w; tx++) {
-      var ch = (worldSymbolAt(map,tx,ty) || terrain.occupied[tx+','+ty] || buildingArtAt(map, tx, ty)) ? '.' : map.get(tx, ty);
+      var stamp = buildingArtAt(map, tx, ty);
+      var ch = stamp ? (stamp.ground || '.') :
+        (worldSymbolAt(map,tx,ty) || terrain.occupied[tx+','+ty]) ? '.' : map.get(tx, ty);
       var d = T.DEF[ch] || T.DEF['.'];
       if(map.def && map.def.world && ch==='r'&&SHEETS.part2Extra){water(c,tx*S,ty*S,tx,ty,th,map);U.drawArt(c,SHEETS.part2Extra,(U.hash2(tx,ty,44)>.5?32:0),64,16,16,tx*S,ty*S,16,16);continue;}
       if(map.def && map.def.world && ch==='b' && SHEETS.worldIcons){grass(c,tx*S,ty*S,tx,ty,th);U.drawArt(c,SHEETS.worldIcons,48,64,48,32,tx*S,ty*S+5,16,11);continue;}
@@ -1340,9 +1363,13 @@
   // Map-specific building art replaces drawing only. The original tiles still handle collision and doors.
   function buildingArtAt(map, tx, ty) {
     var buildings = map.def && map.def.buildingArt;
-    return buildings && buildings.some(function (b) {
+    return buildings && buildings.find(function (b) {
       return SHEETS[b.sheet] && tx >= b.x && tx < b.x + b.w && ty >= b.y && ty < b.y + b.h;
     });
+  }
+  function buildingArtFrame(building) {
+    var opened = building.openFlag && WM.state && WM.state.flags && WM.state.flags[building.openFlag];
+    return opened ? building.w * S : 0;
   }
   function artInit() {
     if (ART !== null) return;
@@ -1407,8 +1434,9 @@
   };
   function gateEligible(map, tx, ty) {
     // Guardian wings in temple gates use the original bespoke roof coverage.
+    if (sideGate(map, tx, ty)) return false;
     var run = runOf(map, tx, ty, 'G'), l = map.get(run.x0 - 1, ty), r = map.get(run.x0 + run.n, ty);
-    return (l === '#' || l === 'R') && (r === '#' || r === 'R');
+    return '#R▥'.indexOf(l) >= 0 && '#R▥'.indexOf(r) >= 0;
   }
   function shrineFacade(map,tx,ty){
     // Architectural style follows the roof, so adjoining windows and doors agree.
@@ -1436,11 +1464,16 @@
     c.restore();
   }
   function buildingGround(c, x, y, tx, ty, map, ch, e) {
+    if (e.building === 'city-wall') {
+      propGround(c, x, y, tx, ty, map);
+      return true;
+    }
     if (e.building === 'boundary') {
       if (map.interior) return false;
       propGround(c, x, y, tx, ty, map);
-      var mask = (map.get(tx, ty - 1) === ch ? 1 : 0) + (map.get(tx + 1, ty) === ch ? 2 : 0)
-        + (map.get(tx, ty + 1) === ch ? 4 : 0) + (map.get(tx - 1, ty) === ch ? 8 : 0);
+      var matches = function (neighbor) { return neighbor === ch || (ch === '▥' && neighbor === 'G'); };
+      var mask = (matches(map.get(tx, ty - 1)) ? 1 : 0) + (matches(map.get(tx + 1, ty)) ? 2 : 0)
+        + (matches(map.get(tx, ty + 1)) ? 4 : 0) + (matches(map.get(tx - 1, ty)) ? 8 : 0);
       blit(c, sheetOf(e), [mask % 4, Math.floor(mask / 4)], S, S, x, y);
       return true;
     }
@@ -1462,10 +1495,10 @@
       }
     }
     else if(e.building==='snow-stone'){
-      var si=buildingSide(map,tx,ty,'#G');buildingCell(c,10,x,y);
-      if(map.get(tx,ty-1)!=='#'&&map.get(tx,ty-1)!=='G')U.drawArt(c,SHEETS.part2Extra,96,0,16,16,x,y-4,16,16);
+      buildingCell(c,10,x,y);
+      if(map.get(tx,ty-1)!==ch&&map.get(tx,ty-1)!=='G')U.drawArt(c,SHEETS.part2Extra,96,0,16,16,x,y-4,16,16);
     }
-    else if (e.building === 'stone') buildingCell(c, 9 + buildingSide(map, tx, ty, '#G'), x, y);
+    else if (e.building === 'stone') buildingCell(c, 9 + buildingSide(map, tx, ty, ch + 'G'), x, y);
     else if (e.building === 'door') {
       // Closed Chinese house doors: two tiles (32 logical / 64 physical pixels) high.
       // Keep the passable D event and blocked d collision semantics unchanged.
@@ -1486,22 +1519,31 @@
     return true;
   }
   function buildingTall(c, x, y, tx, ty, map, ch, e) {
+    if (e.building === 'city-wall') {
+      var joins = function (dx, dy) { var neighbor = map.get(tx + dx, ty + dy); return neighbor === '#' || neighbor === 'G'; };
+      var mask = (joins(0, -1) ? 1 : 0) + (joins(1, 0) ? 2 : 0) + (joins(0, 1) ? 4 : 0) + (joins(-1, 0) ? 8 : 0);
+      var height = S * 1.5, row = Math.floor(mask / 4) + (e.snow ? 4 : 0);
+      U.drawArt(c, sheetOf(e), (mask % 4) * S, row * height, S, height, x, y + S - height, S, height);
+      return true;
+    }
     if (e.building === 'roof') {
       if (map.get(tx, ty + 1) !== ch) { var rc = roofCell(e, map, tx, ty, ch); U.drawArt(c, sheetOf(e), rc[0] * S, rc[1] * S + 16, S, 6, x, y + 16, S, 6); }
       return true;
     }
     if (e.building === 'red') { if (!SHEETS.buildingRoofs) return false; if (map.get(tx, ty - 1) !== 'R') U.drawArt(c, SHEETS.buildingRoofs, 7 * S, 42, S, 4, x, y - 2, S, 4); return true; }
-    if (e.building === 'stone') { if (map.get(tx, ty - 1) !== '#' && map.get(tx, ty - 1) !== 'G') U.drawArt(c, sheetOf(e), (12 + buildingSide(map, tx, ty, '#G')) % 8 * S, S, S, 4, x, y - 4, S, 4); return true; }
+    if (e.building === 'stone') { if (map.get(tx, ty - 1) !== ch && map.get(tx, ty - 1) !== 'G') U.drawArt(c, sheetOf(e), (12 + buildingSide(map, tx, ty, ch + 'G')) % 8 * S, S, S, 4, x, y - 4, S, 4); return true; }
     if (e.building === 'gate' && gateEligible(map, tx, ty)) {
       if (map.get(tx - 1, ty) === 'G' || map.get(tx, ty + 1) === 'G') return true;
       var run = runOf(map, tx, ty, 'G'), sy = (WM.state && WM.state.flags && WM.state.flags['shut:' + map.id]) || (map.def && map.def.shutGates && map.def.shutGates.indexOf(ty) >= 0) ? 48 : 0;   // (shutGates: rows of gates that never open)
+      var gateHeight = map.get(tx, ty - 1) === 'G' ? 57 : 45;
+      var gateTop = y + S - gateHeight;
       // Piers sit on neighbouring solid wall tiles; every G tile remains a visible passage.
-      U.drawArt(c, sheetOf(e), 0, sy, 16, 45, x - 16, y - 29, 16, 45);
+      U.drawArt(c, sheetOf(e), 0, sy, 16, 45, x - 16, gateTop, 16, gateHeight);
       if (run.n >= 3 && run.n % 2) {   // an odd width (the art is a left and a right half): whole gates, each spread a little wider
         var pairs = (run.n - 1) / 2, pw = run.n * 16 / pairs;
-        for (var p = 0; p < pairs; p++) U.drawArt(c, sheetOf(e), 16, sy, 32, 45, Math.round(x + p * pw), y - 29, Math.round(pw), 45);
-      } else for (var i = 0; i < run.n; i++) U.drawArt(c, sheetOf(e), 16 + (i % 2) * 16, sy, 16, 45, x + i * 16, y - 29, 16, 45);
-      U.drawArt(c, sheetOf(e), 48, sy, 16, 45, x + run.n * 16, y - 29, 16, 45);
+        for (var p = 0; p < pairs; p++) U.drawArt(c, sheetOf(e), 16, sy, 32, 45, Math.round(x + p * pw), gateTop, Math.round(pw), gateHeight);
+      } else for (var i = 0; i < run.n; i++) U.drawArt(c, sheetOf(e), 16 + (i % 2) * 16, sy, 16, 45, x + i * 16, gateTop, 16, gateHeight);
+      U.drawArt(c, sheetOf(e), 48, sy, 16, 45, x + run.n * 16, gateTop, 16, gateHeight);
       return true;
     }
     return false;
@@ -1683,9 +1725,10 @@
     if (buildings) buildings.forEach(function (building) {
       var sheet = SHEETS[building.sheet];
       if (!sheet) return;
-      var w = building.w * S, h = building.h * S;
-      var opened = building.openFlag && WM.state && WM.state.flags && WM.state.flags[building.openFlag];
-      U.drawArt(c, sheet, opened ? w : 0, 0, w, h, building.x * S - camX, building.y * S - camY, w, h);
+      var w = building.w * S, overhang = (building.roofOverhang || 0) * S;
+      var h = building.h * S - overhang;
+      U.drawArt(c, sheet, buildingArtFrame(building), overhang, w, h,
+        building.x * S - camX, building.y * S + overhang - camY, w, h);
     });
     var x0 = Math.floor(camX / S), y0 = Math.floor(camY / S);
     for (var ty = y0; ty < y0 + 16; ty++) for (var tx = x0; tx < x0 + 21; tx++) {
@@ -1700,7 +1743,7 @@
   // a tall object from its art, bottom-aligned on its tile and centred across it; in a run of the same tile
   // (the great Buddha, a long counter) each tile takes its own slice, left to right
   function tallArt(ch, map) { var e = artEntry(ch, map); return e && e.tall && SHEETS[e.tall.sheet || e.sheet || 'tiles'] ? e : null; }
-  T.hasTall = function (ch, map) { var d = T.DEF[ch], e = ART && map && artEntry(ch, map); return !!((d && d.tall) || (e && (e.building === 'stone' || e.object) && sheetOf(e)) || (ART && map && tallArt(ch, map))); };
+  T.hasTall = function (ch, map) { var d = T.DEF[ch], e = ART && map && artEntry(ch, map); return !!((d && d.tall) || (e && (e.building === 'stone' || e.building === 'city-wall' || e.object) && sheetOf(e)) || (ART && map && tallArt(ch, map))); };
   // Lanterns flanking a street or a doorway hang towards each other: the right-hand one of a pair is drawn mirrored.
   // It is the right of a pair when the nearest lantern on its row lies to the left, with road, paving or a door between.
   function lanternFaces(map, tx, ty) {
@@ -1714,7 +1757,16 @@
     return false;
   }
   T.drawTall = function (c, x, y, tx, ty, th, map, ch) {
-    if (buildingArtAt(map, tx, ty)) return;
+    var stamp = buildingArtAt(map, tx, ty);
+    if (stamp) {
+      // Sort the roof extension from the first solid row so it covers actors walking behind the hall.
+      if (stamp.roofOverhang && ty === stamp.y + stamp.roofOverhang) {
+        var overhang = stamp.roofOverhang * S;
+        U.drawArt(c, SHEETS[stamp.sheet], buildingArtFrame(stamp) + (tx - stamp.x) * S, 0, S, overhang,
+          x, y - overhang, S, overhang);
+      }
+      return;
+    }
     if (ch === 'L' && !c.wmMirror && lanternFaces(map, tx, ty)) {
       c.save(); c.translate(2 * x + S, 0); c.scale(-1, 1); c.wmMirror = true;
       try { T.drawTall(c, x, y, tx, ty, th, map, ch); } finally { c.wmMirror = false; c.restore(); }

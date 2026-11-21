@@ -1,0 +1,44 @@
+{
+  "character": "npc-boatman",
+  "standingPrefix": "boatman",
+  "approved": "../../../npc-boatman-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-boatman-classic-v1/boatman-original.png",
+      "bounds": {
+        "left": 112,
+        "top": 107,
+        "width": 333,
+        "height": 862
+      }
+    },
+    "left": {
+      "source": "../../../npc-boatman-classic-v1/boatman-original.png",
+      "bounds": {
+        "left": 573,
+        "top": 107,
+        "width": 296,
+        "height": 862
+      }
+    },
+    "back": {
+      "source": "../../../npc-boatman-classic-v1/boatman-original.png",
+      "bounds": {
+        "left": 1009,
+        "top": 107,
+        "width": 329,
+        "height": 862
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "38ae4e86d2bf211e321ab9764ebe07053f30f5729a9fcef1079ec384f934d484",
+    "left": "ac906f1c2fad167cdaa00c1e5c4294e3f4f12cfe0cf3213bbbb6422c4db57fc8",
+    "back": "d9172dc59266314aa2b6805158f7f2e6306780c9cd0ec7f4c88c9f4dd9f48821"
+  },
+  "standingSheetSHA256": "affd50e0f4b2d039e0f65e9fd2ab28f3f9bd0c1849c4e17fb1cf0231e47e5589",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "back": "back-repair-original.png"
+  }
+}

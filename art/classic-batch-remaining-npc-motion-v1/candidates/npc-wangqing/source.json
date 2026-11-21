@@ -1,0 +1,44 @@
+{
+  "character": "npc-wangqing",
+  "standingPrefix": "wangqing",
+  "approved": "../../../npc-wangqing-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-wangqing-classic-v1/wangqing-original.png",
+      "bounds": {
+        "left": 83,
+        "top": 115,
+        "width": 369,
+        "height": 893
+      }
+    },
+    "left": {
+      "source": "../../../npc-wangqing-classic-v1/wangqing-original.png",
+      "bounds": {
+        "left": 586,
+        "top": 115,
+        "width": 277,
+        "height": 893
+      }
+    },
+    "back": {
+      "source": "../../../npc-wangqing-classic-v1/wangqing-original.png",
+      "bounds": {
+        "left": 997,
+        "top": 120,
+        "width": 368,
+        "height": 888
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "95027b2a55b2efaf5e62c013d2b4245093d6e7b4d2e6f5c8e6232b1bc9d3f72b",
+    "left": "04a61d9af41319d625f96e4bbc0875dd6d5eb50497909c23138d82a3dbaf8e24",
+    "back": "f9368d3290f6ba41a387a4f76ac7d76e622fb63aa46ad5b6c49e378ada093c8d"
+  },
+  "standingSheetSHA256": "253751cae95203c998705be07b98a19e7c4d7f6852e3b68b357953491aa15c0a",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "back": "back-repair-original.png"
+  }
+}

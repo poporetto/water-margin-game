@@ -1,0 +1,43 @@
+{
+  "scale": 0.24685714285714286,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "woman",
+      "source": "woman-original.png",
+      "bounds": [
+        {
+          "left": 105,
+          "top": 115,
+          "width": 339,
+          "height": 875
+        },
+        {
+          "left": 588,
+          "top": 115,
+          "width": 271,
+          "height": 874
+        },
+        {
+          "left": 1004,
+          "top": 115,
+          "width": 354,
+          "height": 874
+        }
+      ],
+      "sourceSize": [
+        1448,
+        1086
+      ]
+    }
+  ]
+}

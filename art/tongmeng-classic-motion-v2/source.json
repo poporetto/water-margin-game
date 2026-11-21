@@ -1,0 +1,33 @@
+{
+  "character": "tongmeng",
+  "approved": "../tongmeng-classic-v1",
+  "native": {
+    "front": {
+      "source": "../tongmeng-classic-v1/tongmeng-original.png",
+      "bounds": {
+        "left": 200,
+        "top": 33,
+        "width": 391,
+        "height": 822
+      }
+    },
+    "left": {
+      "source": "../tongmeng-classic-v1/tongmeng-original.png",
+      "bounds": {
+        "left": 763,
+        "top": 37,
+        "width": 309,
+        "height": 818
+      }
+    },
+    "back": {
+      "source": "../tongmeng-classic-v1/tongmeng-original.png",
+      "bounds": {
+        "left": 1189,
+        "top": 33,
+        "width": 381,
+        "height": 822
+      }
+    }
+  }
+}

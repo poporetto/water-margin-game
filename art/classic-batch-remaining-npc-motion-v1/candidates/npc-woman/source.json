@@ -1,0 +1,42 @@
+{
+  "character": "npc-woman",
+  "standingPrefix": "woman",
+  "approved": "../../../npc-woman-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-woman-classic-v1/woman-original.png",
+      "bounds": {
+        "left": 105,
+        "top": 115,
+        "width": 339,
+        "height": 875
+      }
+    },
+    "left": {
+      "source": "../../../npc-woman-classic-v1/woman-original.png",
+      "bounds": {
+        "left": 588,
+        "top": 115,
+        "width": 271,
+        "height": 874
+      }
+    },
+    "back": {
+      "source": "../../../npc-woman-classic-v1/woman-original.png",
+      "bounds": {
+        "left": 1004,
+        "top": 115,
+        "width": 354,
+        "height": 874
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "80337357cd3ac3402109db134652f814f788d905eabd553677d3d483bcb11dd7",
+    "left": "56a67d5bdbe4c19b53b11b33f58b3ef1f9c77359cbd3ca8501f5e543d9a452ee",
+    "back": "def4e9315007d1a5b87d6f4effc36f3c2535f8eba90788e17b78f34acba3fd3e"
+  },
+  "standingSheetSHA256": "afc27fd39344cb8b41f8d2df23731db0adaef8838f6b58b6394f7b592004e39d",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

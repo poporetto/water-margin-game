@@ -1,0 +1,42 @@
+{
+  "character": "npc-huizong",
+  "standingPrefix": "huizong",
+  "approved": "../../../npc-huizong-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-huizong-classic-v1/huizong-original.png",
+      "bounds": {
+        "left": 162,
+        "top": 50,
+        "width": 382,
+        "height": 816
+      }
+    },
+    "left": {
+      "source": "../../../npc-huizong-classic-v1/huizong-original.png",
+      "bounds": {
+        "left": 736,
+        "top": 49,
+        "width": 277,
+        "height": 817
+      }
+    },
+    "back": {
+      "source": "../../../npc-huizong-classic-v1/huizong-original.png",
+      "bounds": {
+        "left": 1172,
+        "top": 50,
+        "width": 383,
+        "height": 816
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "664f520cd88895cf7d8bbc92f942b4c1e3496a306c7f849047fa32228f0f27c3",
+    "left": "f8f73fd127868e6b42a6a495fa5d842cb2bc8cade5a1c6da6ed7e9bf3dcf77e3",
+    "back": "c881c18c8a4c3bfaf9bd49aa1c64f1e1071e6bbeba7d99fe0587eea369ce2cf4"
+  },
+  "standingSheetSHA256": "e399386484a07b264b6ec4752653e79a0ac51ff84cca37788a609bf7a311f74a",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

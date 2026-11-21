@@ -1,0 +1,55 @@
+{
+  "id": "npc-luozhenren",
+  "name": "Luo Zhenren",
+  "nativeSource": "luozhenren-original.png",
+  "nativeSha256": "26fac24da1f85bac524daa818716dc2bfe1e91f991b5b459d8bcf60b7188febc",
+  "promptSha256": "dc674ffe3148425cddf0368c8e34b0104c9a802bc73adc16b3cff0273a086448",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "luozhenren-front.png",
+      "sha256": "bd1b1bbe0436898b6c1edf05f67167bedfa3ca503a8c905de54ad7ba84a27b46",
+      "bounds": [
+        50,
+        39,
+        141,
+        254
+      ],
+      "visiblePixels": 13113
+    },
+    {
+      "facing": "left",
+      "file": "luozhenren-left.png",
+      "sha256": "2209638d971f2374aa3bf9d26c845ad79a87f764fbbcdf68596746d37920992e",
+      "bounds": [
+        62,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 10868
+    },
+    {
+      "facing": "back",
+      "file": "luozhenren-back.png",
+      "sha256": "d142fce2f993152d8bedff6b8c21beee13433e6210abca7a363029121120fdff",
+      "bounds": [
+        50,
+        39,
+        141,
+        254
+      ],
+      "visiblePixels": 13071
+    }
+  ],
+  "sheetSha256": "f6a3856bb3adac014f63b8ce6e6058ea13c87ae00989aa548c3f4b53af89a911",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

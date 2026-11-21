@@ -1,0 +1,70 @@
+{
+  "character": "xueyong",
+  "method": "built-in imagegen whole-direction native strips; direct nearest RGBA pack, no splicing or palette reduction",
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-B-opposite-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-1d6b7693-2e40-402f-814d-78dbfa5449f2.png",
+      "sha256": "51c026a5a09da55687326f00cfce07f952f1793b4b61cd8c92a79c94aa21a796"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-proportions-prompt-v2.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-f04a5151-7b7a-4765-bc99-77c2d839c4fa.png",
+      "sha256": "86efc750f8cefc3af6ccd61c1f2e389e4692cc435a6e77f26f27bf8486a0dc5d",
+      "revision": "whole-direction native redraw for side head and body proportion"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-proportions-prompt-v2.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-d9b37225-62c4-48dc-9fe1-558e6b457311.png",
+      "sha256": "ff0b7fdeea55f1400d9419f2ea99e24722f392cf4c8ddb54eff859f680c13d07",
+      "revision": "whole-direction native redraw for side head and body proportion"
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-B-pose-guide-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-e73e6591-c00f-4170-aa0a-26034225d82c.png",
+      "sha256": "3850ba5d099b1bfc0a3917a227294ed59e625589bf6a7b58c3d0cd736b475ff3"
+    }
+  },
+  "initial": {
+    "front": {
+      "raw": "front-raw-initial.png",
+      "prompt": "front-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-5707001c-03da-4fe2-ba96-3a735dfb5891.png"
+    },
+    "left": {
+      "raw": "left-raw-initial.png",
+      "prompt": "left-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-b58838f8-a168-4fb6-a583-79ad3f2c06cc.png"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-98e2b2e5-8ff6-4866-bce5-b28dc5b88782.png"
+    },
+    "back": {
+      "raw": "back-raw-initial.png",
+      "prompt": "back-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-e635512a-c691-4699-a70e-368e17c9aa8c.png"
+    }
+  },
+  "backAttempt": {
+    "prompt": "back-B-opposite-attempt-prompt.txt",
+    "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-4c968f4c-7d41-421e-a22d-f558d42216d3.png"
+  },
+  "backPoseGuide": "../duqian-classic-motion-v1/back-raw.png",
+  "approvedStanding": "../xueyong-classic-v1",
+  "exactNeutrals": "neutral-hashes.json",
+  "frameSampling": "frames.json",
+  "revisionV2": {
+    "baseline": "../xueyong-classic-motion-v1",
+    "untouchedPreColour": "pre-colour/",
+    "colourCorrection": "colour-correction.json",
+    "nativeUniformResampling": "settings.json right frameScale for two stride frames",
+    "atlas": "xueyong-walking.png",
+    "atlasSha256": "954469ca1f48dd7e51f09695e1802db9969da0a20cc70305153c0a25621b9682"
+  }
+}

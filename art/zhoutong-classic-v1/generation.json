@@ -1,0 +1,34 @@
+{
+  "character": "zhoutong",
+  "name": "Zhou Tong",
+  "selectedPrompt": "prompt-v1.txt",
+  "selectedNative": "zhoutong-original.png",
+  "selectedNativeSha256": "1835807982241f68d230dff736c19f9ea5c2e563b3ec543feea2d59521bd5684",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-7490bf9c-078a-4d15-aeac-207929175723.png",
+  "portrait": "assets/portraits/zhoutong-expressions.png",
+  "portraitSha256": "aa6d93e6e8871f1b06735e8450306083e67fb4bc00e73d8df3acdf59dad4ffc5",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "portraitDerivedNotes": "Portrait young broad tan face, sharp brows, faint moustache/stubble, crimson ribbon and wine-red warrior robe. No held spear.",
+  "method": "built-in imagegen; fresh three-view clean-alpha cutout using portrait and a clean-alpha Classic turnaround as transparency reference",
+  "supportingTransparencyReference": "art/songwan-classic-v1/songwan-original.png",
+  "rejectedAttempts": [
+    {
+      "prompt": "initial-prompt-v1.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-164b2d3a-2bef-4659-9137-f91e1d25f68e.png",
+      "reason": "nonzero-alpha red atmospheric halo"
+    },
+    {
+      "prompt": "alpha-fix-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-f3e04ab1-392e-46d3-a94c-6e6b867f656f.png",
+      "reason": "halo persisted"
+    },
+    {
+      "prompt": "transparent-retry-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-b49deb4f-236d-4b20-85ab-f78617a38b99.png",
+      "reason": "halo persisted"
+    }
+  ],
+  "nativeSource": "zhoutong-original.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

@@ -1,0 +1,42 @@
+{
+  "character": "npc-leimother",
+  "standingPrefix": "leimother",
+  "approved": "../../../npc-leimother-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-leimother-classic-v1/leimother-original.png",
+      "bounds": {
+        "left": 37,
+        "top": 381,
+        "width": 322,
+        "height": 774
+      }
+    },
+    "left": {
+      "source": "../../../npc-leimother-classic-v1/leimother-original.png",
+      "bounds": {
+        "left": 411,
+        "top": 381,
+        "width": 251,
+        "height": 774
+      }
+    },
+    "back": {
+      "source": "../../../npc-leimother-classic-v1/leimother-original.png",
+      "bounds": {
+        "left": 719,
+        "top": 381,
+        "width": 326,
+        "height": 774
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "a2bf61f8e7c0674ea46d7debf856969597688c5a7706bc74c8e5356766d8351a",
+    "left": "a2895bf9989bf675ef76efeaf0b448735e87759387fd95e3364a87658eec420e",
+    "back": "6f59d52a99d72feff688182e22c07bc2952f2f543d578918b2cdcf0dc6b559fb"
+  },
+  "standingSheetSHA256": "e784e89205255c1fce9d1e9fb9ca6e3a7c817f58215c054d9f8d1fdcf2a6c268",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

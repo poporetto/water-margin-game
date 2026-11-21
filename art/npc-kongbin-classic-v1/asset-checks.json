@@ -1,0 +1,55 @@
+{
+  "id": "npc-kongbin",
+  "name": "Kong Bin",
+  "nativeSource": "kongbin-original.png",
+  "nativeSha256": "e5740ceff32faf014b36afa6226c50e0675244e988859647da19259ccea30b3e",
+  "promptSha256": "72449877a11d825c925c914ea18bb51c779f4f1c1a425ba103721bbdebc66a10",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "kongbin-front.png",
+      "sha256": "73196703d7a9bc34645a857199d5ea7c6392d935f5a7adc3f31e27f02f1f6276",
+      "bounds": [
+        49,
+        39,
+        141,
+        254
+      ],
+      "visiblePixels": 13779
+    },
+    {
+      "facing": "left",
+      "file": "kongbin-left.png",
+      "sha256": "c1adda952f31dfe1782148ffce52db012f733d8f0a55f51002b6036d79bfc2c1",
+      "bounds": [
+        62,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 10810
+    },
+    {
+      "facing": "back",
+      "file": "kongbin-back.png",
+      "sha256": "0123999ef81400b0ac1451e77f185e71b9013b630dfa819806fba86f14f2d997",
+      "bounds": [
+        50,
+        39,
+        141,
+        254
+      ],
+      "visiblePixels": 13424
+    }
+  ],
+  "sheetSha256": "b85a81ad3cf3c76b3d1e641c305e255f0d2c0e3ad3df0c86ea32b475a6167428",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

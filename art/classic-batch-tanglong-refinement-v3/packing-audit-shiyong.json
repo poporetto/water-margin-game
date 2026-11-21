@@ -1,0 +1,34 @@
+{
+  "method": "One nearest-neighbour reduction from directional native PNG, RGBA byte-copy packing, no quantization",
+  "records": [
+    {
+      "id": "shiyong",
+      "sourceSha256": "bcadb3220cd3b3167bb0fa4615a4cffb4c0b422ed6094deef555d8e0fbba900d",
+      "prompt": "prompt-v2.txt",
+      "promptSha256": "fa9464b7bfb976f0f6da6f05b0cb07a5bee864519211e6e4da46a051adea5656",
+      "frames": [
+        {
+          "direction": "front",
+          "sha256": "cca206097680c9b188dde0348832c8d044e0886713ab0b28969235278019448c",
+          "nativeSource": "shiyong-original.png",
+          "nativeSHA256": "bcadb3220cd3b3167bb0fa4615a4cffb4c0b422ed6094deef555d8e0fbba900d",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "left",
+          "sha256": "9312a07e6468ab8f1b6e0815c2529c3ae8bbd148e500cb6833456c6bec16238b",
+          "nativeSource": "shiyong-original.png",
+          "nativeSHA256": "bcadb3220cd3b3167bb0fa4615a4cffb4c0b422ed6094deef555d8e0fbba900d",
+          "allVisibleRGBAFromNative": true
+        },
+        {
+          "direction": "back",
+          "sha256": "d60c983a32077ff96013b4f748b636055af5c7e4d1be3acca665e111fc6e0073",
+          "nativeSource": "shiyong-original.png",
+          "nativeSHA256": "bcadb3220cd3b3167bb0fa4615a4cffb4c0b422ed6094deef555d8e0fbba900d",
+          "allVisibleRGBAFromNative": true
+        }
+      ]
+    }
+  ]
+}

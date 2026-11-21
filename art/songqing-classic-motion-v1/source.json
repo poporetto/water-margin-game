@@ -1,0 +1,33 @@
+{
+  "character": "songqing",
+  "approved": "../songqing-classic-v1",
+  "native": {
+    "front": {
+      "source": "../songqing-classic-v1/songqing-original.png",
+      "bounds": {
+        "left": 307,
+        "top": 92,
+        "width": 299,
+        "height": 717
+      }
+    },
+    "left": {
+      "source": "../songqing-classic-v1/songqing-original.png",
+      "bounds": {
+        "left": 788,
+        "top": 92,
+        "width": 209,
+        "height": 717
+      }
+    },
+    "back": {
+      "source": "../songqing-classic-v1/songqing-original.png",
+      "bounds": {
+        "left": 1167,
+        "top": 92,
+        "width": 298,
+        "height": 717
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+Water Margin Classic pixel-art browser RPG. Generate isolated full-body static game sprites on a genuinely transparent RGBA canvas. Use reference image 1 for the original Classic dark outlines, crisp irregular pixel clusters, warm shadows, readable details and original adult head proportions. Keep the subjects distinct from the reference character.
+
+Layout: two equal side-by-side cells. Place exactly one fully visible sprite in each specified cell. Leave a generous transparent outer margin and a completely empty gutter along every midpoint. No dividers, labels, UI, swatches or decorative border. Any unused cell stays fully transparent.
+
+left half: Mountain Bandit, facing screen-left. Northern Song Chinese combatant. Game appearance {"skin":"#c8905e","hairStyle":"headband","band":"#7a2a1a","body":"#5a4a3a","trim":"#3a2a1a","beard":"stubble","weapon":"dao"}. Hold one curved single-edged dao in a combat-ready position.
+
+right half: Bandit Brute, facing screen-left. Northern Song Chinese combatant. Game appearance {"skin":"#b8804e","hairStyle":"wild","body":"#4a3a2a","trim":"#7a2a1a","beard":"full","weapon":"axes","build":"big"}. Hold a matching pair of short axes in a combat-ready position.
+
+Each subject has one still pose. Put grounded characters in a dynamic, physically clear stance with weight on the ground, complete feet, and readable silhouette. The whole head, tail, limbs, equipment and weapon must fit entirely inside that subject’s assigned cell. Keep all creature anatomy coherent and weapons in a natural grip. No background, cast shadow, platform, glow, motion blur, speed lines, combat effect, floating pixels, blood, scenery, text or checkerboard.
+
+Reference images in order: art/classic-batch-remaining-npcs-v1/songjiang-neutral.png.

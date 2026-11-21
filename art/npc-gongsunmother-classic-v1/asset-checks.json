@@ -1,0 +1,55 @@
+{
+  "id": "npc-gongsunmother",
+  "name": "Mother Gongsun",
+  "nativeSource": "gongsunmother-original.png",
+  "nativeSha256": "37d8535bdd69fbbd1f81d7ac81bf131cad127557fe3e1eb785d583d9dae440bd",
+  "promptSha256": "397f59dad6f0d732b7caba22ba9a99a9e69183213dc9de8414d5467386018e19",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "gongsunmother-front.png",
+      "sha256": "ee056c2e7580ef37008fb071f55de4489ce4fcad93de5a7e70a8dc41015fbb25",
+      "bounds": [
+        53,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 12704
+    },
+    {
+      "facing": "left",
+      "file": "gongsunmother-left.png",
+      "sha256": "b494b6d242ab3bedc3c046e8ee21be123f9585106652d21de2159b8f58dc6cb9",
+      "bounds": [
+        65,
+        39,
+        125,
+        254
+      ],
+      "visiblePixels": 9821
+    },
+    {
+      "facing": "back",
+      "file": "gongsunmother-back.png",
+      "sha256": "04b2dcb6668863904735d3f541245c7eb56216752adaa86d800bb0a030714e54",
+      "bounds": [
+        53,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 12455
+    }
+  ],
+  "sheetSha256": "84814ee2c472a97009816d88e60cad22b336828ef69f8e18d2d4b78b732a6990",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

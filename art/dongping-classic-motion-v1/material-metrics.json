@@ -1,0 +1,266 @@
+{
+  "roi": {
+    "y": [
+      95,
+      210
+    ]
+  },
+  "selectors": {
+    "blue": "alpha>240,G25..155,B/G>1.18,B/R>1.25",
+    "silver": "alpha>240,G90..220,channelRange<35"
+  },
+  "frames": [
+    {
+      "file": "front-0.png",
+      "materials": {
+        "blue": {
+          "pixels": 1798,
+          "medianRGB": [
+            32,
+            47,
+            93
+          ]
+        },
+        "silver": {
+          "pixels": 1913,
+          "medianRGB": [
+            170,
+            153,
+            144
+          ]
+        }
+      }
+    },
+    {
+      "file": "front-1.png",
+      "materials": {
+        "blue": {
+          "pixels": 1785,
+          "medianRGB": [
+            32,
+            50,
+            96
+          ]
+        },
+        "silver": {
+          "pixels": 1963,
+          "medianRGB": [
+            180,
+            162,
+            153
+          ]
+        }
+      }
+    },
+    {
+      "file": "front-2.png",
+      "materials": {
+        "blue": {
+          "pixels": 1738,
+          "medianRGB": [
+            31,
+            48,
+            95
+          ]
+        },
+        "silver": {
+          "pixels": 2100,
+          "medianRGB": [
+            179,
+            163,
+            154
+          ]
+        }
+      }
+    },
+    {
+      "file": "left-0.png",
+      "materials": {
+        "blue": {
+          "pixels": 947,
+          "medianRGB": [
+            32,
+            44,
+            85
+          ]
+        },
+        "silver": {
+          "pixels": 1233,
+          "medianRGB": [
+            165,
+            149,
+            139
+          ]
+        }
+      }
+    },
+    {
+      "file": "left-1.png",
+      "materials": {
+        "blue": {
+          "pixels": 1369,
+          "medianRGB": [
+            31,
+            45,
+            86
+          ]
+        },
+        "silver": {
+          "pixels": 1753,
+          "medianRGB": [
+            170,
+            153,
+            145
+          ]
+        }
+      }
+    },
+    {
+      "file": "left-2.png",
+      "materials": {
+        "blue": {
+          "pixels": 1174,
+          "medianRGB": [
+            33,
+            47,
+            89
+          ]
+        },
+        "silver": {
+          "pixels": 1796,
+          "medianRGB": [
+            164,
+            147,
+            140
+          ]
+        }
+      }
+    },
+    {
+      "file": "right-0.png",
+      "materials": {
+        "blue": {
+          "pixels": 1012,
+          "medianRGB": [
+            32,
+            47,
+            88
+          ]
+        },
+        "silver": {
+          "pixels": 1528,
+          "medianRGB": [
+            170,
+            155,
+            146
+          ]
+        }
+      }
+    },
+    {
+      "file": "right-1.png",
+      "materials": {
+        "blue": {
+          "pixels": 1117,
+          "medianRGB": [
+            32,
+            46,
+            85
+          ]
+        },
+        "silver": {
+          "pixels": 1929,
+          "medianRGB": [
+            173,
+            156,
+            147
+          ]
+        }
+      }
+    },
+    {
+      "file": "right-2.png",
+      "materials": {
+        "blue": {
+          "pixels": 1060,
+          "medianRGB": [
+            32,
+            46,
+            86
+          ]
+        },
+        "silver": {
+          "pixels": 1785,
+          "medianRGB": [
+            170,
+            154,
+            145
+          ]
+        }
+      }
+    },
+    {
+      "file": "back-0.png",
+      "materials": {
+        "blue": {
+          "pixels": 1640,
+          "medianRGB": [
+            33,
+            48,
+            92
+          ]
+        },
+        "silver": {
+          "pixels": 2282,
+          "medianRGB": [
+            169,
+            153,
+            144
+          ]
+        }
+      }
+    },
+    {
+      "file": "back-1.png",
+      "materials": {
+        "blue": {
+          "pixels": 1864,
+          "medianRGB": [
+            31,
+            50,
+            97
+          ]
+        },
+        "silver": {
+          "pixels": 2232,
+          "medianRGB": [
+            176,
+            159,
+            149
+          ]
+        }
+      }
+    },
+    {
+      "file": "back-2.png",
+      "materials": {
+        "blue": {
+          "pixels": 1813,
+          "medianRGB": [
+            30,
+            49,
+            95
+          ]
+        },
+        "silver": {
+          "pixels": 2228,
+          "medianRGB": [
+            179,
+            162,
+            151
+          ]
+        }
+      }
+    }
+  ]
+}

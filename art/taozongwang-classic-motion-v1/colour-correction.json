@@ -1,0 +1,312 @@
+{
+  "authorization": "User explicitly authorized colour-only correction for Tong Wei through Zhou Tong walking batch on 1 November 2026",
+  "sourceMaster": "Uncorrected direct-native exports saved in pre-colour-v1/",
+  "frames": [
+    {
+      "file": "front-1.png",
+      "before": "pre-colour-v1/front-1.png",
+      "beforeSha256": "6f18cf0e8283d504bf5b724a943d1d0170b60422d54ef0783610e66161cbaaaf",
+      "afterSha256": "83f54e0ec1c04ee487d437cb4b69244fe6d6f8899c133e7aa0c5b8b9735a2687",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "cream": [
+          0.97,
+          0.94,
+          0.84
+        ],
+        "mask": "opaque brown/cream materials in y=50..198; skin, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3929,
+      "weightedPixels": {
+        "brown": 2896,
+        "cream": 810
+      },
+      "protectedCounts": {
+        "transparent": 33440,
+        "dark": 5463
+      }
+    },
+    {
+      "file": "front-2.png",
+      "before": "pre-colour-v1/front-2.png",
+      "beforeSha256": "345be731402ea3c5a8ca9cfc0ef8d4cd4debb8976d3367179fb221d830a48f8e",
+      "afterSha256": "d692afa32acc09e7569824473df515e0655d950ef2337a224d18995439cbdb8a",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "cream": [
+          0.96,
+          0.93,
+          0.83
+        ],
+        "mask": "opaque brown/cream materials in y=50..198; skin, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3897,
+      "weightedPixels": {
+        "brown": 2878,
+        "cream": 842
+      },
+      "protectedCounts": {
+        "transparent": 33665,
+        "dark": 5506
+      }
+    },
+    {
+      "file": "left-1.png",
+      "before": "pre-colour-v1/left-1.png",
+      "beforeSha256": "130311b5a14c8875b319868cdf03e14c8b9261f0c00a62d17ced5f8c847b31e5",
+      "afterSha256": "9d89d729b3d3606c98f8c96a91e0208c7b74e0412b7b6d9751c8252a9bfcb711",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.84,
+          0.84,
+          0.84
+        ],
+        "cream": [
+          0.95,
+          0.94,
+          0.88
+        ],
+        "mask": "opaque brown/cream materials in y=50..198; skin, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 4346,
+      "weightedPixels": {
+        "brown": 3345,
+        "cream": 751
+      },
+      "protectedCounts": {
+        "transparent": 33220,
+        "dark": 5786
+      }
+    },
+    {
+      "file": "left-2.png",
+      "before": "pre-colour-v1/left-2.png",
+      "beforeSha256": "3100b6089f4217f5a6b43aadb7600c5a46f7676cd1f579b13d2dff85abf55e22",
+      "afterSha256": "c62f10f201a2b0468a5844f09d1a1bd655e1727853c60bfbe4472be967380151",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.84,
+          0.84,
+          0.84
+        ],
+        "cream": [
+          0.96,
+          0.95,
+          0.9
+        ],
+        "mask": "opaque brown/cream materials in y=50..198; skin, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 4429,
+      "weightedPixels": {
+        "brown": 3410,
+        "cream": 791
+      },
+      "protectedCounts": {
+        "transparent": 33246,
+        "dark": 5973
+      }
+    },
+    {
+      "file": "right-0.png",
+      "before": "pre-colour-v1/right-0.png",
+      "beforeSha256": "6dd2bdddce936b5c826cd0109aa184a61094b47448d0a7a05f50d943828de44e",
+      "afterSha256": "ac366868589fddb6cfa59df13c04ac84c88a807f283ae6d86dfb229ce54c8a39",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.87,
+          0.87,
+          0.87
+        ],
+        "cream": [
+          0.96,
+          0.95,
+          0.88
+        ],
+        "mask": "opaque brown/cream materials in y=50..198; skin, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3753,
+      "weightedPixels": {
+        "brown": 2775,
+        "cream": 841
+      },
+      "protectedCounts": {
+        "transparent": 33684,
+        "dark": 5481
+      }
+    },
+    {
+      "file": "right-1.png",
+      "before": "pre-colour-v1/right-1.png",
+      "beforeSha256": "a15f7a509bd58ed234e3b971bf7a7327ebc76732cede723e5e8f9e9157eccc2b",
+      "afterSha256": "5e9a8328e88d059c34abcb8949f2e486ef46e0f64216c57320a1b91fe8dff246",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.87,
+          0.87,
+          0.87
+        ],
+        "cream": [
+          0.96,
+          0.95,
+          0.88
+        ],
+        "mask": "opaque brown/cream materials in y=50..198; skin, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 4226,
+      "weightedPixels": {
+        "brown": 3236,
+        "cream": 813
+      },
+      "protectedCounts": {
+        "transparent": 30528,
+        "dark": 6524
+      }
+    },
+    {
+      "file": "right-2.png",
+      "before": "pre-colour-v1/right-2.png",
+      "beforeSha256": "e96c10005e3616e1afbd6c723564308d81184ea78788fd222a0cd274bdfd5a18",
+      "afterSha256": "45a30263cdf873a211fadaba3ed3085d9e17b1c726ea3f4d37ea51194b2b518b",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.87,
+          0.87,
+          0.87
+        ],
+        "cream": [
+          0.96,
+          0.95,
+          0.88
+        ],
+        "mask": "opaque brown/cream materials in y=50..198; skin, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 4234,
+      "weightedPixels": {
+        "brown": 3110,
+        "cream": 961
+      },
+      "protectedCounts": {
+        "transparent": 31048,
+        "dark": 6564
+      }
+    },
+    {
+      "file": "back-1.png",
+      "before": "pre-colour-v1/back-1.png",
+      "beforeSha256": "355622d6f9cff092ba5de2a0eaa2d0323bf59b81dccd60f26cbef63db4b0354e",
+      "afterSha256": "fd3a9fdb25d26ef96454a66670b961d8399bf58f20995693a9b604b5bc20a191",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.92,
+          0.92,
+          0.92
+        ],
+        "cream": [
+          1,
+          1,
+          1
+        ],
+        "mask": "opaque brown/cream materials in y=50..198; skin, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 2865,
+      "weightedPixels": {
+        "brown": 1593,
+        "cream": 462
+      },
+      "protectedCounts": {
+        "transparent": 31021,
+        "dark": 7375
+      }
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour-v1/back-2.png",
+      "beforeSha256": "fa335e87325ba3ba5d670c1a24f2b57e3d1c71ff08ce49f4dc44b1d5ec7b974f",
+      "afterSha256": "2cec7f77d5d5919e78ce406b12689caaecd6b39d0e54bc34172aa2dc27176aa4",
+      "material": "muted earthy brown rough robe and restrained warm-cream trim",
+      "transform": {
+        "method": "continuous material-weighted per-channel gain",
+        "brown": [
+          0.93,
+          0.93,
+          0.93
+        ],
+        "cream": [
+          1,
+          1,
+          1
+        ],
+        "mask": "opaque brown/cream materials in y=50..198; skin, near-black outlines and other colours protected",
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "darkLabLAtMost8Preserved": true,
+        "pixelPositionsPreserved": true
+      },
+      "changedPixels": 3107,
+      "weightedPixels": {
+        "brown": 1700,
+        "cream": 516
+      },
+      "protectedCounts": {
+        "transparent": 30748,
+        "dark": 7360
+      }
+    }
+  ]
+}

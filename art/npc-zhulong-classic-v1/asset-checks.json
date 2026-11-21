@@ -1,0 +1,55 @@
+{
+  "id": "npc-zhulong",
+  "name": "Zhu Long",
+  "nativeSource": "zhulong-original.png",
+  "nativeSha256": "95fd8fec31ea5c07b445a93be0de1b3f684e1e38e1e01f51244e9a118bbe19f0",
+  "promptSha256": "5efacd2e9d129cab365636ace62fde49308d0715c4981c991416044ce00d6b24",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "zhulong-front.png",
+      "sha256": "d3735929f915db970706320ad5bd3f6e35582265f717162de99e599c082ada8e",
+      "bounds": [
+        54,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 12983
+    },
+    {
+      "facing": "left",
+      "file": "zhulong-left.png",
+      "sha256": "2c6b335996be696adb90c7bea872933f48edcdd3b3d515bd83c3ee88112fd346",
+      "bounds": [
+        62,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 10929
+    },
+    {
+      "facing": "back",
+      "file": "zhulong-back.png",
+      "sha256": "ede3c906d31e5b094068fc70781c8bcbdd984813f6c2087c272559ffb85d2a0d",
+      "bounds": [
+        54,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 13194
+    }
+  ],
+  "sheetSha256": "2d5e03d3affdce146f55d2cb7249ae8202cd02a806dc6affde41277c1766b0d6",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

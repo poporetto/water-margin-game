@@ -1,0 +1,55 @@
+{
+  "character": "npc-peddler",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-peddler-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "e2566144f0d93cfb741c163afa0bbf290ede2fada6803f18960e672db21e56a3"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "085e2e3caacccea510b709795177538131c7aa3a3cf1d83d7f3a3f98593618c7"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "c665d349372882e2613f6ae48e97c9f6682fa6037fbce35ee736cf728698efac"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "9a6f692884df83e0a318420e66ec68c39f98a3fee51cfa92b219f73e37a375bf"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-peddler-walking.png",
+    "sha256": "13fba471c23bde233d98b390b2ac8a4fd70e83d8c4a4c0cf05d379645a5ef201"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-peddler-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "rightNeutralCorrection": {
+    "prompt": "right-neutral-correction-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-neutral-correction.png"
+  },
+  "backOppositePhaseCorrection": {
+    "prompt": "back-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "back-raw-before-opposite-phase.png"
+  }
+}

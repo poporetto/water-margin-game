@@ -1,0 +1,33 @@
+{
+  "character": "yangxiong",
+  "approved": "../yangxiong-classic-v1",
+  "native": {
+    "front": {
+      "source": "../yangxiong-classic-v1/yangxiong-original.png",
+      "bounds": {
+        "left": 251,
+        "top": 81,
+        "width": 360,
+        "height": 762
+      }
+    },
+    "left": {
+      "source": "../yangxiong-classic-v1/yangxiong-original.png",
+      "bounds": {
+        "left": 773,
+        "top": 82,
+        "width": 275,
+        "height": 761
+      }
+    },
+    "back": {
+      "source": "../yangxiong-classic-v1/yangxiong-original.png",
+      "bounds": {
+        "left": 1186,
+        "top": 83,
+        "width": 350,
+        "height": 760
+      }
+    }
+  }
+}

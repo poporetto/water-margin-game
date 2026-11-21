@@ -1,0 +1,3 @@
+# Tao Zongwang Classic walking refinement v2
+
+Whole native directional strips revised from approved standing and v1 pose references to match face/skull and collar-to-belt torso proportions, while preserving opposite gait. Front B phase and alpha repaired through subsequent whole-strip imagegen edits. Front/left/back neutral exports remain exact approved standing. User-authorized material colour matching derives from fresh direct-native pre-colour frames, preserving source alpha, transparent RGB and near-black outlines. See generation.json, colour-correction.json, frames.json and validation.json.

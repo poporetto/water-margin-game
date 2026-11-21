@@ -1,0 +1,55 @@
+{
+  "id": "npc-shiwengong",
+  "name": "Shi Wengong",
+  "nativeSource": "shiwengong-original.png",
+  "nativeSha256": "aae02c51d33ed2d99cef52bbfa609d81512a16f4f067aa8e9312311af3740c75",
+  "promptSha256": "fcca7a733c8038738369185c09a2d6e21a1ae5060a593107ca0508a7dda2f090",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "shiwengong-front.png",
+      "sha256": "ca95c0fa584a6c0e092b1788b687848358f1383a8d2adb173d704e77021b763f",
+      "bounds": [
+        42,
+        39,
+        149,
+        254
+      ],
+      "visiblePixels": 15259
+    },
+    {
+      "facing": "left",
+      "file": "shiwengong-left.png",
+      "sha256": "829f74a85cbc1cbf058cedc3a15ad820de5fb54ec94afe7df19afcdaabedfecd",
+      "bounds": [
+        48,
+        39,
+        143,
+        254
+      ],
+      "visiblePixels": 12856
+    },
+    {
+      "facing": "back",
+      "file": "shiwengong-back.png",
+      "sha256": "2da2a5f5da5763831e37b402036db2a3f1f5866cbf1e336b47026fc1d8fbd553",
+      "bounds": [
+        42,
+        39,
+        149,
+        254
+      ],
+      "visiblePixels": 15432
+    }
+  ],
+  "sheetSha256": "371d57afeb5926443b435c4c4f3c87d0cb7f2b2a27e62c86a983ff5f76f7fea5",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "character": "npc-liji",
+  "standingPrefix": "npc-liji",
+  "approved": "../npc-liji-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-liji-classic-v1/npc-liji-original.png",
+      "bounds": {
+        "left": 301,
+        "top": 66,
+        "width": 286,
+        "height": 753
+      }
+    },
+    "left": {
+      "source": "../npc-liji-classic-v1/npc-liji-original.png",
+      "bounds": {
+        "left": 771,
+        "top": 66,
+        "width": 255,
+        "height": 753
+      }
+    },
+    "back": {
+      "source": "../npc-liji-classic-v1/npc-liji-original.png",
+      "bounds": {
+        "left": 1190,
+        "top": 66,
+        "width": 283,
+        "height": 753
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "ad46b3b85a3d358c93fa676389c91df69349e1b8d1204da28f894980912f2934",
+    "left": "d06970581f426687d1c4f2cad8531822990364fccac1e88600ea41cf87dae2ba",
+    "back": "3a050f70d37a2cd8d6c68c7a818da5a125d415d8248cee346647a6a20c7b4bd3"
+  },
+  "standingSheetSHA256": "661ee7c3f525fabe828dcf9f786e658aba3a43a11aa6779e7ceb88f8dd980c32",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/liji-expressions.png"
+}

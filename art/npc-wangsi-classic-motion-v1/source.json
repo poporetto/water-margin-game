@@ -1,0 +1,41 @@
+{
+  "character": "npc-wangsi",
+  "standingPrefix": "npc-wangsi",
+  "approved": "../npc-wangsi-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-wangsi-classic-v1/npc-wangsi-original.png",
+      "bounds": {
+        "left": 310,
+        "top": 73,
+        "width": 316,
+        "height": 748
+      }
+    },
+    "left": {
+      "source": "../npc-wangsi-classic-v1/npc-wangsi-original.png",
+      "bounds": {
+        "left": 777,
+        "top": 73,
+        "width": 219,
+        "height": 748
+      }
+    },
+    "back": {
+      "source": "../npc-wangsi-classic-v1/npc-wangsi-original.png",
+      "bounds": {
+        "left": 1150,
+        "top": 73,
+        "width": 318,
+        "height": 748
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "0936f4850c103f485111cbb7a0b96efe44bdc9b909fd1ba8c91e30e75f3e40f9",
+    "left": "5394d70bf83dc787424a7b15dacd51c4a2641aa25f94f14f45f1e8d41a07c174",
+    "back": "5bf4147cf8b6c0c48fd3b0309e18e1201dac449ee6ef0846551f07b24c2439f3"
+  },
+  "standingSheetSHA256": "02a4eaa7a6f30e68816213acc4919d244dec4ce8010d8a4fd20bf5c997d9e331",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/wangsi-expressions.png"
+}

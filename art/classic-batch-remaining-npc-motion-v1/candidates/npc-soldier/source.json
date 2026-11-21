@@ -1,0 +1,42 @@
+{
+  "character": "npc-soldier",
+  "standingPrefix": "soldier",
+  "approved": "../../../npc-soldier-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-soldier-classic-v1/soldier-original.png",
+      "bounds": {
+        "left": 125,
+        "top": 113,
+        "width": 350,
+        "height": 864
+      }
+    },
+    "left": {
+      "source": "../../../npc-soldier-classic-v1/soldier-original.png",
+      "bounds": {
+        "left": 591,
+        "top": 120,
+        "width": 276,
+        "height": 857
+      }
+    },
+    "back": {
+      "source": "../../../npc-soldier-classic-v1/soldier-original.png",
+      "bounds": {
+        "left": 972,
+        "top": 113,
+        "width": 352,
+        "height": 864
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "96d24620febae9d35ac8f274b9d8a9c52c01af89fc4730df5fcaf59420c06c03",
+    "left": "0c81f8808b2167b5a265e302a1f69e02aab4b0d94d2527adf2a8d72c9cdd1653",
+    "back": "f41f05cff2132aef3d6debb94f515f2fcced52f24bee3a3d6e32f3edc4f8442a"
+  },
+  "standingSheetSHA256": "c45c0e664ed905f26d2f01ac8545ae100f129514854e637eb3d0b64ccbfd6cb6",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

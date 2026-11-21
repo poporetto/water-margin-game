@@ -1,0 +1,356 @@
+[
+  {
+    "id": "npc-caijing",
+    "npcId": "caijing",
+    "name": "Cai Jing",
+    "targetHeight": 224,
+    "walking": false,
+    "category": "npc",
+    "folder": "npc-caijing-classic-v1",
+    "refs": [
+      "art/songjiang-style-variations-v8/variant-a-original.png",
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ],
+    "prompt": "Use case: stylized-concept. Water Margin original Classic pixel-art RPG standing character turnaround.\n\nDraw Cai Jing. Senior Grand Tutor, slender long face, angled eyebrows, long silver beard, black futou with long horizontal wings, deep restrained purple court robe with antique gold trim. Empty hands.\n\nGame appearance and colors: WM.npc('caijing', 'Cai Jing', { skin: '#ecc4a0', hairStyle: 'futou', beard: 'long', beardColor: '#cfcfcf', body: '#3a2a5a', trim: '#d8b36a', face: 'long', eyes: 'narrow', brows: 'angled' }, { face: true });   // the Grand Tutor, Governor Liang's father-in-law\n\nReferences: image 1 is the approved original Classic Song Jiang for rendering style. Image 2 is the actual packed Song Jiang front for head, torso and leg proportions. Copy the crisp uneven pixel clusters, muted shading, dark near-black outlines and substantial body proportions, while preserving this new character’s own appearance. Avoid chibi proportions.\n\nExactly three separate full-body sprites in a horizontal row: directly FRONT with two eyes, strict screen-LEFT profile with one eye, and directly BACK. Preserve the 3 views at identical scale, character identity, costume and foot baseline. All stand still, hands relaxed. Full body, cap and shoes visible throughout.\n\nTrue RGBA transparent background, alpha zero around and between all three figures. Large clean gaps and outer padding. No scenery, shadow, white border, haze, labels, boxes or other people.",
+    "descriptionSource": {
+      "file": "js/data/story/ch17_qilin.js",
+      "line": 8
+    }
+  },
+  {
+    "id": "npc-hanbolong",
+    "npcId": "hanbolong",
+    "name": "Han Bolong",
+    "targetHeight": 239,
+    "walking": true,
+    "category": "npc",
+    "folder": "npc-hanbolong-classic-v1",
+    "refs": [
+      "art/songjiang-style-variations-v8/variant-a-original.png",
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ],
+    "prompt": "Use case: stylized-concept. Water Margin original Classic pixel-art RPG standing character turnaround.\n\nDraw Han Bolong. Broad heavyset middle-aged tavern keeper, round face, topknot, short dark beard, ochre-brown cloth robe and pale gold trim. Empty hands. Show a solid tall torso and sturdy legs.\n\nGame appearance and colors: WM.npc('hanbolong', 'Han Bolong', { skin: '#e0b088', hairStyle: 'topknot', beard: 'short', body: '#6a4a2a', trim: '#c8a860', face: 'round', eyes: 'narrow', build: 'big' }, { face: true });   // a tavern keeper who uses Liangshan's name\n\nReferences: image 1 is the approved original Classic Song Jiang for rendering style. Image 2 is the actual packed Song Jiang front for head, torso and leg proportions. Copy the crisp uneven pixel clusters, muted shading, dark near-black outlines and substantial body proportions, while preserving this new character’s own appearance. Avoid chibi proportions.\n\nExactly three separate full-body sprites in a horizontal row: directly FRONT with two eyes, strict screen-LEFT profile with one eye, and directly BACK. Preserve the 3 views at identical scale, character identity, costume and foot baseline. All stand still, hands relaxed. Full body, cap and shoes visible throughout.\n\nTrue RGBA transparent background, alpha zero around and between all three figures. Large clean gaps and outer padding. No scenery, shadow, white border, haze, labels, boxes or other people.",
+    "descriptionSource": {
+      "file": "js/data/story/ch17_qilin.js",
+      "line": 9
+    }
+  },
+  {
+    "id": "npc-ouyang",
+    "npcId": "ouyang",
+    "name": "Ouyang, Envoy of Liao",
+    "targetHeight": 223,
+    "walking": true,
+    "category": "npc",
+    "folder": "npc-ouyang-classic-v1",
+    "refs": [
+      "art/songjiang-style-variations-v8/variant-a-original.png",
+      "art/classic-batch-remaining-npcs-v1/songjiang-neutral.png"
+    ],
+    "prompt": "Use case: stylized-concept. Water Margin original Classic pixel-art RPG standing character turnaround.\n\nDraw Ouyang, Envoy of Liao. Dignified Liao envoy, long face, short beard and narrow eyes, black futou, slate-blue silk robe with muted pale gold trim and dark belt. Empty hands.\n\nGame appearance and colors: WM.npc('ouyang', 'Ouyang, Envoy of Liao', { skin: '#e8c0a0', hairStyle: 'futou', beard: 'short', body: '#2a5a7a', trim: '#e8d8a0', face: 'long', eyes: 'narrow' }, { face: true });\n\nReferences: image 1 is the approved original Classic Song Jiang for rendering style. Image 2 is the actual packed Song Jiang front for head, torso and leg proportions. Copy the crisp uneven pixel clusters, muted shading, dark near-black outlines and substantial body proportions, while preserving this new character’s own appearance. Avoid chibi proportions.\n\nExactly three separate full-body sprites in a horizontal row: directly FRONT with two eyes, strict screen-LEFT profile with one eye, and directly BACK. Preserve the 3 views at identical scale, character identity, costume and foot baseline. All stand still, hands relaxed. Full body, cap and shoes visible throughout.\n\nTrue RGBA transparent background, alpha zero around and between all three figures. Large clean gaps and outer padding. No scenery, shadow, white border, haze, labels, boxes or other people.",
+    "descriptionSource": {
+      "file": "js/data/story/ch21_liao.js",
+      "line": 9
+    }
+  },
+  {
+    "id": "tanglong",
+    "npcId": "tanglong",
+    "name": "Tang Long",
+    "folder": "tanglong-classic-v1",
+    "build": "big, broad, headband",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "43ae8da43384f7e42eb1c037118a7ac968b8f8caedad3009f820bc0306f3d4d9",
+      "left": "583bba949e3a80b07c4abc01a61ceb337b2761cff30ab5ca9985358b0de67e83",
+      "back": "7bcba06b1213edcff235356651cb05c29ab1d18270e85a822d875590644afc10"
+    },
+    "standingSheetSHA256": "5b667c07c948313838a1b482b98c094d2cea5f96af183a140fc65228ab041f10"
+  },
+  {
+    "id": "duxing",
+    "npcId": "duxing",
+    "name": "Du Xing",
+    "folder": "duxing-classic-v1",
+    "build": "big, broad, topknot",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "160acc9860bfbd06d2f528b56acf12cda2037f554e02580ca863a6125f812336",
+      "left": "a55a5b746909988020ded9be079055c6db1bb31d5a72bbcf8442e8c406917493",
+      "back": "c8bb658f3773c114975b30b2a46269d179eee0e089caafb0363448c207193ffd"
+    },
+    "standingSheetSHA256": "256918fa650bd2dbdf550828a80bc28ac9719e4f575a550e234cefb3c6d960ed"
+  },
+  {
+    "id": "zouyuan",
+    "npcId": "zouyuan",
+    "name": "Zou Yuan",
+    "folder": "zouyuan-classic-v1",
+    "build": "medium, wild",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "36e44acafb8b1f1f2feb0a0ac2e737fd228bc953055d831923c281b371ddabdd",
+      "left": "32fa0a193b022a1c00da34a2122df045e368fe3a1aca8c6e45f095deca5fa182",
+      "back": "48f131b27373fda2256bb4504fe5c40ebc5a1d27c51888de7177a25c6e799fb6"
+    },
+    "standingSheetSHA256": "d5af7295f447df0e8e47a1e1fc4cba831aa0d292ed05d246c7202a10dfe0ef65"
+  },
+  {
+    "id": "zourun",
+    "npcId": "zourun",
+    "name": "Zou Run",
+    "folder": "zourun-classic-v1",
+    "build": "medium, topknot",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "7bb8cdbc8e705a62cbc4a5ec362f60df78f23136f90cfd97c2472f27cd4d0b5d",
+      "left": "23470440a4e1f19915ad7abdda0dd014c194a77a3e00eb9524a620be5d1dc7c7",
+      "back": "027e09adda5cf129d3004ab86b72fc7c88d9f630ec00643c3657105263800a77"
+    },
+    "standingSheetSHA256": "576ccbf31778b3e24f5de8f99ab215b565a2579c6b68135e70ad89b0fdaca3e6"
+  },
+  {
+    "id": "zhugui",
+    "npcId": "zhugui",
+    "name": "Zhu Gui",
+    "folder": "zhugui-classic-v1",
+    "build": "medium, scarf",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "e08dd34db8fb21229b75febfb4e1e78042ed1af4d27678cc171df05a507e0586",
+      "left": "4e391c8d40af4513fd9e09604f77488c1b23260028b030ad590e020183899975",
+      "back": "c0871824cd8c4fe61045ebf5f7b8b1f583880382b00c637165759222c3d41523"
+    },
+    "standingSheetSHA256": "af73cf78fb20bbe4464342ee9b643f10ae3a060d4c35308e89ff9074a93dfd22"
+  },
+  {
+    "id": "zhufu",
+    "npcId": "zhufu",
+    "name": "Zhu Fu",
+    "folder": "zhufu-classic-v1",
+    "build": "medium, scarf",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "c988e4a37917db8dbbc50f09f467c7981e60431573da2d0f70ed29067a636944",
+      "left": "981c97ddeac41fdc6e9e8da559394622017667f3441c7c4b55d470a48ce8f640",
+      "back": "371744e665aec7b91a2949da4822d19f2f19ee92a14dc5cc1982b508c08bcd71"
+    },
+    "standingSheetSHA256": "c3cac2318a3e33568b5b3dc25c0e53ea8c93d77e34f9b7733f0ac86b34d6bc47"
+  },
+  {
+    "id": "caifu",
+    "npcId": "caifu",
+    "name": "Cai Fu",
+    "folder": "caifu-classic-v1",
+    "build": "big, broad, scarf",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "f6d4197ffb1d504da7b2d76c883c05ccf92f4aef4e8283b909181eb37b0fe827",
+      "left": "603fb61a974bb765e82e2d6e770ddf1d637fb15e8d4c809e2d06681b17b8e810",
+      "back": "e8919724209150638ed33316da566fd736f1858948764d9f4089237023c2b888"
+    },
+    "standingSheetSHA256": "99070d56e10382d83d0a9799c8517aa71212d21712a9e04bc6c114f398a5d678"
+  },
+  {
+    "id": "caiqing",
+    "npcId": "caiqing",
+    "name": "Cai Qing",
+    "folder": "caiqing-classic-v1",
+    "build": "medium, scarf",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "ab82cd7d6072721e7d524b104ebc023136685dde197d0d1fac11fff5b85d60ec",
+      "left": "2012285909fb213e1708f1f4d9a80009d065a4e7e1e807652180e37b4234ddb5",
+      "back": "22b3e7390698382a2f6deab9bdafb754a0a264dc75bd75792b2834f059792657"
+    },
+    "standingSheetSHA256": "8648cc10702126fba8f1cd2630cbea1eb43969be716a9119762310ff7dbeba31"
+  },
+  {
+    "id": "lili",
+    "npcId": "lili",
+    "name": "Li Li",
+    "folder": "lili-classic-v1",
+    "build": "medium, wild",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "c8742f9b1b7c3da8fdbc6ae0d51850afd7189ee746ee4d6a29521c408623dcea",
+      "left": "8a81bb81556501654d59e9fb926240ec15c44d28de4d104d3ba8b71dddcbfcea",
+      "back": "5ade8a9a0bc669f8678413aa3a5e2a0f560822b9ebd4b66d13cb2c510645d3ae"
+    },
+    "standingSheetSHA256": "d96a596d0d3813573ac84858ccbab4299181945d12168fb5a4dd129063e2cf13"
+  },
+  {
+    "id": "liyun",
+    "npcId": "liyun",
+    "name": "Li Yun",
+    "folder": "liyun-classic-v1",
+    "build": "medium, helmet",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "6d43de5c262e56b408e0546f81081f0903a49822b4b43c00453bdb8ebb442065",
+      "left": "c9116d944256e2341e06f6bb0847858e989c486bf5890b3c75372b3afe7b3316",
+      "back": "6ce2827b8f514225a62c1fe5e66c025c823ca02707c840ac34f11270945b3d24"
+    },
+    "standingSheetSHA256": "6f33766a2c7b0c12d92cb6eb57a7e6d3819a9446ca1dbef44a5c53225c896a31"
+  },
+  {
+    "id": "jiaoting",
+    "npcId": "jiaoting",
+    "name": "Jiao Ting",
+    "folder": "jiaoting-classic-v1",
+    "build": "big, broad, topknot",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "ceefb4bcaa4b5e85eda0e7715ef02bde7b3367a0d87f93fcbc127348e4606a22",
+      "left": "7950e5d421ff608692e0e2b9ca355e302f9d960dfaae753241f8456c1d3bc534",
+      "back": "246b22922068517a79dafe3212838c301424f22b59377ba508159d5cd17e4a20"
+    },
+    "standingSheetSHA256": "5e9f1fb7f493d5fdb6a452e7c2a27daa14d2ff4522bd3e0a5c7e044c575da99d"
+  },
+  {
+    "id": "shiyong",
+    "npcId": "shiyong",
+    "name": "Shi Yong",
+    "folder": "shiyong-classic-v2",
+    "build": "big, broad, headband",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "cca206097680c9b188dde0348832c8d044e0886713ab0b28969235278019448c",
+      "left": "9312a07e6468ab8f1b6e0815c2529c3ae8bbd148e500cb6833456c6bec16238b",
+      "back": "d60c983a32077ff96013b4f748b636055af5c7e4d1be3acca665e111fc6e0073"
+    },
+    "standingSheetSHA256": "78e6cca77c857bed79cf745690c5ee8b103b71d42cf1dd87bb175865e949114c"
+  },
+  {
+    "id": "sunxin",
+    "npcId": "sunxin",
+    "name": "Sun Xin",
+    "folder": "sunxin-classic-v1",
+    "build": "medium, topknot",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "13fa36441c6d95df25c9ecc852f7bcb2786962898436ac44b9049c2df82d7f7f",
+      "left": "5fdfd1a64fcecebe18889af695f68b2386e3bad1b2a63c97c4021180143c7144",
+      "back": "98ce5fb707aa313980ad02486f6c9245638ae00b6ef4cdf799062b96c4579438"
+    },
+    "standingSheetSHA256": "e8be42cd2159aa3509065d11aef6b99dcfde442957ac2004669b04ae061ec4c4"
+  },
+  {
+    "id": "gudasao",
+    "npcId": "gudasao",
+    "name": "Gu Dasao",
+    "folder": "gudasao-classic-v3",
+    "build": "big, broad, woman",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "bc67e514b1a1d4b9af0325dfe81d5544f8509de4fa05a70f14ea50e877b26785",
+      "left": "10cffdd2a72ba8dd1fce973ae142b04101e222adb461cacdc0dca90fc5a1652a",
+      "back": "baf44019ebf7010036ec7c09b66fe9b8a6b041eba593d72d8669c8cd1d310755"
+    },
+    "standingSheetSHA256": "d7e47bedbed706f15ae8a7be6b382c2ecc8e6c847980022e00a358e643ceb7fc"
+  },
+  {
+    "id": "zhangqing2",
+    "npcId": "zhangqing2",
+    "name": "Zhang Qing",
+    "folder": "zhangqing2-classic-v2",
+    "build": "medium, hat",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "5bb3ca964bea916d3bc0c3b5fbb822779e448a49032935e9a8ecca9a5d3993d3",
+      "left": "0bedf6aafb2fc8e7871d2ea3d45e3c0ee512856ef6d348c198e00d782c723586",
+      "back": "3324217924ceb6d0fe0355a515622c04d690ee87ed75599a49c07eea5a71738f"
+    },
+    "standingSheetSHA256": "eac74dd4cc0b945955501c8dfdc97b6cbe6f77ab6489762a9e338f0fcf2944cd"
+  },
+  {
+    "id": "sunerniang",
+    "npcId": "sunerniang",
+    "name": "Sun Erniang",
+    "folder": "sunerniang-classic-v2",
+    "build": "medium, woman",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "b8a9348e2f8c79195549f35a6a084a2c3b3e28e0f0642ba844a30721e52abab4",
+      "left": "e3eae12c64463528c82254b6303efc470d02347091994406d78ed8c75c49aa99",
+      "back": "35e685c433d39b25910818b41af50c22e5639a53d0342847b05d152902c70b47"
+    },
+    "standingSheetSHA256": "072b4de19361468d5e0468129a5e8c8e88b080ac9884c99af7f3e480ecf6bd54"
+  },
+  {
+    "id": "wangdingliu",
+    "npcId": "wangdingliu",
+    "name": "Wang Dingliu",
+    "folder": "wangdingliu-classic-v2",
+    "build": "slim, topknot",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "286f4d7c19976ce98572b55104cdf1f5c3ec02a5bce8394354880aa5092f9f7e",
+      "left": "84f6c7bd0ca376bf1899d13d5d0fa8c6d15cccba4f3477b4d211bedb821ceccf",
+      "back": "2bf1c001496a7ffe0c3fe5d2e0b775f48ce156c407f6c829d0965b57d1aa6b79"
+    },
+    "standingSheetSHA256": "504f00e3293150ac3bcafafa7a30451fe4a5e0da0f83c575b514dfcbc1c4cffb"
+  },
+  {
+    "id": "yubaosi",
+    "npcId": "yubaosi",
+    "name": "Yu Baosi",
+    "folder": "yubaosi-classic-v4",
+    "build": "big, broad, headband",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "653ddfd4391d09b6ea509c7981a72b4b4eee40ab0c149ae27e6251780c75733f",
+      "left": "c083a7d550ab0022bc1fce00e1dccbfdb6f063f3e5bfe15aadbc6401534f726a",
+      "back": "e3eb4437f757ef96451d0f162d0f2ed39e2ba935b248bc0557609002255072c7"
+    },
+    "standingSheetSHA256": "85cb31e25ad18820abfcfe12e4f636cd1021102216823ae61ac66b7729ff973e"
+  },
+  {
+    "id": "duanjingzhu",
+    "npcId": "duanjingzhu",
+    "name": "Duan Jingzhu",
+    "folder": "duanjingzhu-classic-v4",
+    "build": "medium, wild",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "13256ac6834adb3cb3a6c7d9f99d93080fac7c6f9d23882e99f69db774b85285",
+      "left": "f7ce3808acd14cea34a4f8792327a5ac9387edc2c1eef3f07b8d9a4e2c7885d4",
+      "back": "9b16a5b4f959aa26ca6f593c8f51534614e77f1ae9a4328caa71b580c32a2192"
+    },
+    "standingSheetSHA256": "ff74d6309036bcc2ddc50efc8f09bc486016fb664e664971d4cb3c150298962d"
+  },
+  {
+    "id": "qiongying",
+    "npcId": "qiongying",
+    "name": "Qiongying",
+    "folder": "qiongying-classic-v3",
+    "build": "slim, woman",
+    "walking": true,
+    "category": "party",
+    "standingNeutralSHA256": {
+      "front": "f3e48cbd0632f916cbf105d058f06b5fe34f8680573192955b875926015da1c1",
+      "left": "69b4629fcc4d764c40d94160350d19db6294f66259815b398008e25016e05199",
+      "back": "37458a74de57813648925a114310b5b42e8706bcff8fd654f5f30989f1b8862a"
+    },
+    "standingSheetSHA256": "2a09ed5bbd7fbb939b2d96a858df1a716376f39e86c64344e70a554dca6a4abb"
+  }
+]

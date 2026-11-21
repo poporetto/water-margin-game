@@ -1,0 +1,55 @@
+{
+  "id": "npc-maotaigong",
+  "name": "Squire Mao",
+  "nativeSource": "maotaigong-original.png",
+  "nativeSha256": "76364bf0fef0393286bc5b83649eb6040180adfc65ae00bf52391724b184eae3",
+  "promptSha256": "06b7a1460babb84c639e2954e6329c06a05197a20c31acb94acf01b98bb000e8",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "maotaigong-front.png",
+      "sha256": "d2f0aedc91032ff47e967830c96934c2e78d365acda430d851f5ad4b7ed95684",
+      "bounds": [
+        52,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 13088
+    },
+    {
+      "facing": "left",
+      "file": "maotaigong-left.png",
+      "sha256": "caee9268ee455069583852fd2061355f7c977876187ee25b7e910dd0025537a8",
+      "bounds": [
+        62,
+        39,
+        129,
+        254
+      ],
+      "visiblePixels": 10802
+    },
+    {
+      "facing": "back",
+      "file": "maotaigong-back.png",
+      "sha256": "8b5ecfabf1e8ba2247b117f2126942568c577865bd06183f6aea2bbb43fba649",
+      "bounds": [
+        53,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12843
+    }
+  ],
+  "sheetSha256": "1155ef5e3c9499ed6e312234c32b76429c0292a3a863bbb2099a02e560c7b5fc",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

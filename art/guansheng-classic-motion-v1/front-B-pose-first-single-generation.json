@@ -1,0 +1,32 @@
+{
+  "character": "guansheng",
+  "method": "built-in imagegen whole full-body frame correction",
+  "raw": "front-B-pose-first-single-raw.png",
+  "prompt": "front-B-pose-first-prompt.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-117852bc-b7db-4177-a584-72ba2fa1f02e.png",
+  "sha256": "0f7fdff820bff6bb8552ff593f9a9aad8cda098dca2cac0cbafb5db02d13ab0c",
+  "status": "selected-whole-frame",
+  "noHeadSplice": true,
+  "normalization": {
+    "method": "one uniform full-body native resolution calibration, nearest neighbour",
+    "scale": 0.61620294599018,
+    "sourceBounds": {
+      "left": 250,
+      "top": 108,
+      "width": 619,
+      "height": 1222
+    },
+    "targetBounds": {
+      "left": 123,
+      "top": 49,
+      "width": 381,
+      "height": 753
+    },
+    "originalFrameBounds": {
+      "left": 1302,
+      "top": 49,
+      "width": 408,
+      "height": 753
+    }
+  }
+}

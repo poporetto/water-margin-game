@@ -1,0 +1,55 @@
+{
+  "id": "npc-luqian",
+  "name": "Lu Qian",
+  "nativeSource": "luqian-original.png",
+  "nativeSha256": "81e9118d9ccca27de73a898d7d1afccb18d35330fb94e0abeecf19ee9cbb6386",
+  "promptSha256": "92b2e8fdf6b95e768022245d1bb2a1eb4b08086d9ed5d238583a63d656c29fc4",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "luqian-front.png",
+      "sha256": "acbe90db69184622eda5474351d6fa1d1d69fdc3d5c5ad0f1cb5657a76279f5a",
+      "bounds": [
+        54,
+        39,
+        137,
+        254
+      ],
+      "visiblePixels": 11611
+    },
+    {
+      "facing": "left",
+      "file": "luqian-left.png",
+      "sha256": "4094a7acc13b061707e2119c3f51759ae422c5974f0f5db942d645d311794f59",
+      "bounds": [
+        61,
+        39,
+        129,
+        254
+      ],
+      "visiblePixels": 9227
+    },
+    {
+      "facing": "back",
+      "file": "luqian-back.png",
+      "sha256": "38ccdb2b8ba7de6c39220e7dd7cf22b891b90b8b51820ea29b7615e68c92fd2c",
+      "bounds": [
+        55,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11591
+    }
+  ],
+  "sheetSha256": "eb2d964580e56f4b2c9bcc4175848fa87f443efa85df10d92d9fce4d54927e7b",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "character": "songqing",
+  "method": "built-in image_gen whole directional three-frame strips",
+  "approvedStanding": "../songqing-classic-v1",
+  "selected": [
+    {
+      "direction": "front",
+      "prompt": "front-revision-prompt.txt",
+      "nativeSource": "front-raw.png",
+      "nativeSha256": "04e6b89248790475312bab03287c713166cb54b50eebe056604b3d7a6292caa4",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-5912e5d0-159c-45ee-a2f4-d3e7df503daa.png",
+      "frames": [
+        {
+          "file": "front-0.png",
+          "sha256": "011b4b765c4ce7065c7f54ba604b37f63c4c84704718a12f3aea45eed7f5ba52",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "front-1.png",
+          "sha256": "37e22b0919d7e5e21c9c9aed005720af6df66330230c43c4ec0c55fb945c511e",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "e30cb3be224520c9c8f486e097066a07a1779ecf4dd37ac937593af4c3f2725c",
+          "exactApprovedNeutral": false
+        }
+      ],
+      "initialNativeSource": "front-raw-initial.png",
+      "initialNativeSha256": "f820b78522119a2552ad49eb33dff28e475422a5df4e2722bd69033150983a0f"
+    },
+    {
+      "direction": "left",
+      "prompt": "left-revision-prompt.txt",
+      "nativeSource": "left-raw.png",
+      "nativeSha256": "9e0e3c150d0b3811237ea7d4f797f770ba867e43ce15af1ee5a7a9a40a80c191",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-b2f7dc55-db7b-473e-806b-49b7aa7f37d7.png",
+      "frames": [
+        {
+          "file": "left-0.png",
+          "sha256": "9b37cfc9af211040ce73fb409d9af53108db6ab86166b35c0ab2813c73a9bbe4",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "7442f27db7e46518688767ff919d9d4a5a24562013a750a9d3adea6503dc2ddf",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "0f4524711b8535314460a2a247e124cbc3ad5587ca9afd53ea6f0adee4117238",
+          "exactApprovedNeutral": false
+        }
+      ],
+      "initialNativeSource": "left-raw-initial.png",
+      "initialNativeSha256": "1f1b468ec6ba891ecf26dee51c6cd998946e3479d172d00d00bc296e6f52541b"
+    },
+    {
+      "direction": "right",
+      "prompt": "right-prompt.txt",
+      "nativeSource": "right-raw.png",
+      "nativeSha256": "7c9869c55c6169ed2aff3db188afd4d4f93f9a77a57c92dabeb35e91b362bec6",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-698d79d7-510d-45ca-888f-7ed0794ee9c9.png",
+      "frames": [
+        {
+          "file": "right-0.png",
+          "sha256": "91ced7a71a11733fc98b1cbdf63c6053be45851da9add556d9dec861c3173dd1",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "4281be2989eca1e34fcf23faabee2db67f15d5891fc684426b2375d9e273f3e9",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "9a16a294417ee7563229d076ada0d38b9fde98fb1a289befd557fed2a5dc20b7",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "prompt": "back-prompt.txt",
+      "nativeSource": "back-raw.png",
+      "nativeSha256": "ebaebf2e3ead57218385a669483cb9bfa21852d7189f7af5aa65b79a625f9be9",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-5bf0b4a0-a5cd-4210-87a8-40d6b757269c.png",
+      "frames": [
+        {
+          "file": "back-0.png",
+          "sha256": "2d05d3e72f9866b80371242ff0a480d1211cf2b70861b017d15ef2c50adecb50",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "54b221c940878a8896faffd2ec3c79fef7a376c0035a0884654e7e7ec18dd6f3",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "a6aee7ac3a5b3486bdcac8f32b032f5f7aa7da61d808369be0ff37a2a5a49834",
+          "exactApprovedNeutral": false
+        }
+      ]
+    }
+  ],
+  "frozenNeutralHashes": {
+    "front": "011b4b765c4ce7065c7f54ba604b37f63c4c84704718a12f3aea45eed7f5ba52",
+    "left": "9b37cfc9af211040ce73fb409d9af53108db6ab86166b35c0ab2813c73a9bbe4",
+    "back": "2d05d3e72f9866b80371242ff0a480d1211cf2b70861b017d15ef2c50adecb50"
+  },
+  "packedSheetSha256": "c6164079f54ee9782234c0e5d94923f42de35b862a8a4a423de96610f4e434a9",
+  "nativeMasterSha256": "afb6a595d4a2be3bf7d8c2e917a48a143be73d1d840e612e34d53202f1064637",
+  "note": "Front B and left A limb phase revisions; generated right faces screen right. Front/left stride native export scale 96%; user-authorized continuous warm-ivory trim matching with pre-colour-v1 source copies.",
+  "scaleCalibration": "settings.json",
+  "colourCorrection": "colour-correction.json"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-gaoofficer2",
+  "name": "Officer of the Residence",
+  "nativeSource": "gaoofficer2-original.png",
+  "nativeSha256": "99f66083aed3fe56a5001e270911ae08edd116b3b6fb64f1dd6d2051e335d057",
+  "promptSha256": "942264d1c2408136997d4666a26f5d5595de40b67484a102b9ab09fc43d7e133",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "gaoofficer2-front.png",
+      "sha256": "1a32744c68f0d6165fa0a9a9b533eddda7f147e29be946e7ccbb20cf7941c63f",
+      "bounds": [
+        52,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12000
+    },
+    {
+      "facing": "left",
+      "file": "gaoofficer2-left.png",
+      "sha256": "edd28db6e8a39ff8a67ca9d31e52d721b5d32abf29a2b3ddf702fbf2ac91d8c0",
+      "bounds": [
+        66,
+        39,
+        125,
+        254
+      ],
+      "visiblePixels": 9128
+    },
+    {
+      "facing": "back",
+      "file": "gaoofficer2-back.png",
+      "sha256": "7f6cec56a2a9b225eecb09652bf311585741c0733a118c9a1da894d12717b1c8",
+      "bounds": [
+        52,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12136
+    }
+  ],
+  "sheetSha256": "f2789ef3c2b5ae631b630b7b557e9281846d9a669619488f704139b7c021b350",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

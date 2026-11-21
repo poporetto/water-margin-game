@@ -1,0 +1,55 @@
+{
+  "id": "npc-liugao",
+  "name": "Liu Gao",
+  "nativeSource": "liugao-original.png",
+  "nativeSha256": "36d41e6410e544f44d99b42dc6b1fdf5027e8f668f338bd8fc3011714407881e",
+  "promptSha256": "13ba000386c44c7db7dec44b5b38573d3f69ecb8e595379fc4a739a91c5cb434",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "liugao-front.png",
+      "sha256": "d0fbd5fb76cf9b440077e86d4e6693f807fd20c936bb5968524d541edb4b980e",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 13143
+    },
+    {
+      "facing": "left",
+      "file": "liugao-left.png",
+      "sha256": "5de686807bc783f20d5b3a586ca086ba8f3f30a82e6cba50cc0a1ec3bfd3c2d4",
+      "bounds": [
+        63,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 9765
+    },
+    {
+      "facing": "back",
+      "file": "liugao-back.png",
+      "sha256": "5a511313f16278eebd361251ec899f7971f1a8c4ccca486254ec8feb56bcca21",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 13297
+    }
+  ],
+  "sheetSha256": "c77d274f98d8ed6897eac356f024b9f0312b389e30384eccc49e1acdd1c485da",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

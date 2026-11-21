@@ -1,0 +1,24 @@
+{
+  "character": "npc-zhangsan",
+  "name": "Zhang San",
+  "method": "built-in imagegen whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "promptSha256": "1a32eefd88475fd2668b0089d9cda6a130bd5e105763f7da0bb8936fbd2d7fa3",
+  "nativeSource": "zhangsan-original.png",
+  "nativeSha256": "ef2e0853ceeb134d5c7578307010d9f69c58cafaa29cd195b3b727ffa5a46e43",
+  "portraitReference": "assets/portraits/zhangsan-expressions.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral",
+  "targetHeight": 216,
+  "frame": [
+    192,
+    256
+  ],
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "status": "packed-review-ready; root visual/source/game checks passed",
+  "review": "Standing candidate only; no walking or production installation."
+}

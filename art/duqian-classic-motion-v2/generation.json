@@ -1,0 +1,56 @@
+{
+  "character": "duqian",
+  "method": "built-in imagegen whole-direction native strips; direct nearest RGBA pack, no splicing or palette reduction",
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-B-opposite-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-320335ec-8e1b-4aa6-bfa7-08b87abaa432.png",
+      "sha256": "2dcb8514f0c3aa0211964bf555a5db96622aac5145b6557c0390f603a86f5c55"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-e1842dea-cd94-4231-ab62-6ff43d07b6bc.png",
+      "sha256": "2fb2db201f49dd35a6a743cbd9617590e2419fbeab156d4942458c261f0aea53"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-9f69eaeb-c3dc-4145-9cd3-5c3b02679e19.png",
+      "sha256": "f1aff3f3bb3fd555ee16bd495304d5e5832e79b3c9a5def16d3aeb326a0f5b8b"
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-B-opposite-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-061b5f82-3032-47c8-a40e-d0182783e4b5.png",
+      "sha256": "f1add995150c82f57be1c8eeb55f0ccacb5f49dc07291c74f80a23efbb75c44e"
+    }
+  },
+  "initial": {
+    "front": {
+      "raw": "front-raw-initial.png",
+      "prompt": "front-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-b1557d2d-ad4c-4b31-9ed8-bdb5d55c730c.png"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-e1842dea-cd94-4231-ab62-6ff43d07b6bc.png"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-9f69eaeb-c3dc-4145-9cd3-5c3b02679e19.png"
+    },
+    "back": {
+      "raw": "back-raw-initial.png",
+      "prompt": "back-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-9e096c8e-91b0-48d3-ad61-6c00abe43603.png"
+    }
+  },
+  "approvedStanding": "../duqian-classic-v1",
+  "exactNeutrals": "neutral-hashes.json",
+  "frameSampling": "frames.json",
+  "colourCorrection": "colour-correction.json"
+}

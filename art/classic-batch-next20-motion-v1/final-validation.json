@@ -1,0 +1,20 @@
+{
+  "completed": "2026-10-28",
+  "status": "review-ready",
+  "characters": 20,
+  "directionsPerCharacter": 4,
+  "frameCells": 240,
+  "exactApprovedNeutrals": 60,
+  "generatedFramesAudited": 180,
+  "browserErrors": [],
+  "allRosterCount": 54,
+  "allRosterRightEnabled": true,
+  "workerModel": "gpt-6-sol",
+  "workerReasoning": "medium",
+  "productionInstalled": false,
+  "sources": [
+    "export-audit.json",
+    "progress-browser-checks.json",
+    "parent-visual-review.json"
+  ]
+}

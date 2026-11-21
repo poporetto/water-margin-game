@@ -1,0 +1,27 @@
+{
+  "character": "tongwei",
+  "status": "review-ready",
+  "rawDirections": [
+    "front",
+    "left",
+    "right",
+    "back"
+  ],
+  "remaining": [],
+  "visualQAPassed": true,
+  "parentGameQAPending": false,
+  "revisionBaseline": "art/tongwei-classic-motion-v1",
+  "revisionScope": "proportion",
+  "refinementComplete": true,
+  "proportionReview": "left profile revised; other rows retained pending full proportion review",
+  "parentPackedReviewPassed": true,
+  "gameQAPassed": true,
+  "selectedRevisedDirections": [
+    "left"
+  ],
+  "retainedDirections": [
+    "front",
+    "right",
+    "back"
+  ]
+}

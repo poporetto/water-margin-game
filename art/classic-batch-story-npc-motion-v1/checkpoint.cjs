@@ -1,0 +1,54 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const here=__dirname,root=path.resolve(here,'../..');
+const entries=JSON.parse(fs.readFileSync(path.join(here,'batch.json')));
+const published=['npc-abbot','npc-workman','npc-gaoqiu','npc-wangmother','npc-shitaigong','npc-wangsi','npc-liji','npc-dutyA','npc-oldjin','npc-cuilian','npc-innwaiter','npc-zhizhen','npc-wutaimonk','npc-peddler','npc-liutaigong','npc-cuidaocheng','npc-qiuxiaoyi','npc-zhangsan','npc-linwife','npc-hongjiaotou','npc-zhaoyuanwai','npc-lisi','npc-gaoyanei','npc-zhangjiaotou','npc-luqian','npc-xueba','npc-gaoofficer','npc-daoistA'];
+const held=[];
+const generated=[...published,...held];
+const sha=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
+for(const id of generated){
+ const dir=path.join(root,'art',id==='npc-daoistA'?'npc-daoistA-classic-motion-v2':`${id}-classic-motion-v1`);
+ const prompts=Object.fromEntries(['front','left','back','right'].map(d=>[d,`${d}-prompt.txt`]));
+ const nativeRaws=Object.fromEntries(['front','left','back','right'].map(d=>[d,{file:`${d}-raw.png`,sha256:sha(fs.readFileSync(path.join(dir,`${d}-raw.png`)))}]));
+ const sheet=`${id}-walking.png`;
+ const record={character:id,method:'built-in imagegen native directional walking strips',transparentBackground:true,originalStandingSource:path.relative(dir,path.join(root,'art',entries.find(e=>e.id===id).folder)),prompts,nativeRaws,outputSheet:{file:sheet,sha256:sha(fs.readFileSync(path.join(dir,sheet)))},frame:[192,256],sheetSize:[576,1024],packedWith:'../classic-batch-story-npc-motion-v1/pack-motion.cjs',validation:'validation.json',gameBackgroundContact:`${id}-game-contact.png`,status:published.includes(id)?'published-walking-review':'held-walking-review',productionInstalled:false};
+ if(fs.existsSync(path.join(dir,'right-neutral-correction-prompt.txt')))record.rightNeutralCorrection={prompt:'right-neutral-correction-prompt.txt',preservedInitialRaw:'right-raw-before-neutral-correction.png'};
+ if(fs.existsSync(path.join(dir,'back-opposite-phase-prompt.txt')))record.backOppositePhaseCorrection={prompt:'back-opposite-phase-prompt.txt',preservedInitialRaw:'back-raw-before-opposite-phase.png'};
+ if(fs.existsSync(path.join(dir,'left-opposite-phase-prompt.txt')))record.leftOppositePhaseCorrection={prompt:'left-opposite-phase-prompt.txt',preservedInitialRaw:'left-raw-before-opposite-phase.png'};
+ if(fs.existsSync(path.join(dir,'right-opposite-phase-prompt.txt')))record.rightOppositePhaseCorrection={prompt:'right-opposite-phase-prompt.txt',preservedInitialRaw:'right-raw-before-opposite-phase.png'};
+ if(fs.existsSync(path.join(dir,'front-opposite-phase-prompt.txt')))record.frontOppositePhaseCorrection={prompt:'front-opposite-phase-prompt.txt',preservedInitialRaw:'front-raw-before-opposite-phase.png'};
+ if(fs.existsSync(path.join(dir,'back-clean-correction-prompt.txt')))record.backCleanCorrection={prompt:'back-clean-correction-prompt.txt',preservedInitialRaw:'back-raw-before-clean-correction.png'};
+ if(fs.existsSync(path.join(dir,'back-sword-side-correction-prompt.txt')))record.backSwordSideCorrection={prompt:'back-sword-side-correction-prompt.txt',preservedPriorRaw:'back-raw-before-sword-side.png'};
+ if(fs.existsSync(path.join(dir,'right-facing-correction-prompt.txt')))record.rightFacingCorrection={prompt:'right-facing-correction-prompt.txt',preservedInitialRaw:'right-raw-before-facing-correction.png'};
+ if(fs.existsSync(path.join(dir,'right-opposite-phase-2-prompt.txt')))record.rightOppositePhaseSecondCorrection={prompt:'right-opposite-phase-2-prompt.txt',preservedPriorRaw:'right-raw-before-opposite-phase-2.png'};
+ if(fs.existsSync(path.join(dir,'right-direction-and-phase-correction-prompt.txt')))record.rightDirectionPhaseCorrection={prompt:'right-direction-and-phase-correction-prompt.txt',preservedInitialRaw:'right-raw-before-direction-phase-correction.png'};
+ if(fs.existsSync(path.join(dir,'right-alpha-cleanup-prompt.txt')))record.rightAlphaCleanup={prompt:'right-alpha-cleanup-prompt.txt',preservedPriorRaw:'right-raw-before-alpha-cleanup.png'};
+ if(fs.existsSync(path.join(dir,'back-alpha-cleanup-prompt.txt')))record.backAlphaCleanup={prompt:'back-alpha-cleanup-prompt.txt',preservedPriorRaw:'back-raw-before-alpha-cleanup.png'};
+ if(fs.existsSync(path.join(dir,'right-facing-phase-correction-prompt.txt')))record.rightFacingPhaseCorrection={prompt:'right-facing-phase-correction-prompt.txt',preservedInitialRaw:'right-raw-before-facing-phase-correction.png'};
+ if(fs.existsSync(path.join(dir,'right-direction-phase-prompt.txt')))record.rightDirectionPhaseCorrection={prompt:'right-direction-phase-prompt.txt',preservedInitialRaw:'right-raw-before-right-direction-phase.png'};
+ if(id==='npc-xueba')record.rejectedRightExperiments=[{prompt:'right-pose-reference-correction-prompt.txt',raw:'right-raw-pose-reference-rejected.png'},{prompt:'right-from-neutral-regeneration-prompt.txt',raw:'right-raw-neutral-regeneration-rejected.png'},{prompt:'right-stride-b-single-prompt.txt',raw:'right-stride-b-single-raw.png'}];
+ if(id==='npc-zhaoyuanwai')record.rightRearHeelCorrection={prompt:'right-rear-heel-single-prompt.txt',authoredPose:'right-rear-heel-single-before-head-correction.png',headScalePrompt:'right-head-scale-correction-prompt.txt',finalAuthoredPose:'right-rear-heel-single-raw.png',preservedOriginalStrip:'right-raw-before-rear-heel-composite.png',compositionScript:'compose-right-opposite.cjs',compositionReport:'right-rear-heel-composite.json'};
+ if(id==='npc-lisi')record.rightRearHeelCorrection={prompt:'right-rear-heel-single-prompt.txt',finalAuthoredPose:'right-rear-heel-single-raw.png',preservedOriginalStrip:'right-raw-before-rear-heel-composite.png',compositionScript:'compose-right-opposite.cjs',compositionReport:'right-rear-heel-composite.json'};
+ if(id==='npc-gaoyanei')record.rightRearHeelCorrection={prompt:'right-rear-heel-single-prompt.txt',authoredPose:'right-rear-heel-single-before-head-correction.png',headProportionPrompt:'right-head-proportion-correction-prompt.txt',finalAuthoredPose:'right-rear-heel-single-raw.png',preservedOriginalStrip:'right-raw-before-rear-heel-composite.png',compositionScript:'compose-right-opposite.cjs',compositionReport:'right-rear-heel-composite.json'};
+ if(id==='npc-zhangjiaotou')record.rightRearHeelCorrection={prompt:'right-rear-heel-single-prompt.txt',finalAuthoredPose:'right-rear-heel-single-raw.png',preservedOriginalStrip:'right-raw-before-rear-heel-composite.png',compositionScript:'compose-right-opposite.cjs',compositionReport:'right-rear-heel-composite.json'};
+ if(id==='npc-luqian')record.oppositePoseCorrections=[{direction:'front',prompt:'front-opposite-single-prompt.txt',authoredPose:'front-opposite-single-raw.png',preservedOriginalStrip:'front-raw-before-opposite-composite.png',compositionScript:'compose-front-opposite.cjs',compositionReport:'front-opposite-composite.json'},{direction:'right',prompt:'right-opposite-single-prompt.txt',authoredPose:'right-opposite-single-raw.png',preservedOriginalStrip:'right-raw-before-opposite-composite.png',compositionScript:'compose-right-opposite.cjs',compositionReport:'right-opposite-composite.json'}];
+ if(id==='npc-xueba')record.rightArmBackCorrection={prompt:'right-existing-stride-arm-edit-prompt.txt',authoredPose:'right-existing-stride-arm-edit-raw.png',preservedOriginalStrip:'right-raw-before-arm-back-composite.png',compositionScript:'compose-right-opposite.cjs',compositionReport:'right-arm-back-composite.json',preservedTrials:[{prompt:'right-recovery-single-prompt.txt',raw:'right-recovery-single-raw.png'},{prompt:'right-arm-back-single-prompt.txt',raw:'right-arm-back-single-raw.png'}]};
+ if(id==='npc-gaoofficer')record.oppositePoseCorrections=[{direction:'front',prompt:'front-left-leg-single-prompt.txt',headProportionPrompt:'front-head-proportion-correction-prompt.txt',authoredPose:'front-head-proportion-correction-raw.png',preservedOriginalStrip:'front-raw-before-left-leg-composite.png',compositionScript:'compose-front-opposite.cjs',compositionReport:'front-left-leg-composite.json',preservedTrial:'front-raw-left-leg-composite-hold.png'},{direction:'right',prompt:'right-flat-contact-single-prompt.txt',authoredPose:'right-flat-contact-single-raw.png',preservedOriginalStrip:'right-raw-before-flat-contact-composite.png',compositionScript:'compose-right-opposite.cjs',compositionReport:'right-flat-contact-composite.json'}];
+ if(id==='npc-daoistA'){
+  const source=JSON.parse(fs.readFileSync(path.join(dir,'source.json')));
+  record.approvedStandingSource=source.standingApproval;
+  record.supersedes=source.supersedes;
+  record.strideCorrections=source.strideCorrections;
+ }
+ fs.writeFileSync(path.join(dir,'generation.json'),JSON.stringify(record,null,2)+'\n');
+}
+const remaining=entries.map(e=>e.id).filter(id=>!generated.includes(id));
+const prepared=remaining.filter(id=>fs.existsSync(path.join(root,'art',`${id}-classic-motion-v1`,'front-edit.png')));
+const reset=process.env.SPRITE_QUOTA_RESET_UNIX?Number(process.env.SPRITE_QUOTA_RESET_UNIX):null;
+const resetUtc=reset?new Date(reset*1000).toISOString():null;
+const resetSydney=reset?new Intl.DateTimeFormat('en-AU',{timeZone:'Australia/Sydney',dateStyle:'full',timeStyle:'long'}).format(new Date(reset*1000)):null;
+const next=remaining[0]||held[0]||null;
+const progress={status:reset?'quota-blocked':remaining.length?'in-progress':held.length?'quality-holds':'review-ready',scope:'Only 28 story NPCs with actual scripted movement, exits or wandering across the two recent 20-character standing batches, confirmed by user',total:entries.length,published,heldCandidates:held,remaining,preparedForGeneration:prepared,next,nextImagegenReset:resetUtc,nextImagegenResetSydney:resetSydney,automationId:null,productionInstalled:false,standingSourcesUnchanged:true,selectionBasis:'movement-inventory.json',requiredDecision:null};
+fs.writeFileSync(path.join(here,'progress.json'),JSON.stringify(progress,null,2)+'\n');
+const continuation={status:reset?'usage_limit_reached':remaining.length?'generation-available':held.length?'quality-review-pending':'review-ready',checkedAt:new Date().toISOString(),planType:'plus',resetsAtUnix:reset,resetsAtUtc:resetUtc,resetsAtSydney:resetSydney,failedAttempt:reset?{character:progress.next,direction:process.env.SPRITE_FAILED_DIRECTION||'front',prompt:`../${progress.next}-classic-motion-v1/${process.env.SPRITE_FAILED_DIRECTION||'front'}-prompt.txt`,editCanvas:`../${progress.next}-classic-motion-v1/${process.env.SPRITE_FAILED_DIRECTION||'front'}-edit.png`,outputProduced:false}:null,next:progress.next,automationId:progress.automationId};
+fs.writeFileSync(path.join(here,'continuation-status.json'),JSON.stringify(continuation,null,2)+'\n');
+console.log(`${published.length} published, ${held.length} held, ${remaining.length} awaiting generation, ${prepared.length} edit canvases ready`);

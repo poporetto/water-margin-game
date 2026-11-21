@@ -1,0 +1,26 @@
+{
+  "character": "malin",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "packed-reviewed",
+      "source": "front-raw.png"
+    },
+    "left": {
+      "status": "packed-reviewed",
+      "source": "left-raw.png"
+    },
+    "right": {
+      "status": "packed-reviewed",
+      "source": "right-raw.png"
+    },
+    "back": {
+      "status": "packed-reviewed",
+      "source": "back-raw.png"
+    }
+  },
+  "colourOnlyAuthorization": true,
+  "validation": "validation.json",
+  "review": "Compact approved proportions; anatomical-left paired sword hilts in all views. Corrected front B opposite fist and left boot, back B opposite arms/sole, both side B near shoulders connect to forward fists with alternate boots. Bounded blue robe tone correction on left strides preserves cream/skin/gold/alpha/outlines.",
+  "colourCorrection": "colour-correction.json"
+}

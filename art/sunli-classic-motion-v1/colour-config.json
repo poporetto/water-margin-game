@@ -1,0 +1,197 @@
+{
+  "frames": [
+    {
+      "file": "front-2.png",
+      "material": "olive cloth only, connected component from own material ROI; skin/ivory/bronze/outlines protected",
+      "factors": [
+        0.9210526315789473,
+        0.9459459459459459,
+        0.9038461538461539
+      ],
+      "mask": {
+        "y": [
+          72,
+          112
+        ],
+        "connectedOlive": true,
+        "selectionRegion": [
+          60,
+          76,
+          135,
+          103
+        ]
+      },
+      "referenceMedianRGB": [
+        70,
+        70,
+        47
+      ],
+      "preMedianRGB": [
+        76,
+        74,
+        52
+      ]
+    },
+    {
+      "file": "left-1.png",
+      "material": "olive cloth only, connected component from own material ROI; skin/ivory/bronze/outlines protected",
+      "factors": [
+        1.0909090909090908,
+        1.125,
+        1.205128205128205
+      ],
+      "mask": {
+        "y": [
+          90,
+          235
+        ],
+        "connectedOlive": true,
+        "selectionRegion": [
+          104,
+          120,
+          148,
+          220
+        ]
+      },
+      "referenceMedianRGB": [
+        72,
+        72,
+        47
+      ],
+      "preMedianRGB": [
+        66,
+        64,
+        39
+      ]
+    },
+    {
+      "file": "right-1.png",
+      "material": "olive cloth only, connected component from own material ROI; skin/ivory/bronze/outlines protected",
+      "factors": [
+        1.0746268656716418,
+        1.0909090909090908,
+        1.0681818181818181
+      ],
+      "mask": {
+        "y": [
+          90,
+          235
+        ],
+        "connectedOlive": true,
+        "selectionRegion": [
+          38,
+          120,
+          89,
+          220
+        ]
+      },
+      "referenceMedianRGB": [
+        72,
+        72,
+        47
+      ],
+      "preMedianRGB": [
+        67,
+        66,
+        44
+      ]
+    },
+    {
+      "file": "right-2.png",
+      "material": "olive cloth only, connected component from own material ROI; skin/ivory/bronze/outlines protected",
+      "factors": [
+        0.8888888888888888,
+        0.8888888888888888,
+        0.8392857142857143
+      ],
+      "mask": {
+        "y": [
+          90,
+          235
+        ],
+        "connectedOlive": true,
+        "selectionRegion": [
+          38,
+          120,
+          89,
+          220
+        ]
+      },
+      "referenceMedianRGB": [
+        72,
+        72,
+        47
+      ],
+      "preMedianRGB": [
+        81,
+        81,
+        56
+      ]
+    },
+    {
+      "file": "back-1.png",
+      "material": "olive cloth only, connected component from own material ROI; skin/ivory/bronze/outlines protected",
+      "factors": [
+        0.9156626506024096,
+        0.9259259259259259,
+        0.875
+      ],
+      "mask": {
+        "y": [
+          90,
+          235
+        ],
+        "connectedOlive": true,
+        "selectionRegion": [
+          65,
+          108,
+          127,
+          205
+        ]
+      },
+      "referenceMedianRGB": [
+        76,
+        75,
+        49
+      ],
+      "preMedianRGB": [
+        83,
+        81,
+        56
+      ]
+    },
+    {
+      "file": "back-2.png",
+      "material": "olive cloth only, connected component from own material ROI; skin/ivory/bronze/outlines protected",
+      "factors": [
+        0.9156626506024096,
+        0.9259259259259259,
+        0.875
+      ],
+      "mask": {
+        "y": [
+          90,
+          235
+        ],
+        "connectedOlive": true,
+        "selectionRegion": [
+          65,
+          108,
+          127,
+          205
+        ]
+      },
+      "referenceMedianRGB": [
+        76,
+        75,
+        49
+      ],
+      "preMedianRGB": [
+        83,
+        81,
+        56
+      ]
+    }
+  ],
+  "reference": "Own exact approved directional scarf/cape; approved left used for right counterpart"
+}

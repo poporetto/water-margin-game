@@ -1,0 +1,40 @@
+{
+  "front": {
+    "1": {
+      "file": "front-A-pose-first-single-raw.png",
+      "generation": "front-A-pose-first-single-generation.json",
+      "scaleToBase": 0.5406471981057617,
+      "originalPoseHeight": 685,
+      "sourcePoseHeight": 1267,
+      "normalization": "single shared whole-body source-resolution calibration; final sampling directly from original native only",
+      "noIntermediateRasterResize": true
+    }
+  },
+  "right": {
+    "0": {
+      "file": "right-neutral-tone-single-raw.png",
+      "generation": "right-neutral-tone-single-generation.json",
+      "scaleToBase": 0.5007246376811594,
+      "originalPoseHeight": 691,
+      "sourcePoseHeight": 1380,
+      "normalization": "single shared whole-body source-resolution calibration; final sampling directly from original native only",
+      "noIntermediateRasterResize": true
+    },
+    "1": {
+      "file": "right-A-opposed-head-single-raw.png",
+      "promptFile": "right-opposed-gait-narrow-head-prompt.txt",
+      "scaleToBase": 1.0355113636363635,
+      "originalPoseHeight": 729,
+      "sourcePoseHeight": 704,
+      "normalization": "uniform full-body native sample to original right standing height; no geometry splicing"
+    },
+    "2": {
+      "file": "right-B-opposed-head-single-raw.png",
+      "promptFile": "right-opposed-gait-narrow-head-prompt.txt",
+      "scaleToBase": 1.031117397454031,
+      "originalPoseHeight": 729,
+      "sourcePoseHeight": 707,
+      "normalization": "uniform full-body native sample to original right standing height; no geometry splicing"
+    }
+  }
+}

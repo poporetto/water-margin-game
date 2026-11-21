@@ -1,0 +1,41 @@
+{
+  "character": "npc-zhizhen",
+  "standingPrefix": "zhizhen",
+  "approved": "../npc-zhizhen-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-zhizhen-classic-v1/zhizhen-original.png",
+      "bounds": {
+        "left": 57,
+        "top": 128,
+        "width": 389,
+        "height": 863
+      }
+    },
+    "left": {
+      "source": "../npc-zhizhen-classic-v1/zhizhen-original.png",
+      "bounds": {
+        "left": 592,
+        "top": 128,
+        "width": 261,
+        "height": 863
+      }
+    },
+    "back": {
+      "source": "../npc-zhizhen-classic-v1/zhizhen-original.png",
+      "bounds": {
+        "left": 998,
+        "top": 128,
+        "width": 390,
+        "height": 863
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "f2bd095679978b73ce316eb28fab66075321efc168b3fe3cd41dcbff81acc2de",
+    "left": "9000985836ae6a05ce6ed255dcf4e48e22942c72037c6928a58874a965579f3f",
+    "back": "91f254877eb6c228574a53ed2a185d4d53199a88844feb83076265464e96d7ed"
+  },
+  "standingSheetSHA256": "2c3a6bd688cc3a1b0de20030ff792280bc0350851addc41c95f9becb0a470695",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/zhizhen-expressions.png"
+}

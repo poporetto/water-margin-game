@@ -1,0 +1,47 @@
+{
+  "character": "npc-innwaiter",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-innwaiter-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "b2dd3ce611f013b8f0b160a993e7e3619c87f3279319ec01b425a61aff474787"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "d6f04a27b1a7e68b70c72f0375aa8e0ae2c2c67a4ffeed474fd848821cbbb165"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "40f516b836a983a53cf85c7dc412934f2bf9e05edb316aebc542d6624756093d"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "bab1c5b67f28b7c0516a1b6444fdf1e57ea2273f030b5d800131e19678537dbe"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-innwaiter-walking.png",
+    "sha256": "43b072d926070d95bcc7a64172858030502b4c94fad2432c783b7bb55f103041"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-innwaiter-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false
+}

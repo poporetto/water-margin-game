@@ -1,0 +1,33 @@
+{
+  "character": "lijun",
+  "approved": "../lijun-classic-v1",
+  "native": {
+    "front": {
+      "source": "../lijun-classic-v1/lijun-original.png",
+      "bounds": {
+        "left": 240,
+        "top": 85,
+        "width": 342,
+        "height": 749
+      }
+    },
+    "left": {
+      "source": "../lijun-classic-v1/lijun-original.png",
+      "bounds": {
+        "left": 755,
+        "top": 90,
+        "width": 308,
+        "height": 744
+      }
+    },
+    "back": {
+      "source": "../lijun-classic-v1/lijun-original.png",
+      "bounds": {
+        "left": 1224,
+        "top": 87,
+        "width": 338,
+        "height": 746
+      }
+    }
+  }
+}

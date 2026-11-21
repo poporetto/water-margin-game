@@ -1,0 +1,27 @@
+{
+  "character": "zhuwu",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "reviewed",
+      "sha256": "e0928f2d26c7c03564293511762b6ed4174826463779ef3434696946e48d37f8"
+    },
+    "left": {
+      "status": "reviewed",
+      "sha256": "f22cf58905daf13edd755389428cda7dcc9ba841ad28f543e79d35ca3aa5b67e"
+    },
+    "back": {
+      "status": "reviewed",
+      "sha256": "af3cdf8ba57873c25bdf95e5c127bcc730009e5bd4e702029d3c5358703a041c"
+    },
+    "right": {
+      "status": "reviewed",
+      "sha256": "b4d2a5a478653235fc6e56264e2a0261381e7f375f3667fe0bbfd7c802ba84e6"
+    }
+  },
+  "v2Request": "Refine visible body proportions and material tones against exact standing neutrals; inherited v1 approval does not apply to v2.",
+  "v2IndependentAudit": "validation.json",
+  "colourCorrection": "colour-correction.json",
+  "preColourProvenance": "pre-colour/",
+  "reviewNote": "All four rows compared with exact directional neutral for actual face/head and collar-to-belt/torso proportions. Zhu Wu right A/B use whole native edits with opposed boot phases; Mu Hong and Xiao Rang retain existing passing geometry. Colour pass uses exclusive protected material classes and fixed anatomical regions; exact front/left/back neutrals and native RGBA provenance verified."
+}

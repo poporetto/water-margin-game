@@ -37,6 +37,25 @@ WM.TILE_ART = {
   sheets: { tiles: 'assets/tiles/32/ground.png', trees: 'assets/tiles/32/trees.png', water: 'assets/tiles/32/water.png', deepWater: 'assets/tiles/32/deep-water.png', buildingRoofs: 'assets/tiles/32/building-roofs.png', buildingWalls: 'assets/tiles/32/building-walls.png', buildingGate: 'assets/tiles/32/building-gate.png' },
   tiles: {}
 };
+WM.TILE_ART.sheets.subduedDemonsHall = 'assets/tiles/32/subdued-demons-hall-v2.png';
+WM.TILE_ART.sheets.woodenFence = 'assets/tiles/32/wooden-fence.png';
+WM.TILE_ART.sheets.shangqingHall = 'assets/tiles/32/shangqing-hall.png';
+WM.TILE_ART.sheets.templeWall = 'assets/tiles/32/temple-wall.png';
+Object.assign(WM.TILE_ART.sheets, {
+  wutaiHall: 'assets/tiles/32/buddhist/wutai.png',
+  waguanHall: 'assets/tiles/32/buddhist/waguan.png',
+  xiangguoHall: 'assets/tiles/32/buddhist/xiangguo.png',
+  xiangguoCityHall: 'assets/tiles/32/buddhist/xiangguo-city.png',
+  baozhuHall: 'assets/tiles/32/buddhist/baozhu.png',
+  regionalBuddhaHall: 'assets/tiles/32/buddhist/regional.png',
+  fahuaHall: 'assets/tiles/32/buddhist/fahua.png',
+  songfarmBuddhaHall: 'assets/tiles/32/buddhist/songfarm.png',
+  liuhePagoda: 'assets/tiles/32/buddhist/liuhe-pagoda.png'
+});
+WM.TILE_ART.tiles['▥'] = { sheet: 'templeWall', building: 'boundary' };
+WM.TILE_ART.sheets.cityWalls = 'assets/tiles/32/song-city-walls-v3.png';
+WM.TILE_ART.sheets.sideGateRoof = 'assets/tiles/32/song-side-gate-roof.png';
+WM.TILE_ART.tiles['#'] = { sheet: 'cityWalls', building: 'city-wall' };
 (function () {
   var masks = [], cells = {}, roads = {};
   function canonical(m) {
@@ -68,9 +87,9 @@ WM.TILE_ART = {
     v: { sheet: 'buildingRoofs', building: 'roof', style: 2 },
     Z: { sheet: 'buildingRoofs', building: 'roof', style: 3 },
     W: { sheet: 'buildingWalls', building: 'plaster' }, O: { sheet: 'buildingWalls', building: 'window' },
-    R: { sheet: 'buildingWalls', building: 'red' }, '#': { sheet: 'buildingWalls', building: 'stone' },
+    R: { sheet: 'buildingWalls', building: 'red' }, '▤': { sheet: 'buildingWalls', building: 'stone' },
     D: { sheet: 'buildingWalls', building: 'door' }, d: { sheet: 'buildingWalls', building: 'door' },
-    F: { sheet: 'buildingWalls', building: 'fence' }, p: { sheet: 'buildingWalls', building: 'well' },
+    F: { sheet: 'woodenFence', building: 'boundary' }, p: { sheet: 'buildingWalls', building: 'well' },
     '=': { sheet: 'buildingWalls', building: 'paving' }, G: { sheet: 'buildingGate', building: 'gate' }
   };
   // Snow keeps its procedural treatment; the silk world map and interior exits are separate styles.
@@ -187,7 +206,8 @@ WM.TILE_ART = {
  cfg.tiles['L@snow']={sheet:'part2',base:'grass',object:{at:[8,6],w:16,h:28}};
  cfg.tiles['r@snow']={sheet:'part2Extra',base:'water',object:{at:[2,2],variants:[[2,2],[4,2]],w:16,h:16}};
  cfg.tiles['o@snow']={sheet:'part2Extra',base:'water',object:{at:[0,2],w:32,h:20,footprint:[2,1]}};
- cfg.tiles['#@snow']={sheet:'part2Extra',building:'snow-stone'};
+ cfg.tiles['▤@snow']={sheet:'part2Extra',building:'snow-stone'};
+ cfg.tiles['#@snow']={sheet:'cityWalls',building:'city-wall',snow:true};
 })();
 
 (function(){

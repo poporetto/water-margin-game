@@ -1,0 +1,33 @@
+{
+  "character": "houjian",
+  "approved": "../houjian-classic-v1",
+  "native": {
+    "front": {
+      "source": "../houjian-classic-v1/houjian-original.png",
+      "bounds": {
+        "left": 264,
+        "top": 64,
+        "width": 336,
+        "height": 783
+      }
+    },
+    "left": {
+      "source": "../houjian-classic-v1/houjian-original.png",
+      "bounds": {
+        "left": 771,
+        "top": 71,
+        "width": 228,
+        "height": 776
+      }
+    },
+    "back": {
+      "source": "../houjian-classic-v1/houjian-original.png",
+      "bounds": {
+        "left": 1176,
+        "top": 64,
+        "width": 334,
+        "height": 783
+      }
+    }
+  }
+}

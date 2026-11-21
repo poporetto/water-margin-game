@@ -1,0 +1,55 @@
+{
+  "id": "npc-daoistwang",
+  "name": "The Daoist of Centipede Ridge",
+  "nativeSource": "daoistwang-original.png",
+  "nativeSha256": "fc8c7d7e096e9c336a7c6fbc6bcf95d6db0cac8723f1cc9e36587710325f6c40",
+  "promptSha256": "44ac0390d665c8d5bca24532a4ba26fd509a7589ac35db7a6846db9ba277dffc",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "daoistwang-front.png",
+      "sha256": "436d4163014b3ee24e01da66ae8e8fdca21a8988bfa63390beae9fa2e937a7b4",
+      "bounds": [
+        53,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12412
+    },
+    {
+      "facing": "left",
+      "file": "daoistwang-left.png",
+      "sha256": "ffbae5002bb57241674cdba30cab2ca07037c4d65da3b943025dc3cbcf479d1d",
+      "bounds": [
+        63,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 9823
+    },
+    {
+      "facing": "back",
+      "file": "daoistwang-back.png",
+      "sha256": "3580c835c3b3a781a4f05d1e4506030663fc9536a0b658e847143b196270e68e",
+      "bounds": [
+        53,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12326
+    }
+  ],
+  "sheetSha256": "e46049cc5357c896dfaec2a96bf88b73b22c5b7123279ad27b13dfeb26984de6",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

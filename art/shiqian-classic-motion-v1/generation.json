@@ -1,0 +1,316 @@
+{
+  "character": "shiqian",
+  "method": "built-in imagegen directional strips with selected whole full-body frame correction",
+  "approvedInputs": {
+    "character": "shiqian",
+    "approved": "../shiqian-classic-v1",
+    "native": {
+      "front": {
+        "source": "../shiqian-classic-v1/shiqian-original.png",
+        "bounds": {
+          "left": 253,
+          "top": 73,
+          "width": 332,
+          "height": 776
+        }
+      },
+      "left": {
+        "source": "../shiqian-classic-v1/shiqian-original.png",
+        "bounds": {
+          "left": 734,
+          "top": 68,
+          "width": 312,
+          "height": 781
+        }
+      },
+      "back": {
+        "source": "../shiqian-classic-v1/shiqian-original.png",
+        "bounds": {
+          "left": 1178,
+          "top": 79,
+          "width": 332,
+          "height": 769
+        }
+      }
+    }
+  },
+  "selected": {
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-ffa85374-7da9-4d3b-af16-cef01a7849e6.png",
+      "sha256": "ef1ef59a20ba169be3e989fde49e1d7b2e6b76642ecdc01ee50844796a788403",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../shiqian-classic-v1/shiqian-left.png",
+          "sha256": "7d632d1b692308163063c0defbf7121212d047a4278e96f2c16a2cae275351a1",
+          "exactApprovedNeutral": true,
+          "nativeMasterSource": "left-seed.png"
+        },
+        {
+          "column": 1,
+          "source": "left-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-ffa85374-7da9-4d3b-af16-cef01a7849e6.png",
+          "prompt": "left-prompt.txt"
+        },
+        {
+          "column": 2,
+          "source": "left-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-ffa85374-7da9-4d3b-af16-cef01a7849e6.png",
+          "prompt": "left-prompt.txt"
+        }
+      ]
+    },
+    "front": {
+      "raw": "front-raw.png",
+      "sha256": "8c70f11fc1b45c4fe63360e8c4141a43e0e5383ad106d42a856b77b83336a1bc",
+      "prompt": "front-B-repose-prompt.txt",
+      "singleFrameCorrection": {
+        "slot": 2,
+        "source": "front-B-repose-single-raw.png",
+        "prompt": "front-B-repose-prompt.txt",
+        "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-e3a1ddd7-b53b-464b-b686-10cd24a3636a.png",
+        "sha256": "240c4cc80a8089929e05de97d9d37d59c4f32ff51b56d364a427e47ba48d4a2b",
+        "normalizedSource": "front-B-repose-normalized.png",
+        "normalization": {
+          "method": "one uniform full-body native resolution calibration, nearest neighbour",
+          "scale": 0.578408195429472,
+          "sourceBounds": {
+            "left": 308,
+            "top": 96,
+            "width": 525,
+            "height": 1269
+          },
+          "targetBounds": {
+            "left": 178,
+            "top": 36,
+            "width": 304,
+            "height": 734
+          },
+          "originalFrameBounds": {
+            "left": 1348,
+            "top": 36,
+            "width": 301,
+            "height": 734
+          }
+        },
+        "priorStrip": "front-raw-before-front-B-repose.png",
+        "priorPrompt": "front-pose-reference-prompt.txt",
+        "unchangedOtherFramesByteExact": true,
+        "noHeadOrBodySplicing": true
+      },
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../shiqian-classic-v1/shiqian-front.png",
+          "sha256": "8fe487182ccb338749d65ddca4e21168e8a152e859520d8a1778d9faa6509dcf",
+          "exactApprovedNeutral": true,
+          "nativeMasterSource": "front-seed.png"
+        },
+        {
+          "column": 1,
+          "source": "front-raw-before-front-B-repose.png",
+          "prompt": "front-pose-reference-prompt.txt"
+        },
+        {
+          "column": 2,
+          "source": "front-B-repose-single-raw.png",
+          "normalizedSource": "front-B-repose-normalized.png",
+          "prompt": "front-B-repose-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-e3a1ddd7-b53b-464b-b686-10cd24a3636a.png",
+          "normalization": {
+            "method": "one uniform full-body native resolution calibration, nearest neighbour",
+            "scale": 0.578408195429472,
+            "sourceBounds": {
+              "left": 308,
+              "top": 96,
+              "width": 525,
+              "height": 1269
+            },
+            "targetBounds": {
+              "left": 178,
+              "top": 36,
+              "width": 304,
+              "height": 734
+            },
+            "originalFrameBounds": {
+              "left": 1348,
+              "top": 36,
+              "width": 301,
+              "height": 734
+            }
+          }
+        }
+      ]
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-36176417-0016-4ec7-bd00-462646ceffcf.png",
+      "sha256": "62233ccced169c18f3de216186525d4d16c9cefae84af9d21aeeb9fc8bd5d58a",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../shiqian-classic-v1/shiqian-back.png",
+          "sha256": "66fb152a7488e3523d932a88c97a32a570ef9c26b49977e960cfb30fb1915b09",
+          "exactApprovedNeutral": true,
+          "nativeMasterSource": "back-seed.png"
+        },
+        {
+          "column": 1,
+          "source": "back-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-36176417-0016-4ec7-bd00-462646ceffcf.png",
+          "prompt": "back-prompt.txt"
+        },
+        {
+          "column": 2,
+          "source": "back-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-36176417-0016-4ec7-bd00-462646ceffcf.png",
+          "prompt": "back-prompt.txt"
+        }
+      ]
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "sha256": "e92a56fe5e0571db3ee1688783f47dae57f31293334dc15d0eda90e79ff65820",
+      "prompt": "right-A-head-wrap-prompt.txt",
+      "singleFrameCorrection": {
+        "slot": 1,
+        "source": "right-A-head-wrap-single-raw.png",
+        "prompt": "right-A-head-wrap-prompt.txt",
+        "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-6e6f9dbb-278c-45f8-8e64-b89b1b948ea5.png",
+        "sha256": "3e9054550d47bfab7ab42afd7167e46739b5aca105ca63463c86174ada6ec5cb",
+        "normalizedSource": "right-A-head-wrap-normalized.png",
+        "normalization": {
+          "method": "one uniform full-body native resolution calibration, nearest neighbour",
+          "scale": 0.5898778359511344,
+          "sourceBounds": {
+            "left": 310,
+            "top": 65,
+            "width": 718,
+            "height": 1146
+          },
+          "targetBounds": {
+            "left": 135,
+            "top": 43,
+            "width": 424,
+            "height": 676
+          },
+          "originalFrameBounds": {
+            "left": 833,
+            "top": 43,
+            "width": 415,
+            "height": 676
+          }
+        },
+        "priorStrip": "right-raw-before-right-A-head-wrap.png",
+        "priorPrompt": "right-A-pose-first-prompt.txt",
+        "unchangedOtherFramesByteExact": true,
+        "noHeadOrBodySplicing": true
+      },
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "right-raw-before-right-A-head-wrap.png",
+          "prompt": "right-A-pose-first-prompt.txt"
+        },
+        {
+          "column": 1,
+          "source": "right-A-head-wrap-single-raw.png",
+          "normalizedSource": "right-A-head-wrap-normalized.png",
+          "prompt": "right-A-head-wrap-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-6e6f9dbb-278c-45f8-8e64-b89b1b948ea5.png",
+          "normalization": {
+            "method": "one uniform full-body native resolution calibration, nearest neighbour",
+            "scale": 0.5898778359511344,
+            "sourceBounds": {
+              "left": 310,
+              "top": 65,
+              "width": 718,
+              "height": 1146
+            },
+            "targetBounds": {
+              "left": 135,
+              "top": 43,
+              "width": 424,
+              "height": 676
+            },
+            "originalFrameBounds": {
+              "left": 833,
+              "top": 43,
+              "width": 415,
+              "height": 676
+            }
+          }
+        },
+        {
+          "column": 2,
+          "source": "right-raw-before-right-A-head-wrap.png",
+          "prompt": "right-A-pose-first-prompt.txt"
+        }
+      ]
+    }
+  },
+  "archive": [
+    {
+      "raw": "front-raw-before-pose-reference.png",
+      "prompt": "front-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-bc1e4327-12c7-418b-9f70-0a4f88426cca.png",
+      "sha256": "61c1055c3ea2f3bb1ab437f864a456360d0efd95d525dd02ba59cfdce70bda58"
+    },
+    {
+      "raw": "front-raw-before-front-B-repose.png",
+      "prompt": "front-pose-reference-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-b01836e4-de25-4d26-b84c-1e32c594cebd.png",
+      "sha256": "46e14ce0e1616e66ae975acf444649302afe3ed01a8e11f8baf6861614e38653"
+    },
+    {
+      "raw": "right-raw-before-right-A-pose-first.png",
+      "prompt": "right-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-c5f75f48-672e-405b-8b64-6af763677558.png",
+      "sha256": "b52aba043df62acaceba272cc1ac34e7743d5cff48fbfba446cb3981b014c6c0"
+    },
+    {
+      "raw": "right-raw-before-right-A-head-wrap.png",
+      "sha256": "dc0fc36b431345b54fc68f3924346cba33c61c63b42c4eb9b689a78afc7843a6",
+      "prompt": "right-A-pose-first-prompt.txt",
+      "singleFrameCorrection": {
+        "slot": 1,
+        "source": "right-A-pose-first-single-raw.png",
+        "prompt": "right-A-pose-first-prompt.txt",
+        "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-5d192dd6-9242-4969-9dc2-b98663d91023.png",
+        "sha256": "8b81edee4ed31f6000bba6e86ed5fcf4657cd967397e5c5fee87682d77c95d0e",
+        "normalizedSource": "right-A-pose-first-normalized.png",
+        "normalization": {
+          "method": "one uniform full-body native resolution calibration, nearest neighbour",
+          "scale": 0.5909090909090909,
+          "sourceBounds": {
+            "left": 305,
+            "top": 73,
+            "width": 703,
+            "height": 1144
+          },
+          "targetBounds": {
+            "left": 139,
+            "top": 43,
+            "width": 415,
+            "height": 676
+          },
+          "originalFrameBounds": {
+            "left": 811,
+            "top": 43,
+            "width": 397,
+            "height": 676
+          }
+        },
+        "priorStrip": "right-raw-before-right-A-pose-first.png",
+        "priorPrompt": "right-prompt.txt",
+        "unchangedOtherFramesByteExact": true,
+        "noHeadOrBodySplicing": true
+      },
+      "generatedOutputPath": null
+    }
+  ],
+  "neutralPolicy": "Exact approved front/left/back PNGs, separately authored right; no colour transforms or head splices."
+}

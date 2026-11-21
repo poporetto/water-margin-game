@@ -1,0 +1,32 @@
+{
+  "character": "npc-dutyA",
+  "name": "Duty Officer",
+  "status": "superseded-by-successful-generation",
+  "method": "built-in imagegen",
+  "selectedPrompt": "prompt-v1.txt",
+  "portraitReference": "assets/portraits/dutyA-expressions.png",
+  "descriptionSource": "js/data/story/ch01_ninedragons.js",
+  "scaleReference": "assets/sprites/songjiang.png front neutral; /private/tmp/songjiang-neutral-actual.png reference extraction",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "plannedFrame": [
+    192,
+    256
+  ],
+  "plannedTargetHeight": 216,
+  "generationAttempted": true,
+  "blocker": {
+    "type": "usage_limit_reached",
+    "httpStatus": 429,
+    "resetAtUnix": 1794613358,
+    "reportedResetSeconds": 76341
+  },
+  "note": "No native artwork generated. Prompt prepared for continuation; not review-ready, approved or installed.",
+  "latestAttempt": {
+    "character": "npc-dutyA",
+    "status": "failed-before-native-output",
+    "error": "usage_limit_reached",
+    "resetAtUnix": 1794613358,
+    "reportedResetSeconds": 76341
+  },
+  "resolvedBy": "generation.json"
+}

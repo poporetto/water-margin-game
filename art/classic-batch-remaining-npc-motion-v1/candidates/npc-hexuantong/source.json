@@ -1,0 +1,42 @@
+{
+  "character": "npc-hexuantong",
+  "standingPrefix": "hexuantong",
+  "approved": "../../../npc-hexuantong-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-hexuantong-classic-v1/hexuantong-original.png",
+      "bounds": {
+        "left": 148,
+        "top": 109,
+        "width": 331,
+        "height": 829
+      }
+    },
+    "left": {
+      "source": "../../../npc-hexuantong-classic-v1/hexuantong-original.png",
+      "bounds": {
+        "left": 651,
+        "top": 108,
+        "width": 218,
+        "height": 830
+      }
+    },
+    "back": {
+      "source": "../../../npc-hexuantong-classic-v1/hexuantong-original.png",
+      "bounds": {
+        "left": 1054,
+        "top": 108,
+        "width": 323,
+        "height": 830
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "10daf1c5d6d622ec78e8cac3d22635b58891e03e1ae9049ca4a5f0cc36c9b351",
+    "left": "a68f73e8db0b9dca03b14ac17b6e8612b187a65013c58687efa0442b2aa82a00",
+    "back": "d1f2fdc099bb601b425236befdbf76e9a2ce24e760dc355b14fc75535b1688ba"
+  },
+  "standingSheetSHA256": "619756d3415e93e1a7b16015565eefa3fef641e142c9e0a13bee0b205211c476",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

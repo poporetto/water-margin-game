@@ -1,0 +1,33 @@
+{
+  "character": "andaoquan",
+  "approved": "../andaoquan-classic-v1",
+  "native": {
+    "front": {
+      "source": "../andaoquan-classic-v1/andaoquan-original.png",
+      "bounds": {
+        "left": 303,
+        "top": 98,
+        "width": 313,
+        "height": 718
+      }
+    },
+    "left": {
+      "source": "../andaoquan-classic-v1/andaoquan-original.png",
+      "bounds": {
+        "left": 779,
+        "top": 98,
+        "width": 225,
+        "height": 718
+      }
+    },
+    "back": {
+      "source": "../andaoquan-classic-v1/andaoquan-original.png",
+      "bounds": {
+        "left": 1157,
+        "top": 98,
+        "width": 310,
+        "height": 718
+      }
+    }
+  }
+}

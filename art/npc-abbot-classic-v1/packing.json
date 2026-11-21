@@ -1,0 +1,43 @@
+{
+  "scale": 0.28125,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "npc-abbot",
+      "source": "npc-abbot-original.png",
+      "bounds": [
+        {
+          "left": 291,
+          "top": 68,
+          "width": 304,
+          "height": 768
+        },
+        {
+          "left": 787,
+          "top": 68,
+          "width": 225,
+          "height": 768
+        },
+        {
+          "left": 1175,
+          "top": 68,
+          "width": 300,
+          "height": 768
+        }
+      ],
+      "sourceSize": [
+        1774,
+        887
+      ]
+    }
+  ]
+}

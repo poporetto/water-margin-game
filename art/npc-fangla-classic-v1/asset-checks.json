@@ -1,0 +1,55 @@
+{
+  "id": "npc-fangla",
+  "name": "Fang La",
+  "nativeSource": "fangla-original.png",
+  "nativeSha256": "27541ba931c030e2cc0b16960d86948f30c7deb75a7d6850d7753c443706d3dd",
+  "promptSha256": "1c5d0c4368dc33f596817b34c4f1232bb579ef66612acc0e0bbfe7ebcbb1a492",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "fangla-front.png",
+      "sha256": "99b2ab2c9d32605c0b2d2597ccd00697dd76e8944a4dcaab80f3bdd90f23f013",
+      "bounds": [
+        51,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 12817
+    },
+    {
+      "facing": "left",
+      "file": "fangla-left.png",
+      "sha256": "25841ab1d8e5765a5d9af43e9bc781ba8a5fc871aeaf38e0678622559f160433",
+      "bounds": [
+        65,
+        39,
+        125,
+        254
+      ],
+      "visiblePixels": 10068
+    },
+    {
+      "facing": "back",
+      "file": "fangla-back.png",
+      "sha256": "16fa2905d74fd45f1981417f2683dcb2fa5a3def70d52946a563ec4bc22dd781",
+      "bounds": [
+        51,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 12782
+    }
+  ],
+  "sheetSha256": "9e9945887213b260657151e8fd273edb6b5c5f495ae96e72f13761cd6f5df1dd",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "authorization": "User authorized colour-only correction for entire next20 walking batch, 2026-10-26",
+  "method": "continuous material-specific RGB gains; no palette or premultiplication",
+  "sourceMaster": "Native sources and walking-master retain pre-colour source tuples",
+  "frames": [
+    {
+      "file": "front-1.png",
+      "before": "pre-colour/front-1.png",
+      "beforeSha256": "97c131b98561b3bef027d27f1449f134c44ef3d0282800c3c2264377e30b3ab4",
+      "afterSha256": "354f389aba9cf2def20b1271597c3367c3ea62500d7f753e303ae6e543405847",
+      "beforeSource": "front-raw.png",
+      "changedPixels": 2910,
+      "transform": {
+        "material": "blue and low-chroma silver",
+        "blueFactors": [
+          1,
+          0.95,
+          0.9
+        ],
+        "silverFactors": [
+          0.915,
+          0.89,
+          0.88
+        ],
+        "roiY": [
+          95,
+          210
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "nearBlackMaxPreserved": 50,
+        "geometryUnchanged": true
+      }
+    },
+    {
+      "file": "front-2.png",
+      "before": "pre-colour/front-2.png",
+      "beforeSha256": "4d9f0c3afe983da5b68db8748b737ef7db7e32aa5bfcc4f669159caabb41efb9",
+      "afterSha256": "914e502e8c34fc6872fdd96c2e865c71c7201ed4a15c88e38a828893d0f3b93d",
+      "beforeSource": "front-phase-raw.png",
+      "changedPixels": 2844,
+      "transform": {
+        "material": "blue and low-chroma silver",
+        "blueFactors": [
+          1,
+          0.95,
+          0.91
+        ],
+        "silverFactors": [
+          0.89,
+          0.87,
+          0.85
+        ],
+        "roiY": [
+          95,
+          210
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "nearBlackMaxPreserved": 50,
+        "geometryUnchanged": true
+      }
+    },
+    {
+      "file": "left-1.png",
+      "before": "pre-colour/left-1.png",
+      "beforeSha256": "355749460191f7adf9d22be10b73fc9be9218612712eed07cc1fcff3f02df5b4",
+      "afterSha256": "2d81d3f0e97be1fd4c6a89f608542e488cdfdae3c02481f5ba9f25eef4bdba20",
+      "beforeSource": "left-raw.png",
+      "changedPixels": 3004,
+      "transform": {
+        "material": "blue and low-chroma silver",
+        "blueFactors": [
+          1,
+          0.77,
+          0.77
+        ],
+        "silverFactors": [
+          0.92,
+          0.9,
+          0.88
+        ],
+        "roiY": [
+          95,
+          210
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "nearBlackMaxPreserved": 50,
+        "geometryUnchanged": true
+      }
+    },
+    {
+      "file": "left-2.png",
+      "before": "pre-colour/left-2.png",
+      "beforeSha256": "9ba0855d31c2eab245cd28b3e11efdac348d55ba2d0ce39d743186b9ec6c060f",
+      "afterSha256": "cdaca9e6edcac02387b7ae2e79f1bb7c5fa2045d741a99e8062efd243d59e92a",
+      "beforeSource": "left-raw.png",
+      "changedPixels": 2895,
+      "transform": {
+        "material": "blue and low-chroma silver",
+        "blueFactors": [
+          1,
+          0.79,
+          0.78
+        ],
+        "silverFactors": [
+          0.96,
+          0.93,
+          0.91
+        ],
+        "roiY": [
+          95,
+          210
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "nearBlackMaxPreserved": 50,
+        "geometryUnchanged": true
+      }
+    },
+    {
+      "file": "back-1.png",
+      "before": "pre-colour/back-1.png",
+      "beforeSha256": "ea858caed75c8cfa29c76e6fa6ecd13b2699036945ea88d94e3c36b907660361",
+      "afterSha256": "6773ee41d153bc795e126dbc093d9c905a038c78297c5baf15c60937751b60b1",
+      "beforeSource": "back-raw.png",
+      "changedPixels": 3136,
+      "transform": {
+        "material": "blue and low-chroma silver",
+        "blueFactors": [
+          1,
+          0.93,
+          0.94
+        ],
+        "silverFactors": [
+          0.98,
+          0.95,
+          0.95
+        ],
+        "roiY": [
+          95,
+          210
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "nearBlackMaxPreserved": 50,
+        "geometryUnchanged": true
+      }
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour/back-2.png",
+      "beforeSha256": "0a5f715d319339027124be544967bc42839c42bb12050ebfa57584a7e571a04b",
+      "afterSha256": "20d7394fc33ad8dedf4b33cd23d797ec30ce25384bbb2b3209fc45d7e8b5da7a",
+      "beforeSource": "back-raw.png",
+      "changedPixels": 3240,
+      "transform": {
+        "material": "blue and low-chroma silver",
+        "blueFactors": [
+          1,
+          0.94,
+          0.94
+        ],
+        "silverFactors": [
+          0.985,
+          0.96,
+          0.95
+        ],
+        "roiY": [
+          95,
+          210
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "nearBlackMaxPreserved": 50,
+        "geometryUnchanged": true
+      }
+    }
+  ]
+}

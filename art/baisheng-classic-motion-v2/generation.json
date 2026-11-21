@@ -1,0 +1,14 @@
+{
+  "character": "baisheng",
+  "method": "built-in image_gen whole front strip head correction",
+  "previous": "../baisheng-classic-motion-v1/generation.json",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a158a8-0bab-75d1-a8d6-f3488a581a16/exec-80a15f84-547c-4735-a12d-333f9ca7f33a.png",
+  "prompt": "front-canvas-head-prompt.txt",
+  "input": [
+    "front-original-neutral-edit-canvas.png"
+  ],
+  "changes": "front stride heads; original neutral and all other direction frames retained exact",
+  "status": "review-ready",
+  "sha256": "14defd583983152e58e6a3eb2b9061faff499e5a3501383fa7277305b4a2bc7d",
+  "visualReview": "Packed fronts checked against original neutral: head width and frontal orientation, material tone and existing opposing limb phases."
+}

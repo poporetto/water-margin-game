@@ -1,0 +1,44 @@
+{
+  "character": "npc-escortzhang",
+  "standingPrefix": "escortzhang",
+  "approved": "../../../npc-escortzhang-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-escortzhang-classic-v1/escortzhang-original.png",
+      "bounds": {
+        "left": 131,
+        "top": 103,
+        "width": 343,
+        "height": 890
+      }
+    },
+    "left": {
+      "source": "../../../npc-escortzhang-classic-v1/escortzhang-original.png",
+      "bounds": {
+        "left": 582,
+        "top": 103,
+        "width": 271,
+        "height": 890
+      }
+    },
+    "back": {
+      "source": "../../../npc-escortzhang-classic-v1/escortzhang-original.png",
+      "bounds": {
+        "left": 972,
+        "top": 103,
+        "width": 345,
+        "height": 890
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "ee86720b2ecb2b505dfc521d221c57d36484c9b1bf4850c2911c6ca3720fafc7",
+    "left": "755bc78b1ce884fe6107342c3f91320ada527876ae4f23e847c46ac4b96d6067",
+    "back": "e4878bced3357e636d0c5876f8a8ad337bbf14581e3ba09d16c6935ce2403caa"
+  },
+  "standingSheetSHA256": "76d4abcfbc74c58acc3b87250834f534cb4c44148e07d274a642079269218f27",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-repair-original.png"
+  }
+}

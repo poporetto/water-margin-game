@@ -1,0 +1,55 @@
+{
+  "id": "npc-zhoujin",
+  "name": "Zhou Jin",
+  "nativeSource": "zhoujin-original.png",
+  "nativeSha256": "24b5b5d84e1bebda679e551e887aafe9d1555c614255c3d7c3fdd93e9d68ae38",
+  "promptSha256": "d17a255a9e21d32a8982fab27b56168117e5721b25dc4ca478e93133f76ce47e",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "zhoujin-front.png",
+      "sha256": "157504246c572dc77d4fce0180174f95484a7c08021e949abf4b1cf699b5abd5",
+      "bounds": [
+        53,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 13214
+    },
+    {
+      "facing": "left",
+      "file": "zhoujin-left.png",
+      "sha256": "5d930ff277a6189d8fb770a3723a3628e0892e52e3a7dc7d55ed8e173f1e62ff",
+      "bounds": [
+        59,
+        39,
+        131,
+        254
+      ],
+      "visiblePixels": 11767
+    },
+    {
+      "facing": "back",
+      "file": "zhoujin-back.png",
+      "sha256": "5719f85e544e9dd4ae416aaee2187b4bd08882efb7b3e1c66a78e7a54a3e1a1c",
+      "bounds": [
+        53,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 13017
+    }
+  ],
+  "sheetSha256": "bbaadc90a3d2e1cc3183c5efe444b24f7963016ed2bcabfd78b467c70d782c8f",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

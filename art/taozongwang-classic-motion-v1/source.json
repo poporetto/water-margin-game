@@ -1,0 +1,33 @@
+{
+  "character": "taozongwang",
+  "approved": "../taozongwang-classic-v1",
+  "native": {
+    "front": {
+      "source": "../taozongwang-classic-v1/taozongwang-original.png",
+      "bounds": {
+        "left": 294,
+        "top": 85,
+        "width": 321,
+        "height": 735
+      }
+    },
+    "left": {
+      "source": "../taozongwang-classic-v1/taozongwang-original.png",
+      "bounds": {
+        "left": 781,
+        "top": 85,
+        "width": 223,
+        "height": 735
+      }
+    },
+    "back": {
+      "source": "../taozongwang-classic-v1/taozongwang-original.png",
+      "bounds": {
+        "left": 1158,
+        "top": 87,
+        "width": 319,
+        "height": 733
+      }
+    }
+  }
+}

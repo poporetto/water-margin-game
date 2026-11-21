@@ -1,0 +1,24 @@
+{
+  "character": "npc-luqian",
+  "name": "Lu Qian",
+  "method": "built-in imagegen whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "promptSha256": "92b2e8fdf6b95e768022245d1bb2a1eb4b08086d9ed5d238583a63d656c29fc4",
+  "nativeSource": "luqian-original.png",
+  "nativeSha256": "81e9118d9ccca27de73a898d7d1afccb18d35330fb94e0abeecf19ee9cbb6386",
+  "portraitReference": "assets/portraits/luqian-expressions.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral",
+  "targetHeight": 216,
+  "frame": [
+    192,
+    256
+  ],
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "status": "packed-review-ready; root visual/source/game checks passed",
+  "review": "Standing candidate only; no walking or production installation."
+}

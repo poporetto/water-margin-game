@@ -1,0 +1,55 @@
+{
+  "id": "npc-tavernkeep",
+  "name": "Tavern Keeper",
+  "nativeSource": "tavernkeep-original.png",
+  "nativeSha256": "48e8c1e61396be3b9da5438e4719faf4c3fa4dcf60ce969d51107948d645dbdb",
+  "promptSha256": "bb8fbb413cdd33fa8bd52d941a208c29df68c50298f4d2b3381cb6f0ac7f4dc8",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "tavernkeep-front.png",
+      "sha256": "e3d4bef4b5bc25fab5aeb9a6bbab27a72abd863aea9a1318560d31f3a45dc525",
+      "bounds": [
+        49,
+        39,
+        142,
+        254
+      ],
+      "visiblePixels": 13130
+    },
+    {
+      "facing": "left",
+      "file": "tavernkeep-left.png",
+      "sha256": "6e474910f7e8f131d3d83e0bf66878d719482f7d27a8f901e474cdda66f6bce3",
+      "bounds": [
+        65,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 9778
+    },
+    {
+      "facing": "back",
+      "file": "tavernkeep-back.png",
+      "sha256": "7821807a6eb4c4ab5d629c19effe43ebb37f6f7a3f20e3c70346af1c25f8c620",
+      "bounds": [
+        49,
+        39,
+        141,
+        254
+      ],
+      "visiblePixels": 12983
+    }
+  ],
+  "sheetSha256": "56ed1dd273e6ddb4081e169d0e1781916b20b8e61a413102adcf7f722d2d2d10",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

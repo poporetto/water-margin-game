@@ -1,0 +1,55 @@
+{
+  "id": "npc-tigerhunter",
+  "name": "Hunter in a Tiger Skin",
+  "nativeSource": "tigerhunter-original.png",
+  "nativeSha256": "c04b1a8440bbec40856ef1e207afef64a2e78f10c1425bc10254852d856c44b1",
+  "promptSha256": "a73778cc6268778d2c6042b8407cfe31dd78ce92e7b22ef2ba3b7c3e46728c8f",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "tigerhunter-front.png",
+      "sha256": "e91d4b1cd9a5118724492db41ecafaeeae08d2e3222a27a9257a0047a5128b4e",
+      "bounds": [
+        49,
+        39,
+        142,
+        254
+      ],
+      "visiblePixels": 13713
+    },
+    {
+      "facing": "left",
+      "file": "tigerhunter-left.png",
+      "sha256": "c3280d24ff4013dd7d330454733a84982c3972cd4b87d3cadd05113a03dcf7c2",
+      "bounds": [
+        56,
+        40,
+        135,
+        254
+      ],
+      "visiblePixels": 11483
+    },
+    {
+      "facing": "back",
+      "file": "tigerhunter-back.png",
+      "sha256": "8ac3bf3a74d96c33834e5bc9bd9083e08e662f038a71e2581d6108a59eac23da",
+      "bounds": [
+        49,
+        40,
+        142,
+        254
+      ],
+      "visiblePixels": 13741
+    }
+  ],
+  "sheetSha256": "d458fee5c4857070b47d2c73e5e81083738209199746d317268fed28e811be51",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

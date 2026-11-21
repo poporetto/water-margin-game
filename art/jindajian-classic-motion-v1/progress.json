@@ -1,0 +1,25 @@
+{
+  "character": "jindajian",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "packed-reviewed",
+      "source": "front-raw.png"
+    },
+    "left": {
+      "status": "packed-reviewed",
+      "source": "left-raw.png"
+    },
+    "right": {
+      "status": "packed-reviewed",
+      "source": "right-raw.png"
+    },
+    "back": {
+      "status": "packed-reviewed",
+      "source": "back-raw.png"
+    }
+  },
+  "colourOnlyAuthorization": true,
+  "validation": "validation.json",
+  "review": "Strict front/side/rear adult proportions; distinct front and side arms/boots. Rear B corrected both opposite arm and right sole after interim leg regression; brown apron and ochre costume retained."
+}

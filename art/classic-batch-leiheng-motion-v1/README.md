@@ -1,0 +1,13 @@
+# Lei Heng batch · Walking reviews
+
+All ten four-direction walking reviews are complete: Lei Heng, Chai Jin, Zhang Shun, Li Jun, Shi Xiu, Yang Xiong, Shi Qian, Hu Sanniang, Qin Ming and Guan Sheng. A Sol medium worker created the character assets; the parent reviewed the final atlases and integrated the shared game-background preview.
+
+[Open the game preview](in-game.html). Select the batch, an individual character for standing-versus-walking comparison, or all created sprite sets. These ten characters support front, left, right and back walking with the 0–1–0–2 cycle; the next 20 are standing-design reviews.
+
+Lei Heng and Qin Ming use motion-v2, both with their smaller-head Classic standing-v2 references. Chai Jin retains motion-v1. Zhang Shun, Li Jun, Shi Xiu, Yang Xiong, Shi Qian, Hu Sanniang and Guan Sheng use colour-corrected motion-v2 with their Classic v1 standing references. [Compare the head proportions](head-proportions.html). Exact approved front/left/back neutral hashes are frozen in `batch.json`. Shi Qian retains his intentionally shorter stature; Yang Xiong retains his anatomical-left tattoo. These are review assets; production installation is separate.
+
+Final corrections include opposite arm/leg phases, front head width and expression consistency, Qin Ming cape width to retain body scale, and Shi Qian's original diagonal strap and leg-wrap colours. Natural head bob, cloth and plume movement are retained. Creative corrections use imagegen whole-frame edits with saved native outputs and prompts; no head/body splicing. Later user-authorized colour-only corrections match seven front/back cycles to their exact neutral; Qin Ming motion-v2 fixes plume-induced horizontal jitter and his right cape. [Before/after refinements](../classic-batch-leiheng-refinement-v2/compare.html).
+
+Validation: all ten asset validators pass lossless packing, distinct frames, no clipping and exact neutral checks. Parent visual review covers every packed direction in `parent-visual-review.json` and the four `motion-contact-*.png` sheets. `motion-batch-browser-checks.json` records all ten previews, four directions, animation frame cycling, stationary comparison references and working detail pages. Browser JavaScript errors: none. The mixed all-created view includes the new standing-only designs; the ten-character walking batch retains all four directions.
+
+Run `python3 art/classic-batch-leiheng-motion-v1/integrate.py` from the repository root to rebuild the integration; it requires both worker review-ready and parent packed-review-passed status for all ten sets. `--ready-only` remains available for future partial review work.

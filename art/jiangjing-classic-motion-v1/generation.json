@@ -1,0 +1,43 @@
+{
+  "character": "jiangjing",
+  "method": "built-in imagegen full-direction native strips; direct nearest RGBA pack, no splicing or palette reduction",
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-B-opposite-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-09ed5ff9-78c6-400b-8596-841dd8a8f66f.png",
+      "sha256": "45c54a99e53f9e26f50ec5420220f29a2da879a61cd35764be69afd0125aa5f7"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-prompt-v2.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-4fb1f727-a302-45af-80fa-0fa86e59ffd8.png",
+      "sha256": "a5d48d0f46805333d69e97b4d5dabb6272dda6217b32ee790266ea74ca830af3"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-neutral-facing-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-123d49c0-c962-4aff-8625-a725bab4d4a9.png",
+      "sha256": "c14a139046c2cb39062b8a9f34fff17f405c46b63964088e211694a208cb2cef"
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-prompt-v2.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-378daff3-8a01-41c5-affb-41fc840c17d1.png",
+      "sha256": "45ec9fd9be582f8c29cb31a76fae1e6f4a4f4a7765781a726f5fb6b0bc73404c"
+    }
+  },
+  "initial": {
+    "front": {
+      "raw": "front-raw-initial.png",
+      "prompt": "front-prompt-v2.txt"
+    },
+    "right": {
+      "raw": "right-raw-initial.png",
+      "prompt": "right-prompt-v2.txt"
+    }
+  },
+  "approvedStanding": "../jiangjing-classic-v1",
+  "exactNeutrals": "neutral-hashes.json",
+  "frameSampling": "frames.json"
+}

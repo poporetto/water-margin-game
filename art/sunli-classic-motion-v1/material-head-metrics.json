@@ -1,0 +1,275 @@
+{
+  "method": "Equal packed-size fixed material ROIs; olive chroma excludes bronze/skin/ivory, alpha>240. Compare values with native visual review.",
+  "front": [
+    {
+      "file": "front-0.png",
+      "capeRegion": [
+        60,
+        76,
+        135,
+        103
+      ],
+      "pixels": 511,
+      "medianRGB": [
+        70,
+        70,
+        47
+      ],
+      "warmFaceRegion": {
+        "l": 67,
+        "r": 122,
+        "t": 30,
+        "b": 75
+      },
+      "warmFaceWidth": 56
+    },
+    {
+      "file": "front-1.png",
+      "capeRegion": [
+        60,
+        76,
+        135,
+        103
+      ],
+      "pixels": 525,
+      "medianRGB": [
+        73,
+        70,
+        47
+      ],
+      "warmFaceRegion": {
+        "l": 66,
+        "r": 123,
+        "t": 30,
+        "b": 73
+      },
+      "warmFaceWidth": 58
+    },
+    {
+      "file": "front-2.png",
+      "capeRegion": [
+        60,
+        76,
+        135,
+        103
+      ],
+      "pixels": 529,
+      "medianRGB": [
+        71,
+        71,
+        47
+      ],
+      "warmFaceRegion": {
+        "l": 66,
+        "r": 124,
+        "t": 30,
+        "b": 75
+      },
+      "warmFaceWidth": 59
+    }
+  ],
+  "left": [
+    {
+      "file": "left-0.png",
+      "capeRegion": [
+        104,
+        120,
+        148,
+        220
+      ],
+      "pixels": 493,
+      "medianRGB": [
+        72,
+        72,
+        47
+      ],
+      "warmFaceRegion": {
+        "l": 58,
+        "r": 111,
+        "t": 30,
+        "b": 75
+      },
+      "warmFaceWidth": 54
+    },
+    {
+      "file": "left-1.png",
+      "capeRegion": [
+        104,
+        120,
+        148,
+        220
+      ],
+      "pixels": 467,
+      "medianRGB": [
+        70,
+        70,
+        43
+      ],
+      "warmFaceRegion": {
+        "l": 57,
+        "r": 115,
+        "t": 30,
+        "b": 75
+      },
+      "warmFaceWidth": 59
+    },
+    {
+      "file": "left-2.png",
+      "capeRegion": [
+        104,
+        120,
+        148,
+        220
+      ],
+      "pixels": 559,
+      "medianRGB": [
+        77,
+        74,
+        46
+      ],
+      "warmFaceRegion": {
+        "l": 57,
+        "r": 113,
+        "t": 30,
+        "b": 75
+      },
+      "warmFaceWidth": 57
+    }
+  ],
+  "right": [
+    {
+      "file": "right-0.png",
+      "capeRegion": [
+        38,
+        120,
+        89,
+        220
+      ],
+      "pixels": 683,
+      "medianRGB": [
+        74,
+        73,
+        49
+      ],
+      "warmFaceRegion": {
+        "l": 82,
+        "r": 136,
+        "t": 30,
+        "b": 75
+      },
+      "warmFaceWidth": 55
+    },
+    {
+      "file": "right-1.png",
+      "capeRegion": [
+        38,
+        120,
+        89,
+        220
+      ],
+      "pixels": 417,
+      "medianRGB": [
+        71,
+        70,
+        46
+      ],
+      "warmFaceRegion": {
+        "l": 83,
+        "r": 137,
+        "t": 30,
+        "b": 75
+      },
+      "warmFaceWidth": 55
+    },
+    {
+      "file": "right-2.png",
+      "capeRegion": [
+        38,
+        120,
+        89,
+        220
+      ],
+      "pixels": 715,
+      "medianRGB": [
+        72,
+        72,
+        47
+      ],
+      "warmFaceRegion": {
+        "l": 83,
+        "r": 136,
+        "t": 30,
+        "b": 75
+      },
+      "warmFaceWidth": 54
+    }
+  ],
+  "back": [
+    {
+      "file": "back-0.png",
+      "capeRegion": [
+        65,
+        108,
+        127,
+        205
+      ],
+      "pixels": 4086,
+      "medianRGB": [
+        76,
+        75,
+        49
+      ],
+      "warmFaceRegion": {
+        "l": 68,
+        "r": 121,
+        "t": 31,
+        "b": 75
+      },
+      "warmFaceWidth": 54
+    },
+    {
+      "file": "back-1.png",
+      "capeRegion": [
+        65,
+        108,
+        127,
+        205
+      ],
+      "pixels": 4561,
+      "medianRGB": [
+        76,
+        75,
+        49
+      ],
+      "warmFaceRegion": {
+        "l": 62,
+        "r": 120,
+        "t": 30,
+        "b": 74
+      },
+      "warmFaceWidth": 59
+    },
+    {
+      "file": "back-2.png",
+      "capeRegion": [
+        65,
+        108,
+        127,
+        205
+      ],
+      "pixels": 4753,
+      "medianRGB": [
+        76,
+        75,
+        49
+      ],
+      "warmFaceRegion": {
+        "l": 67,
+        "r": 125,
+        "t": 33,
+        "b": 75
+      },
+      "warmFaceWidth": 59
+    }
+  ]
+}

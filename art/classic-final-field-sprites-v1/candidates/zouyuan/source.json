@@ -1,0 +1,44 @@
+{
+  "character": "zouyuan",
+  "standingPrefix": "zouyuan",
+  "approved": "../../../zouyuan-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../zouyuan-classic-v1/zouyuan-original.png",
+      "bounds": {
+        "left": 302,
+        "top": 75,
+        "width": 296,
+        "height": 746
+      }
+    },
+    "left": {
+      "source": "../../../zouyuan-classic-v1/zouyuan-original.png",
+      "bounds": {
+        "left": 772,
+        "top": 72,
+        "width": 230,
+        "height": 749
+      }
+    },
+    "back": {
+      "source": "../../../zouyuan-classic-v1/zouyuan-original.png",
+      "bounds": {
+        "left": 1176,
+        "top": 75,
+        "width": 296,
+        "height": 744
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "36e44acafb8b1f1f2feb0a0ac2e737fd228bc953055d831923c281b371ddabdd",
+    "left": "32fa0a193b022a1c00da34a2122df045e368fe3a1aca8c6e45f095deca5fa182",
+    "back": "48f131b27373fda2256bb4504fe5c40ebc5a1d27c51888de7177a25c6e799fb6"
+  },
+  "standingSheetSHA256": "d5af7295f447df0e8e47a1e1fc4cba831aa0d292ed05d246c7202a10dfe0ef65",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-revision-v2-original.png"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "character": "qiongying",
+  "name": "Qiongying",
+  "method": "built-in imagegen native whole-strip edit",
+  "selectedPrompt": "prompt-v3.txt",
+  "inputs": [
+    "art/qiongying-classic-v2/qiongying-original.png",
+    "songjiang-installed-neutral-reference.png"
+  ],
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1ca51-4817-7441-b32d-2a165fdbae5c/exec-7e325e94-6c10-4506-b1e0-9d2107608c3f.png",
+  "nativeSource": "qiongying-original.png",
+  "nativeSha256": "9337ef74caeea3af1d17efb4cfac6c9430e372b16fa429c6ee128b864c605282",
+  "transparentBackground": true,
+  "status": "standing-review-candidate",
+  "referenceExtraction": {
+    "source": "assets/sprites/songjiang.png",
+    "bounds": {
+      "left": 0,
+      "top": 0,
+      "width": 192,
+      "height": 256
+    },
+    "method": "exact pixel crop, no resize"
+  }
+}

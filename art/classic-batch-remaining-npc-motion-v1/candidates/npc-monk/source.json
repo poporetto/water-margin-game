@@ -1,0 +1,42 @@
+{
+  "character": "npc-monk",
+  "standingPrefix": "monk",
+  "approved": "../../../npc-monk-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-monk-classic-v1/monk-original.png",
+      "bounds": {
+        "left": 126,
+        "top": 133,
+        "width": 350,
+        "height": 858
+      }
+    },
+    "left": {
+      "source": "../../../npc-monk-classic-v1/monk-original.png",
+      "bounds": {
+        "left": 596,
+        "top": 134,
+        "width": 230,
+        "height": 857
+      }
+    },
+    "back": {
+      "source": "../../../npc-monk-classic-v1/monk-original.png",
+      "bounds": {
+        "left": 952,
+        "top": 134,
+        "width": 343,
+        "height": 857
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "641549b356e454d45ee3b607ecf2c911b9714441b075b14ec9f6974f5fabdc44",
+    "left": "7aca2a6047679bf19631ddfadfba22ea43aacefd257ae290d0c6dbbbbf2db57c",
+    "back": "66c18738c6780baaa4e84f5c05bed81718519920e2ba1cd458dd93e2abd325b7"
+  },
+  "standingSheetSHA256": "2cd29e739eab8544c0d28c6c8d3f151635f7e5c15162418ba23454f1726f0f09",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

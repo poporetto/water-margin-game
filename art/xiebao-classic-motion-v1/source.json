@@ -1,0 +1,33 @@
+{
+  "character": "xiebao",
+  "approved": "../xiebao-classic-v1",
+  "native": {
+    "front": {
+      "source": "../xiebao-classic-v1/xiebao-original.png",
+      "bounds": {
+        "left": 299,
+        "top": 79,
+        "width": 312,
+        "height": 739
+      }
+    },
+    "left": {
+      "source": "../xiebao-classic-v1/xiebao-original.png",
+      "bounds": {
+        "left": 776,
+        "top": 79,
+        "width": 229,
+        "height": 744
+      }
+    },
+    "back": {
+      "source": "../xiebao-classic-v1/xiebao-original.png",
+      "bounds": {
+        "left": 1166,
+        "top": 79,
+        "width": 308,
+        "height": 739
+      }
+    }
+  }
+}

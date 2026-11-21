@@ -28,6 +28,15 @@ let firstLine = '';
 // --hints: when a scene ends and the story goes on somewhere else, does the player get told where?
 // --leftover: people a scene leaves standing on the map when it ends (the player can walk up to them)
 const LEFT = process.argv.includes('--leftover'); const leftLog = [];
+// --seams: how each scene that moves the story on opens and closes (its first and last lines, where it starts and ends,
+// who leads), to read the joins between scenes for jumps in place, time or company
+const SEAMS = process.argv.includes('--seams'); let lines = [], startMap = '';
+function seamOut() {
+  const cut = (l) => l.replace(/\s+/g, ' ').slice(0, 230);
+  const head = lines.slice(0, 2), tail = lines.slice(Math.max(2, lines.length - 3));
+  console.log('\n## ' + curEvent + ' [' + (curEv.trigger || 'talk') + '] ch' + WM.state.chapter + '  ' + startMap + ' -> ' + cur.map + '  lead=' + WM.state.leader + '  (' + lines.length + ' lines)');
+  head.forEach((l) => console.log('  > ' + cut(l))); if (lines.length > 5) console.log('  ...'); tail.forEach((l) => console.log('  < ' + cut(l)));
+}
 const HINTS = process.argv.includes('--hints'); const flowLog = []; let hinted = false, spoken = '';
 let curEvent = '(none)', curEv = null;
 function err(msg) { errors.push('[' + curEvent + '] ' + msg); }
@@ -184,12 +193,12 @@ function mkApi(ctx) {
     say(who, text) {
       checkSpeaker(who); gone(who, 'say'); if (!text) err('empty say');
       if (who == null && /^\(/.test(text || '')) hinted = true;
-      spoken += ' ' + (text || '');
+      spoken += ' ' + (text || ''); lines.push((who ? (typeof who === 'string' ? who.split(':')[0] : who.name || who.who || '?') : '-') + ': ' + (text || ''));
       if (who && typeof who === 'string') checkFacing(who.split(':')[0], text);
       if (who && typeof who === 'string' && !present(who) && !/^\((outside|off|offstage|from|voice|inside|behind|far|calling|shouting|letter)/i.test(text || '')) sceneWarn('"' + who.split(':')[0] + '" speaks but is not in the scene on ' + cur.map);
       return resolved;
     },
-    narrate(text) { if (!text) err('empty narrate'); if (!firstLine) firstLine = text; spoken += ' ' + (text || ''); return resolved; },
+    narrate(text) { if (!text) err('empty narrate'); if (!firstLine) firstLine = text; spoken += ' ' + (text || ''); lines.push('* ' + (text || '')); return resolved; },
     ask(who, text, options) { checkSpeaker(who); return Promise.resolve(0); },
     choose(options) { return Promise.resolve(0); },
     notice() { hinted = true; return resolved; }, wait() { return resolved; }, fadeOut() { return resolved; }, fadeIn() { return resolved; },
@@ -228,6 +237,7 @@ function mkApi(ctx) {
     jump(key) { if (!findActor(key)) err('jump: no actor "' + key + '"'); return resolved; },
     show(key) { if (!findActor(key)) err('show: no actor "' + key + '"'); if (temp[key]) temp[key].hidden = false; },
     beside(id) { if (WM.state.party.indexOf(id) < 0) err('beside: "' + id + '" is not in the party'); else if (!temp[id]) temp[id] = { x: cur.x - 1, y: cur.y, who: id, dir: cur.dir, idle: true }; },   // (out beside the leader, gone again when the scene ends: the scene can turn them by name)
+    throwAt(a, b) { if (!findActor(a)) err('throwAt: no actor "' + a + '"'); if (!findActor(b)) err('throwAt: no actor "' + b + '"'); return resolved; },
     splash(key) { if (!findActor(key)) err('splash: no actor "' + key + '"'); },
     hide(key) { if (!findActor(key)) err('hide: no actor "' + key + '"'); if (temp[key]) temp[key].hidden = true; if (key === 'player') cur.hidden = true; },
     refreshMap() {},
@@ -531,7 +541,7 @@ async function runEvent(ev) {
   freezeActors();
   const fn = ev.run || (ev.text ? async (s) => { (Array.isArray(ev.text) ? ev.text : [ev.text]).forEach((t) => s.say(ev.char || ev.npc || null, t)); } : null);
   if (!fn) return;
-  pendingWet = []; firstLine = ''; hinted = false; spoken = '';
+  pendingWet = []; firstLine = ''; hinted = false; spoken = ''; lines = []; startMap = cur.map;
   Object.keys(lastLine).forEach((k) => delete lastLine[k]);
   const api = mkApi({ ev });
   try { await fn(api); api._end(); } catch (e) { err('script threw: ' + (e && e.stack ? e.stack.split('\n').slice(0, 3).join(' | ') : e)); }
@@ -573,6 +583,7 @@ async function main() {
     const autos = (D.events[cur.map] || []).filter((e) => e.trigger === 'auto' && eventActive(e));
     if (autos.length) {
       await runEvent(autos[0]);
+      if (SEAMS && lines.length) seamOut();
       if (HINTS) flowLog.push({ ev: curEvent, endMap: cur.map, hinted: hinted, ch: WM.state.chapter, text: spoken });
       continue;
     }
@@ -625,6 +636,7 @@ async function main() {
       if (after !== before || S.has('ev:' + ev.map + ':' + ev.id) && ev.once) {
         if (after !== before) {
           progressed = true; lastProgress = curEvent;
+          if (SEAMS) seamOut();
           if (FLOW) console.log('  ' + curEvent + '  — ' + (firstLine || '').slice(0, 110));
           if (HINTS) flowLog.push({ ev: curEvent, endMap: cur.map, hinted: hinted, ch: WM.state.chapter, text: spoken });
           if (CPS) cps.push({ ev: ev.map + ':' + ev.id, trig: ev.trigger || 'talk', label: spoken.trim().replace(/\s+/g, ' ').slice(0, 80), snap: snap });

@@ -1,0 +1,42 @@
+{
+  "character": "npc-hejiu",
+  "standingPrefix": "hejiu",
+  "approved": "../../../npc-hejiu-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-hejiu-classic-v1/hejiu-original.png",
+      "bounds": {
+        "left": 107,
+        "top": 58,
+        "width": 362,
+        "height": 933
+      }
+    },
+    "left": {
+      "source": "../../../npc-hejiu-classic-v1/hejiu-original.png",
+      "bounds": {
+        "left": 638,
+        "top": 58,
+        "width": 267,
+        "height": 933
+      }
+    },
+    "back": {
+      "source": "../../../npc-hejiu-classic-v1/hejiu-original.png",
+      "bounds": {
+        "left": 1057,
+        "top": 58,
+        "width": 371,
+        "height": 933
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "85d06da86e8e54922407cc75a5ddb03121356998b9d809d77d37d7f5ab524573",
+    "left": "368ddefe6353aa2264855ed21e1336c58db3a415a740813319294250c36c7487",
+    "back": "ab9791c8a3bcb9cdf2a397e11221ed8257fedacedc27aec08ee8111411e9bcf9"
+  },
+  "standingSheetSHA256": "85a4aaf2a1bffbf795aa2056fd5c0514280346b8e108a25c913842dcfc6e8d90",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

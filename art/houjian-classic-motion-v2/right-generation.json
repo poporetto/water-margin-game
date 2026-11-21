@@ -1,0 +1,15 @@
+{
+  "tool": "image_gen__imagegen",
+  "selectedPrompt": "right-leg-prompt.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-589080e7-911d-4e83-94a7-ec64dc125ad3.png",
+  "nativeFile": "right-raw.png",
+  "nativeSha256": "eb7e88fb5732a9f06cb2f5e2f43a8d0e60580eddfd18cf7bc318e0fb928c327c",
+  "referenceRoles": {
+    "approvedNative": "../houjian-classic-v1/houjian-original.png",
+    "directionalCanvas": "right-edit.png",
+    "poseOnlyGuide": "../oupeng-classic-motion-v1/right-pose-guide.png"
+  },
+  "previousNative": "right-prior-raw.png",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-589080e7-911d-4e83-94a7-ec64dc125ad3.png",
+  "prompt": "right-leg-prompt.txt"
+}

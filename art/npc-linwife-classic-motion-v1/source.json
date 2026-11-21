@@ -1,0 +1,41 @@
+{
+  "character": "npc-linwife",
+  "standingPrefix": "linwife",
+  "approved": "../npc-linwife-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-linwife-classic-v1/linwife-original.png",
+      "bounds": {
+        "left": 113,
+        "top": 103,
+        "width": 352,
+        "height": 902
+      }
+    },
+    "left": {
+      "source": "../npc-linwife-classic-v1/linwife-original.png",
+      "bounds": {
+        "left": 588,
+        "top": 100,
+        "width": 255,
+        "height": 905
+      }
+    },
+    "back": {
+      "source": "../npc-linwife-classic-v1/linwife-original.png",
+      "bounds": {
+        "left": 977,
+        "top": 105,
+        "width": 347,
+        "height": 900
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "86d613de13db75fc7ecb13ddabfd782a1f8a743ab4a34b9dc27dcf2a71ef54ca",
+    "left": "acd10e202fe96d0f12f91ee6df493c153fcad07c8297b7bbc5532704901eb327",
+    "back": "b19fe16b63149f53fe833ff06b451a3d1f0e4f3f476664ade5608f705f752f2b"
+  },
+  "standingSheetSHA256": "7ef27483617513a31b82542186ba4356bdb16a7d77ef0769425b860c1a9f93e4",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/linwife-expressions.png"
+}

@@ -1,0 +1,42 @@
+{
+  "character": "npc-officer",
+  "standingPrefix": "officer",
+  "approved": "../../../npc-officer-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-officer-classic-v1/officer-original.png",
+      "bounds": {
+        "left": 46,
+        "top": 387,
+        "width": 312,
+        "height": 758
+      }
+    },
+    "left": {
+      "source": "../../../npc-officer-classic-v1/officer-original.png",
+      "bounds": {
+        "left": 446,
+        "top": 386,
+        "width": 223,
+        "height": 760
+      }
+    },
+    "back": {
+      "source": "../../../npc-officer-classic-v1/officer-original.png",
+      "bounds": {
+        "left": 742,
+        "top": 386,
+        "width": 299,
+        "height": 758
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "bc6fce2007d8bb24d74adc9e24433758c8e5930dfb1fcb9d8b1ae2ee133c54a0",
+    "left": "f1621d0efd61f0eda47f3aa8b423e35b08b5eeb1c5f38d5956c991ebcaba78bd",
+    "back": "59df33f22e80d267b2d14eee2aad23a8c5d0a9c6095f5729666c5529fce2ea65"
+  },
+  "standingSheetSHA256": "bc6bc3d0d0183693506252b7fca26647baa8d613719f547610f0f9680fd16cba",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

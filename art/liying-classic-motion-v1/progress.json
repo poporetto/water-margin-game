@@ -1,0 +1,26 @@
+{
+  "character": "liying",
+  "status": "review-ready",
+  "standingNeutralsFrozen": true,
+  "rawDirections": [
+    "front",
+    "left",
+    "right",
+    "back"
+  ],
+  "remaining": [],
+  "parentReview": "../classic-batch-next20-motion-v1/parent-visual-review.json",
+  "correctionPending": [],
+  "visualQA": {
+    "native": true,
+    "packed": true,
+    "opposingArmsAndLegs": true,
+    "frontHeadStraight": true,
+    "headBodyScaleCompared": true,
+    "materialTonesCompared": true,
+    "cleanAlpha": true,
+    "parentSideBackGameBackgroundPassed": true
+  },
+  "colourCorrection": "colour-correction.json",
+  "notes": "Approved neutrals exact. Original frontA retained; proportion-matched frontB from own source-scale canvas. Side heads corrected to own approved narrow profile, body/gait retained. Back B sole phase corrected, original A retained. Authorized continuous olive-only gains with robust material diagnostics; all alpha/transparentRGB/near-black outlines unchanged. No production installation."
+}

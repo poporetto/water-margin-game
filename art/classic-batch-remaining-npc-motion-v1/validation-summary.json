@@ -1,0 +1,1029 @@
+{
+  "reviewed": 85,
+  "exactStandingNeutrals": 255,
+  "rgbaFrames": 1020,
+  "staticNpcEntries": 58,
+  "generator": "built-in imagegen",
+  "reports": [
+    {
+      "id": "npc-lixiaoer",
+      "sheetSha256": "7457705a097e72b0006e47b69b4edbb88e69df57a3002d7ee030e1b3ff6b5114",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "ea0d533173c87631eb8f8a7fc6b1d4635a8f965612406d4d539bcc991b461643",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-wanglun",
+      "sheetSha256": "f9db284e4b6c38ecc6e63d1af741fd58310db668f5e72c8109e2ffa76f7d886f",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "ca87410c7aab3bc76c148ee3c02ef8e8ae47ce3bed4eddc1bf6c489a19f93cdc",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-gaoofficer2",
+      "sheetSha256": "f86d1d0ece15fdbb19c7ea080f8db7029c9ec0be14a6a0712f1dc7ee96ad9532",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "ddb54bb8a4add9583767fbd86e5ac68723990c20d82a8ea91e816683ea3f2f46",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-niuer",
+      "sheetSha256": "945cf2f6c0febed3b6ad9db8349559a18dabda37784adeaaa476a058b52810d4",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "d6759318bf86ed1cd789ffd592580a085f8e00c8febe61a7182a8006f627c0fb",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-zhoujin",
+      "sheetSha256": "5f441998f1959c389fb9c6f6f2194a5e8cf5a9defe508af5a78585d4aa0bac19",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "4af95b58a52199f4b661efb3b8714a8964d57105f08d5dc7de4d409cfc645286",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-liangzhongshu",
+      "sheetSha256": "00005cc2b9dc2cf1ed6bb6b8546174f4e0fd1431819b9fd8e38d8a77d1584985",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "2d7c6eec9849ba1c2601c6d20a2de049888a2d50623ba31a2c744fbdcc528b84",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-hetao",
+      "sheetSha256": "37e7ea4fc9a951eb8a9e642a233c466c5789c4b386a5cf765041e16bb6d4aa42",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "74c018c739efd3ffef3c10f1e91ddad71642f80cb0e9f54be81598159f5c237e",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-laoduguan",
+      "sheetSha256": "e9cbfced55ac174a64a16f219aa8fd079836f17b4f11b7730bb69a045f518379",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "cd2526c8484e22064371c74ae75fbba93dbf06870d906fb8a191414ba1612b0a",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-huangan",
+      "sheetSha256": "71b6e162422329ca18e445436764ded864c79d3ecf0ce2d091ceadff23ee2de5",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "fd4753a120be986678ca8ed3df321e09a9ce26ebf61ad55a327363c25695c98a",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-yanpo",
+      "sheetSha256": "76bd7982d10269dcf112c7aaa23706deb509abf707da1c127cbaf567a2124b55",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "9ba85fdc122decc2c58084171aaded2437b9861f5abbaa8e76512503d6d9c36f",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-yanpoxi",
+      "sheetSha256": "b717dc0fc8ca54d8177d41ac38d74642af2435fea6b81cdd6047c6b512f69539",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "62c1d09cebc260a972df2ea15582f9ac3c2ebed226a21f8dab360dc25fbf8613",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-tangniuer",
+      "sheetSha256": "f8c0edc37e3a1eb450ccfc2e7ed0f0fe73a86277f753c69574f339a398587ccb",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "1c614131724a904f1e5434e4de77163ffeea0e83d5fad4eef2b590178b27ed1b",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-wudalang",
+      "sheetSha256": "a0da3656c683f067bd8db32a58ebea1200f8a26279dd115315fd97750aba7c60",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "468a39cf790fd9295cfb2b92df5b3456192d47b4c8191694690d3e6c09b5f239",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-panjinlian",
+      "sheetSha256": "040ba1755942976a61f7adc0df6eff84c229bed64af1d62084ce6207a064e31d",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "09d2cf9f7cf65e797614498b55621b98eff2b447702378585458fc07fa12ab74",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-wangpo",
+      "sheetSha256": "be474d54f9857aa16a6cfc7ee6628887e4b1b170013d16315c3111970b874003",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "e35a20932940635ea7bcd7c39dc4279ee811da30dd859f6b5dad7aea612eca75",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-ximenqing",
+      "sheetSha256": "05631072c3ed964bc1ff0754691c021b049944ccf9666ca8e09fb12bc56530bd",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "331f39d335c2c67ffd9353e5d3c2db0b4d68056768066cf6264312707b263a51",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-yunge",
+      "sheetSha256": "e27ad5ee1da25200e9e5baffa982d95335d5b1b23cbabac9b6615f7c17d3abea",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "ccfd1c8583fdc6d5b74f957085c55c5db41e9e297969b372512caf32d268eb41",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-hejiu",
+      "sheetSha256": "d7196ef71debfa8ef4352019f0fde37c05a747e91d75b2c6f8a145a074eb955d",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "f382c175027fb756a16a1d1ac4941dbe159111435f8b2347ce2755d0d737d12f",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-tigerhunter",
+      "sheetSha256": "caa9f3107d751401c98a91979874a5c841b122ff0b9418b57d273dc1a5f800b3",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "d3b7d65033865ba3ad89924828e381e45ae82093eb0565860a5c81115442766f",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-jiangmenshen",
+      "sheetSha256": "fb877bff81f9f9523fcf3d843c5eb1526cf113dea47025a86aec1c1e5a160fe3",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "48f09623fa967d2a4a8794957a0716aa6d9240e54dcef97e0d54a2d73c15294b",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-liugao",
+      "sheetSha256": "0045122bd88297c8a1f4596de0815ff52cf6e2c322bef81359bd3623115be7e6",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "adb5299416cd11b485418f01aa6fc0d16c2bac4a52b4773c578249d7c5029cc1",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-liuwife",
+      "sheetSha256": "98658eb331c5b39b79e66b454df2660dbf77aa4aad0f8f4ef3f2f6645c798650",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "07ec3023da0dc00b3911299cdd35ae1713eac58f1b21b82547970b3692fa2808",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-zhaoneng",
+      "sheetSha256": "3b5ee234d632a2b35e98da9c24337833c96a2fe847678c2fc09be16d622150b5",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "3cfbca2365a1ba3ddad3afc6fe9858fc360be8004a7f2d3d4af4530e912a5999",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-escortzhang",
+      "sheetSha256": "937df12453080839bac8253e0fb19596490e1764f163d84a8045c84dc9eba492",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "72eccecdf674f547c7f60477331caed0b042a2c14b49183fe616d2006d411a22",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-huangwenbing",
+      "sheetSha256": "40ae2dd6f3bd3bf9bc9cb83aa4155212ca258901d4038e0fb4021a92bf6d1a4e",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "351956b05b38aeb21130c98a5a9938515e52a659c456b486625b0a77a70c90e9",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-executioner",
+      "sheetSha256": "27b9e9138d1e8e15a5ec9edf10622187001d673c5a7600637b3e036f1757a95a",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "43ecd99c3e278d669b43795bc6974f266cd3a68dcdf645166d248df578645a60",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-jademaiden",
+      "sheetSha256": "0b8262c99c8645c379da26ac8817988e87e6bcf5ec184b4c522d2f1af7070a94",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "65bfd8fc605e818fd8d82f8d83834219eac4805c45e1d7a0643ca1e315f790f2",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-likuimother",
+      "sheetSha256": "a433d3233f58d43b36f436d946b08b0795f31098dfa5af900df66ddadd0bea32",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "f5bcd3bf23ac88933d7957087d732c3da836b3e73cadc115de8b2fb6bb9e8cb1",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-lida",
+      "sheetSha256": "671e431c4ba15a22f0839d06040e2a44e94c299535da667a6fbed1fd49127cd5",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "a3dcdfb854121ed4371ad182ec6147bf75192fa5aed17ec2b129efad3812e2f4",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-ligui",
+      "sheetSha256": "56113aab4c30e687a4b4d8977f3fb5c8e157ee723aa6f2ac7fca81d668719363",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "281ce6d6318d14ba51dd62fbc73a869cce73a138dd2441e27c0ad7b6735382fd",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-squirecao",
+      "sheetSha256": "b92941a382a3728314fafb7d6eb9ed59f4a94c5738ce0262c60703f99a213af6",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "86f05b1265e97f5acecf56d51caae200807fe324b37098043cd373db1a30f35d",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-zhangbao",
+      "sheetSha256": "53f0ccba0acd49f3a015bb4cdcecb89305d7b3bc9c440c4df7d09f508e28852a",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "fa5c83d5724f9563f0ed267dc5d2fe90b13bb60c9a77f6959f639bdcbd90000d",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-peiruhai",
+      "sheetSha256": "e264ad11ec2c263d3632c060fcde7dae5115569c44ea4907c7b48ad85d15992c",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "046d2b08a6a064726173f1ebb69db3cad39b5cec343ffac7efef82db1ddd75ff",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-hudao",
+      "sheetSha256": "5621edaa550f20cfea8160d6f224be25bf8ea4ce7d437b8450e5cf70f12ad138",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "4e340b09765655357998859dcb5f5d89aac1db7930f6fd402ddc8bed101fbacd",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-zhubiao",
+      "sheetSha256": "90b7ca38f1a91ffa6934eb193d43bd0fb8f388f05a8b9357e771826c5619bd53",
+      "source": "walk-clean-v2-original.png",
+      "sourceSha256": "26452594f956f6ea214a9b6b6ffd9ae6c773bfecc126bccde607541c40370993",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-zhongli",
+      "sheetSha256": "30f210f673a8d052b81064309d8928e6d3ef40c1a45b924d99e6c5015b1f00b7",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "013808832f3c3e8bb49a1dd081d6a465a09a81c79b0a3051a5c434c37909e13b",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-luantingyu",
+      "sheetSha256": "aa1dad942075374d44f3403ea237ec383ba0aed57a93c1197cf5e0e59c139217",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "7a65900232fd0707914ed3001d1d1e4eea7d011419ede9805fc72a732a1f75ce",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-squirezhu",
+      "sheetSha256": "e2a8604ecd8f519ae9db22db7721eb7a7866db6251772c4a30097cb1f89d40d4",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "36a0bd5c0e25ee179f3f15262c75d4c6189871b36103f9dfe664dc6789c911ec",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-maotaigong",
+      "sheetSha256": "3f84babda9c97f321ccd91de2f1559615700a87ef899a4ae727cde7f22a3f198",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "0cf08eff2e06351faa3a6bc44a3479cc192bbeb258c93047a032d8d3c91c8707",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-maozhong",
+      "sheetSha256": "60a59ad8955f27652926f2a05baf3d19574ddf3eb0f6d2feb06c0a75215c36e2",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "a65566c72c8783dfe0e51feb11703ee27e4c16fc419f2499def06b2df3b55017",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-baixiuying",
+      "sheetSha256": "5a3a3d06d7ab57c89a35c11cf337d8aefcfe406c4b03a10525aef75eb2c32a17",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "c466ae2d0685cbe19f81969d25c106314b28942f4f1367d7e04125ade23be3c1",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-leimother",
+      "sheetSha256": "5d37c2e5361952a208b86efcdc76d81c5263b79f469ee2a0775cc319c7fc6d7f",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "7997cba6e3315ead7849cbffacf541c8dbf096a24aa62248bfc80fe4ad3f2c0d",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-yintianxi",
+      "sheetSha256": "cba64228c5c8deb64570a09c2d380fd05ba31419ce3d68c744f544c5a89ab302",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "37496631d791ad36fd4526c5fac8ed3c277479997b0aa37d654abf869fcde4e4",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-gaolian",
+      "sheetSha256": "dbc0fd90198056900b0f85e71def898df2ccfb0b47dcbead036a5ceccf6f8687",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "5ffadb7ce12d56324a249d6782bda082b90d8c59f81adaa98ef1e28e26e52a4e",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-linren",
+      "sheetSha256": "6f4412d761ee6c2799007b1a3449fc7006173c6c5b99ceab4450d8c7661df673",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "7fea018353edbec73e3c32e17c89aedfa0bb9b0bd60b810e1dde266f7593ff9c",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-cangzhouboy",
+      "sheetSha256": "0c2a0a7187ad20559f62ae944f799be0e90e466583a1f1d2fa46d3df9375c086",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "a1ca834fc1647af631e21aaa24f8e15aacc74868b18e2c6dc0faa2919e4101bd",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-heprefect",
+      "sheetSha256": "589fa8fa2fa82a28a7a81e09d27cac572b96228e2186ddf70c8d9f6aab0d6cda",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "cc3746a0f83f3a14b6a38affae3cf7a432964242593425bcf1c6efd4d4145431",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-suyuanjing",
+      "sheetSha256": "4fada64a422547cc0561c64a662c60bf783f78ebe59369ad8c0212ecae5090f0",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "92925fa415e55a66f07201ee7add1d11cca08161c1005fa903023f6dae5e1602",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-zengkui",
+      "sheetSha256": "e94d4331a0d00760d521834beff2a3bc16745e3d193addfa9fa62298d0aab750",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "c09f1d04afb9372090d06b8721a35ec54518fa7ece1144e60249221d6d4df255",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-shiwengong",
+      "sheetSha256": "2b6b2c5151df74e471075d1a898ecef0bdd31701b8d6c152507f55e127938183",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "21fc60378c6877f565def6863a7fc2aed03a88277fd0068c90409cf5398b2873",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-fahuamonk",
+      "sheetSha256": "21a9fac8a01769f54826d1461aef26f9afb8e4979387873b717d488621ae1fbd",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "9a2fd974ef0017f2714a91c27d2b5c528219ca9aa95f9128a9baa9022b089815",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-ligu",
+      "sheetSha256": "38a7f2782d1a82d6d8e2fe23411ea23490fafd7c60db1d3185d93fe4b4e9650c",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "44949ad96b64ba9d3a65adc2d2b129c68c47fcdbf7ccbc4418eaa66a50ec2a60",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-zhangwang",
+      "sheetSha256": "4eab93dc9ae6c4dc7cb56bd6292558340394331ed5b419b9b60d17d85db822bc",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "18b5d539b56abef1918510140478fce804512a541d1dacb21aa21e4843df7eca",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-hexuantong",
+      "sheetSha256": "dcfccc083f017cb921b72edaef21111717349f25e1ca32f77527332be67e9580",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "d60664821e917a1249771fc3f7171fc6854401ddd1617ed00317c3cdd356645c",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-huizong",
+      "sheetSha256": "9d6eadec678413634d3b9aca41a9fc8aa85237f093bca26b537b38aed6648c3e",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "a2f16c8caa407295af08e056f674c023b1aadee6ac262faf144a671d4d1653ed",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-yangjian",
+      "sheetSha256": "a6fd4d66e4fbf159f88386c2b4a0e3ce94d9bb77cfec3aa2475f6a570d17b2c4",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "53690e26280fad308ca7dd1678761f871dd4391a76d51cdec1d8f8386f04d795",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-qiaodaoqing",
+      "sheetSha256": "cc5478e27d2edf2b9be113aaaa02d4e53d4fd106c045a455cdc616c521adb422",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "3cddaacbbb2a197c23b250572bfe6cff3d4eda840cd9baae7b2fa59796432a3e",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-wangqing",
+      "sheetSha256": "cc449cb4c70c080475259746b263c8ac387fb3a14b156084673d0187a123c632",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "ba20e0ddef5548dafc3e58d553cfb611ceeef2acb432cdaa30dfa4146a5abb1c",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-fangla",
+      "sheetSha256": "b089c17b8d8a6dfc888b5d344840006a59197e8f1025ea8f7c7c4b9fadd76922",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "e4ef765c901142ff4989bc73995b5ced2962b32f04b2bf13df738eb2477c742f",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-villager",
+      "sheetSha256": "3ff1708f7c19b20502609feb56a98855540b2a505d9e862bd7234ff581437530",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "051a914db60ab2249863e405ed5ba65f415e6bf62b1a89a00b707421c22c5bb0",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-villager2",
+      "sheetSha256": "f651efb00905bb2cf1764f4df0aca27173abcf60f020078d7d1847f0b09f87b9",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "7dbd7e93405723cf8b516781efc47a64f3d92a03fa2fd75f79fbf5fb012e1ac0",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-farmer",
+      "sheetSha256": "d0d7af540cad65df90997360f3994faed8b4c5b526b4a9f01bc13cdbf0b0a50c",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "d09bf08c2411cb5de1ff14ad873f2cd3dab048102e28fd060824c0523d8544c2",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-woman",
+      "sheetSha256": "b2a3daecb4e6109b148df392403d4d9795d8525f65e7cc0984f534fc8b3051ac",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "033481ce6d9fee6190b9805f756a84b071198a72db6e27dbe6a5231dff0a5f68",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-woman2",
+      "sheetSha256": "f18862b8a9a09fd80713299a3c210966268bb5a9d6759e7f2e5a5e6525463390",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "dbf3a07d390cf3bd3f3e7e7c5d76f6e3be8fb1e1ee824329ed02bb3bccc559c4",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-oldman",
+      "sheetSha256": "de93c4e265c817c04b7102e6f23065c7da2944405dcf102eba5b03e717873a16",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "0bdd8519592d2677aec7e9020830f17cc6108358d714ae1e9bb5d322373c7976",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-oldwoman",
+      "sheetSha256": "9da7e0a9d5c78322381fb36432ad48121fc158fba31f65694cc3595b409f8732",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "c3201ee5387b47359c6a94f63e8e28fdf189b3cc90fb28522f83167cbcd3e810",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-child",
+      "sheetSha256": "361f95e9440794ca885777e85de228f980e91e361dcd48a786f0dc6e1d8c7bf6",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "524e6434f38c5ed1f3a2736ba2578c35c4845d742b68e94197f973a2bf0357fb",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-merchant",
+      "sheetSha256": "5ba3eac99410795284bb5637344e00bf44a8c5d2128f0bea0b9fed419d23c53e",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "eac8a54b10ef99ec9120e6c4355cd4a6b2af114426e9e69404430ca03b1b978e",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-waiter",
+      "sheetSha256": "2519de3406a1ead49213b608d5a9dcefc9c3f9a141508339899f30750720aafa",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "6f60ffd3e95f13b4887111b1b74bdfd468c8555b11f8ae219958051d3b8b9b56",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-innkeep",
+      "sheetSha256": "f7cad99a7e09860a7b5e80db02ef105b94c035e87a4ca72a2f31a7d8346ef3fa",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "499ea0ebec5c5f9ddb1e6be52d87cfd649e3bea1f43fdf243ea76fc548665693",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-monk",
+      "sheetSha256": "3bea8464e8c5af0e95b9252d2e3fdda22f3bdb8fdfc35cf5798832f164510b1d",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "07fd8921e743a01fd08208376324c159f9868fb0b93c5d84c55368fe2b247a45",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-daoist",
+      "sheetSha256": "ed24ca2c79391cb3644f062a0f9f84e6aa790ea3c3891c9f26883fdada89d1d7",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "afad2a5f399ed5920812ff6e9edeffc8a6e89c4c9ba14cf2ac540b6b2923c1fa",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-soldier",
+      "sheetSha256": "d7735b17ec33981f8eee4c7dfe664dd957a98265d2b852ec21d712f7fc68f42c",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "4adb770c0ca26dd71fa1f7a0dba996b65530590c0f8215134d1034f2ff2dae0f",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-guard",
+      "sheetSha256": "c8708ba01b2deb843f092bd1c7c8a516aff172f35e0a7e67780a7123061c8e3f",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "e4ad76b1c667b16fcd92a8a5e69eee2493cdcf35adf6f3383c0094f8ed64e68f",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-officer",
+      "sheetSha256": "29beac19cb68276a8ac31c18ab002fdb2b3645c534f68de11e80709a7410b5dd",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "d3121884af9e884446696f7990a65d4da4bebe891b3581f57c25e7939bc7a3de",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-official",
+      "sheetSha256": "2d15290577aa2353b5dd539de34bd70000a5b1442ebb20ddd4ddad8e7819ebc4",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "6071043d054b804b609acf603ebab6abd67d2761e1f21dcc923fa306886de05b",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-constable",
+      "sheetSha256": "37e6a573cf3b980d64afc2380920379dcafb34e0e93e0cdc571922551253d515",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "fb48a8dbf833b221ab4a6b3781a86aa5c78c479716b0034d4eee2f136116ccff",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-bandit",
+      "sheetSha256": "9d3024d65262356860191676e2ef5ffd1775a8e4b62fb1f92aebb5ecda2f4c62",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "10c5e80ec2ab70876e8a76c49dc6f39523a6aab090709f96dc49af3c549ec85d",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-servant",
+      "sheetSha256": "0e4f29aa2ed8609f4146a881ff119e07da2958d9c0d82d82a603d7ea87bcbe32",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "94cd970310c009f4c04b59dc1250e47cd72fa565bc17b5dfeeb154a6ea4b3989",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-maid",
+      "sheetSha256": "a3c81ba4007629a16b1ecd2924469509665fc8b7a7a501705964b908f4942c5a",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "3371c1b1c704a1b465021ebbd157c53afcc38981f79323aaf57e78b821baac69",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-boatman",
+      "sheetSha256": "2f2e92abfa40e57e157ad054ac5168dea01d61882bb11b38a3dc7caa8faf6375",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "64e80f164e6efdec29cab2cecb718f36a0c4f1ca16021241b69d99b13edaf38f",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-hunter",
+      "sheetSha256": "759ca6f713ce9ad39f9d84494b5147ce7281b80a45db6468fb977d7f9b844ac2",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "98f36fb646e9251beff49602a8b852c6ffb1926c399d5560335ce9d093f87efa",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-drunk",
+      "sheetSha256": "36a3f18617d14eefe05b2fd9c300aa6cb78e681e238ea5280fb11b5ec96d24b0",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "c298c056610ed306a370ad5f515201564f3b3e620034e28fe41a9c9189ea76f7",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-gambler",
+      "sheetSha256": "cce9bc28a7701c392495ae358c8b79d03cd48d2540da7b785a547dd528e51db9",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "25b15bcf10ddff9eab0e2670691558e7109ef31e4bd6621fdc699b4b483f15cb",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    },
+    {
+      "id": "npc-outlaw",
+      "sheetSha256": "fdc86bf119ecea78a4eda97638ad4fc1d2ba34fba4c6bb514ec54e8354bd8fe1",
+      "source": "walk-guided-original.png",
+      "sourceSha256": "47b3e6bdffd97f13a4c87c63f68c723d4c3ba275193860f20871368c51e34ee5",
+      "directions": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  ]
+}

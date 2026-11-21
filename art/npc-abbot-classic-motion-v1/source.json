@@ -1,0 +1,38 @@
+{
+  "character": "npc-abbot",
+  "approved": "../npc-abbot-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-abbot-classic-v1/npc-abbot-original.png",
+      "bounds": {
+        "left": 291,
+        "top": 68,
+        "width": 304,
+        "height": 768
+      }
+    },
+    "left": {
+      "source": "../npc-abbot-classic-v1/npc-abbot-original.png",
+      "bounds": {
+        "left": 787,
+        "top": 68,
+        "width": 225,
+        "height": 768
+      }
+    },
+    "back": {
+      "source": "../npc-abbot-classic-v1/npc-abbot-original.png",
+      "bounds": {
+        "left": 1175,
+        "top": 68,
+        "width": 300,
+        "height": 768
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "b383f57c2ac9dbcd9c41d253a5b2496b45e08d3e639392c0495de0b8f73172f0",
+    "left": "3b867508df67ac62014f119dced18e8e0cfce875419c38fad1560c4421e121a0",
+    "back": "a87054af797d8df1f8af4da92a7f0018666a6d07667bbe137419cd9b0be2d427"
+  }
+}

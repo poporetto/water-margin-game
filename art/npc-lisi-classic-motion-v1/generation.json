@@ -1,0 +1,70 @@
+{
+  "character": "npc-lisi",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-lisi-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "8470ac6442fe582e6efb9f125f4910543470731c977b912c81482c75829777a2"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "7ede6c46561075402a5cada843d07d22d8a33acba830d0090fa132e082595203"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "8662ab0ad203ab7e0592cfc012df3364493ef8026b8f3dacad3404c070205288"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "ead3208770fdc2d61663364d23f004ee7f9a73712135fee5f0fc91b7269f37ac"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-lisi-walking.png",
+    "sha256": "b5364216a00e6633d13f579adde980d396bae1aa161842713f3d6c39dfdd2258"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-lisi-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "backOppositePhaseCorrection": {
+    "prompt": "back-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "back-raw-before-opposite-phase.png"
+  },
+  "rightOppositePhaseCorrection": {
+    "prompt": "right-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-opposite-phase.png"
+  },
+  "rightFacingCorrection": {
+    "prompt": "right-facing-correction-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-facing-correction.png"
+  },
+  "rightOppositePhaseSecondCorrection": {
+    "prompt": "right-opposite-phase-2-prompt.txt",
+    "preservedPriorRaw": "right-raw-before-opposite-phase-2.png"
+  },
+  "rightRearHeelCorrection": {
+    "prompt": "right-rear-heel-single-prompt.txt",
+    "finalAuthoredPose": "right-rear-heel-single-raw.png",
+    "preservedOriginalStrip": "right-raw-before-rear-heel-composite.png",
+    "compositionScript": "compose-right-opposite.cjs",
+    "compositionReport": "right-rear-heel-composite.json"
+  }
+}

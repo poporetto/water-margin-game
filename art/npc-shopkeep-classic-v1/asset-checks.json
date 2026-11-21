@@ -1,0 +1,55 @@
+{
+  "id": "npc-shopkeep",
+  "name": "Shopkeeper",
+  "nativeSource": "shopkeep-original.png",
+  "nativeSha256": "9c4055509485dbfb36789882b00136b5920dae4d0f55e0b25e586133c4aa39e1",
+  "promptSha256": "62e662183f6de0cd4f764b7fa9be3da993bb7d67a924e9b714f6cbfd9468eaa3",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "shopkeep-front.png",
+      "sha256": "8df40a2281213b27ad02386f968a6cb08afecbf2c3a96425ab0b782d1a8cfe06",
+      "bounds": [
+        52,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12230
+    },
+    {
+      "facing": "left",
+      "file": "shopkeep-left.png",
+      "sha256": "3656e988a7216301c034e7df5a4bacc776bbbae91deadc73a9e00c0ceb3f7bde",
+      "bounds": [
+        65,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 9409
+    },
+    {
+      "facing": "back",
+      "file": "shopkeep-back.png",
+      "sha256": "ac8d56c84a3e3950e126255fa02ce49b84d0ccedf57da0b99363c4a6ea6d88d0",
+      "bounds": [
+        52,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12184
+    }
+  ],
+  "sheetSha256": "85178b2565665d25fb994ddecf9dbe13503d607448c17ecdcba9e2b0cefa3ee5",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

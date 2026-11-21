@@ -1,0 +1,83 @@
+{
+  "material": "grey riveted lamellar, muted olive robe, ivory trim, brown leather and front facial tan",
+  "frames": [
+    {
+      "file": "front-1.png",
+      "greyHigh": 0.14,
+      "oliveMid": 0.16,
+      "ivoryMid": 0,
+      "brownBase": 0.8,
+      "brownHigh": 0.9,
+      "skin": true,
+      "brownMidStrength": 0.23
+    },
+    {
+      "file": "front-2.png",
+      "greyHigh": 0.14,
+      "oliveMid": 0.16,
+      "ivoryMid": 0,
+      "brownBase": 0.8,
+      "brownHigh": 0.9,
+      "skin": true,
+      "brownMidStrength": 0.23
+    },
+    {
+      "file": "left-1.png",
+      "greyHigh": 0.1,
+      "oliveMid": 0.16,
+      "ivoryMid": 0.06,
+      "brownBase": 0.84,
+      "brownHigh": 0.96,
+      "brownMidStrength": 0.2
+    },
+    {
+      "file": "left-2.png",
+      "greyHigh": 0.1,
+      "oliveMid": 0.16,
+      "ivoryMid": 0.06,
+      "brownBase": 0.84,
+      "brownHigh": 0.96,
+      "brownMidStrength": 0.2
+    },
+    {
+      "file": "right-0.png",
+      "greyHigh": 0,
+      "oliveMid": 0.04,
+      "ivoryMid": 0,
+      "brownBase": 1,
+      "brownHigh": 1
+    },
+    {
+      "file": "right-1.png",
+      "greyHigh": 0,
+      "oliveMid": 0.04,
+      "ivoryMid": 0.06,
+      "brownBase": 1,
+      "brownHigh": 1
+    },
+    {
+      "file": "right-2.png",
+      "greyHigh": 0,
+      "oliveMid": 0.04,
+      "ivoryMid": 0,
+      "brownBase": 1,
+      "brownHigh": 1
+    },
+    {
+      "file": "back-1.png",
+      "greyHigh": 0.07,
+      "oliveMid": 0.1,
+      "ivoryMid": 0,
+      "brownBase": 0.94,
+      "brownHigh": 1
+    },
+    {
+      "file": "back-2.png",
+      "greyHigh": 0.07,
+      "oliveMid": 0.1,
+      "ivoryMid": 0,
+      "brownBase": 0.94,
+      "brownHigh": 1
+    }
+  ]
+}

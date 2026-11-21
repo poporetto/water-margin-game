@@ -1,0 +1,23 @@
+{
+  "revisionBaseline": "../chenda-classic-motion-v1",
+  "selectedRevisedDirections": [
+    "front"
+  ],
+  "retainedDirections": [
+    "left",
+    "right",
+    "back"
+  ],
+  "method": "whole directional native imagegen redraw for selected strips, lossless native RGBA packing, exact approved standing neutrals",
+  "measurements": {
+    "frontVisibleFacePackedPxBaseline": {
+      "neutral": 30,
+      "baselineA": 31,
+      "baselineB": 30
+    }
+  },
+  "finding": "Front vest and sleeve mass restored toward neutral stocky torso without changing adult face identity; side/back landmarks retained after comparison.",
+  "parentReview": "Four direction same-world-scale comparison and independent source audit passed 5 November 2026",
+  "gait": "0-1-0-2; passed opposing arm and boot phases preserved",
+  "v1Frozen": true
+}

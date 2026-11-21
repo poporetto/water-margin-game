@@ -1,0 +1,55 @@
+{
+  "id": "npc-liutaigong",
+  "name": "Liu Taigong",
+  "nativeSource": "liutaigong-original.png",
+  "nativeSha256": "59cc162e6d017b0152e771841f59fdafd31d9dd5a3444982d92ca276cdca40db",
+  "promptSha256": "fe157ec71edc4200b827003cf4e2a8e05bcd61644847790608ab97cf54e562ba",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "liutaigong-front.png",
+      "sha256": "803257e8f543041a55fa9db497ae4fa150edcfa85f5180a2ce2ea60dec95c27f",
+      "bounds": [
+        52,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12606
+    },
+    {
+      "facing": "left",
+      "file": "liutaigong-left.png",
+      "sha256": "616e15a34bd05775af440dd4f7fb33ae602e847474e6bafeb5d2b97305c2dae5",
+      "bounds": [
+        63,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 10275
+    },
+    {
+      "facing": "back",
+      "file": "liutaigong-back.png",
+      "sha256": "62dcaa4464c962c6ced973d2c523e1c795a65050e3e8a230884225b3ceff755e",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12719
+    }
+  ],
+  "sheetSha256": "5b15a6c4c387d209ea7741fa1c5948199849ec497485fd172b3c1f4fa8c0d409",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

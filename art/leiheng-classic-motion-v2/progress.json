@@ -1,0 +1,39 @@
+{
+  "character": "leiheng",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "reviewed",
+      "sha256": "d726cc8c350afaeb8d6ec614543ad02672bb790f68e63324294dc0b479a91956"
+    },
+    "left": {
+      "status": "reviewed",
+      "sha256": "1ef9d5e3d3dfcecbbdba2e98e3fa31b9d3dc61d985cac8814e9dc13c032bc3e5"
+    },
+    "back": {
+      "status": "reviewed",
+      "sha256": "61b021e3d51d725b5b6414d597a5ee2c9556d2ca67c879ff2f9045fa1fadd540"
+    },
+    "right": {
+      "status": "reviewed",
+      "sha256": "03321d77c2a736fa59dc48d59f9a9839a2cda240498f85b0df602ca0888ad04e"
+    }
+  },
+  "visualQA": {
+    "native": true,
+    "packed": true,
+    "directions": [
+      "front",
+      "left",
+      "right",
+      "back"
+    ],
+    "checks": [
+      "opposing arm and leg phases",
+      "same identity and head/body proportions",
+      "original material hue and luminance family",
+      "visible alpha clean and silhouettes unclipped",
+      "exact original front/left/back neutral PNGs"
+    ]
+  }
+}

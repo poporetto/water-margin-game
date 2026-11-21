@@ -1,0 +1,55 @@
+{
+  "id": "npc-laoduguan",
+  "name": "Old Steward",
+  "nativeSource": "laoduguan-original.png",
+  "nativeSha256": "67396d68fcf92fde0e86f858787629fdcceddad9a6485a7edc5304e78691ccd1",
+  "promptSha256": "8a0fa6bce7d8d21d895a8d18ccb4e31755e2f688beb90d41f2e34a6a3a9aaf1d",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "laoduguan-front.png",
+      "sha256": "eb4e1fd28b918327e69879f76accc698a684329a777f10397abf0d647fb68e66",
+      "bounds": [
+        52,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12595
+    },
+    {
+      "facing": "left",
+      "file": "laoduguan-left.png",
+      "sha256": "5fbd492ca13d69aa4eff8b3e92d15709837182cf56a71f7bac4e39e299538c75",
+      "bounds": [
+        65,
+        40,
+        126,
+        254
+      ],
+      "visiblePixels": 9526
+    },
+    {
+      "facing": "back",
+      "file": "laoduguan-back.png",
+      "sha256": "7da66469b40b31708fcedfbf13de7c16f13dc00ec4e3ade923136370cb6dff9d",
+      "bounds": [
+        52,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12361
+    }
+  ],
+  "sheetSha256": "27c53f11b33b2224792420f541241c30d8aa5fc1e6260bb981a7f999f08951c8",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

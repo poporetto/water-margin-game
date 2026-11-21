@@ -1,0 +1,23 @@
+{
+  "character": "yangchun",
+  "tool": "built-in imagegen",
+  "selectedPrompt": "prompt-v1.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-67b87b15-7116-4cde-a39f-c3552ee9db17.png",
+  "nativeSha256": "dfa4a8fa109d97afa360789c65c56eb3e6a137c96e7f2a6223a3226f58d08311",
+  "referenceRoles": [
+    {
+      "path": "assets/portraits/yangchun-expressions.png",
+      "role": "identity, hair, costume, palette"
+    },
+    {
+      "path": "art/songjiang-style-variations-v8/variant-a-original.png",
+      "role": "approved Classic pixel style and adult proportions"
+    }
+  ],
+  "designNotes": "design-notes.md",
+  "name": "Yang Chun",
+  "nativeSource": "yangchun-original.png",
+  "portrait": "assets/portraits/yangchun-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

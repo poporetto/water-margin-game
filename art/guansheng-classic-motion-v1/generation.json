@@ -1,0 +1,210 @@
+{
+  "character": "guansheng",
+  "method": "built-in imagegen directional strips with selected whole full-body frame correction",
+  "approvedInputs": {
+    "character": "guansheng",
+    "approved": "../guansheng-classic-v1",
+    "native": {
+      "front": {
+        "source": "../guansheng-classic-v1/guansheng-original.png",
+        "bounds": {
+          "left": 211,
+          "top": 73,
+          "width": 428,
+          "height": 779
+        }
+      },
+      "left": {
+        "source": "../guansheng-classic-v1/guansheng-original.png",
+        "bounds": {
+          "left": 766,
+          "top": 73,
+          "width": 270,
+          "height": 779
+        }
+      },
+      "back": {
+        "source": "../guansheng-classic-v1/guansheng-original.png",
+        "bounds": {
+          "left": 1136,
+          "top": 73,
+          "width": 427,
+          "height": 779
+        }
+      }
+    }
+  },
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "sha256": "233139428d8656d63ffd5b3db619e6b8ba78d351f95afb20e126bd0f9ed7a829",
+      "prompt": "front-B-pose-first-prompt.txt",
+      "singleFrameCorrection": {
+        "slot": 2,
+        "source": "front-B-pose-first-single-raw.png",
+        "prompt": "front-B-pose-first-prompt.txt",
+        "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-117852bc-b7db-4177-a584-72ba2fa1f02e.png",
+        "sha256": "0f7fdff820bff6bb8552ff593f9a9aad8cda098dca2cac0cbafb5db02d13ab0c",
+        "normalizedSource": "front-B-pose-first-normalized.png",
+        "normalization": {
+          "method": "one uniform full-body native resolution calibration, nearest neighbour",
+          "scale": 0.61620294599018,
+          "sourceBounds": {
+            "left": 250,
+            "top": 108,
+            "width": 619,
+            "height": 1222
+          },
+          "targetBounds": {
+            "left": 123,
+            "top": 49,
+            "width": 381,
+            "height": 753
+          },
+          "originalFrameBounds": {
+            "left": 1302,
+            "top": 49,
+            "width": 408,
+            "height": 753
+          }
+        },
+        "priorStrip": "front-raw-before-front-B-pose-first.png",
+        "priorPrompt": "front-prompt.txt",
+        "unchangedOtherFramesByteExact": true,
+        "noHeadOrBodySplicing": true
+      },
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../guansheng-classic-v1/guansheng-front.png",
+          "sha256": "2ad70bf92dc28924219730c87c243ade4c807bb790e21b77d7f91d539e8451ac",
+          "exactApprovedNeutral": true,
+          "nativeMasterSource": "front-seed.png"
+        },
+        {
+          "column": 1,
+          "source": "front-raw-before-front-B-pose-first.png",
+          "prompt": "front-prompt.txt"
+        },
+        {
+          "column": 2,
+          "source": "front-B-pose-first-single-raw.png",
+          "normalizedSource": "front-B-pose-first-normalized.png",
+          "prompt": "front-B-pose-first-prompt.txt",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-117852bc-b7db-4177-a584-72ba2fa1f02e.png",
+          "normalization": {
+            "method": "one uniform full-body native resolution calibration, nearest neighbour",
+            "scale": 0.61620294599018,
+            "sourceBounds": {
+              "left": 250,
+              "top": 108,
+              "width": 619,
+              "height": 1222
+            },
+            "targetBounds": {
+              "left": 123,
+              "top": 49,
+              "width": 381,
+              "height": 753
+            },
+            "originalFrameBounds": {
+              "left": 1302,
+              "top": 49,
+              "width": 408,
+              "height": 753
+            }
+          }
+        }
+      ]
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-25a226cd-8d23-4eaf-b554-ca93b505bb80.png",
+      "sha256": "620211bb5e9be8d3646e68e3105805688f93ef3dbe26545df554ba5d07f8504e",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../guansheng-classic-v1/guansheng-left.png",
+          "sha256": "a680485c407c5c663e64b4095c9b9a77c8a72df264b2c77b50e47edaf98945fb",
+          "exactApprovedNeutral": true,
+          "nativeMasterSource": "left-seed.png"
+        },
+        {
+          "column": 1,
+          "source": "left-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-25a226cd-8d23-4eaf-b554-ca93b505bb80.png",
+          "prompt": "left-prompt.txt"
+        },
+        {
+          "column": 2,
+          "source": "left-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-25a226cd-8d23-4eaf-b554-ca93b505bb80.png",
+          "prompt": "left-prompt.txt"
+        }
+      ]
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-d7e28f64-8d54-4e81-94ea-0c8a5c31763e.png",
+      "sha256": "1aafc2e929269b4dd8827f7f455c24e3e9c740af399660d2eb7b575c507564f6",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../guansheng-classic-v1/guansheng-back.png",
+          "sha256": "0011c0a873479e12e20ef36e3cbb49cb687757c10819b615b5f1ce09eac868bc",
+          "exactApprovedNeutral": true,
+          "nativeMasterSource": "back-seed.png"
+        },
+        {
+          "column": 1,
+          "source": "back-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-d7e28f64-8d54-4e81-94ea-0c8a5c31763e.png",
+          "prompt": "back-prompt.txt"
+        },
+        {
+          "column": 2,
+          "source": "back-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-d7e28f64-8d54-4e81-94ea-0c8a5c31763e.png",
+          "prompt": "back-prompt.txt"
+        }
+      ]
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-ac461b79-24f3-40f0-9502-8c811ef7e75d.png",
+      "sha256": "2b8cf240204736065e2d14b8b4004d9001843105125fe965d856740670d85754",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "right-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-ac461b79-24f3-40f0-9502-8c811ef7e75d.png",
+          "prompt": "right-prompt.txt"
+        },
+        {
+          "column": 1,
+          "source": "right-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-ac461b79-24f3-40f0-9502-8c811ef7e75d.png",
+          "prompt": "right-prompt.txt"
+        },
+        {
+          "column": 2,
+          "source": "right-raw.png",
+          "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-ac461b79-24f3-40f0-9502-8c811ef7e75d.png",
+          "prompt": "right-prompt.txt"
+        }
+      ]
+    }
+  },
+  "archive": [
+    {
+      "raw": "front-raw-before-front-B-pose-first.png",
+      "prompt": "front-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-84b82b7c-ac68-4711-a058-72b332cc5f7b.png",
+      "sha256": "dc7be0159e87e3534ea06cf1181e42a8b71a2cf70d607acef598230770de15f1"
+    }
+  ],
+  "neutralPolicy": "Exact approved front/left/back PNGs, separately authored right; no colour transforms or head splices."
+}

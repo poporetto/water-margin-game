@@ -1,0 +1,353 @@
+{
+  "frame": [
+    192,
+    256
+  ],
+  "sheet": [
+    576,
+    1024
+  ],
+  "losslessPacking": true,
+  "checks": [
+    {
+      "direction": "front",
+      "exactApprovedNeutral": true,
+      "distinctFrames": true,
+      "noClipping": true,
+      "stats": [
+        {
+          "bounds": {
+            "left": 48,
+            "right": 142,
+            "top": 28,
+            "bottom": 253
+          },
+          "opaque": 14045,
+          "skinLuma": 94.4348,
+          "darkMaterialLuma": 22.778200000000002
+        },
+        {
+          "bounds": {
+            "left": 44,
+            "right": 144,
+            "top": 26,
+            "bottom": 254
+          },
+          "opaque": 14702,
+          "skinLuma": 99.2498,
+          "darkMaterialLuma": 22.4472
+        },
+        {
+          "bounds": {
+            "left": 48,
+            "right": 147,
+            "top": 26,
+            "bottom": 254
+          },
+          "opaque": 14148,
+          "skinLuma": 101.14699999999999,
+          "darkMaterialLuma": 20.2676
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "exactApprovedNeutral": true,
+      "distinctFrames": true,
+      "noClipping": true,
+      "stats": [
+        {
+          "bounds": {
+            "left": 62,
+            "right": 128,
+            "top": 28,
+            "bottom": 253
+          },
+          "opaque": 10615,
+          "skinLuma": 96.5064,
+          "darkMaterialLuma": 24.059
+        },
+        {
+          "bounds": {
+            "left": 25,
+            "right": 155,
+            "top": 26,
+            "bottom": 254
+          },
+          "opaque": 14330,
+          "skinLuma": 100.9872,
+          "darkMaterialLuma": 28.240999999999996
+        },
+        {
+          "bounds": {
+            "left": 30,
+            "right": 158,
+            "top": 26,
+            "bottom": 254
+          },
+          "opaque": 13820,
+          "skinLuma": 105.8244,
+          "darkMaterialLuma": 28.1008
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "exactApprovedNeutral": false,
+      "distinctFrames": true,
+      "noClipping": true,
+      "stats": [
+        {
+          "bounds": {
+            "left": 59,
+            "right": 139,
+            "top": 28,
+            "bottom": 254
+          },
+          "opaque": 11760,
+          "skinLuma": 87.5688,
+          "darkMaterialLuma": 22.589000000000002
+        },
+        {
+          "bounds": {
+            "left": 42,
+            "right": 166,
+            "top": 28,
+            "bottom": 254
+          },
+          "opaque": 14899,
+          "skinLuma": 88.1224,
+          "darkMaterialLuma": 22.842399999999998
+        },
+        {
+          "bounds": {
+            "left": 41,
+            "right": 166,
+            "top": 28,
+            "bottom": 254
+          },
+          "opaque": 13407,
+          "skinLuma": 91.1384,
+          "darkMaterialLuma": 24.063
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "exactApprovedNeutral": true,
+      "distinctFrames": true,
+      "noClipping": true,
+      "stats": [
+        {
+          "bounds": {
+            "left": 48,
+            "right": 143,
+            "top": 28,
+            "bottom": 253
+          },
+          "opaque": 14066,
+          "skinLuma": 87.154,
+          "darkMaterialLuma": 26.1676
+        },
+        {
+          "bounds": {
+            "left": 42,
+            "right": 150,
+            "top": 28,
+            "bottom": 254
+          },
+          "opaque": 14378,
+          "skinLuma": 95.48219999999999,
+          "darkMaterialLuma": 31.8002
+        },
+        {
+          "bounds": {
+            "left": 43,
+            "right": 146,
+            "top": 28,
+            "bottom": 254
+          },
+          "opaque": 14425,
+          "skinLuma": 93.71319999999999,
+          "darkMaterialLuma": 29.162399999999995
+        }
+      ]
+    }
+  ],
+  "manualReview": [
+    "Four facing directions; three distinct full frames",
+    "Alternating near arm and leg depth",
+    "Native colour family retained without quantization or recolouring",
+    "Head/torso visual scale compared against approved neutral"
+  ],
+  "note": "Material medians approximate due to pose-dependent sampling. Natural small bob allowed.",
+  "directNativeRGBASampling": true,
+  "samplingAuditStage": "Original native sampling; pre-colour snapshot if an authorized material correction follows",
+  "authorizedColourOnlyChain": {
+    "frames": 3,
+    "exactAlpha": true,
+    "transparentRGB": true,
+    "nearBlackOutlines": true,
+    "skinAndIvory": true,
+    "geometryUnchanged": true
+  },
+  "noPremultiplication": true,
+  "nativeRGBAAudits": [
+    {
+      "direction": "front",
+      "column": 0,
+      "source": "front-seed.png",
+      "visiblePixels": 15336,
+      "exactApprovedNeutral": true,
+      "auditFrameFile": "front-0.png",
+      "approvedColourOnlyChain": false,
+      "masterVisiblePixels": 176172,
+      "allVisibleMasterRGBATuplesFromNative": true
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "source": "front-raw.png",
+      "visiblePixels": 15535,
+      "exactApprovedNeutral": false,
+      "allVisibleRGBATuplesFromNative": true,
+      "auditFrameFile": "front-1.png",
+      "approvedColourOnlyChain": false,
+      "masterVisiblePixels": 179084,
+      "allVisibleMasterRGBATuplesFromNative": true
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "source": "front-B-minimal-single-raw.png",
+      "visiblePixels": 14819,
+      "exactApprovedNeutral": false,
+      "allVisibleRGBATuplesFromNative": true,
+      "auditFrameFile": "pre-colour/front-2.png",
+      "approvedColourOnlyChain": true,
+      "masterVisiblePixels": 170717,
+      "allVisibleMasterRGBATuplesFromNative": true
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "source": "left-seed.png",
+      "visiblePixels": 11795,
+      "exactApprovedNeutral": true,
+      "auditFrameFile": "left-0.png",
+      "approvedColourOnlyChain": false,
+      "masterVisiblePixels": 135020,
+      "allVisibleMasterRGBATuplesFromNative": true
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "source": "left-raw.png",
+      "visiblePixels": 15843,
+      "exactApprovedNeutral": false,
+      "allVisibleRGBATuplesFromNative": true,
+      "auditFrameFile": "left-1.png",
+      "approvedColourOnlyChain": false,
+      "masterVisiblePixels": 182451,
+      "allVisibleMasterRGBATuplesFromNative": true
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "source": "left-raw.png",
+      "visiblePixels": 15150,
+      "exactApprovedNeutral": false,
+      "allVisibleRGBATuplesFromNative": true,
+      "auditFrameFile": "left-2.png",
+      "approvedColourOnlyChain": false,
+      "masterVisiblePixels": 174367,
+      "allVisibleMasterRGBATuplesFromNative": true
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "source": "right-raw.png",
+      "visiblePixels": 12537,
+      "exactApprovedNeutral": false,
+      "allVisibleRGBATuplesFromNative": true,
+      "auditFrameFile": "right-0.png",
+      "approvedColourOnlyChain": false,
+      "masterVisiblePixels": 144680,
+      "allVisibleMasterRGBATuplesFromNative": true
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "source": "right-raw.png",
+      "visiblePixels": 16085,
+      "exactApprovedNeutral": false,
+      "allVisibleRGBATuplesFromNative": true,
+      "auditFrameFile": "right-1.png",
+      "approvedColourOnlyChain": false,
+      "masterVisiblePixels": 184901,
+      "allVisibleMasterRGBATuplesFromNative": true
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "source": "right-raw.png",
+      "visiblePixels": 14421,
+      "exactApprovedNeutral": false,
+      "allVisibleRGBATuplesFromNative": true,
+      "auditFrameFile": "right-2.png",
+      "approvedColourOnlyChain": false,
+      "masterVisiblePixels": 165887,
+      "allVisibleMasterRGBATuplesFromNative": true
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "source": "back-seed.png",
+      "visiblePixels": 15338,
+      "exactApprovedNeutral": true,
+      "auditFrameFile": "back-0.png",
+      "approvedColourOnlyChain": false,
+      "masterVisiblePixels": 176653,
+      "allVisibleMasterRGBATuplesFromNative": true
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "source": "back-A-minimal-single-raw.png",
+      "visiblePixels": 15289,
+      "exactApprovedNeutral": false,
+      "allVisibleRGBATuplesFromNative": true,
+      "auditFrameFile": "pre-colour/back-1.png",
+      "approvedColourOnlyChain": true,
+      "masterVisiblePixels": 177237,
+      "allVisibleMasterRGBATuplesFromNative": true
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "source": "back-raw.png",
+      "visiblePixels": 15547,
+      "exactApprovedNeutral": false,
+      "allVisibleRGBATuplesFromNative": true,
+      "auditFrameFile": "pre-colour/back-2.png",
+      "approvedColourOnlyChain": true,
+      "masterVisiblePixels": 180730,
+      "allVisibleMasterRGBATuplesFromNative": true
+    }
+  ],
+  "noWidthCapOrPlacementClamp": true,
+  "frozenNeutrals": [
+    {
+      "direction": "front",
+      "sha256": "7f293bcb684064eaecee85ec12cd1086ba1a8c6f39b3b7b120a5c6fd8fd579cb"
+    },
+    {
+      "direction": "left",
+      "sha256": "7aff4ce489cfa171cd785f6718404faebfaafe92a4012475f234c02e9d97dd9b"
+    },
+    {
+      "direction": "back",
+      "sha256": "e2b2f658c28b16a02275d65249e4440dc9c506e0cc52e0e44b60ff3071c8e548"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-dongchao",
+  "name": "Dong Chao",
+  "nativeSource": "dongchao-original.png",
+  "nativeSha256": "c21ed9759e063e390b36c08a98df1094888bf4ae58b49a8572ce0df03722a5fb",
+  "promptSha256": "2e71b58ea5bec9f1acecf1027ad97425c5e49716c94f9bf1d5b06df74f392099",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "dongchao-front.png",
+      "sha256": "540a7203c8172402d1fc590b60794032d51bea5da8f1f330af91adcbe2ca7161",
+      "bounds": [
+        49,
+        40,
+        142,
+        254
+      ],
+      "visiblePixels": 13196
+    },
+    {
+      "facing": "left",
+      "file": "dongchao-left.png",
+      "sha256": "354abdc40eed15ab5be91e45d59b49b80a3b2a869e0269b18e3992f470ef5154",
+      "bounds": [
+        61,
+        39,
+        129,
+        254
+      ],
+      "visiblePixels": 9761
+    },
+    {
+      "facing": "back",
+      "file": "dongchao-back.png",
+      "sha256": "1ca6d181dc37badd07f46bc00d9573eb818b79530431b6f6440bc1064bdd6296",
+      "bounds": [
+        49,
+        39,
+        141,
+        254
+      ],
+      "visiblePixels": 12949
+    }
+  ],
+  "sheetSha256": "eb6e26bb02273dfbabebfc11c86a912eb7fce91e9659c6af7e9a6230367de64a",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-baoji",
+  "name": "Bao Ji",
+  "nativeSource": "baoji-original.png",
+  "nativeSha256": "7cec8b07b98a97054a4519bffdf8837659b5ff0beb0e467b29057f6cc250ff05",
+  "promptSha256": "3c667bc5a8402dd77e9ea00cd58ce21947712854c754a96b3fe53265ea2920f2",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "baoji-front.png",
+      "sha256": "4cc8b8852da16e26be64304b9727b9ef2f7186cb59a735aa1faa333d38dca9ec",
+      "bounds": [
+        46,
+        40,
+        145,
+        254
+      ],
+      "visiblePixels": 13752
+    },
+    {
+      "facing": "left",
+      "file": "baoji-left.png",
+      "sha256": "390ad5e0bf7685d1b2acb1076fec73e7130634a48e840f633008829cac63fe6b",
+      "bounds": [
+        64,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 9984
+    },
+    {
+      "facing": "back",
+      "file": "baoji-back.png",
+      "sha256": "815ce3a3354124d1ac2dadde313c097eb28c71740f112e88f37e17cb71b82f53",
+      "bounds": [
+        46,
+        40,
+        144,
+        254
+      ],
+      "visiblePixels": 13579
+    }
+  ],
+  "sheetSha256": "928b3aa281f978300bb752b05175bed3c74bb1a44b9af4043fafa0cdbfe31655",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

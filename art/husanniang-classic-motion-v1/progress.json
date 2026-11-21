@@ -1,0 +1,39 @@
+{
+  "character": "husanniang",
+  "status": "review-ready",
+  "directions": {
+    "left": {
+      "status": "reviewed",
+      "sha256": "b62f6eab875e03bc458c197f6c56627cfbf7feb50110afe4eb4cdea3813257cf"
+    },
+    "front": {
+      "status": "reviewed",
+      "sha256": "88977b67717906cab749854464891220a6b28d384ee97de85a070092887301d2"
+    },
+    "right": {
+      "status": "reviewed",
+      "sha256": "87107d124d1e8bbb18d4fb8c59e05f1cbc279c5273d0ffffa8ee14563b873cbd"
+    },
+    "back": {
+      "status": "reviewed",
+      "sha256": "eafad262251615f63420be1ebebf5e9e6c05ee73b1fa62f301bf242b09018475"
+    }
+  },
+  "visualQA": {
+    "native": true,
+    "packed": true,
+    "directions": [
+      "front",
+      "left",
+      "right",
+      "back"
+    ],
+    "checks": [
+      "opposing arm and leg phases",
+      "same identity and head/body proportions",
+      "original material hue and luminance family",
+      "visible alpha clean and silhouettes unclipped",
+      "exact original front/left/back neutral PNGs"
+    ]
+  }
+}

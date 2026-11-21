@@ -1,0 +1,41 @@
+{
+  "character": "npc-qiuxiaoyi",
+  "standingPrefix": "qiuxiaoyi",
+  "approved": "../npc-qiuxiaoyi-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-qiuxiaoyi-classic-v1/qiuxiaoyi-original.png",
+      "bounds": {
+        "left": 92,
+        "top": 32,
+        "width": 376,
+        "height": 1025
+      }
+    },
+    "left": {
+      "source": "../npc-qiuxiaoyi-classic-v1/qiuxiaoyi-original.png",
+      "bounds": {
+        "left": 587,
+        "top": 32,
+        "width": 270,
+        "height": 1025
+      }
+    },
+    "back": {
+      "source": "../npc-qiuxiaoyi-classic-v1/qiuxiaoyi-original.png",
+      "bounds": {
+        "left": 984,
+        "top": 32,
+        "width": 374,
+        "height": 1025
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "6025349ac9dba8201dffe3a78a8f06be1ae79fb509f3ed9481cee20436b450dd",
+    "left": "7fb38ae73bba9142f87533547870eb12176f40fb6066e444781e4bcd6ae305e9",
+    "back": "b5a71e33836ab40336c825bb2a5ffd27114e71e23461c8c2331dd84a0778a5dd"
+  },
+  "standingSheetSHA256": "e3b06679179b1bbe5c6b8a1a192777b1f2772eb9e766af05d34c1078ce27b945",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/qiuxiaoyi-expressions.png"
+}

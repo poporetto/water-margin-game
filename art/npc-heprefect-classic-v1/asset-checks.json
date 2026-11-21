@@ -1,0 +1,55 @@
+{
+  "id": "npc-heprefect",
+  "name": "Prefect He",
+  "nativeSource": "heprefect-original.png",
+  "nativeSha256": "a6be12aa5fe75fb51731bd198a3f53879298ec712b2a3e57cc7737f42f6156d9",
+  "promptSha256": "cf91768c9b275be2b51fa1a056f580a8eb910950d3a8a5a1f1dc2b671639f2e0",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "heprefect-front.png",
+      "sha256": "a26a4127f61f5077567a7992ce783d11e837109a8c511c46814c8218389d1412",
+      "bounds": [
+        53,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12715
+    },
+    {
+      "facing": "left",
+      "file": "heprefect-left.png",
+      "sha256": "57c976e45341962a9c1bb3c4248497bf6732fc86affb99b147bcc764bd17aefd",
+      "bounds": [
+        63,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 9475
+    },
+    {
+      "facing": "back",
+      "file": "heprefect-back.png",
+      "sha256": "07d918fce5741e1c3e24309da0295588bc51f67de23bc65eafe77e144c25b44b",
+      "bounds": [
+        53,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12841
+    }
+  ],
+  "sheetSha256": "bbbf5069bb43b15e785c3774eee40410b785ab45a57d3a1b2d4403484c0f821a",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

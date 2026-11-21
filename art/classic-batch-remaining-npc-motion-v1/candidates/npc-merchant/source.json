@@ -1,0 +1,40 @@
+{
+  "character": "npc-merchant",
+  "standingPrefix": "merchant",
+  "approved": "../../../npc-merchant-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-merchant-classic-v1/merchant-original.png",
+      "bounds": {
+        "left": 116,
+        "top": 108,
+        "width": 360,
+        "height": 882
+      }
+    },
+    "left": {
+      "source": "../../../npc-merchant-classic-v1/merchant-original.png",
+      "bounds": {
+        "left": 587,
+        "top": 111,
+        "width": 261,
+        "height": 879
+      }
+    },
+    "back": {
+      "source": "../../../npc-merchant-classic-v1/merchant-original.png",
+      "bounds": {
+        "left": 971,
+        "top": 109,
+        "width": 364,
+        "height": 881
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "d1d6c08e8d428cbf50abc1aca5c888990c71a0f931100028a978e1ee905cb3cc",
+    "left": "29555e401c45b587965a5635e03304cf47f59c659cb9de9f57b0da8cd8ac2bbe",
+    "back": "0b98ffb725f8eee7edcc3e08c275bf22e4256a8311b4d311689276dc42620030"
+  },
+  "standingSheetSHA256": "bd2dce500b6f7176c8a70e4606344ced1108aaf04dea04e6fce5bf41f64071da"
+}

@@ -1,0 +1,110 @@
+{
+  "character": "fanrui",
+  "method": "built-in image_gen whole three-frame directional strips",
+  "approvedStanding": "../fanrui-classic-v1",
+  "selected": [
+    {
+      "direction": "front",
+      "prompt": "front-prompt.txt",
+      "nativeSource": "front-raw.png",
+      "nativeSha256": "2db4d9c2c61f2dc4341f9e75cb241da3efe49f09ad052a0621e611d00330f58c",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-71f47270-fcb7-488c-a2dd-53d9dcb933b0.png",
+      "frames": [
+        {
+          "file": "front-0.png",
+          "sha256": "8bf64472cef07637a9c5b38f59d8211186e261e984f5caf3dc6fb060cf8bad90",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "front-1.png",
+          "sha256": "c14fb4eafa8396317c94697629efe1263ce4ee2abd2c895192cdc4d7a8e31925",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "front-2.png",
+          "sha256": "b86fa7e0556bf025c5add0546be27e518a88408710679e23c61e7d6f098be4b1",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "prompt": "left-prompt.txt",
+      "nativeSource": "left-raw.png",
+      "nativeSha256": "1be42f1d7849a3aecb6db55898813952ba327e7e0395a82a2d3a94c5eca87bff",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-bffcb34b-50b8-4519-92af-2c5d5265f5c8.png",
+      "frames": [
+        {
+          "file": "left-0.png",
+          "sha256": "1f35d7951b5dc9a70bf132a738c5abbe8aa7b6685a2d311a4d0793dccfc969c5",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "left-1.png",
+          "sha256": "8fc169c036723b7f497907bde1ac4588dabdfc2ba272beb63ad82420586ef5be",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "left-2.png",
+          "sha256": "8ddabc0ee42d8b23e1bc271c4ad95ee2a80dbd97a3ffe589d315602b07561aaa",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "prompt": "right-prompt.txt",
+      "nativeSource": "right-raw.png",
+      "nativeSha256": "11f38b85b53e281732a859ee5b7ec23a930fa12569f29af56db3c7021af0d83a",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-9cef424d-20c4-4d0a-8620-3c5367e862ba.png",
+      "frames": [
+        {
+          "file": "right-0.png",
+          "sha256": "4d8852ea3f203977172750d0497af7528c559e8226f13ec755815efad6daad5b",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-1.png",
+          "sha256": "2457cbe19d7cd352a5a936682d1a3668fa2fabc74718f0437b5a31cf18f310ce",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "right-2.png",
+          "sha256": "bfe86faf4a49ea6fdafabc3c4dda78556b59d2efef9f8d3072ac63a8f18aadc8",
+          "exactApprovedNeutral": false
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "prompt": "back-prompt.txt",
+      "nativeSource": "back-raw.png",
+      "nativeSha256": "7f9c594f9d444cec1077fb97bc8f7af7ceb53abeabd97fcd0b651db4eb085842",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-e2384175-5880-4ce5-bb32-b8df0c7cfca7.png",
+      "frames": [
+        {
+          "file": "back-0.png",
+          "sha256": "f2f91afac0db3e87890ffb3820c45689a3aca371269874ffda0a72df88c79f3b",
+          "exactApprovedNeutral": true
+        },
+        {
+          "file": "back-1.png",
+          "sha256": "249ce4b2b6d1fcd524091d522ce52e4f3e285895d384f53419dc65c25508afda",
+          "exactApprovedNeutral": false
+        },
+        {
+          "file": "back-2.png",
+          "sha256": "b48832de3256f6b19fb1d28b064abad881ff6e9e27e91a78731784afb6451b5a",
+          "exactApprovedNeutral": false
+        }
+      ]
+    }
+  ],
+  "frozenNeutralHashes": {
+    "front": "8bf64472cef07637a9c5b38f59d8211186e261e984f5caf3dc6fb060cf8bad90",
+    "left": "1f35d7951b5dc9a70bf132a738c5abbe8aa7b6685a2d311a4d0793dccfc969c5",
+    "back": "f2f91afac0db3e87890ffb3820c45689a3aca371269874ffda0a72df88c79f3b"
+  },
+  "packedSheetSha256": "148a43c15c7e287263e6c5d68c56204ae26fb57ebc420d44d7d43a6b86836cfb",
+  "nativeMasterSha256": "574c37b6d852799eb1e2cd2beaf2a772f37de1a71d9a1947c1a6b1942231ff3b"
+}

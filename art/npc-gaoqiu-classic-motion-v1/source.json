@@ -1,0 +1,41 @@
+{
+  "character": "npc-gaoqiu",
+  "standingPrefix": "npc-gaoqiu",
+  "approved": "../npc-gaoqiu-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-gaoqiu-classic-v1/npc-gaoqiu-original.png",
+      "bounds": {
+        "left": 290,
+        "top": 82,
+        "width": 304,
+        "height": 733
+      }
+    },
+    "left": {
+      "source": "../npc-gaoqiu-classic-v1/npc-gaoqiu-original.png",
+      "bounds": {
+        "left": 784,
+        "top": 84,
+        "width": 222,
+        "height": 733
+      }
+    },
+    "back": {
+      "source": "../npc-gaoqiu-classic-v1/npc-gaoqiu-original.png",
+      "bounds": {
+        "left": 1181,
+        "top": 82,
+        "width": 301,
+        "height": 735
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "2fbdf2e7df0701adb4d90bb6dc50298c2d2925709392536089530bf0b80ab49a",
+    "left": "9c3407211e293a555b1bbd5c9014da188140ea25155c8e2a84a6878531e88178",
+    "back": "b1bafc1d5859b9a361e902ab0b44aa10b2dd3d275fcdc96eaff55e5e82c20662"
+  },
+  "standingSheetSHA256": "354b2f0c52f1fb1099444fd44cfc3003becdb1d7141b72182df43ea433f27905",
+  "portraitReference": "/Users/andriastaniwan/Documents/github/water-margin-game/assets/portraits/gaoqiu-expressions.png"
+}

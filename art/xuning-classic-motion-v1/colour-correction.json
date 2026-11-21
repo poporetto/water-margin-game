@@ -1,0 +1,181 @@
+{
+  "authorization": "User authorized colour-only correction for entire next20 walking batch, 2026-10-26",
+  "method": "continuous material-specific RGB gains; no palette or premultiplication",
+  "sourceMaster": "Native sources and walking-master retain pre-colour source tuples",
+  "frames": [
+    {
+      "file": "front-1.png",
+      "before": "pre-colour/front-1.png",
+      "beforeSha256": "7e059780d2528ef53bc5fe4aa6281a813ff7b0e80ed9c65aae4178f449b70eaa",
+      "afterSha256": "35d0f6230c2162f4b866c9ca3122b75f05a040ade98a6b1c8c80a609f9b7b82d",
+      "beforeSource": "front-raw.png",
+      "changedPixels": 6678,
+      "transform": {
+        "material": "gold armor and dark red cloth/plume",
+        "goldFactors": [
+          0.915,
+          0.92,
+          0.9
+        ],
+        "redFactors": [
+          0.91,
+          0.86,
+          0.94
+        ],
+        "roiY": [
+          25,
+          210
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "nearBlackMaxPreserved": 50,
+        "geometryUnchanged": true
+      }
+    },
+    {
+      "file": "front-2.png",
+      "before": "pre-colour/front-2.png",
+      "beforeSha256": "9dd6e5016f01362a9bee08b3673eea1881552425f550a9e12b18418deff537bd",
+      "afterSha256": "4bf6fc1d485742f573882c77902806ab5fd668772051c313601f2ba52fac0903",
+      "beforeSource": "front-B-detail-single-raw.png",
+      "changedPixels": 6638,
+      "transform": {
+        "material": "gold armor and dark red cloth/plume",
+        "goldFactors": [
+          0.905,
+          0.91,
+          0.84
+        ],
+        "redFactors": [
+          0.9,
+          0.95,
+          0.94
+        ],
+        "roiY": [
+          25,
+          210
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "nearBlackMaxPreserved": 50,
+        "geometryUnchanged": true
+      }
+    },
+    {
+      "file": "left-1.png",
+      "before": "pre-colour/left-1.png",
+      "beforeSha256": "3134360492d309902bfd84e11267d0047322809492accb3fb82a53e96a214baa",
+      "afterSha256": "5db808b655c9c91458cd87325c44d551188008b0c58aa9f7da6b680f02f271cd",
+      "beforeSource": "left-raw.png",
+      "changedPixels": 7211,
+      "transform": {
+        "material": "gold armor and dark red cloth/plume",
+        "goldFactors": [
+          0.9,
+          0.89,
+          0.82
+        ],
+        "redFactors": [
+          0.96,
+          0.87,
+          0.84
+        ],
+        "roiY": [
+          25,
+          210
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "nearBlackMaxPreserved": 50,
+        "geometryUnchanged": true
+      }
+    },
+    {
+      "file": "left-2.png",
+      "before": "pre-colour/left-2.png",
+      "beforeSha256": "351e64ebf4318b77b598f5eca04a28a05276b963c3180d4819bba284f138ed1b",
+      "afterSha256": "712863561d2bdbf92da5aad73e0d21d0deb8607113c8717d55a67e4fb212de74",
+      "beforeSource": "left-raw.png",
+      "changedPixels": 7126,
+      "transform": {
+        "material": "gold armor and dark red cloth/plume",
+        "goldFactors": [
+          0.88,
+          0.87,
+          0.79
+        ],
+        "redFactors": [
+          0.99,
+          0.91,
+          0.84
+        ],
+        "roiY": [
+          25,
+          210
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "nearBlackMaxPreserved": 50,
+        "geometryUnchanged": true
+      }
+    },
+    {
+      "file": "back-1.png",
+      "before": "pre-colour/back-1.png",
+      "beforeSha256": "625e435af4e518b158336f74a6c2ced107434e8c462ab4d160bedf8729403939",
+      "afterSha256": "1aaa87ee1935b017eb1bbb1cc5f04705e78621eb667452f97c84c26a0e4b4510",
+      "beforeSource": "back-raw.png",
+      "changedPixels": 7755,
+      "transform": {
+        "material": "gold armor and dark red cloth/plume",
+        "goldFactors": [
+          0.89,
+          0.9,
+          0.9
+        ],
+        "redFactors": [
+          0.88,
+          1,
+          0.95
+        ],
+        "roiY": [
+          25,
+          210
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "nearBlackMaxPreserved": 50,
+        "geometryUnchanged": true
+      }
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour/back-2.png",
+      "beforeSha256": "8738834c3fd5773121d5d042ce91e5513ba7f297163e98f717eb066f2bb965ca",
+      "afterSha256": "4a598e9c841952c581d52a72675cffebb24e53ab7fbfa85d9a8aa574e8a93b71",
+      "beforeSource": "back-phase2-raw.png",
+      "changedPixels": 7717,
+      "transform": {
+        "material": "gold armor and dark red cloth/plume",
+        "goldFactors": [
+          0.88,
+          0.9,
+          0.88
+        ],
+        "redFactors": [
+          0.88,
+          1,
+          0.95
+        ],
+        "roiY": [
+          25,
+          210
+        ],
+        "alphaPreserved": true,
+        "transparentRGBPreserved": true,
+        "nearBlackMaxPreserved": 50,
+        "geometryUnchanged": true
+      }
+    }
+  ]
+}

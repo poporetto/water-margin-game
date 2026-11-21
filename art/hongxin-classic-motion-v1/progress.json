@@ -1,0 +1,18 @@
+{
+  "character": "hongxin",
+  "status": "review-ready",
+  "directions": {
+    "front": "reviewed",
+    "left": "reviewed",
+    "right": "reviewed",
+    "back": "reviewed"
+  },
+  "visualQA": {
+    "nativeAndPacked": true,
+    "proportions": true,
+    "materialTones": true,
+    "oppositePhases": true,
+    "exactApprovedNeutrals": true
+  },
+  "completedDate": "2026-10-24"
+}

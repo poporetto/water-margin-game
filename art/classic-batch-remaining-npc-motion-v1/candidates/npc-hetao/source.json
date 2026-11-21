@@ -1,0 +1,42 @@
+{
+  "character": "npc-hetao",
+  "standingPrefix": "hetao",
+  "approved": "../../../npc-hetao-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-hetao-classic-v1/hetao-original.png",
+      "bounds": {
+        "left": 158,
+        "top": 63,
+        "width": 355,
+        "height": 912
+      }
+    },
+    "left": {
+      "source": "../../../npc-hetao-classic-v1/hetao-original.png",
+      "bounds": {
+        "left": 644,
+        "top": 63,
+        "width": 267,
+        "height": 912
+      }
+    },
+    "back": {
+      "source": "../../../npc-hetao-classic-v1/hetao-original.png",
+      "bounds": {
+        "left": 1036,
+        "top": 63,
+        "width": 351,
+        "height": 912
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "fb42a2d57609ebe2552da04b49091f2f7d9a574aa2e0e26f190986e56dccd65b",
+    "left": "b05b16ee520246f3e05b68e2e67c14a79a161ab52a20e4772aca3f6afd9d7e55",
+    "back": "ddd4e3f83b796eb7544ad191d371ca757d924e546e9b0fce163395e105001172"
+  },
+  "standingSheetSHA256": "7dbe98202b5789d28ff776baa4260f7def88dcd973311819ca27d9701c0e1c92",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

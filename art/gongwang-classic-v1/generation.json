@@ -1,0 +1,16 @@
+{
+  "selectedPrompt": "prompt-v1.txt",
+  "tool": "built-in image_gen",
+  "outputPath": "art/gongwang-classic-v1/gongwang-original.png",
+  "outputSha256": "54d45ce4cfe4738493698cf462d3f556335b65b52fe9fa8d0a70b0d979a1daeb",
+  "references": [
+    "art/songjiang-style-variations-v8/variant-a-original.png",
+    "assets/portraits/gongwang-expressions.png"
+  ],
+  "portraitDerivedNotes": "Square-faced tan warrior, short beard, olive helmet and lamellar armor; tiger-stripe tattoos limited to exposed neck/upper chest skin across views; spear omitted.",
+  "name": "Gong Wang",
+  "nativeSource": "gongwang-original.png",
+  "portrait": "assets/portraits/gongwang-expressions.png",
+  "style": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "status": "candidate-for-parent-qa"
+}

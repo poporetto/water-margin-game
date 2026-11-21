@@ -1,0 +1,21 @@
+{
+  "character": "xueyong",
+  "revision": "v2",
+  "status": "review-ready",
+  "baseline": "../xueyong-classic-motion-v1",
+  "directions": {
+    "front": {
+      "status": "review-ready"
+    },
+    "left": {
+      "status": "review-ready"
+    },
+    "right": {
+      "status": "review-ready"
+    },
+    "back": {
+      "status": "review-ready"
+    }
+  },
+  "review": "Parent reviewed all eight game strides, native/packed atlas, proportions and material tones; independent audit passes. V2 frozen."
+}

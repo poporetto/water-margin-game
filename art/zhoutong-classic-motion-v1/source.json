@@ -1,0 +1,33 @@
+{
+  "character": "zhoutong",
+  "approved": "../zhoutong-classic-v2",
+  "native": {
+    "front": {
+      "source": "../zhoutong-classic-v2/zhoutong-original.png",
+      "bounds": {
+        "left": 175,
+        "top": 47,
+        "width": 443,
+        "height": 815
+      }
+    },
+    "left": {
+      "source": "../zhoutong-classic-v1/zhoutong-original.png",
+      "bounds": {
+        "left": 729,
+        "top": 55,
+        "width": 393,
+        "height": 807
+      }
+    },
+    "back": {
+      "source": "../zhoutong-classic-v1/zhoutong-original.png",
+      "bounds": {
+        "left": 1158,
+        "top": 55,
+        "width": 453,
+        "height": 806
+      }
+    }
+  }
+}

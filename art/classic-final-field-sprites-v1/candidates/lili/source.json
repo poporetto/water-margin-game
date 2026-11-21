@@ -1,0 +1,44 @@
+{
+  "character": "lili",
+  "standingPrefix": "lili",
+  "approved": "../../../lili-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../lili-classic-v1/lili-original.png",
+      "bounds": {
+        "left": 171,
+        "top": 15,
+        "width": 417,
+        "height": 866
+      }
+    },
+    "left": {
+      "source": "../../../lili-classic-v1/lili-original.png",
+      "bounds": {
+        "left": 739,
+        "top": 23,
+        "width": 318,
+        "height": 858
+      }
+    },
+    "back": {
+      "source": "../../../lili-classic-v1/lili-original.png",
+      "bounds": {
+        "left": 1169,
+        "top": 15,
+        "width": 422,
+        "height": 866
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "c8742f9b1b7c3da8fdbc6ae0d51850afd7189ee746ee4d6a29521c408623dcea",
+    "left": "8a81bb81556501654d59e9fb926240ec15c44d28de4d104d3ba8b71dddcbfcea",
+    "back": "5ade8a9a0bc669f8678413aa3a5e2a0f560822b9ebd4b66d13cb2c510645d3ae"
+  },
+  "standingSheetSHA256": "d96a596d0d3813573ac84858ccbab4299181945d12168fb5a4dd129063e2cf13",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "right": "right-revision-original.png"
+  }
+}

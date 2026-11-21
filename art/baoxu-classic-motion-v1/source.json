@@ -1,0 +1,33 @@
+{
+  "character": "baoxu",
+  "approved": "../baoxu-classic-v1",
+  "native": {
+    "front": {
+      "source": "../baoxu-classic-v1/baoxu-original.png",
+      "bounds": {
+        "left": 260,
+        "top": 64,
+        "width": 376,
+        "height": 759
+      }
+    },
+    "left": {
+      "source": "../baoxu-classic-v1/baoxu-original.png",
+      "bounds": {
+        "left": 774,
+        "top": 64,
+        "width": 233,
+        "height": 759
+      }
+    },
+    "back": {
+      "source": "../baoxu-classic-v1/baoxu-original.png",
+      "bounds": {
+        "left": 1137,
+        "top": 68,
+        "width": 378,
+        "height": 754
+      }
+    }
+  }
+}

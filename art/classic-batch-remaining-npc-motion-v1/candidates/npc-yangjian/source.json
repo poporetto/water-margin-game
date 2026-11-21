@@ -1,0 +1,42 @@
+{
+  "character": "npc-yangjian",
+  "standingPrefix": "yangjian",
+  "approved": "../../../npc-yangjian-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-yangjian-classic-v1/yangjian-original.png",
+      "bounds": {
+        "left": 134,
+        "top": 53,
+        "width": 357,
+        "height": 920
+      }
+    },
+    "left": {
+      "source": "../../../npc-yangjian-classic-v1/yangjian-original.png",
+      "bounds": {
+        "left": 636,
+        "top": 52,
+        "width": 273,
+        "height": 921
+      }
+    },
+    "back": {
+      "source": "../../../npc-yangjian-classic-v1/yangjian-original.png",
+      "bounds": {
+        "left": 1047,
+        "top": 53,
+        "width": 355,
+        "height": 920
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "51e426a95ef7cf9ed9e023041730fbef01a265dc181c96a393d0898533868c19",
+    "left": "e2db397379fbe3650d5ae341164d46f42f6e5ed78dfb9dacf97143fb2785499a",
+    "back": "159fcc05d8ad588f4412880ce9a22bee6fbd6e624d64ae61939e006584543d45"
+  },
+  "standingSheetSHA256": "44476b4ff9829a911dca2678230f5ef0e9f990646e76bac2514af320c455dc9f",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

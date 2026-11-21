@@ -1,0 +1,40 @@
+{
+  "character": "npc-daoistA",
+  "standingPrefix": "npc-daoistA",
+  "approved": "../npc-daoistA-classic-v1",
+  "native": {
+    "front": {
+      "source": "../npc-daoistA-classic-v1/npc-daoistA-original.png",
+      "bounds": {
+        "left": 198,
+        "top": 155,
+        "width": 275,
+        "height": 731
+      }
+    },
+    "left": {
+      "source": "../npc-daoistA-classic-v1/npc-daoistA-original.png",
+      "bounds": {
+        "left": 655,
+        "top": 153,
+        "width": 190,
+        "height": 733
+      }
+    },
+    "back": {
+      "source": "../npc-daoistA-classic-v1/npc-daoistA-original.png",
+      "bounds": {
+        "left": 1056,
+        "top": 154,
+        "width": 272,
+        "height": 732
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "6819e9c630159aa7b1e91e25386d7cdf90bbd483da03a5dc3a01a9e7ce4c68d6",
+    "left": "f5a7eff16114cc53937faf41aaaf1f68991e98162dd66e365608f7e95a4e6154",
+    "back": "dc71a16e4a2377f3f75fb5b495d302e14ea73c8679b42f513a2451bce9f722b5"
+  },
+  "standingSheetSHA256": "d299d8ff34a3393484ea62ea4d1eb44df1ca8c758225c0ab57a567668071376c"
+}

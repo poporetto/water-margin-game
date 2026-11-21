@@ -1,0 +1,55 @@
+{
+  "id": "npc-oldsoldier",
+  "name": "Old Soldier",
+  "nativeSource": "oldsoldier-original.png",
+  "nativeSha256": "9d1886a5018e10025c4569bc7522116d5f3ebaa392268f799fb9573431c9ec77",
+  "promptSha256": "c35d1bc81ec2028a1749fec6fa1da2423924a67aa48086eca556d41870e5f041",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "oldsoldier-front.png",
+      "sha256": "3d497e6ae2a12e1eb7b4a53878cb0d2e1950dd8e642f95436b74f1b35b16df32",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12743
+    },
+    {
+      "facing": "left",
+      "file": "oldsoldier-left.png",
+      "sha256": "8a1fae6be1bf4046775f2868553b4d666656781a93a6e5ea9681c1baaa9baf9d",
+      "bounds": [
+        65,
+        39,
+        126,
+        254
+      ],
+      "visiblePixels": 9206
+    },
+    {
+      "facing": "back",
+      "file": "oldsoldier-back.png",
+      "sha256": "d76f5faf1d16cc13889e0c2240833a085619bfabddab581de2a8deeeca6dc0b0",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12524
+    }
+  ],
+  "sheetSha256": "dfe449abe0bd638350e9c8f624ed90e38ca2269241a1fcdabbadbdae857af8ca",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

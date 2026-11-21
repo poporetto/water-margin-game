@@ -1,0 +1,229 @@
+{
+  "note": "Olive fabric mask excludes skin/ivory/near-black; phase-dependent material sampling is approximate. Rear warm bounds measure ears, not face width.",
+  "rows": [
+    {
+      "direction": "front",
+      "frames": [
+        {
+          "column": 0,
+          "faceWarmBounds": {
+            "left": 76,
+            "right": 116,
+            "top": 56,
+            "bottom": 94,
+            "width": 41,
+            "count": 587
+          },
+          "oliveFabricMedianRGB": [
+            98,
+            95,
+            65
+          ],
+          "oliveSamplePixels": 2401
+        },
+        {
+          "column": 1,
+          "faceWarmBounds": {
+            "left": 77,
+            "right": 114,
+            "top": 55,
+            "bottom": 92,
+            "width": 38,
+            "count": 549
+          },
+          "oliveFabricMedianRGB": [
+            101,
+            97,
+            69
+          ],
+          "oliveSamplePixels": 2225
+        },
+        {
+          "column": 2,
+          "faceWarmBounds": {
+            "left": 75,
+            "right": 116,
+            "top": 58,
+            "bottom": 97,
+            "width": 42,
+            "count": 613
+          },
+          "oliveFabricMedianRGB": [
+            102,
+            98,
+            68
+          ],
+          "oliveSamplePixels": 2208
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "frames": [
+        {
+          "column": 0,
+          "faceWarmBounds": {
+            "left": 69,
+            "right": 100,
+            "top": 57,
+            "bottom": 91,
+            "width": 32,
+            "count": 478
+          },
+          "oliveFabricMedianRGB": [
+            93,
+            90,
+            62
+          ],
+          "oliveSamplePixels": 1584
+        },
+        {
+          "column": 1,
+          "faceWarmBounds": {
+            "left": 68,
+            "right": 102,
+            "top": 62,
+            "bottom": 102,
+            "width": 35,
+            "count": 534
+          },
+          "oliveFabricMedianRGB": [
+            98,
+            94,
+            68
+          ],
+          "oliveSamplePixels": 2156
+        },
+        {
+          "column": 2,
+          "faceWarmBounds": {
+            "left": 69,
+            "right": 101,
+            "top": 61,
+            "bottom": 96,
+            "width": 33,
+            "count": 532
+          },
+          "oliveFabricMedianRGB": [
+            103,
+            99,
+            71
+          ],
+          "oliveSamplePixels": 2702
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "frames": [
+        {
+          "column": 0,
+          "faceWarmBounds": {
+            "left": 92,
+            "right": 121,
+            "top": 59,
+            "bottom": 93,
+            "width": 30,
+            "count": 465
+          },
+          "oliveFabricMedianRGB": [
+            93,
+            90,
+            71
+          ],
+          "oliveSamplePixels": 1848
+        },
+        {
+          "column": 1,
+          "faceWarmBounds": {
+            "left": 91,
+            "right": 123,
+            "top": 67,
+            "bottom": 100,
+            "width": 33,
+            "count": 488
+          },
+          "oliveFabricMedianRGB": [
+            94,
+            90,
+            63
+          ],
+          "oliveSamplePixels": 1491
+        },
+        {
+          "column": 2,
+          "faceWarmBounds": {
+            "left": 92,
+            "right": 123,
+            "top": 66,
+            "bottom": 98,
+            "width": 32,
+            "count": 473
+          },
+          "oliveFabricMedianRGB": [
+            97,
+            93,
+            64
+          ],
+          "oliveSamplePixels": 1406
+        }
+      ]
+    },
+    {
+      "direction": "back",
+      "frames": [
+        {
+          "column": 0,
+          "faceWarmBounds": {
+            "left": 76,
+            "right": 116,
+            "top": 68,
+            "bottom": 77,
+            "width": 41,
+            "count": 72
+          },
+          "oliveFabricMedianRGB": [
+            97,
+            94,
+            64
+          ],
+          "oliveSamplePixels": 3066
+        },
+        {
+          "column": 1,
+          "faceWarmBounds": {
+            "left": 75,
+            "right": 117,
+            "top": 67,
+            "bottom": 75,
+            "width": 43,
+            "count": 73
+          },
+          "oliveFabricMedianRGB": [
+            98,
+            94,
+            65
+          ],
+          "oliveSamplePixels": 2892
+        },
+        {
+          "column": 2,
+          "faceWarmBounds": {
+            "left": 76,
+            "right": 117,
+            "top": 64,
+            "bottom": 73,
+            "width": 42,
+            "count": 72
+          },
+          "oliveFabricMedianRGB": [
+            101,
+            97,
+            66
+          ],
+          "oliveSamplePixels": 3004
+        }
+      ]
+    }
+  ]
+}

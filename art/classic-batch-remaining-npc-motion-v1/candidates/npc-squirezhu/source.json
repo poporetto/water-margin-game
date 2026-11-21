@@ -1,0 +1,42 @@
+{
+  "character": "npc-squirezhu",
+  "standingPrefix": "squirezhu",
+  "approved": "../../../npc-squirezhu-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-squirezhu-classic-v1/squirezhu-original.png",
+      "bounds": {
+        "left": 16,
+        "top": 319,
+        "width": 338,
+        "height": 831
+      }
+    },
+    "left": {
+      "source": "../../../npc-squirezhu-classic-v1/squirezhu-original.png",
+      "bounds": {
+        "left": 419,
+        "top": 319,
+        "width": 252,
+        "height": 831
+      }
+    },
+    "back": {
+      "source": "../../../npc-squirezhu-classic-v1/squirezhu-original.png",
+      "bounds": {
+        "left": 731,
+        "top": 322,
+        "width": 336,
+        "height": 828
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "d112a0bb8de9a9c15145164701a18750d1cdd34173c68092fd128cefc29746f9",
+    "left": "819fc63694124002e8729bdca5a5fffcebe6486ef7dc7a8388052d60aa42d2f7",
+    "back": "820b08f008a42aae3b3470ab620546a32d50afc12b7514afde8f8bf640e85ff1"
+  },
+  "standingSheetSHA256": "a274d4c792f902ba4f790fe544ea4ea7c6d17d35301064525dad6fbc70f55b02",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

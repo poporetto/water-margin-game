@@ -1,0 +1,42 @@
+{
+  "character": "npc-wanglun",
+  "standingPrefix": "wanglun",
+  "approved": "../../../npc-wanglun-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-wanglun-classic-v1/wanglun-original.png",
+      "bounds": {
+        "left": 275,
+        "top": 84,
+        "width": 306,
+        "height": 772
+      }
+    },
+    "left": {
+      "source": "../../../npc-wanglun-classic-v1/wanglun-original.png",
+      "bounds": {
+        "left": 753,
+        "top": 84,
+        "width": 222,
+        "height": 772
+      }
+    },
+    "back": {
+      "source": "../../../npc-wanglun-classic-v1/wanglun-original.png",
+      "bounds": {
+        "left": 1137,
+        "top": 84,
+        "width": 305,
+        "height": 772
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "b08238e46efa6065882b8a4de70f78ea736f6aabbb4b834f10609bd6c317e0dc",
+    "left": "fb4c79b65f9d0367eab1c28b8bf27b894cea47dda7401946ddcfb1604a4c96c7",
+    "back": "254c385e1ad3f61065d6190cecb93b9437f5066391ee0c1a5382f4d09cda090b"
+  },
+  "standingSheetSHA256": "077bf03761390ac3cc1b50a97bc8ad6462496f8ff820ba703d208e88c6a6fec6",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

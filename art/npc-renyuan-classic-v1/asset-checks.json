@@ -1,0 +1,55 @@
+{
+  "id": "npc-renyuan",
+  "name": "Ren Yuan",
+  "nativeSource": "renyuan-original.png",
+  "nativeSha256": "901d9154578efdc9ccdb7792cccb3022e6780e7784cd74cbb71e5692cb9b7d5a",
+  "promptSha256": "5fa5f9c8096c253d245a8995f59844d3134ad33c584cc4ad4ef55d961a0b035b",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "renyuan-front.png",
+      "sha256": "517170930caadd6e869a79fae0d3df0487f29fee184009f8c39b13b5f0e08518",
+      "bounds": [
+        47,
+        39,
+        144,
+        254
+      ],
+      "visiblePixels": 13792
+    },
+    {
+      "facing": "left",
+      "file": "renyuan-left.png",
+      "sha256": "738a2afb4d85bf1420118cad2dfc10bcbfd96dfbe67cb0b7c44d43d240f12496",
+      "bounds": [
+        62,
+        39,
+        128,
+        254
+      ],
+      "visiblePixels": 10405
+    },
+    {
+      "facing": "back",
+      "file": "renyuan-back.png",
+      "sha256": "8db9ee510e4e94c2d24a02ebe261c766fcb6ddffa792fdc0084c271ddd7c4bd7",
+      "bounds": [
+        47,
+        40,
+        144,
+        254
+      ],
+      "visiblePixels": 13803
+    }
+  ],
+  "sheetSha256": "b5244b8a7e748f28267c9ed539b95ce117b4412895dafbfc3dacf67e43f5b9d8",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

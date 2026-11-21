@@ -1,0 +1,201 @@
+{
+  "character": "suochao",
+  "method": "built-in imagegen directional strips plus targeted whole-frame edits",
+  "approvedInputs": {
+    "character": "suochao",
+    "approved": "../suochao-classic-v1",
+    "native": {
+      "front": {
+        "source": "../suochao-classic-v1/suochao-original.png",
+        "bounds": {
+          "left": 257,
+          "top": 30,
+          "width": 369,
+          "height": 818
+        }
+      },
+      "left": {
+        "source": "../suochao-classic-v1/suochao-original.png",
+        "bounds": {
+          "left": 780,
+          "top": 30,
+          "width": 251,
+          "height": 818
+        }
+      },
+      "back": {
+        "source": "../suochao-classic-v1/suochao-original.png",
+        "bounds": {
+          "left": 1148,
+          "top": 30,
+          "width": 370,
+          "height": 818
+        }
+      }
+    }
+  },
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-af8ef5ca-d8a4-4d95-922f-1202476b54cf.png",
+      "sha256": "0cd2ee271026fb8c0ed123ee6521e4d21bb46fb91741b96e4bcce207a84b5a98",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../suochao-classic-v1/suochao-front.png",
+          "exactApprovedNeutral": true,
+          "prompt": "front-prompt.txt",
+          "directNativeSampling": true
+        },
+        {
+          "column": 1,
+          "source": "front-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "front-prompt.txt",
+          "directNativeSampling": true
+        },
+        {
+          "column": 2,
+          "source": "front-B-detail-strip-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "front-B-detail-strip-prompt.txt",
+          "directNativeSampling": true
+        }
+      ]
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-728cdceb-5f8c-4f30-af1a-9c9b077d5dfe.png",
+      "sha256": "b563abe3cbc67dc8a12ca45aacd473dbdfc6d673a7b83382546c92ccda0b0fac",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../suochao-classic-v1/suochao-left.png",
+          "exactApprovedNeutral": true,
+          "prompt": "left-prompt.txt",
+          "directNativeSampling": true
+        },
+        {
+          "column": 1,
+          "source": "left-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "left-prompt.txt",
+          "directNativeSampling": true
+        },
+        {
+          "column": 2,
+          "source": "left-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "left-prompt.txt",
+          "directNativeSampling": true
+        }
+      ]
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-b39972eb-3284-48d7-ac0d-689a840c2bbf.png",
+      "sha256": "61bcabc47778530ee68c4002963527f838d41ca357e65c3f5dd0780dd6340914",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "right-neutral-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-neutral-prompt.txt",
+          "directNativeSampling": true
+        },
+        {
+          "column": 1,
+          "source": "right-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-prompt.txt",
+          "directNativeSampling": true
+        },
+        {
+          "column": 2,
+          "source": "right-B-arm-single-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "right-B-arm-single-prompt.txt",
+          "directNativeSampling": true
+        }
+      ]
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-ad9ba918-52b7-4852-8d63-328f4bdd9179.png",
+      "sha256": "d3fc2138edc4171522391824264b98c896fca6b757643a2cc0401f5bce9cc470",
+      "selectedWholeFrames": [
+        {
+          "column": 0,
+          "source": "../suochao-classic-v1/suochao-back.png",
+          "exactApprovedNeutral": true,
+          "prompt": "back-prompt.txt",
+          "directNativeSampling": true
+        },
+        {
+          "column": 1,
+          "source": "back-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "back-prompt.txt",
+          "directNativeSampling": true
+        },
+        {
+          "column": 2,
+          "source": "back-raw.png",
+          "exactApprovedNeutral": false,
+          "prompt": "back-prompt.txt",
+          "directNativeSampling": true
+        }
+      ]
+    }
+  },
+  "corrections": [
+    {
+      "raw": "right-neutral-raw.png",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-7c64d50e-e9d1-46e4-b661-98646183be92.png",
+      "sha256": "9f4374eb95d382ea992ded6988b7a22400a8827ca322d85f3af89168a1d03cc1",
+      "prompt": "right-neutral-prompt.txt",
+      "status": "selected right neutral"
+    },
+    {
+      "raw": "front-phase-raw.png",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-0c932b27-3e77-4673-8bd2-52c29cb86aaa.png",
+      "sha256": "a3c8f1bf6c8944fe52ecbaa58c874b227de5d03b61b92197a0ecdd6a83307940",
+      "prompt": "front-phase-prompt.txt",
+      "status": "intermediate front B gait"
+    },
+    {
+      "raw": "front-B-foot-single-raw.png",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-a1ec6ea5-c8f4-459d-8eea-343995e13e82.png",
+      "sha256": "876fb6b5943da57697fdf434d3e160ddf4b0cd89641294e3b16457e452258b80",
+      "prompt": "front-B-foot-single-prompt.txt",
+      "status": "intermediate front B foot"
+    },
+    {
+      "raw": "front-B-arm-single-raw.png",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-a83c5126-5020-4422-9695-7c083470cde3.png",
+      "sha256": "8c225953684babd89b0e5f359f530e934d128c8264e512f0b033e6f106742e9c",
+      "prompt": "front-B-arm-single-prompt.txt",
+      "status": "intermediate front B arm"
+    },
+    {
+      "raw": "front-B-detail-strip-raw.png",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-0565e152-d1aa-44fe-a8ee-fd4161146946.png",
+      "sha256": "3f951e8dd47461ad0b8d5ca0207b254eddfc122749fcc5503831b22ec325eb67",
+      "prompt": "front-B-detail-strip-prompt.txt",
+      "status": "selected front B"
+    },
+    {
+      "raw": "right-B-arm-single-raw.png",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a17c86-5b82-7683-81da-4b417427370d/exec-d9d0b866-a3fa-4f18-b420-1c421a489044.png",
+      "sha256": "d62062429a5c18cad6b9a947f246227f00084a2733368a6541bf9ac0ab03dd98",
+      "prompt": "right-B-arm-single-prompt.txt",
+      "status": "selected right B"
+    }
+  ],
+  "neutralPolicy": "Exact approved front/left/back neutrals frozen; separately authored right neutral; no head/body splice or palette reduction.",
+  "packing": "Direct nearest native RGBA sample once; lossless atlas copy; no premultiplication."
+}

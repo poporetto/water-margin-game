@@ -1,0 +1,42 @@
+{
+  "character": "npc-fahuamonk",
+  "standingPrefix": "fahuamonk",
+  "approved": "../../../npc-fahuamonk-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-fahuamonk-classic-v1/fahuamonk-original.png",
+      "bounds": {
+        "left": 18,
+        "top": 358,
+        "width": 360,
+        "height": 799
+      }
+    },
+    "left": {
+      "source": "../../../npc-fahuamonk-classic-v1/fahuamonk-original.png",
+      "bounds": {
+        "left": 426,
+        "top": 358,
+        "width": 234,
+        "height": 799
+      }
+    },
+    "back": {
+      "source": "../../../npc-fahuamonk-classic-v1/fahuamonk-original.png",
+      "bounds": {
+        "left": 703,
+        "top": 358,
+        "width": 364,
+        "height": 799
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "9efa521265b80c1575b6c87a0b143565db5a96d53e692219a4623064ab42d58c",
+    "left": "5a1a2fcba48d1f688df002c7a68d063eb055e85547cd87b7c38e445fc34564d5",
+    "back": "149161cb725f8cbe2bd409747bbb89b9738da84fce1509b72aee1989b9bb3fa3"
+  },
+  "standingSheetSHA256": "7b67153b9e1d3c6c264023a591bffade348b082d9cd86a537d98fbe741090540",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

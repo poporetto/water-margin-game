@@ -1,0 +1,44 @@
+{
+  "character": "npc-hunter",
+  "standingPrefix": "hunter",
+  "approved": "../../../npc-hunter-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-hunter-classic-v1/hunter-original.png",
+      "bounds": {
+        "left": 49,
+        "top": 371,
+        "width": 300,
+        "height": 746
+      }
+    },
+    "left": {
+      "source": "../../../npc-hunter-classic-v1/hunter-original.png",
+      "bounds": {
+        "left": 437,
+        "top": 373,
+        "width": 241,
+        "height": 743
+      }
+    },
+    "back": {
+      "source": "../../../npc-hunter-classic-v1/hunter-original.png",
+      "bounds": {
+        "left": 731,
+        "top": 371,
+        "width": 294,
+        "height": 745
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "5d5d636a2346aae99760892b26cc4e95db62818e0f50e97594e2f36524b3cf3d",
+    "left": "5a3f60d4b2476850cdea48bd0152ca20d34889201e0036650681dab90a5f519b",
+    "back": "accdd9cb1d732de54e83ff2b7481bc28e1916f227a49067b3e9f8d1ed27c6e5d"
+  },
+  "standingSheetSHA256": "807f0449954f9472980673bd5956b5a3fdde6157e6567f55780f3c44a8e23c65",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-repair-original.png"
+  }
+}

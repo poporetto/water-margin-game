@@ -1,0 +1,33 @@
+{
+  "character": "husanniang",
+  "approved": "../husanniang-classic-v1",
+  "native": {
+    "front": {
+      "source": "../husanniang-classic-v1/husanniang-original.png",
+      "bounds": {
+        "left": 246,
+        "top": 51,
+        "width": 344,
+        "height": 792
+      }
+    },
+    "left": {
+      "source": "../husanniang-classic-v1/husanniang-original.png",
+      "bounds": {
+        "left": 761,
+        "top": 46,
+        "width": 318,
+        "height": 797
+      }
+    },
+    "back": {
+      "source": "../husanniang-classic-v1/husanniang-original.png",
+      "bounds": {
+        "left": 1203,
+        "top": 56,
+        "width": 339,
+        "height": 787
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-chaihuangcheng",
+  "name": "Chai Huangcheng",
+  "nativeSource": "chaihuangcheng-original.png",
+  "nativeSha256": "9f060ce63f7c913b250c5b4ccc33876026a78484883128a87c95e4eb7b741df3",
+  "promptSha256": "d242f8d7ca7cdc981c3c516ab35dc0d0268f56fef8d6d7fb1c3e89830724305c",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "chaihuangcheng-front.png",
+      "sha256": "7c23ee02424be0237c0e45b83b485277e40bac54b69dd7cf6932666383c25e89",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12858
+    },
+    {
+      "facing": "left",
+      "file": "chaihuangcheng-left.png",
+      "sha256": "006d9c3f13e314dce5282f37e7131ad13e4d530ea1b1a0ec23fce8ca05e92016",
+      "bounds": [
+        63,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 10344
+    },
+    {
+      "facing": "back",
+      "file": "chaihuangcheng-back.png",
+      "sha256": "8f7b63702581596a0b28b718a2373b78b95610f8bf5cf85785770d9563873f30",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12800
+    }
+  ],
+  "sheetSha256": "7244bf4fee6b5ae7e1ad2a4687a34c173100590a4ec3a982f68ddb92dc553340",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

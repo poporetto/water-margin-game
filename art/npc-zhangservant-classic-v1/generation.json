@@ -1,0 +1,14 @@
+{
+  "character": "npc-zhangservant",
+  "name": "Servant Zhang",
+  "method": "built-in imagegen, whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1d1e4-86c1-7350-8521-0e3ae43d1d5e/exec-9901e97f-24fc-42a0-9311-6f2d6f4398a7.png",
+  "nativeSource": "npc-zhangservant-original.png",
+  "nativeSha256": "632dfe110f1c552a571a70c094d79f1f1ae351a418a031fed574e403fc831f1a",
+  "portraitReference": null,
+  "scaleReference": "assets/sprites/songjiang.png front neutral, extracted to /private/tmp/songjiang-neutral-actual.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "descriptionSource": "js/data/story/ch01_ninedragons.js",
+  "status": "review candidate; no approval or production installation"
+}

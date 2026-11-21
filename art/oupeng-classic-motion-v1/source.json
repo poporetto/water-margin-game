@@ -1,0 +1,33 @@
+{
+  "character": "oupeng",
+  "approved": "../oupeng-classic-v1",
+  "native": {
+    "front": {
+      "source": "../oupeng-classic-v1/oupeng-original.png",
+      "bounds": {
+        "left": 237,
+        "top": 41,
+        "width": 372,
+        "height": 805
+      }
+    },
+    "left": {
+      "source": "../oupeng-classic-v1/oupeng-original.png",
+      "bounds": {
+        "left": 764,
+        "top": 41,
+        "width": 295,
+        "height": 805
+      }
+    },
+    "back": {
+      "source": "../oupeng-classic-v1/oupeng-original.png",
+      "bounds": {
+        "left": 1164,
+        "top": 40,
+        "width": 374,
+        "height": 806
+      }
+    }
+  }
+}

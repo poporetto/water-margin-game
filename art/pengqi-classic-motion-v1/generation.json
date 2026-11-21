@@ -1,0 +1,51 @@
+{
+  "character": "pengqi",
+  "tool": "built-in imagegen",
+  "transparentBackground": true,
+  "directions": {
+    "front": {
+      "raw": "front-raw.png",
+      "sha256": "3ee41a6b0adba6d7fde04c3dd9ecdff2d61c96642c3236267b20f63627a7672f",
+      "promptFile": "front-prompt.txt",
+      "prompt": "Create ONE horizontal transparent sprite strip with THREE equal slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native seed canvas; input2 a HEADLESS limb-motion guide ONLY; input3 the actual directional seed for head size, body proportions, costume and original material colours. Keep exact original head/cheek width, face angle/expression, adult body scale, intricate armour/trim and muted skin/cloth/metal values. No chibi enlargement, brighter metal, colour grading, transferred costume or redesigned features. Same stable helmet/torso x anchor and foot baseline; only small natural vertical bob. Full figures with generous margins, cape close, no shadows, text, scenery or weapons. Peng Qi: clean-shaven original young narrow face, BLUE/SILVER helmet with tall dark navy plume, deep SLATE BLUE cloth and scarf, intricate SILVER ornaments/trim, original pale embroidered blue chest/apron motifs, dark navy/black trousers/boots. Do not add beard or warm gold armour. All3 perfectly FRONT-facing. Neutral arms down. A: image RIGHT fist forward at belt, image LEFT hand low behind hip, image LEFT boot extends toward viewer and image RIGHT boot trails. B: image LEFT fist forward at belt, image RIGHT hand low behind hip, image RIGHT boot extends toward viewer and image LEFT boot trails. Both boots and fists MUST visibly exchange sides, not repeated. Preserve diagonal details.",
+      "references": [
+        "front-edit.png",
+        "gait-body-front.png",
+        "front-seed.png"
+      ]
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "sha256": "a4538343e2cfeb8eb35ba256b85b89100643a51b0e4a9a44cd8181a80982e607",
+      "promptFile": "left-prompt.txt",
+      "prompt": "Create ONE horizontal transparent sprite strip with THREE equal slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native seed canvas; input2 a HEADLESS limb-motion guide ONLY; input3 the actual directional seed for head size, body proportions, costume and original material colours. Keep exact original head/cheek width, face angle/expression, adult body scale, intricate armour/trim and muted skin/cloth/metal values. No chibi enlargement, brighter metal, colour grading, transferred costume or redesigned features. Same stable helmet/torso x anchor and foot baseline; only small natural vertical bob. Full figures with generous margins, cape close, no shadows, text, scenery or weapons. Peng Qi: clean-shaven original young narrow face, BLUE/SILVER helmet with tall dark navy plume, deep SLATE BLUE cloth and scarf, intricate SILVER ornaments/trim, original pale embroidered blue chest/apron motifs, dark navy/black trousers/boots. Do not add beard or warm gold armour. All3 strictly screen LEFT profile. A near arm trails behind hip toward image RIGHT while near leg steps forward image LEFT; B near forearm/fist swings forward toward image LEFT at belt while near leg bends behind image RIGHT. Far limbs counter-swing. Exchange near/far boot depth.",
+      "references": [
+        "left-edit.png",
+        "gait-body-left.png",
+        "left-seed.png"
+      ]
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "sha256": "439345e3b3a85e54fb143aa79b2343220060081bb2947029b7dd6afd51cc8c75",
+      "promptFile": "right-prompt.txt",
+      "prompt": "Create ONE horizontal transparent sprite strip with THREE equal slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native seed canvas; input2 a HEADLESS limb-motion guide ONLY; input3 the actual directional seed for head size, body proportions, costume and original material colours. Keep exact original head/cheek width, face angle/expression, adult body scale, intricate armour/trim and muted skin/cloth/metal values. No chibi enlargement, brighter metal, colour grading, transferred costume or redesigned features. Same stable helmet/torso x anchor and foot baseline; only small natural vertical bob. Full figures with generous margins, cape close, no shadows, text, scenery or weapons. Peng Qi: clean-shaven original young narrow face, BLUE/SILVER helmet with tall dark navy plume, deep SLATE BLUE cloth and scarf, intricate SILVER ornaments/trim, original pale embroidered blue chest/apron motifs, dark navy/black trousers/boots. Do not add beard or warm gold armour. All3 strictly screen RIGHT profile including NEW neutral; left seed is identity only, AUTHOR right anatomy. A near arm trails toward image LEFT while near leg steps forward image RIGHT; B near forearm/fist swings forward image RIGHT at belt while near leg bends behind image LEFT. Far limbs counter-swing. Exchange near/far boot depth. Neutral stands arms down.",
+      "references": [
+        "right-edit.png",
+        "gait-body-right.png",
+        "front-seed.png"
+      ]
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "sha256": "7680992298130fb9f0ded536b0ff07f82b6c1f48d39ebc55641da64e22e038eb",
+      "promptFile": "back-prompt.txt",
+      "prompt": "Create ONE horizontal transparent sprite strip with THREE equal slots: NEUTRAL, stride A, opposite stride B. Input1 is the actual approved native seed canvas; input2 a HEADLESS limb-motion guide ONLY; input3 the actual directional seed for head size, body proportions, costume and original material colours. Keep exact original head/cheek width, face angle/expression, adult body scale, intricate armour/trim and muted skin/cloth/metal values. No chibi enlargement, brighter metal, colour grading, transferred costume or redesigned features. Same stable helmet/torso x anchor and foot baseline; only small natural vertical bob. Full figures with generous margins, cape close, no shadows, text, scenery or weapons. Peng Qi: clean-shaven original young narrow face, BLUE/SILVER helmet with tall dark navy plume, deep SLATE BLUE cloth and scarf, intricate SILVER ornaments/trim, original pale embroidered blue chest/apron motifs, dark navy/black trousers/boots. Do not add beard or warm gold armour. All3 strict BACK-facing, no visible face. A image RIGHT sole raised toward viewer and image LEFT foot planted, image LEFT fist back visible and image RIGHT hand hidden forward. B image LEFT sole raised and image RIGHT planted, image RIGHT fist back visible and image LEFT hidden forward. Preserve original rear armour and ornament asymmetry.",
+      "references": [
+        "back-edit.png",
+        "gait-body-back.png",
+        "back-seed.png"
+      ]
+    }
+  }
+}

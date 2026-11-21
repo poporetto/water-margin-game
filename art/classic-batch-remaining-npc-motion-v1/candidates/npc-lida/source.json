@@ -1,0 +1,42 @@
+{
+  "character": "npc-lida",
+  "standingPrefix": "lida",
+  "approved": "../../../npc-lida-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-lida-classic-v1/lida-original.png",
+      "bounds": {
+        "left": 95,
+        "top": 74,
+        "width": 374,
+        "height": 959
+      }
+    },
+    "left": {
+      "source": "../../../npc-lida-classic-v1/lida-original.png",
+      "bounds": {
+        "left": 585,
+        "top": 75,
+        "width": 287,
+        "height": 958
+      }
+    },
+    "back": {
+      "source": "../../../npc-lida-classic-v1/lida-original.png",
+      "bounds": {
+        "left": 984,
+        "top": 75,
+        "width": 370,
+        "height": 958
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "840b315e095d29cf18b072cbe4aadbd7da3fff7d6717a26e841de0c775f6c726",
+    "left": "b1dda12f8c7dd2aa0acfa7e8e5bc1638ee1e8491c6d2edf5ace0074963b5a3ce",
+    "back": "ab234f21db363c8d4f88c5382f1365289e5aa79fcfc9b822f9a5ddaa1d876ed5"
+  },
+  "standingSheetSHA256": "abcda59c454816e32b1982eaf58d46287e6bc996589a725f4870e7acd7870ea4",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

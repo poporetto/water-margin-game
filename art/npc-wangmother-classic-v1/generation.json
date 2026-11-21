@@ -1,0 +1,14 @@
+{
+  "character": "npc-wangmother",
+  "name": "Wang Jin’s Mother",
+  "method": "built-in imagegen, whole native front/left/back strip",
+  "selectedPrompt": "prompt-v1.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a1ca51-7ce2-79e0-a7db-9d2d38022e11/exec-ae441fee-da21-4eb1-a016-3b2e5249e09f.png",
+  "nativeSource": "npc-wangmother-original.png",
+  "nativeSha256": "9c26cb946d3cf82d748d1dcd0ba444902b65f20a7831d0eb75997a05dda9e7c1",
+  "portraitReference": "assets/portraits/wangmother-expressions.png",
+  "scaleReference": "assets/sprites/songjiang.png front neutral, technically extracted to /private/tmp/songjiang-neutral-actual.png",
+  "styleReference": "art/songjiang-style-variations-v8/variant-a-original.png",
+  "descriptionSource": "js/data/story/ch01_ninedragons.js",
+  "status": "review candidate; no approval or production installation"
+}

@@ -1,0 +1,33 @@
+{
+  "character": "suochao",
+  "approved": "../suochao-classic-v1",
+  "native": {
+    "front": {
+      "source": "../suochao-classic-v1/suochao-original.png",
+      "bounds": {
+        "left": 257,
+        "top": 30,
+        "width": 369,
+        "height": 818
+      }
+    },
+    "left": {
+      "source": "../suochao-classic-v1/suochao-original.png",
+      "bounds": {
+        "left": 780,
+        "top": 30,
+        "width": 251,
+        "height": 818
+      }
+    },
+    "back": {
+      "source": "../suochao-classic-v1/suochao-original.png",
+      "bounds": {
+        "left": 1148,
+        "top": 30,
+        "width": 370,
+        "height": 818
+      }
+    }
+  }
+}

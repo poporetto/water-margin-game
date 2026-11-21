@@ -1,0 +1,52 @@
+{
+  "character": "xiangchong",
+  "method": "built-in imagegen full-direction native strips; direct nearest RGBA pack, no splicing or palette reduction",
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-9cf88a76-b264-4833-bc9e-834714223733.png",
+      "sha256": "d7a372cb29551485be0a3ace42784c0d893ee150cb6ee91c2a3cb382a32ed357"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-B-arm-opposite-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-7ae4d7b8-57c2-4f0e-b24b-0394df99d476.png",
+      "sha256": "28a74d2d1c22d2d9c3ac831b3a1558a26c1d00add0352bf6557df23b244747e4"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-B-arm-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-13390417-4af5-45c6-89f5-e4157a0885d3.png",
+      "sha256": "aa06c77cb305ff281cb960f0f2928c0f351fb55557ec47083d22dd94442c8873"
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-B-arm-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-ee5f3826-1499-44e3-8f20-1a392f495831.png",
+      "sha256": "06979ca2130bcddbcb9c739acf282428fec39938a350b5d2a8f017a92da0baf8"
+    }
+  },
+  "initial": {
+    "left": {
+      "raw": "left-raw-initial.png",
+      "prompt": "left-prompt.txt"
+    },
+    "right": {
+      "raw": "right-raw-initial.png",
+      "prompt": "right-prompt.txt"
+    },
+    "back": {
+      "raw": "back-raw-initial.png",
+      "prompt": "back-prompt.txt"
+    },
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-prompt.txt"
+    }
+  },
+  "approvedStanding": "../xiangchong-classic-v1",
+  "exactNeutrals": "neutral-hashes.json",
+  "frameSampling": "frames.json",
+  "leftArmAttempt": "left-B-arm-attempt.png"
+}

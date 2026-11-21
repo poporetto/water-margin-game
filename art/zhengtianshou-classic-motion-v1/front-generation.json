@@ -1,0 +1,13 @@
+{
+  "tool": "built-in imagegen",
+  "prompt": "front-phase-clean-prompt.txt",
+  "selectedPrompt": "front-phase-clean-prompt.txt",
+  "nativeGeneratedPath": "/Users/andriastaniwan/.codex/generated_images/01a1847a-4305-7e92-9983-458b310a4799/exec-58e855de-e881-4984-a46f-2eaeb01bbb15.png",
+  "nativeSha256": "44badbf18afd9f6634af7a2af33137892e8d565ce425cc9bb440a70423643923",
+  "referenceRoles": {
+    "previousFullStrip": "front-prior-raw.png",
+    "approvedNative": "../zhengtianshou-classic-v1/zhengtianshou-original.png"
+  },
+  "editTarget": "front-prior-raw.png",
+  "priorGeneration": "front-prior-generation.json"
+}

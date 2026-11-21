@@ -1,0 +1,33 @@
+{
+  "character": "shien",
+  "approved": "../shien-classic-v1",
+  "native": {
+    "front": {
+      "source": "../shien-classic-v1/shien-original.png",
+      "bounds": {
+        "left": 272,
+        "top": 85,
+        "width": 311,
+        "height": 747
+      }
+    },
+    "left": {
+      "source": "../shien-classic-v1/shien-original.png",
+      "bounds": {
+        "left": 742,
+        "top": 85,
+        "width": 280,
+        "height": 747
+      }
+    },
+    "back": {
+      "source": "../shien-classic-v1/shien-original.png",
+      "bounds": {
+        "left": 1191,
+        "top": 84,
+        "width": 311,
+        "height": 748
+      }
+    }
+  }
+}

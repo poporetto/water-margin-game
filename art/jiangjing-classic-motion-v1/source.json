@@ -1,0 +1,33 @@
+{
+  "character": "jiangjing",
+  "approved": "../jiangjing-classic-v1",
+  "native": {
+    "front": {
+      "source": "../jiangjing-classic-v1/jiangjing-original.png",
+      "bounds": {
+        "left": 290,
+        "top": 78,
+        "width": 328,
+        "height": 752
+      }
+    },
+    "left": {
+      "source": "../jiangjing-classic-v1/jiangjing-original.png",
+      "bounds": {
+        "left": 774,
+        "top": 78,
+        "width": 234,
+        "height": 753
+      }
+    },
+    "back": {
+      "source": "../jiangjing-classic-v1/jiangjing-original.png",
+      "bounds": {
+        "left": 1157,
+        "top": 78,
+        "width": 327,
+        "height": 749
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "character": "npc-daoist",
+  "standingPrefix": "daoist",
+  "approved": "../../../npc-daoist-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-daoist-classic-v1/daoist-original.png",
+      "bounds": {
+        "left": 43,
+        "top": 306,
+        "width": 332,
+        "height": 827
+      }
+    },
+    "left": {
+      "source": "../../../npc-daoist-classic-v1/daoist-original.png",
+      "bounds": {
+        "left": 440,
+        "top": 306,
+        "width": 215,
+        "height": 827
+      }
+    },
+    "back": {
+      "source": "../../../npc-daoist-classic-v1/daoist-original.png",
+      "bounds": {
+        "left": 718,
+        "top": 306,
+        "width": 328,
+        "height": 827
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "937abd512f04f6a7403199296b6f67bfad26762a7f61f550efb5f79c7810c11d",
+    "left": "b0179ce58e4b567af093ed7a4e6f7bc0783879e63cb404fbeb3ec2783ef08a0f",
+    "back": "8f109a58d9258e056bdd5fed97bad3a33b4df99d243e8c4539b0458735750d63"
+  },
+  "standingSheetSHA256": "9fbfed440e182cf7dfdc37ab5addb46e96266583e95d86218f21d560637b7d16",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

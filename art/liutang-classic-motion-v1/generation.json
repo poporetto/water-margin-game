@@ -1,0 +1,71 @@
+{
+  "character": "liutang",
+  "method": "built-in image_gen whole directional strips and focused whole-strip corrections",
+  "approvedInputs": {
+    "character": "liutang",
+    "approved": "../liutang-classic-v3",
+    "native": {
+      "front": {
+        "source": "../liutang-classic-v3/liutang-original.png",
+        "bounds": {
+          "left": 207,
+          "top": 42,
+          "width": 395,
+          "height": 802
+        }
+      },
+      "left": {
+        "source": "../liutang-classic-v3/liutang-sides-original.png",
+        "bounds": {
+          "left": 714,
+          "top": 49,
+          "width": 349,
+          "height": 798
+        }
+      },
+      "back": {
+        "source": "../liutang-classic-v3/liutang-sides-original.png",
+        "bounds": {
+          "left": 1166,
+          "top": 49,
+          "width": 391,
+          "height": 796
+        }
+      }
+    }
+  },
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-qa-correction-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a168c2-f057-7373-b16b-33fd35a3a26e/exec-fe65d05f-4df1-4eb5-af96-07f01426373b.png",
+      "sha256": "f901ab7fbcece9d859fba5b8f2f064b96fdf0f30b8fa9e153bf26c1429b2466d"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a168c2-f057-7373-b16b-33fd35a3a26e/exec-32429518-f1b0-4b75-bd2c-d19eae147de8.png",
+      "sha256": "72ec50b742db2b1debcd9e79c183813f8c4ef8423b7d9600914fb668451767ad"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a168c2-f057-7373-b16b-33fd35a3a26e/exec-721d6c9a-8dd5-43c1-bf90-d9cca56645dc.png",
+      "sha256": "88d576d0ff86aedf5661171d3245c1d1f92075ba9ea81fbde8bac08c628d1d2c"
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a168c2-f057-7373-b16b-33fd35a3a26e/exec-c39d36ca-21cd-4663-b1a9-e54b39b2956f.png",
+      "sha256": "7798fa72d33b3e73bcfa92853c02695d079728dfd36c0c6ec22147704e2a9207"
+    }
+  },
+  "archive": [
+    {
+      "raw": "front-raw-before-qa-correction.png",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a168c2-f057-7373-b16b-33fd35a3a26e/exec-07d1df01-bd4f-4109-912b-ce539ff130be.png",
+      "sha256": "44c794ceb27c1e780b7e4786820cadbf3fb23e1c1f333eb6288a31ac2365f4a7"
+    }
+  ],
+  "neutralPolicy": "Exact approved front/left/back PNGs retained. Separately authored right. No recolouring, head splices or palette reduction."
+}

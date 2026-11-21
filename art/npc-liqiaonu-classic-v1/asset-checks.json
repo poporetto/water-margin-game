@@ -1,0 +1,55 @@
+{
+  "id": "npc-liqiaonu",
+  "name": "Li Qiaonu",
+  "nativeSource": "liqiaonu-original.png",
+  "nativeSha256": "fcb281380a94775e932559bef11546b8425b7417c90492c6d6da42b096245043",
+  "promptSha256": "8a40dc912816a52ee48db205a3f60043eac70b226f3b122e23b425f3fe6a0f91",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "liqiaonu-front.png",
+      "sha256": "af0b49d33214392bb490e3fdc23cf6907faee85ebfc1f621b4a37ae46ba28c14",
+      "bounds": [
+        57,
+        39,
+        134,
+        254
+      ],
+      "visiblePixels": 11920
+    },
+    {
+      "facing": "left",
+      "file": "liqiaonu-left.png",
+      "sha256": "d51c0d57e9fde9dedde49a737058eb7f323c2ce90708000894a09c3d3052c357",
+      "bounds": [
+        66,
+        39,
+        124,
+        254
+      ],
+      "visiblePixels": 9476
+    },
+    {
+      "facing": "back",
+      "file": "liqiaonu-back.png",
+      "sha256": "7ece0297372c15099b328b999e4848c50e3cbabb3dae279489fc332d4a37d57e",
+      "bounds": [
+        56,
+        39,
+        134,
+        254
+      ],
+      "visiblePixels": 11929
+    }
+  ],
+  "sheetSha256": "9c7e21b5edc562e36809939b55cce1397845db8c3a3beaea73c2989842adf72b",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

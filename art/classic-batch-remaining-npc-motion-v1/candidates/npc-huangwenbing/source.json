@@ -1,0 +1,42 @@
+{
+  "character": "npc-huangwenbing",
+  "standingPrefix": "huangwenbing",
+  "approved": "../../../npc-huangwenbing-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-huangwenbing-classic-v1/huangwenbing-original.png",
+      "bounds": {
+        "left": 282,
+        "top": 69,
+        "width": 306,
+        "height": 801
+      }
+    },
+    "left": {
+      "source": "../../../npc-huangwenbing-classic-v1/huangwenbing-original.png",
+      "bounds": {
+        "left": 736,
+        "top": 68,
+        "width": 257,
+        "height": 802
+      }
+    },
+    "back": {
+      "source": "../../../npc-huangwenbing-classic-v1/huangwenbing-original.png",
+      "bounds": {
+        "left": 1131,
+        "top": 69,
+        "width": 307,
+        "height": 801
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "1bfcc85f93b7d6f8646b63b9dbe7db471e00cb7068b8614346694802cc05f918",
+    "left": "0fbae8f67752affbadc20e8213d0360596da0f43c5886856f398813f7797657e",
+    "back": "54c876efca5c920ffa9bf21eb91a8d42602adfbab424ad86cbe0eadbd917c223"
+  },
+  "standingSheetSHA256": "2ba4bca0a8929829eb54e6ee635c9bbe8eb4d5764a658641434ed6195030e38e",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

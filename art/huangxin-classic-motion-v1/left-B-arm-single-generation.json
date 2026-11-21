@@ -1,0 +1,19 @@
+{
+  "character": "huangxin",
+  "method": "built-in imagegen whole full-body frame correction",
+  "raw": "left-B-arm-single-raw.png",
+  "prompt": "left-B-arm-prompt.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-6da9c02a-a434-4073-97b9-4715d0eea0f7.png",
+  "sha256": "3e10d379915169cca4fa94dd72a763f46e2d9969f11324f42ff4b57229324f6a",
+  "status": "selected-whole-frame",
+  "noHeadSplice": true,
+  "sourceCalibration": {
+    "file": "left-B-arm-single-raw.png",
+    "generation": "left-B-arm-single-generation.json",
+    "scaleToBase": 0.576271186440678,
+    "originalPoseHeight": 748,
+    "sourcePoseHeight": 1298,
+    "normalization": "single shared whole-body source-resolution calibration; final sampling directly from original native only",
+    "noIntermediateRasterResize": true
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "authorization": {
+    "date": "2026-10-26",
+    "quote": "Yes—use colour-only correction for this batch",
+    "scope": "new20 walking batch"
+  },
+  "method": "continuous silver material-only matching; native/master retained",
+  "frames": [
+    {
+      "file": "left-1.png",
+      "before": "pre-colour/left-1.png",
+      "beforeSha256": "df6d653f43561c61b54e5a31bb9ba8fadc4514bb52600f265a1c56e19a340ed8",
+      "afterSha256": "3aa605fc3c85664f999515e2950b99361e81724aa6a8d0a72027274264c8770f",
+      "material": "silver armour midtones only below neck; brown cloth, skin, scar, ivory and near-black outlines preserved",
+      "transform": {
+        "method": "continuous channel gain with soft silver chroma/luminance weighting",
+        "factors": [
+          0.8928571428571429,
+          0.91,
+          0.9565217391304348
+        ],
+        "armourOnlyZones": [
+          [
+            70,
+            112,
+            113,
+            141
+          ],
+          [
+            73,
+            120,
+            96,
+            151
+          ],
+          [
+            76,
+            160,
+            108,
+            184
+          ]
+        ],
+        "chroma": {
+          "redGreen": [
+            0.92,
+            1.15
+          ],
+          "blueGreen": [
+            0.8,
+            1.1
+          ]
+        },
+        "protected": {
+          "alpha": true,
+          "transparentRGB": true,
+          "nearBlackMax": 50,
+          "skinRedGreenAbove": 1.25,
+          "ivoryGreenAtLeast": 170
+        },
+        "noPaletteReduction": true
+      },
+      "beforeMaterial": {
+        "fixedSamplePixels": 209,
+        "medianRGB": [
+          119,
+          107,
+          100
+        ]
+      },
+      "afterMaterial": {
+        "fixedSameSamplePixels": 209,
+        "medianRGB": [
+          106,
+          98,
+          96
+        ]
+      },
+      "changedPixels": 282,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "left-2.png",
+      "before": "pre-colour/left-2.png",
+      "beforeSha256": "1c695dd926e28ae5fe367eb5c6223ebec29d5b13a2ba534688868315799ba622",
+      "afterSha256": "2dc6e941c99efa5971c9ec5797d561ef39205e64b3ca767e15d5477f891c698f",
+      "material": "silver armour midtones only below neck; brown cloth, skin, scar, ivory and near-black outlines preserved",
+      "transform": {
+        "method": "continuous channel gain with soft silver chroma/luminance weighting",
+        "factors": [
+          0.9174311926605505,
+          0.9381443298969072,
+          0.967032967032967
+        ],
+        "armourOnlyZones": [
+          [
+            70,
+            112,
+            113,
+            141
+          ],
+          [
+            73,
+            120,
+            96,
+            151
+          ],
+          [
+            76,
+            160,
+            108,
+            184
+          ]
+        ],
+        "chroma": {
+          "redGreen": [
+            0.92,
+            1.15
+          ],
+          "blueGreen": [
+            0.8,
+            1.1
+          ]
+        },
+        "protected": {
+          "alpha": true,
+          "transparentRGB": true,
+          "nearBlackMax": 50,
+          "skinRedGreenAbove": 1.25,
+          "ivoryGreenAtLeast": 170
+        },
+        "noPaletteReduction": true
+      },
+      "beforeMaterial": {
+        "fixedSamplePixels": 288,
+        "medianRGB": [
+          117,
+          106,
+          99
+        ]
+      },
+      "afterMaterial": {
+        "fixedSameSamplePixels": 288,
+        "medianRGB": [
+          107,
+          100,
+          96
+        ]
+      },
+      "changedPixels": 389,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "back-1.png",
+      "before": "pre-colour/back-1.png",
+      "beforeSha256": "6b41ac6282cc72bc898c95cbb27cd2289de9d76563a07cb72332fcdcc668c013",
+      "afterSha256": "296be68f3c8e783445ef5ccd3a0cc47a4e9649c9c49cee58d9b73f00feac9168",
+      "material": "silver armour midtones only below neck; brown cloth, skin, scar, ivory and near-black outlines preserved",
+      "transform": {
+        "method": "continuous channel gain with soft silver chroma/luminance weighting",
+        "factors": [
+          0.9230769230769231,
+          0.9072164948453608,
+          0.9032258064516129
+        ],
+        "armourOnlyZones": [
+          [
+            65,
+            110,
+            127,
+            143
+          ],
+          [
+            76,
+            159,
+            118,
+            184
+          ],
+          [
+            40,
+            111,
+            64,
+            133
+          ],
+          [
+            129,
+            111,
+            153,
+            133
+          ]
+        ],
+        "chroma": {
+          "redGreen": [
+            0.92,
+            1.15
+          ],
+          "blueGreen": [
+            0.8,
+            1.1
+          ]
+        },
+        "protected": {
+          "alpha": true,
+          "transparentRGB": true,
+          "nearBlackMax": 50,
+          "skinRedGreenAbove": 1.25,
+          "ivoryGreenAtLeast": 170
+        },
+        "noPaletteReduction": true
+      },
+      "beforeMaterial": {
+        "fixedSamplePixels": 758,
+        "medianRGB": [
+          112,
+          105,
+          101
+        ]
+      },
+      "afterMaterial": {
+        "fixedSameSamplePixels": 758,
+        "medianRGB": [
+          103,
+          96,
+          91
+        ]
+      },
+      "changedPixels": 863,
+      "geometryUnchanged": true
+    },
+    {
+      "file": "back-2.png",
+      "before": "pre-colour/back-2.png",
+      "beforeSha256": "529908d1f70559abb8fb700739fbe098cbaea3b534ccfeea85652e0d05a8f8b4",
+      "afterSha256": "78141cd8fa93311c4ac631ea4de5af8e3a20ae0096cd226553942cf6d1d6bfbd",
+      "material": "silver armour midtones only below neck; brown cloth, skin, scar, ivory and near-black outlines preserved",
+      "transform": {
+        "method": "continuous channel gain with soft silver chroma/luminance weighting",
+        "factors": [
+          0.9142857142857143,
+          0.9072164948453608,
+          0.9032258064516129
+        ],
+        "armourOnlyZones": [
+          [
+            65,
+            110,
+            127,
+            143
+          ],
+          [
+            76,
+            159,
+            118,
+            184
+          ],
+          [
+            40,
+            111,
+            64,
+            133
+          ],
+          [
+            129,
+            111,
+            153,
+            133
+          ]
+        ],
+        "chroma": {
+          "redGreen": [
+            0.92,
+            1.15
+          ],
+          "blueGreen": [
+            0.8,
+            1.1
+          ]
+        },
+        "protected": {
+          "alpha": true,
+          "transparentRGB": true,
+          "nearBlackMax": 50,
+          "skinRedGreenAbove": 1.25,
+          "ivoryGreenAtLeast": 170
+        },
+        "noPaletteReduction": true
+      },
+      "beforeMaterial": {
+        "fixedSamplePixels": 723,
+        "medianRGB": [
+          111,
+          104,
+          101
+        ]
+      },
+      "afterMaterial": {
+        "fixedSameSamplePixels": 723,
+        "medianRGB": [
+          101,
+          94,
+          91
+        ]
+      },
+      "changedPixels": 815,
+      "geometryUnchanged": true
+    }
+  ]
+}

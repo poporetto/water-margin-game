@@ -1,0 +1,55 @@
+{
+  "id": "npc-merchant",
+  "name": "Merchant",
+  "nativeSource": "merchant-original.png",
+  "nativeSha256": "12db5629641a8319da49f68afc99bd17d659d62d49fe3cb01274ceb5106df705",
+  "promptSha256": "3fd1025e4c4b7c6c07b23b0f36ebfacffff90ef8a01d7b3b5ad6e0c13637d2d2",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "merchant-front.png",
+      "sha256": "d1d6c08e8d428cbf50abc1aca5c888990c71a0f931100028a978e1ee905cb3cc",
+      "bounds": [
+        52,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12525
+    },
+    {
+      "facing": "left",
+      "file": "merchant-left.png",
+      "sha256": "29555e401c45b587965a5635e03304cf47f59c659cb9de9f57b0da8cd8ac2bbe",
+      "bounds": [
+        64,
+        40,
+        127,
+        254
+      ],
+      "visiblePixels": 9777
+    },
+    {
+      "facing": "back",
+      "file": "merchant-back.png",
+      "sha256": "0b98ffb725f8eee7edcc3e08c275bf22e4256a8311b4d311689276dc42620030",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 12706
+    }
+  ],
+  "sheetSha256": "bd2dce500b6f7176c8a70e4606344ced1108aaf04dea04e6fce5bf41f64071da",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "character": "npc-daoistA",
+  "standingPrefix": "npc-daoistA",
+  "approved": "approved-neutrals",
+  "standingApproval": "../npc-daoistA-alpha-repair-proposal-v1/proposal.json",
+  "supersedes": "../npc-daoistA-classic-motion-v1",
+  "native": {
+    "front": {
+      "source": "../npc-daoistA-alpha-repair-proposal-v1/front-cutout-raw.png",
+      "bounds": {
+        "left": 67,
+        "top": 68,
+        "width": 673,
+        "height": 1804
+      }
+    },
+    "left": {
+      "source": "../npc-daoistA-alpha-repair-proposal-v1/left-cutout-raw.png",
+      "bounds": {
+        "left": 104,
+        "top": 70,
+        "width": 512,
+        "height": 2011
+      }
+    },
+    "back": {
+      "source": "../npc-daoistA-alpha-repair-proposal-v1/back-cutout-raw.png",
+      "bounds": {
+        "left": 71,
+        "top": 62,
+        "width": 660,
+        "height": 1815
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "7eb1f57d39f0c8268fa7c6033ca14cae5691407dff3b3a5590d8e6c59e735218",
+    "left": "763f4c58c5b94964524bdc9ea733c31c0fc1e468894917e2de26ff6d3fcac16a",
+    "back": "99536446165b8c0b332e20bf1389c92650cb973501a40b7e724178f9f6738359"
+  },
+  "strideCorrections": {
+    "right": {
+      "earlierStrip": "../npc-daoistA-classic-motion-v1/right-raw.png",
+      "editReference": "right-stride-b-reference.png",
+      "prompt": "right-stride-b-prompt.txt",
+      "authoredPose": "right-stride-b-raw.png",
+      "sourceBounds": {
+        "left": 66,
+        "top": 77,
+        "width": 715,
+        "height": 1604
+      },
+      "placement": {
+        "left": 1280,
+        "top": 156,
+        "width": 281,
+        "height": 631
+      }
+    },
+    "back": {
+      "earlierStrip": "../npc-daoistA-classic-motion-v1/back-raw.png",
+      "editReference": "back-stride-b-reference.png",
+      "prompt": "back-stride-b-prompt.txt",
+      "authoredPose": "back-stride-b-raw.png",
+      "sourceBounds": {
+        "left": 89,
+        "top": 49,
+        "width": 664,
+        "height": 1867
+      },
+      "placement": {
+        "left": 1035,
+        "top": 120,
+        "width": 281,
+        "height": 790
+      }
+    }
+  }
+}

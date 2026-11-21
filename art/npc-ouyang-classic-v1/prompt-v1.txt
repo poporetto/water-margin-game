@@ -1,0 +1,11 @@
+Use case: stylized-concept. Water Margin original Classic pixel-art RPG standing character turnaround.
+
+Draw Ouyang, Envoy of Liao. Dignified Liao envoy, long face, short beard and narrow eyes, black futou, slate-blue silk robe with muted pale gold trim and dark belt. Empty hands.
+
+Game appearance and colors: WM.npc('ouyang', 'Ouyang, Envoy of Liao', { skin: '#e8c0a0', hairStyle: 'futou', beard: 'short', body: '#2a5a7a', trim: '#e8d8a0', face: 'long', eyes: 'narrow' }, { face: true });
+
+References: image 1 is the approved original Classic Song Jiang for rendering style. Image 2 is the actual packed Song Jiang front for head, torso and leg proportions. Copy the crisp uneven pixel clusters, muted shading, dark near-black outlines and substantial body proportions, while preserving this new character’s own appearance. Avoid chibi proportions.
+
+Exactly three separate full-body sprites in a horizontal row: directly FRONT with two eyes, strict screen-LEFT profile with one eye, and directly BACK. Preserve the 3 views at identical scale, character identity, costume and foot baseline. All stand still, hands relaxed. Full body, cap and shoes visible throughout.
+
+True RGBA transparent background, alpha zero around and between all three figures. Large clean gaps and outer padding. No scenery, shadow, white border, haze, labels, boxes or other people.

@@ -1,0 +1,42 @@
+{
+  "character": "npc-yintianxi",
+  "standingPrefix": "yintianxi",
+  "approved": "../../../npc-yintianxi-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-yintianxi-classic-v1/yintianxi-original.png",
+      "bounds": {
+        "left": 111,
+        "top": 65,
+        "width": 355,
+        "height": 905
+      }
+    },
+    "left": {
+      "source": "../../../npc-yintianxi-classic-v1/yintianxi-original.png",
+      "bounds": {
+        "left": 626,
+        "top": 63,
+        "width": 270,
+        "height": 908
+      }
+    },
+    "back": {
+      "source": "../../../npc-yintianxi-classic-v1/yintianxi-original.png",
+      "bounds": {
+        "left": 1077,
+        "top": 65,
+        "width": 350,
+        "height": 906
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "ad7334f16df9cf2c5c2871de60fbd2afd2309fc1bd6d135aa71b2be6ab7c1cc4",
+    "left": "c123c60fe9de7afc2ba5549ab165feca8444045c4f864ea2e9d1d63d9480105b",
+    "back": "60d5ab7cd8db2ee503d77c783f3aa88699aa39f762d2224d43f2f30ac3745e4b"
+  },
+  "standingSheetSHA256": "6f31793d3e67735dd5c2434485f3325bb012fd28988c2e971d6238152648a17f",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

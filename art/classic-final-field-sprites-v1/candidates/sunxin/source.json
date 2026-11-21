@@ -1,0 +1,44 @@
+{
+  "character": "sunxin",
+  "standingPrefix": "sunxin",
+  "approved": "../../../sunxin-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../sunxin-classic-v1/sunxin-original.png",
+      "bounds": {
+        "left": 280,
+        "top": 79,
+        "width": 336,
+        "height": 762
+      }
+    },
+    "left": {
+      "source": "../../../sunxin-classic-v1/sunxin-original.png",
+      "bounds": {
+        "left": 774,
+        "top": 79,
+        "width": 211,
+        "height": 762
+      }
+    },
+    "back": {
+      "source": "../../../sunxin-classic-v1/sunxin-original.png",
+      "bounds": {
+        "left": 1163,
+        "top": 79,
+        "width": 332,
+        "height": 762
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "13fa36441c6d95df25c9ecc852f7bcb2786962898436ac44b9049c2df82d7f7f",
+    "left": "5fdfd1a64fcecebe18889af695f68b2386e3bad1b2a63c97c4021180143c7144",
+    "back": "98ce5fb707aa313980ad02486f6c9245638ae00b6ef4cdf799062b96c4579438"
+  },
+  "standingSheetSHA256": "e8be42cd2159aa3509065d11aef6b99dcfde442957ac2004669b04ae061ec4c4",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-revision-original.png"
+  }
+}

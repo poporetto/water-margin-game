@@ -1,0 +1,48 @@
+{
+  "character": "wangying",
+  "method": "built-in imagegen full-direction native strips; direct nearest RGBA pack, no splicing or palette reduction",
+  "selected": {
+    "front": {
+      "raw": "front-raw.png",
+      "prompt": "front-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-cc2d-7ed3-bcca-b99229b07576/exec-24e7a1ac-a809-466e-9a98-c635310bb907.png",
+      "sha256": "d3aa8262c7b38eb1afae9a693dfc380c1e6666ec1b91f907d85c15f38a981c23"
+    },
+    "left": {
+      "raw": "left-raw.png",
+      "prompt": "left-arm-phase-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-6094ef25-39bb-4262-bd9a-3d4ef312170d.png",
+      "sha256": "e5e21e5f88e630fb88b79ed8895b3d07f98433aa8c31d02f26df9abff1713f64"
+    },
+    "right": {
+      "raw": "right-raw.png",
+      "prompt": "right-arm-phase-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-2d4bae55-4ac6-46c8-9e0a-02abb07cea8c.png",
+      "sha256": "0c09f58ff351b8eb7fe737a7f4f4e3a3d66c62ff794f03c9a732bc7f77b3a388"
+    },
+    "back": {
+      "raw": "back-raw.png",
+      "prompt": "back-arm-phase-prompt.txt",
+      "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a18479-97cc-7273-80a6-1f8fd0778338/exec-6d5bde2c-0f5a-4080-9992-197788a0214d.png",
+      "sha256": "aaec4af5854ab609a1b54538d8e1b6496684bd2b89002b013b27f0ea53b2c108"
+    }
+  },
+  "initial": {
+    "left": {
+      "raw": "left-raw-initial.png",
+      "prompt": "left-prompt.txt"
+    },
+    "right": {
+      "raw": "right-raw-initial.png",
+      "prompt": "right-prompt.txt"
+    },
+    "back": {
+      "raw": "back-raw-initial.png",
+      "prompt": "back-prompt.txt"
+    }
+  },
+  "initialProvenance": "generation-initial.json",
+  "approvedStanding": "../wangying-classic-v1",
+  "exactNeutrals": "neutral-hashes.json",
+  "frameSampling": "frames.json"
+}

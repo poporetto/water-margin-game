@@ -1,0 +1,79 @@
+{
+  "character": "npc-gaoofficer",
+  "method": "built-in imagegen native directional walking strips",
+  "transparentBackground": true,
+  "originalStandingSource": "../npc-gaoofficer-classic-v1",
+  "prompts": {
+    "front": "front-prompt.txt",
+    "left": "left-prompt.txt",
+    "back": "back-prompt.txt",
+    "right": "right-prompt.txt"
+  },
+  "nativeRaws": {
+    "front": {
+      "file": "front-raw.png",
+      "sha256": "6f49113d6d1a86f9daf08a39343efc24dd08388cbdf8fec05815e12c08ab9ec0"
+    },
+    "left": {
+      "file": "left-raw.png",
+      "sha256": "c824ed37375b7e8241611d6bc9dd41bf2792cf1f54646076016f1ff02ddcaee9"
+    },
+    "back": {
+      "file": "back-raw.png",
+      "sha256": "ede2fba54727f68860269dcaa5cde65836651bf0cf19fe04b5a1bf4048ed6029"
+    },
+    "right": {
+      "file": "right-raw.png",
+      "sha256": "a45c6e7b8ff7a102202f00113136beedcc0de535ef5c8ee0f0065109b4f778e7"
+    }
+  },
+  "outputSheet": {
+    "file": "npc-gaoofficer-walking.png",
+    "sha256": "73062e8d6a815844148ee676f78154031e0f622340dd1554dea5025623f7a9eb"
+  },
+  "frame": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "packedWith": "../classic-batch-story-npc-motion-v1/pack-motion.cjs",
+  "validation": "validation.json",
+  "gameBackgroundContact": "npc-gaoofficer-game-contact.png",
+  "status": "published-walking-review",
+  "productionInstalled": false,
+  "rightNeutralCorrection": {
+    "prompt": "right-neutral-correction-prompt.txt",
+    "preservedInitialRaw": "right-raw-before-neutral-correction.png"
+  },
+  "backOppositePhaseCorrection": {
+    "prompt": "back-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "back-raw-before-opposite-phase.png"
+  },
+  "leftOppositePhaseCorrection": {
+    "prompt": "left-opposite-phase-prompt.txt",
+    "preservedInitialRaw": "left-raw-before-opposite-phase.png"
+  },
+  "oppositePoseCorrections": [
+    {
+      "direction": "front",
+      "prompt": "front-left-leg-single-prompt.txt",
+      "headProportionPrompt": "front-head-proportion-correction-prompt.txt",
+      "authoredPose": "front-head-proportion-correction-raw.png",
+      "preservedOriginalStrip": "front-raw-before-left-leg-composite.png",
+      "compositionScript": "compose-front-opposite.cjs",
+      "compositionReport": "front-left-leg-composite.json",
+      "preservedTrial": "front-raw-left-leg-composite-hold.png"
+    },
+    {
+      "direction": "right",
+      "prompt": "right-flat-contact-single-prompt.txt",
+      "authoredPose": "right-flat-contact-single-raw.png",
+      "preservedOriginalStrip": "right-raw-before-flat-contact-composite.png",
+      "compositionScript": "compose-right-opposite.cjs",
+      "compositionReport": "right-flat-contact-composite.json"
+    }
+  ]
+}

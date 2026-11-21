@@ -1,0 +1,42 @@
+{
+  "character": "npc-hudao",
+  "standingPrefix": "hudao",
+  "approved": "../../../npc-hudao-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-hudao-classic-v1/hudao-original.png",
+      "bounds": {
+        "left": 82,
+        "top": 45,
+        "width": 375,
+        "height": 958
+      }
+    },
+    "left": {
+      "source": "../../../npc-hudao-classic-v1/hudao-original.png",
+      "bounds": {
+        "left": 575,
+        "top": 45,
+        "width": 354,
+        "height": 964
+      }
+    },
+    "back": {
+      "source": "../../../npc-hudao-classic-v1/hudao-original.png",
+      "bounds": {
+        "left": 1040,
+        "top": 44,
+        "width": 370,
+        "height": 959
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "a5da3b542bfd7af10bbeb7ff54a86884d9169849ca1a44d90b245265d1e38e98",
+    "left": "d0dfb4f75dbb06193a03cabb7f0a408f6d52f102a0b589ec6a1ec62b05eb9fdc",
+    "back": "8a98ae7638ac9c1b801d9c78a7818790651bdaf15629192c963f4e4cf00e7cbf"
+  },
+  "standingSheetSHA256": "149a80a0d60139ed1d73311bb53c9736ce450c6e6b2703477939e13040c93648",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

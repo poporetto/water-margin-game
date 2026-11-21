@@ -1,0 +1,55 @@
+{
+  "id": "npc-zhangdujian",
+  "name": "Commander Zhang",
+  "nativeSource": "zhangdujian-original.png",
+  "nativeSha256": "18b3fd5480edb32818c5211335a6aa056e32c2b066afbeb35687f3ab81643906",
+  "promptSha256": "2864dc014d3b2a3b1bd27779d26d47e471d70ccb3292edbcb287579776fab92b",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "zhangdujian-front.png",
+      "sha256": "14986dfec2853779d662f74d195b9172f99707f6ded1b2a8a8c6a548a727d91c",
+      "bounds": [
+        53,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12438
+    },
+    {
+      "facing": "left",
+      "file": "zhangdujian-left.png",
+      "sha256": "558dee6d0fce8d29e232e6db7e0f4793caec3c5358723b68d833dcad10facb1c",
+      "bounds": [
+        63,
+        39,
+        127,
+        254
+      ],
+      "visiblePixels": 9889
+    },
+    {
+      "facing": "back",
+      "file": "zhangdujian-back.png",
+      "sha256": "6b1d3119dbb62bb70d0b30b6af5e355844dd6a7adfc89cee76ec5ceed79b519a",
+      "bounds": [
+        54,
+        39,
+        138,
+        254
+      ],
+      "visiblePixels": 12391
+    }
+  ],
+  "sheetSha256": "0bf6c8cc5a4f2e9177345253bce37cea186b8f9d5c32fe1f5aa7e0fe8a7f3ab2",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

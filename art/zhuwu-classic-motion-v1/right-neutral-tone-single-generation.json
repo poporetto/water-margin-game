@@ -1,0 +1,19 @@
+{
+  "character": "zhuwu",
+  "method": "built-in imagegen whole full-body frame correction",
+  "raw": "right-neutral-tone-single-raw.png",
+  "prompt": "right-neutral-tone-prompt.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-670d1ce2-d78f-474d-998a-99b9ba07204c.png",
+  "sha256": "1ac1a0e13d57a38025163d363ca577c73cec743ff2ea344a7203aba8a3adbfbe",
+  "status": "selected-whole-frame",
+  "noHeadSplice": true,
+  "sourceCalibration": {
+    "file": "right-neutral-tone-single-raw.png",
+    "generation": "right-neutral-tone-single-generation.json",
+    "scaleToBase": 0.5007246376811594,
+    "originalPoseHeight": 691,
+    "sourcePoseHeight": 1380,
+    "normalization": "single shared whole-body source-resolution calibration; final sampling directly from original native only",
+    "noIntermediateRasterResize": true
+  }
+}

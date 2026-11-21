@@ -1,0 +1,19 @@
+{
+  "character": "huangxin",
+  "method": "built-in imagegen whole full-body frame correction",
+  "raw": "back-B-asymmetry-single-raw.png",
+  "prompt": "back-B-asymmetry-prompt.txt",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a16c03-e30e-73c1-a5c1-cdbbaa7d1c00/exec-00ab7aab-f1e1-413a-a2a7-1613be842882.png",
+  "sha256": "91aaba6ca8d67789814c3419581e40d36df2534d703cc3381fca5e5cb266fd20",
+  "status": "selected-whole-frame",
+  "noHeadSplice": true,
+  "sourceCalibration": {
+    "file": "back-B-asymmetry-single-raw.png",
+    "generation": "back-B-asymmetry-single-generation.json",
+    "scaleToBase": 0.5797570850202429,
+    "originalPoseHeight": 716,
+    "sourcePoseHeight": 1235,
+    "normalization": "single shared whole-body source-resolution calibration; final sampling directly from original native only",
+    "noIntermediateRasterResize": true
+  }
+}

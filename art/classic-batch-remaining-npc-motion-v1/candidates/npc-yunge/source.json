@@ -1,0 +1,42 @@
+{
+  "character": "npc-yunge",
+  "standingPrefix": "yunge",
+  "approved": "../../../npc-yunge-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-yunge-classic-v1/yunge-original.png",
+      "bounds": {
+        "left": 245,
+        "top": 40,
+        "width": 299,
+        "height": 836
+      }
+    },
+    "left": {
+      "source": "../../../npc-yunge-classic-v1/yunge-original.png",
+      "bounds": {
+        "left": 715,
+        "top": 40,
+        "width": 289,
+        "height": 836
+      }
+    },
+    "back": {
+      "source": "../../../npc-yunge-classic-v1/yunge-original.png",
+      "bounds": {
+        "left": 1169,
+        "top": 40,
+        "width": 308,
+        "height": 836
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "1ea9008484784f12ab390fc4e3ddb04da2d17298b4f1c61f858c40d3985a26b2",
+    "left": "17bc0079d4d6847f620ad4e46b2645067c3405cc74c4c51a9b5de619e5f8dae8",
+    "back": "f6d3cadc1504613de1ef4d4ea197abf4a51f2ebf28f416bd4a87aee2a50a3d7c"
+  },
+  "standingSheetSHA256": "d10fd3565f8095b770b3e072b8d79ebf2f1add9cc6c37e9b802a0d1ff32eef8c",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {}
+}

@@ -1,0 +1,55 @@
+{
+  "id": "npc-qingzhouprefect",
+  "name": "Prefect Murong",
+  "nativeSource": "qingzhouprefect-original.png",
+  "nativeSha256": "6e6b389ba0633aead9788cb4fa89f2d9eb04d9db7ea971f0039f459dcdba038f",
+  "promptSha256": "508305239d8b2ba528a30301a3e7ae1f9c77f2409c4210e5ea32db999cc3a59f",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "qingzhouprefect-front.png",
+      "sha256": "aa06af0708ef9c99a8cce3c5456f53bebaf7482b320ca02281e07ebfb7f205b2",
+      "bounds": [
+        52,
+        40,
+        139,
+        254
+      ],
+      "visiblePixels": 13061
+    },
+    {
+      "facing": "left",
+      "file": "qingzhouprefect-left.png",
+      "sha256": "fe8afac527b092ae2af84c5cd19600501534a9d0149801c59b611d87d14c5244",
+      "bounds": [
+        61,
+        39,
+        130,
+        254
+      ],
+      "visiblePixels": 9961
+    },
+    {
+      "facing": "back",
+      "file": "qingzhouprefect-back.png",
+      "sha256": "1366a5b405b01a4b14d4ae5d0166c3439f0c0a9fd881d37a233137e5b5b96b03",
+      "bounds": [
+        51,
+        39,
+        140,
+        254
+      ],
+      "visiblePixels": 13212
+    }
+  ],
+  "sheetSha256": "3d4c3d2259690fefc549afc2cb6c94426c31adf08b2065722a3275eaec00aef5",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

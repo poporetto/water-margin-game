@@ -1,0 +1,25 @@
+{
+  "character": "xueyong",
+  "status": "review-ready",
+  "directions": {
+    "front": {
+      "status": "review-ready",
+      "source": "front-raw.png"
+    },
+    "left": {
+      "status": "review-ready",
+      "source": "left-raw.png"
+    },
+    "right": {
+      "status": "review-ready",
+      "source": "right-raw.png"
+    },
+    "back": {
+      "status": "review-ready",
+      "source": "back-raw.png"
+    }
+  },
+  "colourOnlyAuthorization": true,
+  "validation": "validation.json",
+  "review": "Root packed/game all eight strides and independent native/neutral/lossless atlas audit passed. Opposite front/back soles/fists, profile arms/contact, anatomical-right gourd and earth tones approved. Frozen."
+}

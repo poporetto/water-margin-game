@@ -1,0 +1,11 @@
+{
+  "character": "shantinggui",
+  "status": "review-ready",
+  "directions": {
+    "front": {"status":"native-generated"},
+    "left": {"status":"native-generated"},
+    "right": {"status":"native-generated","correction":"separately authored right neutral"},
+    "back": {"status":"native-generated"}
+  },
+  "review": "Parent visual, packed, native RGBA, shared export audit and four-direction browser checks passed on 2026-10-28."
+}

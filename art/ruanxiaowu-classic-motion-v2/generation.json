@@ -1,0 +1,14 @@
+{
+  "character": "ruanxiaowu",
+  "method": "built-in image_gen whole front strip head correction",
+  "previous": "../ruanxiaowu-classic-motion-v1/generation.json",
+  "generatedOutputPath": "/Users/andriastaniwan/.codex/generated_images/01a158a8-0bab-75d1-a8d6-f3488a581a16/exec-cafc3757-7deb-40a1-bb00-d9636c1cd488.png",
+  "prompt": "front-canvas-head-prompt.txt",
+  "input": [
+    "front-original-neutral-edit-canvas.png"
+  ],
+  "changes": "front stride heads; original neutral and all other direction frames retained exact",
+  "status": "review-ready",
+  "sha256": "a4970f88ed035298e156cc6d476bbbe3b59d7034b724e689ab2d6959a60a1182",
+  "visualReview": "Packed fronts checked against original neutral: head width and frontal orientation, material tone and existing opposing limb phases."
+}

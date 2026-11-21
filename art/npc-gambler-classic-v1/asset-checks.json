@@ -1,0 +1,55 @@
+{
+  "id": "npc-gambler",
+  "name": "Gambler",
+  "nativeSource": "gambler-original.png",
+  "nativeSha256": "8698baad629bd27e1ddfc45c5616b9dcd72446128b502b364ca7a422cd4bc42d",
+  "promptSha256": "9518664f14b2943b57cd5fe8c69a3f04a86e2f8405561c725bcba80034bd6938",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "gambler-front.png",
+      "sha256": "cbf1db5bd41e45017b60065e7577c52723ebab2e0c4c38b69e709c074a75bae6",
+      "bounds": [
+        56,
+        39,
+        135,
+        254
+      ],
+      "visiblePixels": 10919
+    },
+    {
+      "facing": "left",
+      "file": "gambler-left.png",
+      "sha256": "c0ee6da0fcd20d4f912a805af7a69409184de4424ef73fec52ed306f324145a2",
+      "bounds": [
+        66,
+        39,
+        125,
+        254
+      ],
+      "visiblePixels": 9186
+    },
+    {
+      "facing": "back",
+      "file": "gambler-back.png",
+      "sha256": "10816e00c4d44368c5d96a86ad281b43afdba531726d1573d5e8693149044256",
+      "bounds": [
+        54,
+        39,
+        136,
+        254
+      ],
+      "visiblePixels": 11472
+    }
+  ],
+  "sheetSha256": "7905368e9a18246dd482bc35803b5143d740a57243cfe044d863343283a1a12a",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

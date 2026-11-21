@@ -104,3 +104,16 @@ At Hangzhou's Yongjin Gate (Zhang Shun's death, chapter 23), the pools either si
 ---
 
 When art arrives, wire it in `assets/tiles.js` and check with the full-map renderer (see the map-review notes in memory) and `node tools/test-prop-footprints.js`.
+
+## 9. Sampan for scenes on the water (priority 2)
+
+Characters seated in a boat are drawn by the code with a plain brown box (`drawBoat` in `js/engine/field.js`): a one-tile skiff for one person, or a longer box when two share a boat (Li Kui and Zhang Shun on the Xunyang river, chapter 9). It reads as a crate, not a boat.
+
+| # | Prop | Notes |
+|---|---|---|
+| 1 | Sampan, 3 tiles long | Seen from the three-quarter view, bow to the left, a low curved hull with two thwarts and a short stern oar; drawn so one to three figures can stand in it (their legs hidden by the gunwale, about 8 px up from the waterline). 96 × 24 px. |
+| 2 | Sampan, 4 tiles long | The same with a small woven-reed awning at the stern. 128 × 32 px. |
+| 3 | Skiff, 1 tile | For one rower (the fishermen at the Jiangzhou and Jieyang riverbanks). 32 × 16 px, replaces the code's box. |
+| 4 | Capsized sampan | The 3-tile hull upside down in the water, for the moment Zhang Shun tips the boat. |
+
+Needs only the water (marsh/south/autumn) palettes; the hull is the same in every season.

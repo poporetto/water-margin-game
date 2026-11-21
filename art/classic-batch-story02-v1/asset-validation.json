@@ -1,0 +1,1105 @@
+{
+  "count": 20,
+  "records": [
+    {
+      "id": "npc-wutaimonk",
+      "name": "Monk of Wutai",
+      "nativeSource": "wutaimonk-original.png",
+      "nativeSha256": "6b99c4f9752b786f088ef6e27185a628ddde97cf4c50b101a2440f132e5df506",
+      "promptSha256": "fb86c546590fc2d33a836aedc221323daa2f957b7e096dfcd43173be3a76c898",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "wutaimonk-front.png",
+          "sha256": "72b20bab8b15b80ffc8a8caea76641780a7819a38c66fca323d10b4cbd191163",
+          "bounds": [
+            49,
+            39,
+            142,
+            254
+          ],
+          "visiblePixels": 14591
+        },
+        {
+          "facing": "left",
+          "file": "wutaimonk-left.png",
+          "sha256": "0c8de99be2653c2306d3dacf25f4e214f1bd961f644716a4c4c39927a3622d68",
+          "bounds": [
+            59,
+            39,
+            132,
+            254
+          ],
+          "visiblePixels": 12754
+        },
+        {
+          "facing": "back",
+          "file": "wutaimonk-back.png",
+          "sha256": "d23b5bdd2e80b6bebd8d23fd27de2da136ff2fc342cb576b6d488c3891021d60",
+          "bounds": [
+            51,
+            39,
+            139,
+            254
+          ],
+          "visiblePixels": 14703
+        }
+      ],
+      "sheetSha256": "3468a61cf69817da83116cfdabbf7269231373eed54350e5fd83e062c9709de8",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-peddler",
+      "name": "Wine Peddler",
+      "nativeSource": "peddler-original.png",
+      "nativeSha256": "f4c969e4aae5705f0d4745156b53a238a34e3a00258d1b89963cdb08f0aaf532",
+      "promptSha256": "816a6d13ad5fefb2fdaafaf43b144068e3fa8e196a38fca08788a83b7e360a8d",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "peddler-front.png",
+          "sha256": "d701e21f60e085f1b72e28fabeacee28a9f71a545b53bd72ccb4d9dd6d708db4",
+          "bounds": [
+            43,
+            40,
+            148,
+            254
+          ],
+          "visiblePixels": 13331
+        },
+        {
+          "facing": "left",
+          "file": "peddler-left.png",
+          "sha256": "8957a5d4cdc4359a9d8e411fe1234aedc5cc41fd73c8633aa60cb03b0f1c898a",
+          "bounds": [
+            47,
+            39,
+            144,
+            254
+          ],
+          "visiblePixels": 11727
+        },
+        {
+          "facing": "back",
+          "file": "peddler-back.png",
+          "sha256": "d2031cf51015c01a44874f1c2f884b99397432f17d4305c09a6056621bb6fe20",
+          "bounds": [
+            44,
+            40,
+            146,
+            254
+          ],
+          "visiblePixels": 13140
+        }
+      ],
+      "sheetSha256": "d532149ead7c8dece2c9674a357e6f34f1c903013cf97c63e91cbdf33edcfde5",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-liutaigong",
+      "name": "Liu Taigong",
+      "nativeSource": "liutaigong-original.png",
+      "nativeSha256": "59cc162e6d017b0152e771841f59fdafd31d9dd5a3444982d92ca276cdca40db",
+      "promptSha256": "fe157ec71edc4200b827003cf4e2a8e05bcd61644847790608ab97cf54e562ba",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "liutaigong-front.png",
+          "sha256": "803257e8f543041a55fa9db497ae4fa150edcfa85f5180a2ce2ea60dec95c27f",
+          "bounds": [
+            52,
+            39,
+            139,
+            254
+          ],
+          "visiblePixels": 12606
+        },
+        {
+          "facing": "left",
+          "file": "liutaigong-left.png",
+          "sha256": "616e15a34bd05775af440dd4f7fb33ae602e847474e6bafeb5d2b97305c2dae5",
+          "bounds": [
+            63,
+            39,
+            128,
+            254
+          ],
+          "visiblePixels": 10275
+        },
+        {
+          "facing": "back",
+          "file": "liutaigong-back.png",
+          "sha256": "62dcaa4464c962c6ced973d2c523e1c795a65050e3e8a230884225b3ceff755e",
+          "bounds": [
+            51,
+            39,
+            139,
+            254
+          ],
+          "visiblePixels": 12719
+        }
+      ],
+      "sheetSha256": "5b15a6c4c387d209ea7741fa1c5948199849ec497485fd172b3c1f4fa8c0d409",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-oldmonk",
+      "name": "Old Monk",
+      "nativeSource": "oldmonk-original.png",
+      "nativeSha256": "33d1c7eb932c40050f7fe4e8f9a089bdb14375d5754fb17565584c8a569c44b7",
+      "promptSha256": "72e84996ef08d7fce1958a421494039db306926b605e806649067368de84c570",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "oldmonk-front.png",
+          "sha256": "6017b4db9adf02bf3be1b696b605bb2b1e98744d2d7fcd6b99c9336c364feb35",
+          "bounds": [
+            51,
+            39,
+            139,
+            254
+          ],
+          "visiblePixels": 12419
+        },
+        {
+          "facing": "left",
+          "file": "oldmonk-left.png",
+          "sha256": "d692cd3b3b99ddf4341280e0270849e9369ee33d40fe7ac9502c1a389bb5e4ab",
+          "bounds": [
+            67,
+            39,
+            123,
+            254
+          ],
+          "visiblePixels": 9232
+        },
+        {
+          "facing": "back",
+          "file": "oldmonk-back.png",
+          "sha256": "97d12b077be9f39c2f142c757774da7bd68357f8c47d78bf449d0198d8aeaf98",
+          "bounds": [
+            52,
+            39,
+            139,
+            254
+          ],
+          "visiblePixels": 12266
+        }
+      ],
+      "sheetSha256": "584e5b7c3e1786a2febb217dbaaad4817c33470c4f633787340d89a1857c845c",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-cuidaocheng",
+      "name": "Cui Daocheng",
+      "nativeSource": "cuidaocheng-original.png",
+      "nativeSha256": "c4d9a60c9b4b5f375f928730d4975fb76ec5919b599c85ed43de3ef525975f12",
+      "promptSha256": "67635e79728446999a4ff09ee128a3912d936d4d3601476328ccc053599fe490",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "cuidaocheng-front.png",
+          "sha256": "8b11aec061171a80d85b7e22093c0fbfefe01efaa12ea85fba22e7358f46d5d3",
+          "bounds": [
+            44,
+            39,
+            146,
+            254
+          ],
+          "visiblePixels": 14807
+        },
+        {
+          "facing": "left",
+          "file": "cuidaocheng-left.png",
+          "sha256": "0a2507483a82e35869c883fa8b3d1a003ca207c4d35399a63b7c744c7fd9c844",
+          "bounds": [
+            63,
+            39,
+            129,
+            254
+          ],
+          "visiblePixels": 10827
+        },
+        {
+          "facing": "back",
+          "file": "cuidaocheng-back.png",
+          "sha256": "c95db37a298fa4e8da082b484bb6e09771dc1a151c7d6dc44b6df24de09d3bd7",
+          "bounds": [
+            45,
+            39,
+            146,
+            254
+          ],
+          "visiblePixels": 14769
+        }
+      ],
+      "sheetSha256": "3e07959156a79dd40709b16e2c5d22c5e43e681e32df229ea635251a47dc6f1a",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-qiuxiaoyi",
+      "name": "Qiu Xiaoyi",
+      "nativeSource": "qiuxiaoyi-original.png",
+      "nativeSha256": "59234ee466de7a7e094ab085737ee89cf9bddd81df232d87596e1459dd9d2b0d",
+      "promptSha256": "2e69cecf265d2a70374b24641997b1259fbd18565f308da241f0737f3ffebfc2",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "qiuxiaoyi-front.png",
+          "sha256": "6025349ac9dba8201dffe3a78a8f06be1ae79fb509f3ed9481cee20436b450dd",
+          "bounds": [
+            56,
+            39,
+            134,
+            254
+          ],
+          "visiblePixels": 10992
+        },
+        {
+          "facing": "left",
+          "file": "qiuxiaoyi-left.png",
+          "sha256": "7fb38ae73bba9142f87533547870eb12176f40fb6066e444781e4bcd6ae305e9",
+          "bounds": [
+            67,
+            39,
+            123,
+            254
+          ],
+          "visiblePixels": 8485
+        },
+        {
+          "facing": "back",
+          "file": "qiuxiaoyi-back.png",
+          "sha256": "b5a71e33836ab40336c825bb2a5ffd27114e71e23461c8c2331dd84a0778a5dd",
+          "bounds": [
+            56,
+            39,
+            134,
+            254
+          ],
+          "visiblePixels": 11069
+        }
+      ],
+      "sheetSha256": "e3b06679179b1bbe5c6b8a1a192777b1f2772eb9e766af05d34c1078ce27b945",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-zhiqing",
+      "name": "Abbot Zhiqing",
+      "nativeSource": "zhiqing-original.png",
+      "nativeSha256": "db22fb68daea4b875d85c967f9f04f0a7bce2566dca39a1efff4bc84b9847c05",
+      "promptSha256": "cde72e275e661c3d44109afbd620a359db5bfb88ac5f07503f43b20ae438b89c",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "zhiqing-front.png",
+          "sha256": "de69c2edd249fafb1380ead34c6f1015bb2f8a1c13c4d73bd556e2d215fb1e2d",
+          "bounds": [
+            44,
+            39,
+            147,
+            254
+          ],
+          "visiblePixels": 14226
+        },
+        {
+          "facing": "left",
+          "file": "zhiqing-left.png",
+          "sha256": "6dcb31b4751eba0c9c7888f65d93e17411483d5104f857bb87be9025287eca41",
+          "bounds": [
+            65,
+            39,
+            125,
+            254
+          ],
+          "visiblePixels": 10376
+        },
+        {
+          "facing": "back",
+          "file": "zhiqing-back.png",
+          "sha256": "290493ff230a7e0fda3e04450c3f2065a4492f997240ff48553b2f41905063d8",
+          "bounds": [
+            44,
+            39,
+            147,
+            254
+          ],
+          "visiblePixels": 14201
+        }
+      ],
+      "sheetSha256": "d254a85ebd4899b75f7889a40935ed27bbddecccac2c1d58ac0711637d5888d9",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-zhangsan",
+      "name": "Zhang San",
+      "nativeSource": "zhangsan-original.png",
+      "nativeSha256": "ef2e0853ceeb134d5c7578307010d9f69c58cafaa29cd195b3b727ffa5a46e43",
+      "promptSha256": "1a32eefd88475fd2668b0089d9cda6a130bd5e105763f7da0bb8936fbd2d7fa3",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "zhangsan-front.png",
+          "sha256": "5a7426d215d7f5e71b99ecf73d62add9c33b85bdc2f7811562f292fb7cc3ecd5",
+          "bounds": [
+            54,
+            39,
+            137,
+            254
+          ],
+          "visiblePixels": 11802
+        },
+        {
+          "facing": "left",
+          "file": "zhangsan-left.png",
+          "sha256": "973ecf708c2241151ace6bdf4c0ceb97c46d1fbceba0caeebbabfe6da2bcd2f1",
+          "bounds": [
+            64,
+            39,
+            127,
+            254
+          ],
+          "visiblePixels": 8844
+        },
+        {
+          "facing": "back",
+          "file": "zhangsan-back.png",
+          "sha256": "1e4fd10a31b10430e1a2f708ad6d233051288109bd7dda29db1e0e805622771f",
+          "bounds": [
+            55,
+            40,
+            136,
+            254
+          ],
+          "visiblePixels": 11352
+        }
+      ],
+      "sheetSha256": "a7a7802b74caee745f35b7dc24361c5aced0518ef35916e698a5d3a242637cd1",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-lisi",
+      "name": "Li Si",
+      "nativeSource": "lisi-original.png",
+      "nativeSha256": "d6bab1b0b8053203577596f2b2e63a9c2a88690732f2de70a2a7fac8275aceb2",
+      "promptSha256": "d12a12607ce78218dc88cbef711e563a7c1c29ca1adee3d5a97c8f9cf6e22318",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "lisi-front.png",
+          "sha256": "9b77b0f1d0e1149528988833eae2235abfc0e024642226b7a5878c8df5863f13",
+          "bounds": [
+            54,
+            40,
+            137,
+            254
+          ],
+          "visiblePixels": 12066
+        },
+        {
+          "facing": "left",
+          "file": "lisi-left.png",
+          "sha256": "f514ef826f3179712ba428c8baa34bb20965d3273249f556ce7baa51f1964fb4",
+          "bounds": [
+            64,
+            39,
+            126,
+            254
+          ],
+          "visiblePixels": 9140
+        },
+        {
+          "facing": "back",
+          "file": "lisi-back.png",
+          "sha256": "ccb4483d24ae327f3c5ed55e370fe9a7d969943f95d89cc082a80d3520d56954",
+          "bounds": [
+            54,
+            40,
+            137,
+            254
+          ],
+          "visiblePixels": 11714
+        }
+      ],
+      "sheetSha256": "57c77d407b7e2127f32d462d756f346ade3db8beee9ae73a5ae646a63857990c",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-jiner",
+      "name": "Jin'er",
+      "nativeSource": "jiner-original.png",
+      "nativeSha256": "22353b8f6b8db7a3d8e4d66bd9a7aebe8d1517f150dbbbfdf1065b31ee69489c",
+      "promptSha256": "50a00257d56e783748052fda6266571a6af1cc558d9d5df5aeedf107bdc8136d",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "jiner-front.png",
+          "sha256": "88dffdb72085166bae0474649ffd00027a1a7a3937902f09ce63ca3130acec6c",
+          "bounds": [
+            60,
+            39,
+            131,
+            254
+          ],
+          "visiblePixels": 10491
+        },
+        {
+          "facing": "left",
+          "file": "jiner-left.png",
+          "sha256": "00dd6c8567f9f1d3e39d9f7507c2e07d20d1e02396a13669112e8b575b1461d9",
+          "bounds": [
+            61,
+            39,
+            129,
+            254
+          ],
+          "visiblePixels": 8295
+        },
+        {
+          "facing": "back",
+          "file": "jiner-back.png",
+          "sha256": "4512e992f4686313a3fdb913fee3be196fdcf05dcdd14b0f419ab2f632c980d9",
+          "bounds": [
+            60,
+            40,
+            131,
+            254
+          ],
+          "visiblePixels": 10411
+        }
+      ],
+      "sheetSha256": "6c9bfcb035f3d09cd0d5ff03dd536a7ede74ddc4d5394f087d66c42b6358c8ab",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-gaoyanei",
+      "name": "Gao Yanei",
+      "nativeSource": "gaoyanei-original.png",
+      "nativeSha256": "ec81bb4e518d83c6b8ced9f88c52000004a313ef40a8de551e4720861638bbdd",
+      "promptSha256": "1acaf02b20eb15fd6cf3c8ce34d73b2cbcb4f34a07c352cce5c8454efed5cab1",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "gaoyanei-front.png",
+          "sha256": "fac9dc33da2ddd261880f47d51a9c05f35a1ae60a1b7fbc297bbb8ff1f022aa6",
+          "bounds": [
+            52,
+            39,
+            138,
+            254
+          ],
+          "visiblePixels": 12266
+        },
+        {
+          "facing": "left",
+          "file": "gaoyanei-left.png",
+          "sha256": "853714ab5d682c33deefa9d0d841473e48d530ab2c4e35ffa50c24625dac80f5",
+          "bounds": [
+            62,
+            39,
+            128,
+            254
+          ],
+          "visiblePixels": 9699
+        },
+        {
+          "facing": "back",
+          "file": "gaoyanei-back.png",
+          "sha256": "c4376795ba47c30b312bbed8918148778f6cd8b821c72b3635231bbaefb6cc64",
+          "bounds": [
+            53,
+            39,
+            138,
+            254
+          ],
+          "visiblePixels": 12307
+        }
+      ],
+      "sheetSha256": "cecd98900c57095bc443bfdfd5a9c041bdaacc91ee7e0497cae5537c03c6b45d",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-linwife",
+      "name": "Lady Zhang",
+      "nativeSource": "linwife-original.png",
+      "nativeSha256": "bbf2bbc866f14cbaa6a879702199853926b17b0afd58f38a6704559518c20815",
+      "promptSha256": "cef4ac8c15de9cc29ca16b1bf6046c1d140fedbf7e3decaf00373817033f3629",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "linwife-front.png",
+          "sha256": "86d613de13db75fc7ecb13ddabfd782a1f8a743ab4a34b9dc27dcf2a71ef54ca",
+          "bounds": [
+            54,
+            40,
+            137,
+            254
+          ],
+          "visiblePixels": 12143
+        },
+        {
+          "facing": "left",
+          "file": "linwife-left.png",
+          "sha256": "acd10e202fe96d0f12f91ee6df493c153fcad07c8297b7bbc5532704901eb327",
+          "bounds": [
+            65,
+            39,
+            125,
+            254
+          ],
+          "visiblePixels": 9694
+        },
+        {
+          "facing": "back",
+          "file": "linwife-back.png",
+          "sha256": "b19fe16b63149f53fe833ff06b451a3d1f0e4f3f476664ade5608f705f752f2b",
+          "bounds": [
+            54,
+            40,
+            136,
+            254
+          ],
+          "visiblePixels": 12114
+        }
+      ],
+      "sheetSha256": "7ef27483617513a31b82542186ba4356bdb16a7d77ef0769425b860c1a9f93e4",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-zhangjiaotou",
+      "name": "Instructor Zhang",
+      "nativeSource": "zhangjiaotou-original.png",
+      "nativeSha256": "06f2b09edf15841741c8dece4679fa5cd94df72348b67f725f21eef4a7ed5ec3",
+      "promptSha256": "9788717259e860de9b0859779e42d8088e8c7ff87fc0989a7f5078d694047b2f",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "zhangjiaotou-front.png",
+          "sha256": "eed037331aea2e3689f31faca7b768fb2118bdf9ccbe0cadf6d5dc5ebd4f2ce7",
+          "bounds": [
+            51,
+            39,
+            140,
+            254
+          ],
+          "visiblePixels": 12370
+        },
+        {
+          "facing": "left",
+          "file": "zhangjiaotou-left.png",
+          "sha256": "0720c8d9346692d517ede6d82542518cc1023140737a5d917ad70b712b2aa047",
+          "bounds": [
+            64,
+            40,
+            126,
+            254
+          ],
+          "visiblePixels": 9742
+        },
+        {
+          "facing": "back",
+          "file": "zhangjiaotou-back.png",
+          "sha256": "e6aba318b1dd042409df494d36e61d50032f4d5c12e6163e3bda997cac575091",
+          "bounds": [
+            51,
+            40,
+            140,
+            254
+          ],
+          "visiblePixels": 12316
+        }
+      ],
+      "sheetSha256": "eff908a6c2e158c46ea74b296c1f96cc232b09219d7e64c045e4eab6fb89aab7",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-luqian",
+      "name": "Lu Qian",
+      "nativeSource": "luqian-original.png",
+      "nativeSha256": "81e9118d9ccca27de73a898d7d1afccb18d35330fb94e0abeecf19ee9cbb6386",
+      "promptSha256": "92b2e8fdf6b95e768022245d1bb2a1eb4b08086d9ed5d238583a63d656c29fc4",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "luqian-front.png",
+          "sha256": "acbe90db69184622eda5474351d6fa1d1d69fdc3d5c5ad0f1cb5657a76279f5a",
+          "bounds": [
+            54,
+            39,
+            137,
+            254
+          ],
+          "visiblePixels": 11611
+        },
+        {
+          "facing": "left",
+          "file": "luqian-left.png",
+          "sha256": "4094a7acc13b061707e2119c3f51759ae422c5974f0f5db942d645d311794f59",
+          "bounds": [
+            61,
+            39,
+            129,
+            254
+          ],
+          "visiblePixels": 9227
+        },
+        {
+          "facing": "back",
+          "file": "luqian-back.png",
+          "sha256": "38ccdb2b8ba7de6c39220e7dd7cf22b891b90b8b51820ea29b7615e68c92fd2c",
+          "bounds": [
+            55,
+            39,
+            136,
+            254
+          ],
+          "visiblePixels": 11591
+        }
+      ],
+      "sheetSha256": "eb2d964580e56f4b2c9bcc4175848fa87f443efa85df10d92d9fce4d54927e7b",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-fuan",
+      "name": "Fu An",
+      "nativeSource": "fuan-original.png",
+      "nativeSha256": "fb3ecf27f347b715624fdfa958ccfc06c298b40c316e0f4d8c5d5738c1eb099a",
+      "promptSha256": "aa57ac8825a8c0d7f158c8755b9ce4f4d796bf68e3f8aa685c611ff5ad44e2c1",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "fuan-front.png",
+          "sha256": "73837acf9d50ba0f6b5d11b07bdf4114a1938b3347be2e1dd33653b0fce2836b",
+          "bounds": [
+            51,
+            39,
+            140,
+            254
+          ],
+          "visiblePixels": 12846
+        },
+        {
+          "facing": "left",
+          "file": "fuan-left.png",
+          "sha256": "715b4fe972c7aece9549b88b20b31c22b9637b14e4a68d5b486b4ef32792cef6",
+          "bounds": [
+            63,
+            40,
+            128,
+            254
+          ],
+          "visiblePixels": 9746
+        },
+        {
+          "facing": "back",
+          "file": "fuan-back.png",
+          "sha256": "83abc55e186c60d283ec9d99795fdb0421b7dbd0563f4bae92094de2b5d0d964",
+          "bounds": [
+            52,
+            40,
+            139,
+            254
+          ],
+          "visiblePixels": 12608
+        }
+      ],
+      "sheetSha256": "944c080b0de4b49e1efe500b5c317a3d75e9bb5594b383760c4386ae038743c1",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-swordseller",
+      "name": "Sword Seller",
+      "nativeSource": "swordseller-original.png",
+      "nativeSha256": "69611885b28446cb891b4f052fb854908f4eb8c1135f78d766c8ccaa5d92c32a",
+      "promptSha256": "d9a8af801f9660cbff0f7b67f2d84a886900f5fbd6db1add2f486e41fe43fd22",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "swordseller-front.png",
+          "sha256": "163c7d882a147fe895b4f3f5dde1f0d9fd10024c8a9a1fbd16afa96fd6089683",
+          "bounds": [
+            49,
+            39,
+            142,
+            254
+          ],
+          "visiblePixels": 12865
+        },
+        {
+          "facing": "left",
+          "file": "swordseller-left.png",
+          "sha256": "16b1c993c563b84d622eeb0a96bc0fcbdd7b30742f3707cf3e4c71ac26a98d51",
+          "bounds": [
+            64,
+            39,
+            127,
+            254
+          ],
+          "visiblePixels": 9650
+        },
+        {
+          "facing": "back",
+          "file": "swordseller-back.png",
+          "sha256": "e10e85d4e1f38765ab36314f6a22214ca369b98003a201d1ce86adfaec0e8ba6",
+          "bounds": [
+            49,
+            39,
+            142,
+            254
+          ],
+          "visiblePixels": 12944
+        }
+      ],
+      "sheetSha256": "ccdfd2287567d4271a21afce5bc9c9cae3d3810ba21a542a4bc627fcca7667b8",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-dongchao",
+      "name": "Dong Chao",
+      "nativeSource": "dongchao-original.png",
+      "nativeSha256": "c21ed9759e063e390b36c08a98df1094888bf4ae58b49a8572ce0df03722a5fb",
+      "promptSha256": "2e71b58ea5bec9f1acecf1027ad97425c5e49716c94f9bf1d5b06df74f392099",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "dongchao-front.png",
+          "sha256": "540a7203c8172402d1fc590b60794032d51bea5da8f1f330af91adcbe2ca7161",
+          "bounds": [
+            49,
+            40,
+            142,
+            254
+          ],
+          "visiblePixels": 13196
+        },
+        {
+          "facing": "left",
+          "file": "dongchao-left.png",
+          "sha256": "354abdc40eed15ab5be91e45d59b49b80a3b2a869e0269b18e3992f470ef5154",
+          "bounds": [
+            61,
+            39,
+            129,
+            254
+          ],
+          "visiblePixels": 9761
+        },
+        {
+          "facing": "back",
+          "file": "dongchao-back.png",
+          "sha256": "1ca6d181dc37badd07f46bc00d9573eb818b79530431b6f6440bc1064bdd6296",
+          "bounds": [
+            49,
+            39,
+            141,
+            254
+          ],
+          "visiblePixels": 12949
+        }
+      ],
+      "sheetSha256": "eb6e26bb02273dfbabebfc11c86a912eb7fce91e9659c6af7e9a6230367de64a",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-xueba",
+      "name": "Xue Ba",
+      "nativeSource": "xueba-original.png",
+      "nativeSha256": "18e7e6863833cdcc7855d2a53ea79c05ec602a2ec8c3e7b5f46ced9302b12f96",
+      "promptSha256": "b12b238b45a906d8ef24affbda063d77ebcf9843580babd186789aeaf957248b",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "xueba-front.png",
+          "sha256": "377966691091b546359f47d336a13a2876a871907635a9839901b06f28737831",
+          "bounds": [
+            56,
+            39,
+            135,
+            254
+          ],
+          "visiblePixels": 11639
+        },
+        {
+          "facing": "left",
+          "file": "xueba-left.png",
+          "sha256": "ea0515ff91589c7aae9005c3e609c5c757236db890a413b9f2b416387892a85c",
+          "bounds": [
+            62,
+            39,
+            128,
+            254
+          ],
+          "visiblePixels": 9323
+        },
+        {
+          "facing": "back",
+          "file": "xueba-back.png",
+          "sha256": "ecb63e2817ce300b607413060a4525df0c0f5d80d158766d9505413a7a259af4",
+          "bounds": [
+            56,
+            39,
+            135,
+            254
+          ],
+          "visiblePixels": 11571
+        }
+      ],
+      "sheetSha256": "2eded842b2dac19f57223e8b6b523ebf50daf7b28c4bf0ba42b3250b2becf4ff",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-hongjiaotou",
+      "name": "Instructor Hong",
+      "nativeSource": "hongjiaotou-original.png",
+      "nativeSha256": "75108c41defceab98e22d257bbe71e084c9f613e44ad4fd5b285f2775339e60e",
+      "promptSha256": "fc5fa8948b9a5694f9637134294bc837733cfe22dc58debf53365677365ce0b2",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "hongjiaotou-front.png",
+          "sha256": "077b8aa36b44e2ba1d6710f34656b14adaea6550fb8f459814034eef9abd567e",
+          "bounds": [
+            53,
+            39,
+            138,
+            254
+          ],
+          "visiblePixels": 12071
+        },
+        {
+          "facing": "left",
+          "file": "hongjiaotou-left.png",
+          "sha256": "bb2dcc55ed69f6f4716740e13b5ee2fdd537536ba2a2bc40611b96cb399bc9b2",
+          "bounds": [
+            61,
+            39,
+            129,
+            254
+          ],
+          "visiblePixels": 9925
+        },
+        {
+          "facing": "back",
+          "file": "hongjiaotou-back.png",
+          "sha256": "7082c357ab06ed7676a90da3c67339f958cbaa62613be5f1a2a657e26d233de7",
+          "bounds": [
+            53,
+            39,
+            137,
+            254
+          ],
+          "visiblePixels": 12168
+        }
+      ],
+      "sheetSha256": "f15f25ce88614213c49f697d41d7852e4d02fc88856805b3e75c8ff3cb38974a",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    },
+    {
+      "id": "npc-warden",
+      "name": "Camp Warden",
+      "nativeSource": "warden-original.png",
+      "nativeSha256": "011e862146738e2b22f6ea9701bb82cc4207d3a7cfe563391e2c19c51bc95797",
+      "promptSha256": "65a32c490cac4645ba8774f28c70210f88ffadd2f10cb907abb92b1f37af095c",
+      "frames": [
+        {
+          "facing": "front",
+          "file": "warden-front.png",
+          "sha256": "7acf603b7bea095f0b85c934774e5f6a96ef74aef108cb1011f12b8a8f12c0ad",
+          "bounds": [
+            49,
+            39,
+            141,
+            254
+          ],
+          "visiblePixels": 13677
+        },
+        {
+          "facing": "left",
+          "file": "warden-left.png",
+          "sha256": "4a099ef3ebe403142ad589ea23ae7fd407cf14c68941252b03164105e495052b",
+          "bounds": [
+            62,
+            39,
+            129,
+            254
+          ],
+          "visiblePixels": 10419
+        },
+        {
+          "facing": "back",
+          "file": "warden-back.png",
+          "sha256": "b8d4f45de4dfcdbe8fcd4e0210664b1556468c1f42be1658d358accd923b93cb",
+          "bounds": [
+            48,
+            39,
+            143,
+            254
+          ],
+          "visiblePixels": 13983
+        }
+      ],
+      "sheetSha256": "f39a9e86810060b1f0c6b71c9c535eb38f6e4a9b74e22457b8c267e326b6b60a",
+      "checks": {
+        "nativeTransparency": true,
+        "sourceVisibleRGBA": true,
+        "frameDimensions": true,
+        "noCellEdgeClipping": true,
+        "turnaroundByteCopy": true,
+        "atlasByteCopy": true,
+        "rightRowBlank": true
+      }
+    }
+  ]
+}

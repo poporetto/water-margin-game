@@ -1,0 +1,55 @@
+{
+  "id": "npc-hanbolong",
+  "name": "Han Bolong",
+  "nativeSource": "hanbolong-original.png",
+  "nativeSha256": "a7dbb71b005557c24e323afabfb52a0e08d2a5d3c0bbd144cccb131e94f83174",
+  "promptSha256": "59f50aed40d6b47a7957da369004f82c4781d9697aa39823ac7ab6afb298b5ab",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "hanbolong-front.png",
+      "sha256": "258c90377108d4f9129c3269ad8d19d7c72af14e1e1194522242ae463a2b0b2d",
+      "bounds": [
+        30,
+        16,
+        161,
+        254
+      ],
+      "visiblePixels": 19833
+    },
+    {
+      "facing": "left",
+      "file": "hanbolong-left.png",
+      "sha256": "9a68d2ec7aff6c4c815c62b072dfe6f620dc16f18b185485ca2411297982955a",
+      "bounds": [
+        51,
+        16,
+        139,
+        254
+      ],
+      "visiblePixels": 15063
+    },
+    {
+      "facing": "back",
+      "file": "hanbolong-back.png",
+      "sha256": "f57f7f03ffc9b4bfb04b4083d992cd25006e1056dfb9ab9eebcdf4751688bff2",
+      "bounds": [
+        30,
+        16,
+        160,
+        254
+      ],
+      "visiblePixels": 19563
+    }
+  ],
+  "sheetSha256": "fbe191272c7fcb1c8c6f6d2f238d2beec19fbfd6d1fac1ef7097bb94f2f086b4",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

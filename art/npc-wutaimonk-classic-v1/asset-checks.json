@@ -1,0 +1,55 @@
+{
+  "id": "npc-wutaimonk",
+  "name": "Monk of Wutai",
+  "nativeSource": "wutaimonk-original.png",
+  "nativeSha256": "6b99c4f9752b786f088ef6e27185a628ddde97cf4c50b101a2440f132e5df506",
+  "promptSha256": "fb86c546590fc2d33a836aedc221323daa2f957b7e096dfcd43173be3a76c898",
+  "frames": [
+    {
+      "facing": "front",
+      "file": "wutaimonk-front.png",
+      "sha256": "72b20bab8b15b80ffc8a8caea76641780a7819a38c66fca323d10b4cbd191163",
+      "bounds": [
+        49,
+        39,
+        142,
+        254
+      ],
+      "visiblePixels": 14591
+    },
+    {
+      "facing": "left",
+      "file": "wutaimonk-left.png",
+      "sha256": "0c8de99be2653c2306d3dacf25f4e214f1bd961f644716a4c4c39927a3622d68",
+      "bounds": [
+        59,
+        39,
+        132,
+        254
+      ],
+      "visiblePixels": 12754
+    },
+    {
+      "facing": "back",
+      "file": "wutaimonk-back.png",
+      "sha256": "d23b5bdd2e80b6bebd8d23fd27de2da136ff2fc342cb576b6d488c3891021d60",
+      "bounds": [
+        51,
+        39,
+        139,
+        254
+      ],
+      "visiblePixels": 14703
+    }
+  ],
+  "sheetSha256": "3468a61cf69817da83116cfdabbf7269231373eed54350e5fd83e062c9709de8",
+  "checks": {
+    "nativeTransparency": true,
+    "sourceVisibleRGBA": true,
+    "frameDimensions": true,
+    "noCellEdgeClipping": true,
+    "turnaroundByteCopy": true,
+    "atlasByteCopy": true,
+    "rightRowBlank": true
+  }
+}

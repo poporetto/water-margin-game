@@ -1,0 +1,43 @@
+{
+  "scale": 0.2938775510204082,
+  "frame": [
+    192,
+    256
+  ],
+  "footBaseline": 255,
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "records": [
+    {
+      "character": "npc-workman",
+      "source": "npc-workman-original.png",
+      "bounds": [
+        {
+          "left": 313,
+          "top": 77,
+          "width": 282,
+          "height": 735
+        },
+        {
+          "left": 775,
+          "top": 77,
+          "width": 223,
+          "height": 735
+        },
+        {
+          "left": 1180,
+          "top": 77,
+          "width": 281,
+          "height": 735
+        }
+      ],
+      "sourceSize": [
+        1774,
+        887
+      ]
+    }
+  ]
+}

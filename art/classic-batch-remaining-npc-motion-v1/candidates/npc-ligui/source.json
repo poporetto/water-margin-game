@@ -1,0 +1,44 @@
+{
+  "character": "npc-ligui",
+  "standingPrefix": "ligui",
+  "approved": "../../../npc-ligui-classic-v1",
+  "native": {
+    "front": {
+      "source": "../../../npc-ligui-classic-v1/ligui-original.png",
+      "bounds": {
+        "left": 200,
+        "top": 39,
+        "width": 354,
+        "height": 848
+      }
+    },
+    "left": {
+      "source": "../../../npc-ligui-classic-v1/ligui-original.png",
+      "bounds": {
+        "left": 713,
+        "top": 39,
+        "width": 298,
+        "height": 848
+      }
+    },
+    "back": {
+      "source": "../../../npc-ligui-classic-v1/ligui-original.png",
+      "bounds": {
+        "left": 1180,
+        "top": 39,
+        "width": 351,
+        "height": 848
+      }
+    }
+  },
+  "standingNeutralSHA256": {
+    "front": "13f6b4cb1805bc727fbd52a1f028e112a1405b90d73b2873035b829f9474b8fe",
+    "left": "d17ea5869f41f14da17bf8fa6873b786b24cd5f28f4e980f0c0bfe8a72719a0d",
+    "back": "da9098d6a2947858a4bb5eb0a5376f48ef3f6107ab6a4650995d12f3b12bbb1b"
+  },
+  "standingSheetSHA256": "cb408ca2e33abd73999dc5a07ab2d5b796c0925bd3ada4eeb41a0380903f84a1",
+  "generatedAtlas": "walk-guided-original.png",
+  "directionRevisions": {
+    "front": "front-repair-original.png"
+  }
+}
