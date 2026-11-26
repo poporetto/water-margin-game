@@ -87,9 +87,10 @@
   WM.defEvents('kaifeng_gao', [
     { id: 'ch1_gao', trigger: 'auto', once: true, x: 0, y: 0, cond: function (S2) { return WM.state.chapter === 1; }, run: async function (s) {
       s.music('palace');
-      s.spawn('gaoqiu', 'gaoqiu', 5, 4, 'down');
+      s.spawn('gaoqiu', 'gaoqiu', 5.5, 4, 'down');   // (the chair, desk and carpet stand over the line between two tiles: so do they)
       s.spawn('o1', 'gaoofficer', 3, 6, 'right'); s.spawn('o2', 'gaoofficer', 8, 6, 'left');
       s.spawn('o3', 'officer', 3, 8, 'right'); s.spawn('o4', 'officer', 8, 8, 'left');
+      var P0 = WM.field.player; s.place('player', 5.5, Math.floor(P0.y / 16), 'up');   // (centred on the carpet from the start, so he does not slide over between the narration and his walk in)
       await s.narrate('On his first day as Grand Marshal, Gao Qiu took his seat in the Marshal\'s hall, and all the officers of the Imperial Guard came to pay their respects. Only one name on the roll went unanswered: Wang Jin, arms instructor to the eight hundred thousand guards, who had been sick in bed for half a month.');
       await s.narrate('Gao Qiu flew into a rage. "He mocks me! He pretends to be ill!" He sent men to drag the instructor before him. Wang Jin, still feverish, had no choice but to come.');
       await s.move('player', 'U4');
@@ -234,7 +235,7 @@
     { id: 'v_child', x: 18, y: 28, npc: 'child', wander: true, cond: shiActive, text: ['When I grow up I\'m going to get nine dragons too! Maybe ten!'] },
     { id: 'v_save', x: 8, y: 21, npc: 'recorder', cond: shiActive, run: async function (s) { var k = await s.ask('recorder', 'I keep the village register. Shall I record your deeds?', ['Write a record', 'Not now']); if (k === 0) await s.saveMenu(); } },
     { id: 'v_sign', x: 12, y: 21, trigger: 'check', text: ['Shi Family Village, Huayin County. To the north-east, Mount Shaohua.'] },
-    { id: 'v_yardsign', x: 12, y: 16, trigger: 'check', text: ['A rack of weapons: spear, staff, sabre, halberd... Shi Jin practises with all eighteen.'] },
+    { id: 'v_yardsign', x: 12, y: 11, w: 2, trigger: 'check', text: ['A rack of weapons: spear, staff, sabre, halberd... Shi Jin practises with all eighteen.'] },
     // the raid
     { id: 'ch1_raid', x: 28, y: 18, w: 6, h: 4, trigger: 'touch', once: true, cond: function (S2) { return S2.has('ch1_shijin'); }, idle: { villagerA: '(He is bent double by the gate, gasping.) Young master — the north road — let me get my breath —' },
       run: async function (s) {

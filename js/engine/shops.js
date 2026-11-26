@@ -127,15 +127,17 @@
   };
 
   // Blacksmith: sharpen a character's own weapon (no weapon swapping, as in Suikoden II).
-  SH.cost = function (wlv) { return Math.round(200 * Math.pow(wlv, 1.9)); };
+  SH.cost = function (wlv) { return Math.round(60 * Math.pow(wlv, 1.6) / 5) * 5; };
+  // a blade can be taken a few levels past what its owner's level gives it, however modest the smith; that edge stays with it when the story raises them (c.edge, S.catchUp)
+  SH.limit = function (c, maxLv) { return Math.min(S.MAX_WLV, S.floorWlv(c.lv) + (maxLv >= 12 ? 4 : 3)); };   // (Tang Long at his best: one more)
   SH.smith = function (maxLv, who) {
     return new Promise(function (resolve) {
       var mk = function () {
         return new UI.List(WM.state.party.map(function (id) {
           var c = WM.state.chars[id], d = S.def(id), w = S.weapon(id);
-          var can = c.wlv < maxLv && c.wlv < S.MAX_WLV;
+          var can = c.wlv < SH.limit(c, maxLv);
           return { label: d.name + ' — ' + w.name + ' Lv' + c.wlv, right: can ? SH.cost(c.wlv) : 'Max', disabled: !can, id: id };
-        }), { x: 40, y: 90, w: 720, title: 'Sharpen weapons (up to Lv ' + maxLv + ')' });
+        }), { x: 40, y: 90, w: 720, title: 'Sharpen weapons' });
       };
       var list = mk();
       var w = {
@@ -144,7 +146,7 @@
           if (r.cancel) { UI.remove(w); resolve(); return; }
           var c = WM.state.chars[r.ok.id], cost = SH.cost(c.wlv);
           if (WM.state.gold < cost) { WM.audio.sfx('buzz'); UI.toast('Not enough silver.'); return; }
-          WM.state.gold -= cost; c.wlv++;
+          WM.state.gold -= cost; c.wlv++; c.edge = Math.max(0, c.wlv - S.floorWlv(c.lv));
           WM.audio.sfx('block'); setTimeout(function () { WM.audio.sfx('block'); }, 150); setTimeout(function () { WM.audio.sfx('item'); }, 320);
           UI.toast(S.weapon(r.ok.id).name + ' sharpened to Lv ' + c.wlv + '.');
           var k = list.idx; list = mk(); list.idx = k;

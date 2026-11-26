@@ -1,0 +1,135 @@
+body.preview-roster-active,
+body.preview-roster-active.touch.portrait {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  justify-items: center;
+  align-items: stretch;
+  justify-content: stretch;
+  gap: 10px;
+  padding: 12px;
+  touch-action: auto;
+}
+
+.preview-roster-active #game {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.preview-roster-active .tc {
+  display: none;
+}
+
+.preview-roster-active #preview-controls {
+  position: relative !important;
+  bottom: auto !important;
+  left: auto !important;
+  transform: none !important;
+  max-width: 100%;
+}
+
+.preview-roster-active #preview-character {
+  max-width: 100%;
+}
+
+#preview-roster {
+  position: relative;
+  box-sizing: border-box;
+  width: min(100%, 1320px);
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: rgba(24, 33, 31, 0.94);
+  border: 1px solid #bc9a58;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+#preview-roster[data-column="1"] { --frame-x: -100%; }
+#preview-roster[data-column="2"] { --frame-x: -200%; }
+#preview-roster[data-row="1"] { --frame-y: -100%; }
+#preview-roster[data-row="2"] { --frame-y: -200%; }
+#preview-roster[data-row="3"] { --frame-y: -300%; }
+
+.preview-roster-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 6px;
+}
+
+.preview-roster-card {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  min-width: 0;
+  padding: 4px 4px 8px;
+  border: 1px solid #596053;
+  border-radius: 4px;
+  background: #28352e;
+  color: #fff0c8;
+  font: 12px/1.25 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.preview-roster-card[data-standing] {
+  --frame-x: 0%;
+}
+
+.preview-roster-card:hover,
+.preview-roster-card:focus-visible {
+  z-index: 1;
+  border-color: #e6c886;
+  background: #38493b;
+}
+
+.preview-roster-card:focus-visible {
+  outline: 2px solid #e6c886;
+  outline-offset: 1px;
+}
+
+.preview-roster-frame {
+  position: relative;
+  width: 72px;
+  height: 96px;
+  overflow: hidden;
+}
+
+.preview-roster-frame img {
+  position: absolute;
+  left: var(--frame-x, 0%);
+  top: var(--frame-y, 0%);
+  width: 300%;
+  height: 400%;
+  image-rendering: pixelated;
+  pointer-events: none;
+}
+
+.preview-roster-name {
+  visibility: hidden;
+  position: absolute;
+  inset-inline: 3px;
+  bottom: 3px;
+  padding: 3px;
+  border: 1px solid #bc9a58;
+  border-radius: 3px;
+  background: #151c19;
+  overflow-wrap: anywhere;
+}
+
+.preview-roster-card:hover .preview-roster-name,
+.preview-roster-card:focus-visible .preview-roster-name {
+  visibility: visible;
+}
+
+@media (hover: none) {
+  .preview-roster-name {
+    visibility: visible;
+    position: static;
+    border: 0;
+    background: none;
+  }
+}

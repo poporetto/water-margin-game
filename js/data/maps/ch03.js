@@ -35,7 +35,7 @@
   WM.defMap('chaimanor', { name: 'Chai Jin\'s Manor', theme: 'snow', music: 'palace', rows: m.rows(), spawn: [17, 26], battleBg: 'snow', exits: [WM.toWorld('chaimanor', 16, 27, 3, 1)] });
   var mi = L.grid(20, 12, 'x');
   var mR = mi.room(1, 1, 18, 10, { floor: 'N' });
-  mi.stamp(2, 3, ['h..L......L..h..', '................', '..t.............', '................', 'j..............j']);
+  mi.stamp(2, 3, ['h..L..q00q..L..h', '................', '..t...KKKK...t..', '......KKKK......', 'j.t..........t.j']);   // Lord Chai's hall: his seat at the head, a carpet before it, guests' tables either side
   WM.defMap('chaimanor_in', { name: 'Chai Jin\'s Hall', interior: true, theme: 'snow', music: 'palace', rows: mi.rows(), spawn: [10, 9] });
   L.link({ map: 'chaimanor', x: hall.x, y: hall.y }, { map: 'chaimanor_in', x: mR.x, y: mR.y });
 
@@ -43,7 +43,7 @@
   var g = L.grid(44, 32, '.');
   g.border('#', 1, [{ side: 's', from: 20, to: 23 }, { side: 'e', from: 14, to: 16 }]);
   g.rect(20, 31, 4, 1, 'G');
-  g.rect(20, 1, 4, 30, ':'); g.rect(1, 14, 42, 3, ':');
+  g.rect(20, 14, 4, 17, ':'); g.rect(10, 14, 33, 3, ':');   // (the high street runs from the gate to the cross street; the cross street from the camp gate to the east gate)
   // prison camp (north-west), walled
   // (two rows deeper than the buildings need, so the tents have ground of their own below them)
   g.frame(2, 2, 16, 12, 'F'); g.vline(10, 8, 13, ':');
@@ -56,7 +56,7 @@
   var lix = g.house(3, 19, 9, 5, { roof: 'z', door: 4, windows: [1, 7] }); g.set(12, 19, 'J');
   var shop = g.house(26, 19, 7, 5, { roof: 'z', door: 3, windows: [1, 5] });
   var inn = g.house(34, 19, 8, 5, { roof: '^', door: 4, windows: [1, 6] });
-  g.hline(2, 41, 25, ':'); [lix, shop, inn].forEach(function (d) { g.vline(d.x, d.y + 1, 25, ':'); });
+  g.hline(7, 38, 25, ':'); [lix, shop, inn].forEach(function (d) { g.vline(d.x, d.y + 1, 25, ':'); });
   g.vline(32, 9, 13, ':');
   g.scatter('T', 0.06, 131, '.', [1, 1, 42, 30]); g.scatter('f', 0.03, 132, '.', [1, 1, 42, 30]);
   L.clearAround(g, ':', 'T', '.');
@@ -87,8 +87,8 @@
   f.rect(0, 11, 10, 3, ':');
   f.frame(14, 4, 18, 16, 'F');
   f.set(14, 12, ':'); f.hline(10, 14, 12, ':');
-  // haystacks (drawn as thatch blocks) and the old hut
-  [[17, 6], [22, 6], [27, 6], [17, 14], [22, 14]].forEach(function (q) { f.rect(q[0], q[1], 3, 3, 'z'); });
+  // snow-capped hay ricks and the old hut
+  [[17, 6], [22, 6], [27, 6], [17, 14], [22, 14]].forEach(function (q) { f.rect(q[0], q[1], 2, 2, 'g'); });
   var hut = f.house(26, 13, 5, 4, { roof: 'z', door: 2 });
   // the Mountain God's temple, half a li east of the depot... here, in the trees to the north-west
   var temple = f.house(4, 3, 6, 4, { roof: 'v', wall: 'R', door: 3 });
@@ -99,7 +99,8 @@
     exits: [{ x: 0, y: 11, w: 1, h: 3, to: 'cangzhou', tx: 42, ty: 15, dir: 'left' }] });
   var fi = L.grid(22, 10, 'x');
   var fR = { temple: fi.room(1, 1, 9, 7, { floor: 'N' }), hut: fi.room(11, 1, 9, 7) };
-  fi.stamp(2, 3, ['...7...', '..888..']);   // (in the middle of the shrine)   // the Mountain God fi.stamp(12, 3, ['k..j..', '......']);
+  fi.stamp(2, 3, ['...7...', '..888..']);   // the Mountain God, in the middle of the shrine
+  fi.stamp(12, 3, ['k..j..', '......']);   // Lin Chong's hut: his bed and a jar
   WM.defMap('fodder_in', { name: '', interior: true, theme: 'snow', music: 'snow', rows: fi.rows(), spawn: [5, 6] });
   L.link({ map: 'fodder', x: temple.x, y: temple.y }, { map: 'fodder_in', x: fR.temple.x, y: fR.temple.y });
   L.link({ map: 'fodder', x: hut.x, y: hut.y }, { map: 'fodder_in', x: fR.hut.x, y: fR.hut.y });

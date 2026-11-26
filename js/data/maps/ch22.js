@@ -4,8 +4,18 @@
 (function () {
   var L = WM.mapLib, U = WM.util;
   var c = L.grid(40, 28, '.');
-  for (var y = 0; y < 28; y++) for (var x = 32; x < 40; x++) c.set(x, y, x < 34 ? '~' : 'w');
-  c.scatter('r', 0.25, 571, '~', [32, 0, 2, 28]); c.set(33, 12, 'o'); c.set(33, 15, 'o');
+  // Small points and inlets frame the open landing at rows 12–14.
+  var shore = [32, 32, 33, 33, 32, 32, 32, 31, 31, 32, 32, 32, 32, 32,
+    32, 32, 32, 33, 33, 32, 32, 31, 31, 32, 32, 33, 32, 32];
+  shore.forEach(function (edge, y) {
+    c.set(edge - 1, y, 's');
+    if (edge === 31) c.set(edge - 2, y, 's');
+    for (var x = edge; x < c.w; x++) c.set(x, y, x < edge + 2 ? '~' : 'w');
+  });
+  c.vline(34, 1, 5, '~'); c.vline(34, 9, 13, '~'); c.vline(34, 17, 23, '~'); c.vline(35, 19, 21, '~');
+  [[33, 3], [32, 4], [32, 7], [31, 8], [33, 8], [33, 17], [34, 18],
+    [32, 21], [31, 22], [33, 25]].forEach(function (p) { c.set(p[0], p[1], 'r'); });
+  c.set(33, 11, 'o'); c.set(33, 16, 'o');
   c.frame(4, 3, 26, 20, 'F'); c.rect(15, 22, 4, 1, '.'); c.rect(29, 12, 1, 3, '.');
   c.rect(11, 5, 13, 6, '.'); c.set(13, 6, 'V'); c.set(17, 6, 'V'); c.set(21, 6, 'V');   // the commander's pavilion: tents four tiles apart, so the 1.5x tents never overlap
   c.set(13, 10, 'Y'); c.set(21, 10, 'Y');

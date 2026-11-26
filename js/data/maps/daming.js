@@ -8,8 +8,8 @@
   g.rect(27, 44, 4, 2, 'G');
   // avenues
   g.rect(27, 2, 4, 42, '=');
-  g.rect(2, 22, 54, 3, '=');
-  g.rect(2, 36, 54, 2, ':');
+  g.rect(9, 22, 42, 3, '=');   // (from Lu Junyi's gate to the drill ground's: the city's only gate is the south one)
+  g.rect(3, 36, 49, 2, ':');
   // Liang Zhongshu's yamen (north centre)
   g.frame(17, 2, 24, 12, 'R');
   g.rect(18, 3, 22, 10, '=');
@@ -37,7 +37,7 @@
   [inn, shop, smith, tal, tower].forEach(function (d) { g.vline(d.x, d.y + 1, 35, ':'); });
   // the prison (south-west)
   var prison = g.house(4, 38, 11, 5, { roof: 'v', wall: '▤', door: 5 });
-  g.hline(3, 15, 43, ':'); g.vline(3, 38, 43, ':');
+  g.hline(3, 9, 43, ':'); g.vline(3, 38, 43, ':');
   // execution ground (cross street)
   g.rect(20, 39, 6, 4, '=');
   g.set(20, 39, 'Y');

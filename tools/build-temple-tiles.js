@@ -117,7 +117,21 @@ async function buildWalls() {
     }
     if (mask & 4) side(eastOrWest ? wallTop + 3 : 16, size);
   }
-  await write('temple-wall.png', atlas, atlasWidth, atlasWidth);
+  // Keep the roof cap and footing intact while extending the plaster face.
+  // The 56-pixel source draws 28 logical pixels high, with more than 24 visible.
+  const raisedHeight = 56;
+  const raised = Buffer.alloc(atlasWidth * raisedHeight * 4);
+  for (let mask = 0; mask < 16; mask++) {
+    const ox = (mask % 4) * size, oy = Math.floor(mask / 4) * size;
+    const ry = Math.floor(mask / 4) * raisedHeight;
+    for (let y = 0; y < raisedHeight; y++) {
+      const sy = y < 24 ? y : y < 48 ? 23 : y - 24;
+      const src = ((oy + sy) * atlasWidth + ox) * 4;
+      const dst = ((ry + y) * atlasWidth + ox) * 4;
+      atlas.copy(raised, dst, src, src + size * 4);
+    }
+  }
+  await write('temple-wall.png', raised, atlasWidth, raisedHeight * 4);
 }
 
 Promise.all([buildHall(), buildWalls(), buildSubduedDemonsHall()]).catch(error => {

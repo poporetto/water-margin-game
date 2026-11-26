@@ -129,7 +129,7 @@
   ]);
   WM.defEvents('weiriver', [
     { id: 'ch15_envoy', trigger: 'auto', once: true, x: 0, y: 0, cond: function (S2) { return S2.has('ch15_taken'); }, run: async function (s) {
-      s.spawn('su', 'suyuanjing', 15, 11, 'up'); s.boat('su');   // the envoy's barge, at the foot of the landing
+      s.spawn('su', 'suyuanjing', 15, 11, 'up'); s.boat('su', 4);   // the envoy's barge, at the foot of the landing
       s.spawn('g1', 'guard', 14, 10, 'down'); s.spawn('g2', 'guard', 17, 10, 'down');   // two of his guards gone ahead onto the landing
       await s.camera(15, 10, 0.6);   // the view down to the river, so the landing is not behind the words
       await s.narrate('Li Jun, Zhang Shun and Yang Chun had seized the ferry boats. When the envoy\'s barge came down the river, Song Jiang stood on the bank and bowed.');
@@ -251,9 +251,10 @@
       await s.narrate('They burned the Mangdang stockade and brought their men and stores to Liangshan.');
       ['fr', 'xc', 'lg', 'gs'].forEach(function (k) { s.hide(k); s.despawn(k); });
       await s.joinMany(['fanrui', 'xiangchong', 'ligun']);
-      s.flag('ch15_done');
-      await s.endChapter();
-      if (WM.data.chapters[16].begin) await WM.data.chapters[16].begin(s);
+      // home to Liangshan: a quiet spell before the next march (js/data/story/expeditions.js)
+      s.party(['songjiang']); s.setLeader('songjiang'); s.flag('protagonist', 'songjiang'); s.level('songjiang', 28);
+      s.flag('ch15_rest');
+      await s.warp('liangshan_in', 16, 12, 'up');
     } }
   ]);
 })();

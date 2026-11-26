@@ -39,17 +39,17 @@
   var y = L.grid(42, 34, '.');
   y.border('#', 1, [{ side: 's', from: 20, to: 22 }]);
   y.rect(20, 33, 3, 1, 'G');
-  y.rect(20, 9, 3, 24, '='); y.rect(1, 15, 40, 2, '=');   // (the avenue runs from the county office's door to the south gate)
+  y.rect(20, 9, 3, 24, '='); y.rect(6, 15, 28, 2, '=');   // (the avenue runs from the county office's door to the south gate)
   var office = y.house(14, 3, 14, 6, { roof: 'v', wall: 'R', door: 7 });
   var dalang = y.house(3, 18, 7, 5, { roof: '^', door: 3, windows: [1, 5], windowsUpper: [5] });   // Wu Dalang's house, the curtained window upstairs
   var wang = y.house(11, 18, 6, 5, { roof: '^', door: 3, windows: [1] });                           // Granny Wang's teashop next door
   var ximen = y.house(28, 18, 9, 5, { roof: '^', door: 4, windows: [1, 7] });                        // Ximen Qing's medicine shop
   var lion = y.house(29, 4, 10, 6, { roof: 'v', door: 5, windows: [1, 8], windowsUpper: [2, 7] });   // the Lion Bridge tavern (a lane's width clear of the county office, so their roofs do not run together)
-  y.rect(27, 11, 13, 2, '~'); y.rect(32, 11, 3, 2, 'B');                                             // the stream under the Lion Bridge
+  y.rect(27, 11, 14, 2, '~'); y.rect(26, 10, 3, 4, '~'); y.rect(32, 11, 3, 2, 'B');   // (it comes in under the east wall and spreads into a pond by the county office)                                             // the stream under the Lion Bridge
   var hejiu = y.house(3, 4, 7, 5, { roof: 'z', door: 3, windows: [1] });                             // He Jiu the coroner
   var inn = y.house(3, 26, 9, 5, { roof: '^', door: 4, windows: [1, 7] });
-  [dalang, wang, ximen].forEach(function (d) { y.vline(d.x, d.y + 1, 24, ':'); }); y.hline(2, 40, 24, ':');
-  y.vline(inn.x, inn.y + 1, 31, ':'); y.hline(2, 19, 31, ':');
+  [dalang, wang, ximen].forEach(function (d) { y.vline(d.x, d.y + 1, 24, ':'); }); y.hline(6, 32, 24, ':');
+  y.vline(inn.x, inn.y + 1, 31, ':'); y.hline(7, 19, 31, ':');
   y.vline(lion.x, lion.y + 1, 10, ':'); y.vline(33, 13, 14, ':'); y.vline(hejiu.x, hejiu.y + 1, 14, ':');
   y.scatter('T', 0.06, 251, '.', [1, 1, 40, 32]); y.scatter('f', 0.04, 252, '.', [1, 1, 40, 32]);
   L.clearAround(y, ':', 'T', '.'); L.clearAround(y, '=', 'T', '.');
@@ -117,7 +117,7 @@
   // the road of taverns to the Happy Forest (south, eastwards)
   var taverns = [];
   [[4, 19], [12, 19], [20, 19], [28, 19]].forEach(function (q, i) { m.house(q[0], q[1], 6, 4, { roof: 'z', door: false, windows: [2] }); m.set(q[0] + 6, q[1] + 1, 'J'); taverns.push([q[0] + 3, q[1] + 4]); });
-  m.hline(1, 37, 24, ':'); taverns.forEach(function (t) { m.set(t[0], t[1], ':'); });
+  m.hline(7, 37, 24, ':'); m.vline(36, 16, 23, ':'); taverns.forEach(function (t) { m.set(t[0], t[1], ':'); });
   m.rect(38, 17, 16, 10, 'T'); m.rect(40, 19, 12, 7, '.');
   var happy = m.house(42, 19, 8, 4, { roof: 'z', door: 4, windows: [1, 6] }); m.set(41, 19, 'J');
   m.vline(46, 23, 24, ':'); m.hline(38, 46, 24, ':');

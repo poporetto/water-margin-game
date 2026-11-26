@@ -7,7 +7,7 @@
   // ---------------- Dongping ----------------
   var d = L.grid(56, 36, '.');
   d.frame(24, 2, 30, 30, '#'); d.rect(24, 16, 1, 3, 'G');
-  d.rect(25, 16, 28, 3, '='); d.rect(37, 3, 3, 28, '=');
+  d.rect(25, 16, 23, 3, '='); d.rect(37, 16, 3, 12, '=');   // (the street from the west gate ends at the jail's lane; the avenue runs south from it between the houses)
   var hall = d.house(26, 4, 10, 6, { roof: 'Z', wall: 'R', door: 5 }); d.rect(hall.x - 1, 10, 2, 6, '=');   // (paved the width of the double door)
   var jail = d.house(42, 4, 10, 6, { roof: 'v', wall: '▤', door: 5 }); d.vline(jail.x, 10, 15, '=');
   var rui = d.house(42, 22, 9, 5, { roof: '^', door: 4, windows: [1, 3, 6, 7], windowsUpper: [2, 6] }); d.set(41, 23, 'L'); d.set(51, 23, 'L');
@@ -30,8 +30,8 @@
   var c = L.grid(52, 34, '.');
   for (var y = 24; y < 34; y++) for (var x = 0; x < 52; x++) c.set(x, y, y < 26 ? '~' : 'w');
   c.scatter('r', 0.25, 552, '~', [0, 24, 52, 2]); c.set(10, 27, 'o'); c.set(14, 28, 'o'); c.set(18, 27, 'o');
-  c.frame(26, 2, 24, 20, '#'); c.rect(26, 11, 1, 3, 'G'); c.rect(27, 11, 22, 3, '=');
-  c.house(29, 4, 12, 5, { roof: 'Z', wall: 'R', door: false }); c.house(30, 15, 7, 4, { roof: 'z', door: false }); c.house(40, 15, 7, 4, { roof: '^', door: false });
+  c.frame(26, 2, 24, 20, '#'); c.rect(26, 11, 1, 3, 'G'); c.rect(27, 11, 20, 3, '=');
+  c.house(29, 4, 12, 5, { roof: 'Z', wall: 'R', door: false }); c.house(30, 15, 7, 4, { roof: 'z', door: false }); c.house(40, 15, 7, 4, { roof: '^', door: false }); c.rect(37, 14, 3, 5, ':'); c.hline(33, 43, 19, ':');   // (a lane down between the two houses and along their doors)
   c.rect(0, 11, 26, 3, ':'); c.rect(8, 14, 3, 10, ':');
   c.scatter('T', 0.07, 553, '.', [0, 0, 24, 22]); L.clearAround(c, ':', 'T', '.');
   WM.defMap('dongchang', { name: 'Dongchang', theme: 'spring', music: 'tense', rows: c.rows(), spawn: [1, 12], battleBg: 'field',

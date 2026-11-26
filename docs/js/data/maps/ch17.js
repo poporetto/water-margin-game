@@ -14,6 +14,7 @@
   r.rect(34, 2, 8, 5, '.'); r.set(34, 3, 'V'); r.set(39, 3, 'V'); r.vline(37, 7, 13, '.');   // the hill where the chiefs wait (each tent on its own 3x2 of ground)
   for (var y = 0; y < 24; y++) for (var x = 52; x < 60; x++) if (r.get(x, y) !== ':' && r.get(x, y) !== '.') r.set(x, y, y % 3 ? 'r' : '~');
   r.rect(52, 10, 8, 5, '~'); r.rect(52, 11, 3, 3, '.');   // (Li Jun's sampan is brought in by the scene)
+  r.rect(58, 10, 2, 5, 'w'); r.set(57, 10, 'w'); r.set(57, 14, 'w');
   r.scatter('b', 0.06, 541, 'T');
   WM.defMap('lsroad', { name: 'Forest Road below Liangshan', theme: 'spring', music: 'tense', rows: r.rows(), spawn: [0, 12], battleBg: 'forest' });
 
@@ -26,6 +27,8 @@
   // ---------------- the Yangtze crossing ----------------
   var y2 = L.grid(40, 26, '.');
   for (y = 6; y < 20; y++) for (x = 0; x < 40; x++) y2.set(x, y, y < 8 || y > 17 ? '~' : 'w');
+  y2.hline(1, 7, 8, '~'); y2.hline(12, 17, 8, '~'); y2.hline(22, 29, 8, '~'); y2.hline(34, 38, 8, '~');
+  y2.hline(5, 12, 17, '~'); y2.hline(16, 22, 17, '~'); y2.hline(27, 33, 17, '~'); y2.hline(18, 20, 16, '~');
   y2.scatter('r', 0.2, 542, '~', [0, 6, 40, 2]); y2.scatter('r', 0.2, 543, '~', [0, 18, 40, 2]);
   y2.rect(18, 3, 3, 3, ':'); y2.rect(18, 6, 3, 2, 'B'); y2.set(19, 8, 'o');   // the landing, and the jetty out over the shallows
   var wtav = y2.house(4, 20, 8, 4, { roof: 'z', door: 4, windows: [1, 6] }); y2.set(12, 21, 'Y'); y2.hline(0, 39, 25, ':'); y2.vline(wtav.x, 24, 25, ':');

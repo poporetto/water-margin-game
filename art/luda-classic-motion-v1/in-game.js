@@ -8,7 +8,8 @@
    {id:'linchong-exile',name:'Lin Chong · Exile',detail:'linchong-classic-motion-v3'},
    {id:'luzhishen',name:'Lu Zhishen',detail:'luzhishen-classic-motion-v2'},
    {id:'luda',name:'Lu Da',detail:'luda-classic-motion-v1'},
-   {id:'wusong',name:'Wu Song · Walking review',detail:'wusong-classic-motion-v2',file:'art/wusong-classic-motion-v2/wusong-walking.png'},
+   {id:'wusong-traveler',name:'Wu Song · Before the disguise',detail:'character-proportions-v1'},
+   {id:'wusong',name:'Wu Song · Pilgrim',detail:'character-proportions-v1'},
    {id:'likui',name:'Li Kui · Walking review',detail:'likui-classic-motion-v3',file:'art/likui-classic-motion-v3/likui-walking.png'},
    {id:'chaogai',name:'Chao Gai · Walking review',detail:'chaogai-classic-motion-v3',file:'art/chaogai-classic-motion-v3/chaogai-walking.png'},
    {id:'yangzhi',name:'Yang Zhi · Walking review',detail:'yangzhi-classic-motion-v2',file:'art/yangzhi-classic-motion-v2/yangzhi-walking.png'},
@@ -17,18 +18,18 @@
    {id:'gongsunsheng',name:'Gongsun Sheng · Walking review',detail:'gongsunsheng-classic-motion-v1',file:'art/gongsunsheng-classic-motion-v1/gongsunsheng-walking.png'},
    {id:'huarong',name:'Hua Rong · Walking review',detail:'huarong-classic-motion-v1',file:'art/huarong-classic-motion-v1/huarong-walking.png'},
    {id:'shijin',name:'Shi Jin · Walking review',detail:'shijin-classic-motion-v1',file:'art/shijin-classic-motion-v1/shijin-walking.png'},
-   {id:'daizong',name:'Dai Zong · Walking review',detail:'daizong-classic-motion-v2',file:'art/daizong-classic-motion-v2/daizong-walking.png'},
+   {id:'daizong',name:'Dai Zong',detail:'daizong-classic-motion-v2'},
    {id:'yanqing',name:'Yan Qing · Walking review',detail:'yanqing-classic-motion-v2',file:'art/yanqing-classic-motion-v2/yanqing-walking.png'},
-   {id:'wangjin',name:'Wang Jin · Walking review',detail:'wangjin-classic-motion-v2',file:'art/wangjin-classic-motion-v2/wangjin-walking.png'},
+   {id:'wangjin',name:'Wang Jin',detail:'wangjin-classic-motion-v2'},
    {id:'hongxin',name:'Hong Xin · Walking review',detail:'hongxin-classic-motion-v1',file:'art/hongxin-classic-motion-v1/hongxin-walking.png'},
    {id:'liutang',name:'Liu Tang · Walking review',detail:'liutang-classic-motion-v2',file:'art/liutang-classic-motion-v2/liutang-walking.png'},
-   {id:'ruanxiaoer',name:'Ruan Xiao’er · Walking review',detail:'ruanxiaoer-classic-motion-v2',file:'art/ruanxiaoer-classic-motion-v2/ruanxiaoer-walking.png'},
-   {id:'ruanxiaowu',name:'Ruan Xiaowu · Walking review',detail:'ruanxiaowu-classic-motion-v2',file:'art/ruanxiaowu-classic-motion-v2/ruanxiaowu-walking.png'},
-   {id:'ruanxiaoqi',name:'Ruan Xiaoqi · Walking review',detail:'ruanxiaoqi-classic-motion-v2',file:'art/ruanxiaoqi-classic-motion-v2/ruanxiaoqi-walking.png'},
+   {id:'ruanxiaoer',name:'Ruan Xiao’er',detail:'ruanxiaoer-classic-motion-v2'},
+   {id:'ruanxiaowu',name:'Ruan Xiaowu',detail:'ruanxiaowu-classic-motion-v2'},
+   {id:'ruanxiaoqi',name:'Ruan Xiaoqi',detail:'ruanxiaoqi-classic-motion-v2'},
    {id:'baisheng',name:'Bai Sheng · Walking review',detail:'baisheng-classic-motion-v2',file:'art/baisheng-classic-motion-v2/baisheng-walking.png'},
    {id:'zhutong',name:'Zhu Tong · Walking review',detail:'zhutong-classic-motion-v2',file:'art/zhutong-classic-motion-v2/zhutong-walking.png'},
    {id:'leiheng',name:'Lei Heng · Walking review',detail:'leiheng-classic-motion-v2',file:'art/leiheng-classic-motion-v2/leiheng-walking.png'},
-   {id:'chaijin',name:'Chai Jin · Walking review',detail:'chaijin-classic-motion-v1',file:'art/chaijin-classic-motion-v1/chaijin-walking.png'},
+   {id:'chaijin',name:'Chai Jin',detail:'character-proportions-v1'},
    {id:'zhangshun',name:'Zhang Shun · Walking review',detail:'zhangshun-classic-motion-v2',file:'art/zhangshun-classic-motion-v2/zhangshun-walking.png'},
    {id:'lijun',name:'Li Jun · Walking review',detail:'lijun-classic-motion-v2',file:'art/lijun-classic-motion-v2/lijun-walking.png'},
    {id:'shixiu',name:'Shi Xiu · Walking review',detail:'shixiu-classic-motion-v2',file:'art/shixiu-classic-motion-v2/shixiu-walking.png'},
@@ -576,27 +577,77 @@
   const finalStoryNpcs=["npc-caijing", "npc-hanbolong", "npc-ouyang"];
   selector.replaceChildren(...catalog.map(c=>new Option(c.name,c.id)),new Option('Animation batch · Chao Gai / Li Kui / Yang Zhi / Wu Yong','batch'),new Option('Next four · Lu Junyi / Gongsun Sheng / Hua Rong / Shi Jin','nextbatch'),new Option('Ten approved characters · Walking reviews','tenbatch'),new Option('Lei Heng batch · Walking reviews','newtenbatch'),new Option('Next 20 · Revised tones and proportions','nexttwenty'),new Option('Pei Xuan batch · Walking reviews','peixuantwenty'),new Option('Tong Wei batch · Revised tones and proportions','tongweitwenty'),new Option('Tang Long batch · 20/20 walking reviews','tanglongtwenty'),new Option('Early-story batch · 20/20 standing designs','storytwenty'),new Option('Next story NPCs · 20/20 standing designs','storynexttwenty'),...Object.entries(remainingNpcGroups).map(([key,ids],i)=>new Option('Remaining NPCs · Group '+(i+1)+' ('+ids.length+')',key)),...Object.entries(recentNpcWalks).map(([key,ids],i)=>new Option('Recent NPC walks · Group '+(i+1)+' ('+ids.length+')',key)),new Option('Cai Jing, Han Bolong and Ouyang','finalStoryNpcs'),new Option('All characters together','all'));
   const groups={finalStoryNpcs,...remainingNpcGroups,...recentNpcWalks,storynexttwenty:["npc-wutaimonk", "npc-peddler", "npc-liutaigong", "npc-oldmonk", "npc-cuidaocheng", "npc-qiuxiaoyi", "npc-zhiqing", "npc-zhangsan", "npc-lisi", "npc-jiner", "npc-gaoyanei", "npc-linwife", "npc-zhangjiaotou", "npc-luqian", "npc-fuan", "npc-swordseller", "npc-dongchao", "npc-xueba", "npc-hongjiaotou", "npc-warden"],storytwenty:["npc-abbot", "npc-daoistA", "npc-workman", "npc-hongguard", "npc-daoistElder", "npc-oxboy_boy", "npc-gaoqiu", "npc-wangmother", "npc-shitaigong", "npc-wangsi", "npc-liji", "npc-dutyA", "npc-gaoofficer", "npc-zhangservant", "npc-oldjin", "npc-cuilian", "npc-zhengtu", "npc-innwaiter", "npc-zhaoyuanwai", "npc-zhizhen"],tanglongtwenty:["tanglong", "duxing", "zouyuan", "zourun", "zhugui", "zhufu", "caifu", "caiqing", "lili", "liyun", "jiaoting", "shiyong", "sunxin", "gudasao", "zhangqing2", "sunerniang", "wangdingliu", "yubaosi", "duanjingzhu", "qiongying"],tongweitwenty:["tongwei", "tongmeng", "mengkang", "houjian", "chenda", "yangchun", "zhengtianshou", "taozongwang", "songqing", "yuehe", "gongwang", "dingdesun", "muchun", "caozheng", "songwan", "duqian", "xueyong", "shien", "lizhong", "zhoutong"],peixuantwenty:["peixuan", "oupeng", "dengfei", "yanshun", "yanglin", "lingzhen", "jiangjing", "lufang", "guosheng", "andaoquan", "huangfuduan", "wangying", "baoxu", "fanrui", "kongming", "kongliang", "xiangchong", "ligun", "jindajian", "malin"],nexttwenty:["huyanzhuo", "liying", "dongping", "zhangqing", "xuning", "suochao", "muhong", "zhangheng", "xiezhen", "xiebao", "zhuwu", "huangxin", "sunli", "xuanzan", "haosiwen", "hantao", "pengqi", "shantinggui", "weidingguo", "xiaorang"],newtenbatch:["leiheng", "chaijin", "zhangshun", "lijun", "shixiu", "yangxiong", "shiqian", "husanniang", "qinming", "guansheng"],batch:['chaogai','likui','yangzhi','wuyong'],nextbatch:['lujunyi','gongsunsheng','huarong','shijin'],tenbatch:["daizong", "yanqing", "wangjin", "hongxin", "liutang", "ruanxiaoer", "ruanxiaowu", "ruanxiaoqi", "baisheng", "zhutong"]};
+  groups.wusongOutfits=['wusong-traveler','wusong'];
+  groups.portraitStandard=['wangjin','daizong','ruanxiaowu','ruanxiaoqi'];
+  for(const id of groups.portraitStandard){
+   const entry=catalog.find(character=>character.id===id);
+   entry.compare='art/portrait-standard-sprites-v1/compare.html?character='+id;
+  }
+  selector.prepend(selector.querySelector('option[value="all"]'),new Option('Wu Song · Both outfits','wusongOutfits'),new Option('Portrait-based sprite revisions','portraitStandard'));
   const grouped=()=>selection==='all'||!!groups[selection];
-  const entriesFor=value=>value==='all'?catalog:groups[value]?groups[value].map(id=>catalog.find(c=>c.id===id)):catalog.filter(c=>c.id===value);
+  const entriesFor=value=>value==='all'?catalog:Object.hasOwn(groups,value)?groups[value].map(id=>catalog.find(c=>c.id===id)):catalog.filter(c=>c.id===value);
   const selectedEntries=()=>entriesFor(selection);
   const isStanding=()=>selectedEntries().every(c=>c.standing);
   const lacksRight=()=>selectedEntries().some(c=>c.standing);
-  let sheets=new Map();
+  const spritePath=entry=>entry.file||'assets/sprites/'+entry.id+'.png';
+  const characterName=entry=>entry.name.replace(/ · (?:Standing review|Walking review|Consistency revision)$/,'');
+  const walkColumns=[0,1,0,2],directionRows={down:0,left:1,right:2,up:3};
+  function makeRoster(){
+   const section=document.createElement('section');
+   section.id='preview-roster';section.setAttribute('aria-label','Character roster');
+   // The game's document-level touch handler prevents native scrolling.
+   section.addEventListener('touchmove',e=>e.stopPropagation(),{passive:true});
+   const grid=document.createElement('div');
+   grid.className='preview-roster-grid';
+   for(const entry of catalog){
+    const name=characterName(entry);
+    const card=document.createElement('button');
+    card.type='button';card.className='preview-roster-card';
+    card.dataset.characterId=entry.id;card.toggleAttribute('data-standing',!!entry.standing);
+    card.setAttribute('aria-label',name);
+    card.onclick=()=>selectCharacter(entry.id,true);
+    const frame=document.createElement('span');
+    frame.className='preview-roster-frame';frame.setAttribute('aria-hidden','true');
+    const image=new Image();
+    image.alt='';image.loading='lazy';image.decoding='async';image.src=spritePath(entry);
+    frame.append(image);
+    const label=document.createElement('span');
+    label.className='preview-roster-name';label.setAttribute('aria-hidden','true');
+    label.textContent=name;
+    card.append(frame,label);grid.append(card);
+   }
+   section.append(grid);document.body.append(section);
+   return section;
+  }
+  let sheets=new Map(),rosterStyles;
   async function loadSelection(value){
+   if(value==='all'){
+    rosterStyles??=new Promise((resolve,reject)=>{
+     const style=document.createElement('link');
+     style.rel='stylesheet';style.href='art/luda-classic-motion-v1/roster.css';
+     style.onload=resolve;
+     style.onerror=()=>{rosterStyles=null;style.remove();reject(Error('Could not load the roster stylesheet'));};
+     document.head.append(style);
+    });
+    await rosterStyles;
+    return new Map();
+   }
    const entries=entriesFor(value);
    if(!entries.length)throw Error('Unknown preview selection');
    const needed=new Map(entries.map(entry=>[entry.id,entry]));
-   if(value!=='all'&&!groups[value]&&entries[0].standing)needed.set('songjiang',catalog[0]);
+   if(!groups[value]&&entries[0].standing)needed.set('songjiang',catalog[0]);
    return new Map(await Promise.all([...needed.values()].map(async entry=>{
     if(sheets.has(entry.id))return [entry.id,sheets.get(entry.id)];
-    const img=new Image();img.src=entry.file||'assets/sprites/'+entry.id+'.png';await img.decode();
+    const img=new Image();img.src=spritePath(entry);await img.decode();
     const cv=WM.util.makeCanvas(img.width,img.height);cv.getContext('2d').drawImage(img,0,0);
     Object.assign(cv,{artScale:8,isOverride:true,cw:24,ch:32,spriteId:entry.id});return [entry.id,cv];
    })));
   }
   WM.boot();WM.S.newGame();WM.S.initChar('luda',20);WM.state.party=['luda'];WM.state.leader='luda';WM.state.opts.music=0;WM.state.opts.sfx=0;
-  let selection=document.body.dataset.character||'luda',mapId=['all','tenbatch','newtenbatch','nexttwenty','peixuantwenty','tongweitwenty','tanglongtwenty','storytwenty','storynexttwenty','finalStoryNpcs',...Object.keys(recentNpcWalks),...Object.keys(remainingNpcGroups)].includes(selection)?'liangshan':'zhugui_in',facing='down',paused=false,elapsed=0,phase=0,reference,origin,walkers=[],offset={x:0,y:0};
-  document.getElementById('preview-character').value=selection;
+  const requested=new URLSearchParams(window.location.search).get('character');
+  let selection=requested&&entriesFor(requested).length?requested:document.body.dataset.character||'luda',mapId=['all','wusongOutfits','portraitStandard','tenbatch','newtenbatch','nexttwenty','peixuantwenty','tongweitwenty','tanglongtwenty','storytwenty','storynexttwenty','finalStoryNpcs',...Object.keys(recentNpcWalks),...Object.keys(remainingNpcGroups)].includes(selection)?'liangshan':'zhugui_in',facing='down',paused=false,elapsed=0,phase=0,reference,walkers=[],offset={x:0,y:0};
+  let roster,characterIds=[];
+  selector.value=selection;
   const keys=new Set(),places={zhugui:[9,17],liangshan:[25,32],zhugui_in:[7,6]};
   function update(dt=0){
    if(!paused){
@@ -609,28 +660,49 @@
    }
    walkers.forEach(({actor,x,y,standing})=>{actor.x=x+offset.x;actor.y=y+offset.y;actor.dir=facing;actor.anim=standing?0:phase;});
    if(reference){reference.dir=facing;reference.anim=0;}
-   const name=selection==='all'?'All characters':groups[selection]?selectedEntries().length+' characters':selectedEntries()[0].name;
-   status.textContent=name+' · '+facing+(isStanding()?' · standing views':(' · '+(paused?'paused':'walking')+' · frame '+([0,1,0,2][phase]+1)));
-   window.spritePreviewState={selection,characters:walkers.map(w=>w.id),facing,paused,phase,column:[0,1,0,2][phase]};
+   const column=walkColumns[phase];
+   if(selection==='all'){
+    const row=directionRows[facing];
+    if(roster.dataset.column!==String(column))roster.dataset.column=column;
+    if(roster.dataset.row!==String(row))roster.dataset.row=row;
+   }
+   const name=selection==='all'?'All '+characterIds.length+' characters':groups[selection]?characterIds.length+' characters':selectedEntries()[0].name;
+   const message=name+' · '+facing+(isStanding()?' · standing views':(' · '+(paused?'paused':'walking')+' · frame '+(column+1)));
+   if(status.textContent!==message)status.textContent=message;
+   window.spritePreviewState={selection,characters:characterIds,facing,paused,phase,column};
   }
   function location(id){
    const hasStanding=lacksRight();
    if(hasStanding&&facing==='right')facing='left';
    document.querySelector('[data-facing="right"]').disabled=hasStanding;
    mapId=id;offset={x:0,y:0};keys.clear();WM.field.musicLocked=true;WM.field.loadMap(id,...places[id],facing,true);WM.field.pendingAuto=false;WM.field.nameBanner=null;
-   const p=WM.field.player;origin={x:p.x,y:p.y};reference=null;walkers=[];WM.field.actors=[];
-   const entries=selectedEntries(),center=Math.floor(entries.length/2);
-   entries.forEach((entry,i)=>{
-    const actor=i===center?p:Object.create(p);actor.isPlayer=actor===p;actor.sheet=()=>sheets.get(entry.id);actor.sheetId=entry.id;
-    const columns=Math.min(selection==='all'?(entries.length>144?22:entries.length>128?20:entries.length>96?18:entries.length>84?16:entries.length>64?14:entries.length>40?12:entries.length>24?10:8):5,entries.length),row=Math.floor(i/columns),rowCount=Math.ceil(entries.length/columns),inRow=Math.min(columns,entries.length-row*columns);
-    const x=origin.x+(grouped()?-8+(i%columns-(inRow-1)/2)*(selection==='all'&&entries.length>144?15:selection==='all'&&entries.length>128?16:selection==='all'&&entries.length>96?17:selection==='all'&&entries.length>84?19:selection==='all'&&entries.length>64?22:selection==='all'&&entries.length>40?24:29):20),y=origin.y-(selection==='all'&&entries.length>96?12:0)+(grouped()?(row-(rowCount-1)/2)*(selection==='all'&&entries.length>144?22:selection==='all'&&entries.length>96?26:selection==='all'&&entries.length>64?28:selection==='all'&&entries.length>40?32:36):0);walkers.push({actor,id:entry.id,x,y,standing:!!entry.standing});
-    if(actor!==p)WM.field.actors.push(actor);
-   });
+   const p=WM.field.player,origin={x:p.x,y:p.y};reference=null;walkers=[];WM.field.actors=[];
+   const entries=selectedEntries(),all=selection==='all';
+   characterIds=entries.map(entry=>entry.id);
+   if(all){
+    roster??=makeRoster();
+    p.visible=false;
+   }else{
+    const center=Math.floor(entries.length/2),columns=Math.min(5,entries.length),rowCount=Math.ceil(entries.length/columns);
+    entries.forEach((entry,i)=>{
+     const actor=i===center?p:Object.create(p);actor.isPlayer=actor===p;actor.sheet=()=>sheets.get(entry.id);actor.sheetId=entry.id;
+     const row=Math.floor(i/columns),inRow=Math.min(columns,entries.length-row*columns);
+     const x=origin.x+(grouped()?-8+(i%columns-(inRow-1)/2)*29:20);
+     const y=origin.y+(grouped()?(row-(rowCount-1)/2)*36:0);
+     walkers.push({actor,x,y,standing:!!entry.standing});
+     if(actor!==p)WM.field.actors.push(actor);
+    });
+   }
+   if(roster)roster.hidden=!all;
+   document.body.classList.toggle('preview-roster-active',all);
+   document.getElementById('game').inert=all;
    if(!grouped()){reference=Object.create(p);reference.isPlayer=false;reference.x=origin.x-20;reference.y=origin.y;reference.sheet=()=>sheets.get(isStanding()?'songjiang':selection);WM.field.actors.push(reference);}
    const detail=document.getElementById('detail-link');detail.hidden=grouped();
-   if(!grouped())detail.href='art/'+entries[0].detail+'/compare.html';
-   document.getElementById('preview-help').textContent=grouped()
-    ?(selection==='all'?entries.length+' characters. Select an individual for a closer comparison.':'Left to right, top row first: '+entries.map(c=>c.name.split(' · ')[0]).join(' · '))+(entries.some(c=>c.standing)?' — Standing entries have front, left and back views only.':' — All characters walk in four directions. Arrow keys move the group.')
+   if(!grouped())detail.href=entries[0].compare||'art/'+entries[0].detail+'/compare.html';
+   document.getElementById('preview-help').textContent=all
+    ?'Hover or focus a sprite to see its name. Select it for a closer view.'
+    :grouped()
+    ?('Left to right, top row first: '+entries.map(characterName).join(' / '))+(entries.some(c=>c.standing)?' — Standing entries have front, left and back views only.':' — All characters walk in four directions. Arrow keys move the group.')
     :isStanding()?'Left: Song Jiang Classic reference · Right: standing candidate. Front, left and back only; walking follows design approval.':'Left: standing reference · Right: walking · Arrow keys move the walking sprite.';
    WM.setScene({draw:()=>WM.field.draw(),update},null,true);update();
   }
@@ -638,26 +710,37 @@
   sheets=await loadSelection(selection);
   location(mapId);
   let selectionRequest=0;
-  document.getElementById('preview-character').onchange=async e=>{
-   const next=e.target.value,request=++selectionRequest;
+  async function selectCharacter(next,fromRoster=false){
+   const request=++selectionRequest;
    try{
     const nextSheets=await loadSelection(next);
     if(request!==selectionRequest)return;
-    selection=next;sheets=nextSheets;
+    selection=next;sheets=nextSheets;selector.value=next;
     if(grouped()&&mapId==='zhugui_in'){mapId='liangshan';document.getElementById('preview-map').value=mapId;}
     location(mapId);
+    if(fromRoster)selector.focus();
    }catch(error){
     if(request!==selectionRequest)return;
     selector.value=selection;
     status.textContent='Could not load the selected sprite art.';
     console.error(error);
    }
-  };
+  }
+  selector.onchange=()=>selectCharacter(selector.value);
   document.querySelectorAll('[data-facing]').forEach(b=>b.onclick=()=>{facing=b.dataset.facing;update();});
   document.getElementById('preview-map').onchange=e=>location(e.target.value);
   document.getElementById('pause').onclick=e=>{paused=!paused;e.target.textContent=paused?'Play':'Pause';update();};
   document.getElementById('step').onclick=()=>{paused=true;phase=(phase+1)%4;elapsed=phase/5;document.getElementById('pause').textContent='Play';update();};
-  window.addEventListener('keydown',e=>{if(e.key.startsWith('Arrow')&&!['SELECT','INPUT'].includes(e.target.tagName)){keys.add(e.key);e.preventDefault();}});
+  // Let the browser handle native controls and roster scrolling before the game input listener.
+  for(const event of ['keydown','keyup']){
+   window.addEventListener(event,e=>{
+    if(selection==='all'||e.target.closest?.('#preview-controls')){
+     if(event==='keyup')keys.delete(e.key);
+     e.stopImmediatePropagation();
+    }
+   },true);
+  }
+  window.addEventListener('keydown',e=>{if(e.key.startsWith('Arrow')){keys.add(e.key);e.preventDefault();}});
   window.addEventListener('keyup',e=>keys.delete(e.key));window.addEventListener('blur',()=>keys.clear());
   window.spritePreviewReady=true;
  }catch(e){status.textContent=e.message;console.error(e);}

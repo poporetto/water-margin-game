@@ -131,7 +131,7 @@
     if (!rows) return [];
     if (outdoorSpots.key === WM.data.maps.liangshan._rowsKey) return outdoorSpots.cache;
     var out = [];
-    for (var y = 13; y < 39; y++) for (var xx = 5; xx < 45; xx++) {
+    for (var y = 13; y < 39; y++) for (var xx = 5; xx < 74; xx++) {   // (the island's terraces, and the East Hill once it is built)
       var c = rows[y][xx];
       if (c !== '.' && c !== '=' && c !== ',') continue;
       var near = false;

@@ -177,8 +177,9 @@
       await s.say('wangqing', 'Fisherman! A boat! I still have three cities on the far side — take me over and you\'ll be rich!');
       await s.say('lijun:smile', 'Splendid — more wine money! Get in, get in.');
       await s.walkTo('wq', 31, 13);
-      s.boat('wq'); s.place('wq', 34, 13, 'right');
-      s.spawn('tw', 'tongwei', 35, 13, 'right'); s.boat('tw');
+      s.place('lj', 34, 13, 'right'); s.boat('lj', 3);
+      s.boat('wq', 'ride'); s.place('wq', 33, 13, 'right');
+      s.spawn('tw', 'tongwei', 35, 13, 'right'); s.boat('tw', 'ride');
       s.move('lj', 'R4', { speed: 40, wait: false }); s.move('tw', 'R4', { speed: 40, wait: false }); await s.move('wq', 'R4', { speed: 40 });
       await s.say('lijun:smile', '(mid-river) Brother Tong Wei — now!');
       s.sfx('splash'); await s.shake(3, 0.3);

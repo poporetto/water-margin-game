@@ -15,7 +15,7 @@
   h.rect(22, 14, 4, 3, ':'); h.set(23, 13, 'Y'); h.set(23, 17, 'Y');
   h.rect(24, 11, 2, 3, '~'); h.rect(24, 17, 2, 3, '~');                         // the pools of the water-grating, either side of the road to the gate
   h.house(29, 3, 14, 6, { roof: 'Z', wall: 'R', door: false }); h.house(29, 21, 7, 4, { roof: 'z', door: false }); h.house(38, 21, 7, 4, { roof: '^', door: false });
-  h.rect(27, 14, 19, 3, '=');
+  h.rect(27, 14, 16, 3, '='); h.rect(36, 17, 2, 8, ':'); h.hline(32, 41, 25, ':');   // (the street in from the gate, and a lane down between the two houses and along their doors)
   WM.defMap('hangzhou', { name: 'Hangzhou — the West Lake', theme: 'spring', music: 'tense', rows: h.rows(), spawn: [23, 28], battleBg: 'river', tint: 'night',
     exits: [WM.toWorld('hangzhou', 22, 31, 2, 1)] });
 
@@ -24,7 +24,7 @@
   var walk = function (pts, fn) { for (var i = 0; i < pts.length - 1; i++) { var a = pts[i], b = pts[i + 1], n = Math.max(Math.abs(b[0] - a[0]), Math.abs(b[1] - a[1])); for (var k = 0; k <= n; k++) fn(Math.round(a[0] + (b[0] - a[0]) * k / n), Math.round(a[1] + (b[1] - a[1]) * k / n)); } };
   walk([[16, 27], [16, 21], [9, 16], [14, 10], [22, 6]], function (x0, y0) { q.rect(x0 - 1, y0 - 1, 3, 3, '.'); });
   q.rect(18, 2, 10, 7, '.'); q.house(21, 3, 5, 3, { roof: 'z', door: false, wallRows: 1 });   // a grass hut in a fold of the hills
-  q.set(5, 3, 'M'); q.rect(3, 2, 4, 3, 'M'); q.set(5, 5, '_');                                   // the mouth of the Pangyuan cave
+  q.set(5, 3, 'M'); q.rect(3, 2, 4, 3, 'M'); q.set(5, 5, '_'); q.set(6, 5, '_');                  // the two-tile mouth of the Pangyuan cave
   q.scatter('m', 0.05, 582, 'P'); q.scatter('b', 0.08, 583, 'P');
   WM.defMap('qingxi', { name: 'The Hills behind Qingxi', theme: 'summer', music: 'dungeon', rows: q.rows(), spawn: [16, 26], battleBg: 'forest',
     exits: [WM.toWorld('qingxi', 15, 27, 3, 1)] });

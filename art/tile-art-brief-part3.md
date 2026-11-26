@@ -6,6 +6,14 @@ Priority: **1** = seen often or looks clearly wrong now; **2** = seen in a few s
 
 ---
 
+## Status on 26 November 2026
+
+**Done and in the game:** side gate tower and passage pieces (1.1–1.5); joined prison bars and door (2.1–2.6); winter city walls, gates, fence, tent, banner, notice board, well, grave, wine flag, stall, and stele (3); cave mouths at Yishui and Qingxi (4); Liuhe Pagoda and the East Creek stone pagoda (5.1–5.2); monks' sleeping platform (6); summer and winter hay ricks (7); sampan, skiff, and ferry hulls (9.1–9.3); dry-well cave wall and earth floor (10); Mount Tai wrestling platform (11); ancestral, roadside, and chair props (12–14).
+
+**Artwork ready for future scenes:** open cell door (2.7), snow cave mouth, medium temple pagoda and snow pagodas (5.3–5.4), water-grating (8), and capsized sampan (9.4). Their PNGs and sheet keys are available; no current map calls for these variants. Run `node tools/build-part3-tiles.js` to regenerate the pixel art in `assets/tiles/32/part3/` and `docs/assets/tiles/32/part3/`.
+
+---
+
 ## 1. City gate in an east or west wall (priority 1)
 
 The existing gate art (`building-gate.png`, `gate-autumn.png`, `gate-snow.png`) only shows a gate in a north or south wall. When the wall runs north–south, the code now draws a gate tower itself (`cityGateSideOver` in `js/core/tiles.js`). It works, but is plainer than the drawn gates.

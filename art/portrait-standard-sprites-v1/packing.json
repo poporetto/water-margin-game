@@ -1,0 +1,637 @@
+[
+  {
+    "id": "daizong",
+    "reference": "art/daizong-classic-motion-v2/daizong-walking.png",
+    "generated": "daizong-raw.png",
+    "placements": [
+      {
+        "row": 0,
+        "col": 0,
+        "input": "daizong-raw.png",
+        "scale": 0.6202185792349727,
+        "width": 94,
+        "height": 229,
+        "x": 49,
+        "y": 26
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "input": "daizong-raw.png",
+        "scale": 0.6202185792349727,
+        "width": 95,
+        "height": 233,
+        "x": 48,
+        "y": 23
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "input": "daizong-raw.png",
+        "scale": 0.6202185792349727,
+        "width": 92,
+        "height": 233,
+        "x": 56,
+        "y": 23
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "input": "daizong-raw.png",
+        "scale": 0.6394366197183099,
+        "width": 85,
+        "height": 230,
+        "x": 55,
+        "y": 26
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "input": "daizong-raw.png",
+        "scale": 0.6394366197183099,
+        "width": 106,
+        "height": 229,
+        "x": 52,
+        "y": 25
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "input": "daizong-raw.png",
+        "scale": 0.6394366197183099,
+        "width": 104,
+        "height": 229,
+        "x": 28,
+        "y": 27
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "input": "daizong-raw.png",
+        "scale": 0.6394366197183099,
+        "width": 86,
+        "height": 230,
+        "x": 51,
+        "y": 26
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "input": "daizong-raw.png",
+        "scale": 0.6394366197183099,
+        "width": 106,
+        "height": 229,
+        "x": 49,
+        "y": 26
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "input": "daizong-raw.png",
+        "scale": 0.6394366197183099,
+        "width": 106,
+        "height": 229,
+        "x": 59,
+        "y": 26
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "input": "daizong-raw.png",
+        "scale": 0.6305555555555555,
+        "width": 96,
+        "height": 230,
+        "x": 48,
+        "y": 26
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "input": "daizong-raw.png",
+        "scale": 0.6305555555555555,
+        "width": 98,
+        "height": 230,
+        "x": 44,
+        "y": 26
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "input": "daizong-raw.png",
+        "scale": 0.6305555555555555,
+        "width": 100,
+        "height": 230,
+        "x": 50,
+        "y": 26
+      }
+    ]
+  },
+  {
+    "id": "wangjin",
+    "reference": "art/wangjin-classic-motion-v2/wangjin-walking.png",
+    "generated": "wangjin-raw.png",
+    "placements": [
+      {
+        "row": 0,
+        "col": 0,
+        "input": "wangjin-raw.png",
+        "scale": 0.608,
+        "width": 94,
+        "height": 230,
+        "x": 48,
+        "y": 26
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "input": "wangjin-raw.png",
+        "scale": 0.608,
+        "width": 95,
+        "height": 231,
+        "x": 45,
+        "y": 25
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "input": "wangjin-raw.png",
+        "scale": 0.608,
+        "width": 95,
+        "height": 231,
+        "x": 45,
+        "y": 25
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "input": "wangjin-raw.png",
+        "scale": 0.6330532212885154,
+        "width": 84,
+        "height": 229,
+        "x": 54,
+        "y": 27
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "input": "wangjin-raw.png",
+        "scale": 0.6330532212885154,
+        "width": 103,
+        "height": 228,
+        "x": 43,
+        "y": 27
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "input": "wangjin-raw.png",
+        "scale": 0.6330532212885154,
+        "width": 101,
+        "height": 228,
+        "x": 29,
+        "y": 27
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "input": "wangjin-raw.png",
+        "scale": 0.6243093922651933,
+        "width": 84,
+        "height": 228,
+        "x": 54,
+        "y": 28
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "input": "wangjin-raw.png",
+        "scale": 0.6243093922651933,
+        "width": 101,
+        "height": 228,
+        "x": 47,
+        "y": 28
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "input": "wangjin-raw.png",
+        "scale": 0.6243093922651933,
+        "width": 101,
+        "height": 228,
+        "x": 55,
+        "y": 28
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "input": "wangjin-raw.png",
+        "scale": 0.6151761517615176,
+        "width": 96,
+        "height": 229,
+        "x": 48,
+        "y": 26
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "input": "wangjin-raw.png",
+        "scale": 0.6151761517615176,
+        "width": 97,
+        "height": 229,
+        "x": 47,
+        "y": 26
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "input": "wangjin-raw.png",
+        "scale": 0.6151761517615176,
+        "width": 103,
+        "height": 229,
+        "x": 49,
+        "y": 26
+      }
+    ]
+  },
+  {
+    "id": "ruanxiaoer",
+    "reference": "art/ruanxiaoer-classic-motion-v2/ruanxiaoer-walking.png",
+    "generated": "ruanxiaoer-raw.png",
+    "placements": [
+      {
+        "row": 0,
+        "col": 0,
+        "input": "ruanxiaoer-raw.png",
+        "scale": 0.6118598382749326,
+        "width": 95,
+        "height": 229,
+        "x": 48,
+        "y": 27
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "input": "ruanxiaoer-raw.png",
+        "scale": 0.6118598382749326,
+        "width": 97,
+        "height": 229,
+        "x": 46,
+        "y": 27
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "input": "ruanxiaoer-raw.png",
+        "scale": 0.6118598382749326,
+        "width": 94,
+        "height": 229,
+        "x": 48,
+        "y": 27
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "input": "ruanxiaoer-raw.png",
+        "scale": 0.6298342541436464,
+        "width": 81,
+        "height": 231,
+        "x": 58,
+        "y": 25
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "input": "ruanxiaoer-raw.png",
+        "scale": 0.6298342541436464,
+        "width": 109,
+        "height": 231,
+        "x": 43,
+        "y": 25
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "input": "ruanxiaoer-raw.png",
+        "scale": 0.6298342541436464,
+        "width": 105,
+        "height": 231,
+        "x": 40,
+        "y": 25
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "input": "ruanxiaoer-raw.png",
+        "scale": 0.6291208791208791,
+        "width": 82,
+        "height": 232,
+        "x": 53,
+        "y": 24
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "input": "ruanxiaoer-raw.png",
+        "scale": 0.6291208791208791,
+        "width": 106,
+        "height": 232,
+        "x": 42,
+        "y": 22
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "input": "ruanxiaoer-raw.png",
+        "scale": 0.6291208791208791,
+        "width": 104,
+        "height": 233,
+        "x": 56,
+        "y": 23
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "input": "ruanxiaoer-raw.png",
+        "scale": 0.6108108108108108,
+        "width": 94,
+        "height": 228,
+        "x": 49,
+        "y": 27
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "input": "ruanxiaoer-raw.png",
+        "scale": 0.6108108108108108,
+        "width": 97,
+        "height": 228,
+        "x": 45,
+        "y": 28
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "input": "ruanxiaoer-raw.png",
+        "scale": 0.6108108108108108,
+        "width": 96,
+        "height": 228,
+        "x": 54,
+        "y": 27
+      }
+    ]
+  },
+  {
+    "id": "ruanxiaowu",
+    "reference": "art/ruanxiaowu-classic-motion-v2/ruanxiaowu-walking.png",
+    "generated": "ruanxiaowu-raw.png",
+    "placements": [
+      {
+        "row": 0,
+        "col": 0,
+        "input": "ruanxiaowu-raw.png",
+        "scale": 0.6340782122905028,
+        "width": 99,
+        "height": 230,
+        "x": 46,
+        "y": 26
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "input": "ruanxiaowu-raw.png",
+        "scale": 0.6340782122905028,
+        "width": 98,
+        "height": 230,
+        "x": 45,
+        "y": 26
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "input": "ruanxiaowu-raw.png",
+        "scale": 0.6340782122905028,
+        "width": 98,
+        "height": 230,
+        "x": 46,
+        "y": 26
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "input": "ruanxiaowu-raw.png",
+        "scale": 0.6485714285714286,
+        "width": 71,
+        "height": 230,
+        "x": 60,
+        "y": 26
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "input": "ruanxiaowu-raw.png",
+        "scale": 0.6485714285714286,
+        "width": 101,
+        "height": 230,
+        "x": 44,
+        "y": 26
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "input": "ruanxiaowu-raw.png",
+        "scale": 0.6485714285714286,
+        "width": 97,
+        "height": 230,
+        "x": 44,
+        "y": 26
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "input": "ruanxiaowu-raw.png",
+        "scale": 0.6430594900849859,
+        "width": 73,
+        "height": 230,
+        "x": 59,
+        "y": 26
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "input": "ruanxiaowu-raw.png",
+        "scale": 0.6430594900849859,
+        "width": 101,
+        "height": 229,
+        "x": 47,
+        "y": 26
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "input": "ruanxiaowu-raw.png",
+        "scale": 0.6430594900849859,
+        "width": 100,
+        "height": 229,
+        "x": 56,
+        "y": 25
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "input": "ruanxiaowu-raw.png",
+        "scale": 0.646551724137931,
+        "width": 102,
+        "height": 228,
+        "x": 45,
+        "y": 28
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "input": "ruanxiaowu-raw.png",
+        "scale": 0.646551724137931,
+        "width": 102,
+        "height": 226,
+        "x": 46,
+        "y": 30
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "input": "ruanxiaowu-raw.png",
+        "scale": 0.646551724137931,
+        "width": 102,
+        "height": 228,
+        "x": 52,
+        "y": 28
+      }
+    ]
+  },
+  {
+    "id": "ruanxiaoqi",
+    "reference": "art/ruanxiaoqi-classic-motion-v2/ruanxiaoqi-walking.png",
+    "generated": "ruanxiaoqi-raw.png",
+    "placements": [
+      {
+        "row": 0,
+        "col": 0,
+        "input": "ruanxiaoqi-raw.png",
+        "scale": 0.6340782122905028,
+        "width": 93,
+        "height": 230,
+        "x": 50,
+        "y": 26
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "input": "ruanxiaoqi-raw.png",
+        "scale": 0.6340782122905028,
+        "width": 95,
+        "height": 235,
+        "x": 45,
+        "y": 21
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "input": "ruanxiaoqi-raw.png",
+        "scale": 0.6340782122905028,
+        "width": 97,
+        "height": 231,
+        "x": 46,
+        "y": 24
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "input": "ruanxiaoqi-raw.png",
+        "scale": 0.6323119777158774,
+        "width": 80,
+        "height": 230,
+        "x": 63,
+        "y": 26
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "input": "ruanxiaoqi-raw.png",
+        "scale": 0.6323119777158774,
+        "width": 102,
+        "height": 228,
+        "x": 47,
+        "y": 27
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "input": "ruanxiaoqi-raw.png",
+        "scale": 0.6323119777158774,
+        "width": 102,
+        "height": 228,
+        "x": 33,
+        "y": 27
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "input": "ruanxiaoqi-raw.png",
+        "scale": 0.6350974930362117,
+        "width": 83,
+        "height": 231,
+        "x": 49,
+        "y": 25
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "input": "ruanxiaoqi-raw.png",
+        "scale": 0.6350974930362117,
+        "width": 107,
+        "height": 229,
+        "x": 42,
+        "y": 27
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "input": "ruanxiaoqi-raw.png",
+        "scale": 0.6350974930362117,
+        "width": 104,
+        "height": 230,
+        "x": 51,
+        "y": 26
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "input": "ruanxiaoqi-raw.png",
+        "scale": 0.6270718232044199,
+        "width": 93,
+        "height": 230,
+        "x": 49,
+        "y": 26
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "input": "ruanxiaoqi-raw.png",
+        "scale": 0.6270718232044199,
+        "width": 98,
+        "height": 231,
+        "x": 46,
+        "y": 19
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "input": "ruanxiaoqi-raw.png",
+        "scale": 0.6270718232044199,
+        "width": 103,
+        "height": 231,
+        "x": 46,
+        "y": 24
+      }
+    ]
+  }
+]

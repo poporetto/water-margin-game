@@ -26,13 +26,13 @@
   var g = L.grid(42, 30, '.');
   g.border('#', 1, [{ side: 's', from: 19, to: 22 }]);
   g.rect(19, 29, 4, 1, 'G');
-  g.rect(19, 1, 4, 28, '='); g.rect(1, 13, 40, 2, '=');
+  g.rect(19, 13, 4, 16, '='); g.rect(6, 13, 30, 2, '=');   // (the main street runs from the gate to the cross street, which ends between lantern pairs past the two officers' lanes)
   var hua = g.house(4, 3, 11, 6, { roof: '^', wall: 'W', door: 5, windows: [1, 3, 7, 9] });   // Hua Rong (military)
   var liu = g.house(27, 3, 11, 6, { roof: 'v', wall: 'R', door: 5, windows: [2, 8] });        // Liu Gao (civil)
   g.vline(hua.x, hua.y + 1, 12, ':'); g.vline(liu.x, liu.y + 1, 12, ':');
   // the Lantern Festival: lanterns in pairs along both sides of the cross street, and down both sides of the main street
-  [3, 6, 12, 15, 26, 29, 35, 38].forEach(function (x) { g.set(x, 12, 'L'); g.set(x, 15, 'L'); });
-  [4, 8, 19, 23].forEach(function (y) { g.set(18, y, 'L'); g.set(23, y, 'L'); });
+  [6, 12, 15, 26, 29, 35].forEach(function (x) { g.set(x, 12, 'L'); g.set(x, 15, 'L'); });
+  [19, 23].forEach(function (y) { g.set(18, y, 'L'); g.set(23, y, 'L'); });
   g.house(4, 18, 6, 4, { roof: 'z', door: false, windows: [2] }); g.house(12, 18, 6, 4, { roof: 'z', door: false, windows: [3] });
   g.house(25, 18, 6, 4, { roof: '^', door: false, windows: [2] }); g.house(33, 18, 6, 4, { roof: 'z', door: false, windows: [3] });
   g.scatter('T', 0.05, 321, '.', [1, 1, 40, 28]); g.scatter('f', 0.03, 322, '.', [1, 1, 40, 28]);

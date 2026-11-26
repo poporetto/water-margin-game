@@ -50,7 +50,7 @@
     m.talls = [];
     for (var y = 0; y < m.h; y++) for (var x = 0; x < m.w; x++) {
       var ch = m.get(x, y);
-      if (T.hasTall(ch, m)) m.talls.push({ x: x, y: y, d: T.DEF[ch] || {} });
+      if (T.hasTall(ch, m, x, y)) m.talls.push({ x: x, y: y, d: T.DEF[ch] || {}, sortY: T.buildingArtSortAt(m, x, y) });
     }
   }
   // tile art finished loading while a map is open: bake it again with the art, and pick up any new tall objects
@@ -252,7 +252,7 @@
   };
   F.addBeast = function (key, art, tx, ty, dir, params) {
     var a = new Actor({ x: tx * TS + 8, y: ty * TS + 15, dir: dir || 'right', sheetId: null, look: {}, ev: { id: key, map: F.map.id, temp: true } });
-    a.img = WM.monsters.get(art, params);
+    a.img = WM.sprites.beastArt(art, params) || WM.monsters.get(art, params);
     F.actors.push(a);
     return a;
   };
@@ -275,9 +275,11 @@
     // World feature placement protects this arrival point; rebuild its matching artwork.
     if(F.map.def.world)F.map.baked=T.bake(F.map);
     st.map = id;
-    if (F.map.def.world && tileSolid(tx, ty)) {   // a save from before the map was redrawn can stand in a river: step out to the nearest road
+    var world = F.map.def.world;
+    // A save can arrive inside a redrawn world tile or the top of a taller notice board.
+    if ((world || T.noticeBoardBaseY(F.map, tx, ty) !== ty) && tileSolid(tx, ty)) {
       var seen = {}, q = [[tx, ty]], hit = null;
-      while (q.length && !hit) { var p = q.shift(); [[0, 1], [1, 0], [-1, 0], [0, -1]].forEach(function (d) { var nx = p[0] + d[0], ny = p[1] + d[1], k = nx + ',' + ny; if (hit || seen[k] || F.map.get(nx, ny) === null) return; seen[k] = 1; if (!tileSolid(nx, ny) && F.map.get(nx, ny) === ':') hit = [nx, ny]; else q.push([nx, ny]); }); }
+      while (q.length && !hit) { var p = q.shift(); [[0, 1], [1, 0], [-1, 0], [0, -1]].forEach(function (d) { var nx = p[0] + d[0], ny = p[1] + d[1], k = nx + ',' + ny; if (hit || seen[k] || F.map.get(nx, ny) === null) return; seen[k] = 1; if (!tileSolid(nx, ny) && (!world || F.map.get(nx, ny) === ':')) hit = [nx, ny]; else q.push([nx, ny]); }); }
       if (hit) { tx = hit[0]; ty = hit[1]; }
     }
     var leader = st.leader || st.party[0];
@@ -363,9 +365,26 @@
   }
 
   // ---------- update ----------
+  // heroes the story has raised during a scene: told when it is over, for those in the party (s.level)
+  F.growth = [];
+  F.noteGrowth = function (id, from, lv, skills) {
+    var g = F.growth.filter(function (x) { return x.id === id; })[0];
+    if (g) { g.lv = lv; g.skills = g.skills.concat(skills); } else F.growth.push({ id: id, from: from, lv: lv, skills: skills });
+  };
+  function tellGrowth() {
+    F.growth.forEach(function (g) {
+      if (WM.state.party.indexOf(g.id) < 0) return;
+      WM.ui.toast(S.def(g.id).name + '   LV ' + g.from + ' → ' + g.lv + (g.skills.length ? '   New skill: ' + g.skills.map(function (k) { return k.name; }).join(', ') : ''), '#ffe080');
+      WM.ui.toasts[WM.ui.toasts.length - 1].t = 5;
+    });
+    F.growth = []; F.newcomers = {};
+  }
+  F.newcomers = {};
+
   F.update = function (dt) {
     var st = WM.state;
     var scripting = WM.script.running;
+    if (F.growth.length && !scripting && !F.transitioning) tellGrowth();
     if (F.pendingAuto && !scripting) { F.pendingAuto = false; if (F.checkAuto()) return; }
     if (WM.chapterDark && !scripting && !F.transitioning) { WM.chapterDark = false; if (WM.gfx.fade > 0.5) WM.fadeIn(0.6); }   // a chapter that opens on the map itself
 
@@ -450,6 +469,7 @@
         a.moving = true;
         if (a.speed >= 200 && !F.map.def.world) kickDust(a, dt);   // (anyone sent running on the charms raises the same dust as the Divine March)
       } else if (a.wander && !WM.script.running && !frozen && !a.isPlayer) {
+        a.moving = false;   // (a wanderer between steps stands: it used to keep treading the spot once its last step was done)
         a.wanderT -= dt;
         if (a.wanderT <= 0) {
           a.wanderT = 1.5 + Math.random() * 3;
@@ -461,7 +481,8 @@
           } else a.dir = pick[2];
         }
       } else if (!a.isPlayer || frozen || WM.script.running) a.moving = false;   // the player stands still while a dialogue or event runs
-      if (a.moving) { a.animT += dt * 6.5 * (a.animSpeed || 1); a.anim = Math.floor(a.animT) & 3; }
+      if (a.moving) { a.animT += dt * 6.5 * (a.animSpeed || 1) * (a.isPlayer ? 1 : U.clamp(a.speed / 60, 0.35, 3));   // (the stride keeps pace with the ground covered: a slow wanderer no longer treads the spot)
+         a.anim = Math.floor(a.animT) & 3; }
       else { a.anim = 0; a.animT = 0; }
       if (a.emoteT > 0) { a.emoteT -= dt; if (a.emoteT <= 0) a.emote = null; }
       if (a.emoteT <= 0 && a.ev && a.ev.ambientEmote) a.emote = (WM.script.running || WM.ui.busy() || (WM.time % 3.5) >= 2.2) ? null : a.ev.ambientEmote;   // someone humming or muttering as they stand about
@@ -585,14 +606,19 @@
     var evs = WM.data.events[F.map.id] || [];
     for (var k = 0; k < probes.length; k++) {
       var ttx = Math.floor(probes[k].x / TS), tty = Math.floor(probes[k].y / TS);
+      var boardY = T.noticeBoardBaseY(F.map, ttx, tty);
       for (var i2 = 0; i2 < evs.length; i2++) {
         var ev = evs[i2];
         if ((ev.trigger === 'talk' || ev.trigger === 'check' || !ev.trigger) && !lookFor(ev) && F.evActive(ev)) {
           var ew = ev.w || 1, eh = ev.h || 1;
-          if (ttx >= ev.x && ttx < ev.x + ew && tty >= ev.y && tty < ev.y + eh) { F.runEvent(ev); return; }
+          var probeY = ev.trigger === 'check' && ev.x === ttx && ev.y === boardY ? boardY : tty;
+          if (ttx >= ev.x && ttx < ev.x + ew && probeY >= ev.y && probeY < ev.y + eh) { F.runEvent(ev); return; }
         }
       }
     }
+    // something lying on the very tile they stand on
+    var on = p.tile(), under = evs.filter(function (e) { return e.treasure && e.x === on.x && e.y === on.y && F.evActive(e); })[0];
+    if (under) { F.runEvent(under); return; }
     // a shut door: someone else's house
     for (k = 0; k < probes.length; k++) {
       var dtx = Math.floor(probes[k].x / TS), dty = Math.floor(probes[k].y / TS), dd = WM.tiles.DEF[F.map.get(dtx, dty)];
@@ -655,7 +681,7 @@
     // a hero travelling alone (or in a pair) meets as many foes as they have companions, not a full band
     var n = WM.state.party.length;
     if (n && n < 3 && troop.length > n) troop = troop.slice(0, n);
-    F.startBattle(troop, { bg: F.map.def.battleBg || F.map.theme, canRun: true });
+    F.startBattle(troop, { bg: F.map.def.battleBg || F.map.theme, canRun: true, foeLv: S.roadLv() });
     return true;
   };
 
@@ -691,11 +717,12 @@
     for (var i = 0; i < F.map.talls.length; i++) {
       var tt = F.map.talls[i];
       var sx = tt.x * TS - cx, sy = tt.y * TS - cy;
-      if (sx < -32 || sy < -48 || sx > WM.LOW_W + 32 || sy > WM.LOW_H + (tt.d.sortAt ? 80 : 32)) continue;   // (a side gate's tower is drawn from below, up over its passage)
+      var sideBleed = tt.d.sortAt ? 48 : 32;
+      if (sx < -sideBleed || sy < -48 || sx > WM.LOW_W + sideBleed || sy > WM.LOW_H + (tt.d.sortAt || tt.sortY != null ? 80 : 32)) continue;   // tall gates and shelters can extend well above their bases
       if (elsewhere(tt.x, tt.y)) continue;
       var prop=T.propLayout(F.map).anchors[tt.x+','+tt.y];
-      var at=!prop&&tt.d.sortAt?tt.d.sortAt(F.map,tt.x,tt.y):null;
-      var sortY=prop?prop.bottom*TS-2:at!=null?at:tt.y*TS+(tt.d.sortDy!=null?tt.d.sortDy:14);
+      var at=tt.sortY!=null?tt.sortY:!prop&&tt.d.sortAt?tt.d.sortAt(F.map,tt.x,tt.y):null;
+      var sortY=prop?prop.bottom*TS-2-(F.map.get(tt.x,tt.y)==='k'?TS:0):at!=null?at:tt.y*TS+(tt.d.sortDy!=null?tt.d.sortDy:14);
       list.push({ y: sortY, kind: 't', t: tt, sx: sx, sy: sy });
     }
     var all = F.actors.concat([F.player]);
@@ -704,13 +731,21 @@
       if (!a.visible) continue;
       if (a.hiddenPlayer || a.hold > 0) continue;
       if (!a.isPlayer && elsewhere(Math.floor(a.x / TS), Math.floor((a.y - 1) / TS))) continue;
-      list.push({ y: a.y + (a.layer || 0), kind: 'a', a: a });
+      var depth = a.y + (a.layer || 0);
+      list.push({ y: depth, kind: 'a', a: a });
+      // A single foreground hull covers everyone seated alongside its owner.
+      if (a.boat && a.boat !== 'ride') list.push({ y: depth + 10, kind: 'b', a: a });
     }
     list.sort(function (p, q) { return p.y - q.y; });
     drawDust(c, cx, cy);   // (under the people)
+    drawTreasures(c, cx, cy);   // (under the people too)
     for (i = 0; i < list.length; i++) {
       var it = list[i];
       if (it.kind === 't') T.drawTall(c, it.sx, it.sy, it.t.x, it.t.y, th, F.map, F.map.get(it.t.x, it.t.y));
+      else if (it.kind === 'b') {
+        var boat = it.a;
+        T.drawBoatHull(c, Math.round(boat.x - cx), Math.round(boat.y - cy) + boatBob(boat), typeof boat.boat === 'number' ? boat.boat : 1);
+      }
       else drawActor(c, it.a, cx, cy);
     }
     // emotes on top
@@ -862,6 +897,23 @@
   // ---------- where the story goes next ----------
   // A scene can mark the way on (s.mark): a doorway, an exit, a person. Twinkling motes show there until the flag
   // that ends that step of the story is set.
+  // something lying on the ground (js/data/treasures.js): a glint now and then, easy to pass by. Drawn on the ground,
+  // before the people, so whoever stands on it covers it.
+  function drawTreasures(c, cx, cy) {
+    var t = WM.time || 0;
+    (WM.data.treasures || []).forEach(function (tr, n) {
+      if (tr.map !== F.map.id || S.has('ev:' + tr.map + ':' + tr.id)) return;
+      var gx = tr.x * TS + 8 - cx, gy = tr.y * TS + 9 - cy;
+      if (gx < -8 || gy < -8 || gx > WM.LOW_W + 8 || gy > WM.LOW_H + 8) return;
+      c.globalAlpha = 0.8; c.fillStyle = '#6a4a28'; c.fillRect(gx - 3, gy, 6, 4); c.fillStyle = '#c8a050'; c.fillRect(gx - 2, gy - 1, 4, 2);
+      var k = Math.sin(Math.min(1, ((t * 0.6 + n * 0.37) % 1) * 2.2) * Math.PI);
+      if (k > 0.05) {
+        var r = Math.round(1 + k * 3); c.globalAlpha = k; c.fillStyle = '#e8f4ff';
+        c.fillRect(gx - r, gy - 2, r * 2 + 1, 1); c.fillRect(gx, gy - 2 - r, 1, r * 2 + 1);
+      }
+      c.globalAlpha = 1;
+    });
+  }
   function drawMarks(c, cx, cy) {
     var marks = (WM.state && WM.state.marks) || [];
     var t = WM.time || 0;
@@ -987,9 +1039,10 @@
 
   function drawActor(c, a, cx, cy) {
     var x = Math.round(a.x - cx), y = Math.round(a.y - cy + a.offY);
+    y -= 5;   // everyone is drawn a few pixels up the tile, so the feet sit inside it and not on its lower border
     if (a.img) {
       var iw = a.img.width / (a.img.artScale || 1) * (a.scale || 1), ih = a.img.height / (a.img.artScale || 1) * (a.scale || 1);
-      c.fillStyle = 'rgba(0,0,0,0.28)'; c.beginPath(); c.ellipse(x, Math.round(a.y - cy) - 1, iw * 0.35, 3, 0, 0, Math.PI * 2); c.fill();
+      SP.shadow(c, x, Math.round(a.y - cy) - 5, iw * 0.4 / 2.1, 5);   // (soft and blurred, like everyone's)
       if (a.alpha != null) c.globalAlpha = a.alpha;
       c.save();
       if (a.dir === 'left') { c.translate(x + iw / 2, y - ih); c.scale(-1, 1); c.drawImage(a.img, 0, 0, iw, ih); }
@@ -1002,8 +1055,9 @@
       var at = a.tile && a.tile();   // on a prisoner's pallet, along the middle of the two-tile mat
       if (at && F.map.get(at.x, at.y) === '-' && F.map.get(at.x + 1, at.y) === '-' && F.map.get(at.x - 1, at.y) !== '-') x += 8;
       SP.shadow(c, x, y - a.offY, 8);
-      c.save(); c.translate(x, y - 4); c.rotate(-Math.PI / 2);
-      SP.draw(c, a.sheet(), 'down', 0, 0, 12);
+      var lyR = a.dir === 'right';   // the side view tipped 90 degrees: head to the facing side, face up
+      c.save(); c.translate(x, y - 4); c.rotate(lyR ? Math.PI / 2 : -Math.PI / 2);
+      SP.draw(c, a.sheet(), lyR ? 'left' : 'right', 0, 0, 12);   // (the opposite side view, so the face turns up to the sky)
       c.restore();
       return;
     }
@@ -1026,15 +1080,15 @@
       c.fillStyle = 'rgba(0,0,0,0.3)'; c.fillRect(x - 8, y - 5, 16, 1); c.fillRect(x, y - 7, 1, 2);
       return;
     }
-    if (a.boat) y += Math.round(Math.sin(WM.time * 2 + a.x) * 0.8);   // riding the swell
-    else SP.shadow(c, x, Math.round(a.y - cy), a.big ? 7 : 5);
+    if (a.boat) y += boatBob(a);
+    else SP.shadow(c, x, Math.round(a.y - cy) - 5, a.big ? 7 : 5);
     if (a.alpha != null) c.globalAlpha = a.alpha;
     if (a.boat === 'ride') { c.save(); c.beginPath(); c.rect(x - 24, y - 80, 48, 74); c.clip(); }   // (riding in someone else's sampan: his hull hides the legs)
     SP.draw(c, a.sheet(), a.dir, a.anim, x, y);
     if (a.boat === 'ride') c.restore();
     c.globalAlpha = 1;
-    if (a.boat && a.boat !== 'ride') drawBoat(c, x, y, typeof a.boat === 'number' ? a.boat : 1);
   }
+  function boatBob(a) { return Math.round(Math.sin(WM.time * 2 + a.x) * 0.8); }
   // the colour of a figure's robe at the waist (front-facing frame), for drawing them seated
   function robeColour(sh) {
     if (sh.robeColour) return sh.robeColour;
@@ -1046,18 +1100,6 @@
     } catch (e) {}
     return (sh.robeColour = col);
   }
-  // a small boat around a character's legs, for scenes on the water
-  // (n tiles long: 1 is a skiff for one, 3 or 4 a sampan others can ride in, centred on the one who 'owns' it)
-  function drawBoat(c, x, y, n) {
-    var h = n > 1 ? Math.round(n * 8) : 13;
-    c.fillStyle = 'rgba(255,255,255,0.35)'; c.fillRect(x - h - 1, y + 2, 2 * h + 2, 1);
-    c.fillStyle = '#3a200e'; c.fillRect(x - h, y - 9, 2 * h, 3);
-    c.fillStyle = '#8a5a2c'; c.fillRect(x - h, y - 9, 2 * h, 1);
-    c.fillStyle = '#5a3418'; c.fillRect(x - h + 1, y - 6, 2 * h - 2, 6); c.fillRect(x - h + 3, y, 2 * h - 6, 2);
-    c.fillStyle = '#6e4220'; c.fillRect(x - h + 1, y - 6, 2 * h - 2, 1);
-    if (n > 1) { c.fillStyle = '#4a2a12'; for (var bx = x - h + 6; bx < x + h - 4; bx += 10) c.fillRect(bx, y - 6, 1, 6); }   // the thwarts
-  }
-
   var EMOTES = {
     '!': function (c, x, y) { c.fillStyle = '#e03a2a'; c.fillRect(x - 1, y - 6, 2, 5); c.fillRect(x - 1, y, 2, 2); },
     '?': function (c, x, y) { c.fillStyle = '#2a5ae0'; c.fillRect(x - 2, y - 6, 4, 1); c.fillRect(x + 1, y - 5, 1, 2); c.fillRect(x, y - 3, 1, 1); c.fillRect(x - 1, y - 2, 1, 1); c.fillRect(x - 1, y, 1, 1); },
@@ -1076,6 +1118,7 @@
   // the Divine March: Dai Zong running on his charms kicks up a trail of dust behind his heels
   F.dust = [];
   function kickDust(p, dt) {
+    if (p.boat || p.static === 'swim') return;
     p.dustT = (p.dustT || 0) - dt; if (p.dustT > 0) return;
     p.dustT = 0.025;
     var back = { left: [1, 0], right: [-1, 0], up: [0, 1], down: [0, -1] }[p.dir] || [0, 0];

@@ -131,10 +131,49 @@
       hp: d.hp, mhp: d.hp, atk: d.atk, dfs: d.dfs, spd: d.spd, skl: d.skl || d.lv * 2 + 10, mgc: d.mgc || 5, luk: d.luk || 8,
       range: d.range || 'S', status: {}, pos: POS.enemy[idx].slice(), anim: { ox: 0, oy: 0, flash: 0, alpha: 0 }
     };
-    if (d.sprite.kind === 'human') u.sheet = WM.sprites.get('en:' + eid, d.sprite.look);
+    var foeArt = WM.sprites.foeArt(eid);
+    if (foeArt) u.img = foeArt;
+    else if (d.sprite.kind === 'human') u.sheet = WM.sprites.get('en:' + eid, d.sprite.look);
     else u.img = WM.monsters.get(d.sprite.art, d.sprite.params);
     return u;
   }
+
+  // Foes met on the road keep pace with the party: their level is raised (never lowered) and their strength with it, by
+  // the same growth as WM.enemy, so a fight is worth its EXP at any point in the story.
+  function raiseTo(u, lv) {
+    var d = u.def, from = d.lv;
+    if (from <= lv) u.expLv = lv + S.roadUnder();
+    if (!(lv > from)) return;
+    var grow = function (base, per) { return (base + lv * per) / (base + from * per); };
+    var hp = Math.round(d.hp * grow(20, 12));
+    u.lv = lv; u.hp = u.mhp = hp;
+    u.atk = Math.round(u.atk * grow(8, 4.1)); u.dfs = Math.round(u.dfs * grow(8, 2.6)); u.spd = Math.round(u.spd * grow(8, 1.6));
+    u.skl = Math.round(u.skl * grow(10, 1.8)); u.mgc = Math.round(u.mgc * grow(6, 1.5));
+    u.def = Object.assign({}, d, { lv: lv, gold: Math.round((d.gold || 0) * grow(6, 4)) });
+  }
+  // Story fights against a band of heroes, from about level 18 on: six skills that each sweep the line would end them in a
+  // round, so foes stand up to more and hit harder, the more so the bigger the party; a chief has a chief's strength, and
+  // below half of it turns desperate (see enrage). Fights of a set number of rounds (those meant to be lost are such) are left alone.
+  B.TOUGH = { from: 15, full: 21, hp: 0.48, atk: 0.035, boss: 0.8, sweep: 0.3 };
+  function toughen(bt) {
+    var n = bt.party.length, o = bt.opt, K = B.TOUGH;
+    if (n < 3 || o.rounds || o.canRun) return;
+    var t = U.clamp((avg(bt.party, 'lv') - K.from) / (K.full - K.from), 0, 1), more = Math.min(n, 6) - 2;
+    if (!t) return;
+    bt.tough = true;
+    bt.sweep = 1 - t * K.sweep;   // a blow spread along a whole line lands lighter than one driven home
+    var band = bt.enemies.length;
+    // a few foes facing a crowd get the most; a full line of six already has its numbers
+    var few = U.clamp((n + 2) / (band + 2), 0.7, 1.5);
+    bt.enemies.forEach(function (e) {
+      var chief = !!e.def.boss;
+      e.hp = e.mhp = Math.round(e.mhp * (1 + t * more * (chief ? K.boss : K.hp) * few));
+      if (chief) e.hp = e.mhp = Math.max(e.def.hp, Math.min(e.mhp, 7 * (20 + 12 * e.lv)));   // (some were written with a chief's strength already)
+      e.atk = Math.round(e.atk * (1 + t * more * K.atk));
+      e.chief = chief;
+    });
+  }
+  B.toughen = toughen;
 
   // ---------- start ----------
   B.start = function (troop, opt) {
@@ -153,6 +192,8 @@
       WM.state.party.forEach(function (id, i) { if (i < 6) bt.party.push(partyUnit(id, i)); });
       (opt.guests || tdef.guests || []).forEach(function (id, i) { bt.guests.push(guestUnit(id, i)); });
       tdef.enemies.forEach(function (eid, i) { if (i < 6) bt.enemies.push(enemyUnit(eid, i)); });
+      if (opt.foeLv) bt.enemies.forEach(function (e) { raiseTo(e, opt.foeLv); });
+      toughen(bt);
       // swirl transition then enter
       transitionIn().then(function () {
         WM.setScene(SCN);
@@ -204,7 +245,7 @@
     for (var i = 0; i < list.length; i++) if (list[i].name === sk.name) idx = i;
     return idx >= 0 ? WM.bfx.forSkill(sk, { hero: u.id, idx: idx }) : WM.bfx.forSkill(sk, {});
   }
-  function isSignature(u, sk) { var list = u.side === 'party' ? (WM.data.skills[u.id] || []) : []; return !!sk.screen || (list.length > 2 && list[2].name === sk.name); }
+  function isSignature(u, sk) { var list = u.side === 'party' ? (WM.data.skills[u.id] || []) : []; return !!sk.screen || list.slice(2).some(function (k) { return k.name === sk.name; }); }
   // a great skill: the one who uses it gathers their strength, and the field darkens in its colour
   async function gather(u, style) {
     var col = WM.bfx.tintFor(style);
@@ -336,9 +377,19 @@
 
   function autoCommands(bt) {
     var cmds = [];
+    // everyone goes for the foe nearest to falling, so that foes drop one by one (those left over pick another, see retarget)
+    var healing = false, hard = bt.tough;   // (a fight on the road is not worth a skill)
+    var weak = living(bt.enemies).sort(function (a, c) { return a.hp - c.hp; })[0] || null;
     bt.party.forEach(function (u) {
       if (u.hp <= 0) return;
-      if (canAttack(u)) cmds.push({ u: u, type: 'attack', target: null });
+      // a sound hero spends their first skill while the foe can take it; the great ones are the player's to call. Whoever
+      // can heal does so when the party is badly hurt.
+      var arts = skillsOf(u).filter(function (k) { return u.mp[k.lvl - 1] > 0 && !(u.status.silence && magical(k)); });
+      var heal = arts.filter(function (k) { return k.effect === 'heal'; }).pop();
+      if (heal && !healing && living(bt.party).filter(function (p) { return p.hp < p.mhp * 0.45; }).length * 3 >= living(bt.party).length) { healing = true; cmds.push({ u: u, type: 'tal', spell: heal, target: null }); return; }
+      var first = hard && arts.filter(function (k) { return k.lvl === 1 && (k.effect === 'phys' || k.effect === 'damage') && k.target === 'enemy1'; })[0];
+      if (first && weak) cmds.push({ u: u, type: 'tal', spell: first, target: weak });
+      else if (canAttack(u)) cmds.push({ u: u, type: 'attack', target: weak });
       else cmds.push({ u: u, type: 'defend' });
     });
     return cmds;
@@ -460,7 +511,7 @@
         },
         draw: function () {
           var t = pool[idx];
-          var x = t.pos[0] + t.anim.ox, y = t.pos[1] - (t.img ? t.img.height * PX + 20 : 150);
+          var x = t.pos[0] + t.anim.ox, y = Math.max(12, t.pos[1] - (t.img ? t.img.height / (t.img.artScale || 1) * PX + 20 : 150));   // (painted art is denser than it is drawn)
           G.cursor(x - 40, y + 60);
           var tw = G.measure(t.name, 22, true) + 40;
           G.window(x - tw / 2, y - 6, tw, 40);
@@ -538,6 +589,13 @@
     bt.guests.forEach(function (g) { if (g.hp > 0) acts.push({ u: g, type: 'attack', target: null }); });
     // enemies choose
     bt.enemies.forEach(function (e) { if (e.hp > 0) acts.push(enemyChoice(bt, e)); });
+    // a chief at bay (below half strength, against three or more) acts twice in a round
+    for (var d = 0; d < bt.enemies.length; d++) {
+      var ch = bt.enemies[d];
+      if (!ch.chief || ch.hp <= 0 || ch.hp > ch.mhp / 2) continue;
+      if (!ch.enraged) { ch.enraged = true; ch.anim.glow = 0.8; WM.audio.sfx('crit'); G.shake = 2; await say(ch.name + ' fights desperately!'); }
+      acts.push(enemyChoice(bt, ch));
+    }
     // order by speed with jitter; defend resolves first
     acts.forEach(function (a) {
       var spd = a.type === 'unite' ? Math.min.apply(null, a.unite.members.map(function (m) { var p = bt.party.filter(function (x) { return x.id === m; })[0]; return p ? p.spd : 0; })) : a.u.spd;
@@ -573,7 +631,7 @@
     var C = WM.data.chars, hid = d.hero || Object.keys(C).filter(function (c) { return C[c].name === d.name; })[0];
     var own = (d.skills || []).slice(), have = own.map(function (k) { return k.name; });
     ((hid && WM.data.skills[hid]) || []).forEach(function (h, i) {
-      if (have.indexOf(h.name) >= 0 || (i === 1 && d.lv < 8) || (i === 2 && d.lv < 18)) return;
+      if (i > 2 || have.indexOf(h.name) >= 0 || (i === 1 && d.lv < 8) || (i === 2 && d.lv < 18)) return;
       var t = HERO_STYLE[h.target] || 'one', k = { name: h.name, chance: i === 2 ? 0.12 : 0.15, target: t, fromHero: true };
       if (i === 2) { k.hpBelow = 0.7; k.screen = !!h.screen; }
       if (h.effect === 'phys') Object.assign(k, { type: 'phys', power: h.power || 1.5, status: h.status, statusChance: h.statusChance, fx: h.fx, shot: h.shot });
@@ -611,7 +669,6 @@
     if (t && t.hp > 0 && canReach(u, t)) return t;
     var pool = foes(u).filter(function (x) { return canReach(u, x); });
     if (!pool.length) return null;
-    // enemies favour the front row a little
     return U.pick(pool);
   }
 
@@ -676,7 +733,7 @@
     await WM.wait(Math.max(0.45, WM.bfx.dur(style) * 0.6));
     targets.forEach(function (t) {
       if (!t) return;
-      if (sp.effect === 'damage') { var d = magicDamage(u, t, sp.power, sp.element); pop(t, d, '#ffb070'); applyDamage(t, d); if (sp.status && t.hp > 0 && Math.random() < (sp.statusChance || 0.5)) { t.status[sp.status] = 3; pop(t, statusName(sp.status), '#c0a0ff'); } }
+      if (sp.effect === 'damage') { var d = magicDamage(u, t, sp.power * (tt === 'enemyAll' && bt.sweep || 1), sp.element); pop(t, d, '#ffb070'); applyDamage(t, d); if (sp.status && t.hp > 0 && Math.random() < (sp.statusChance || 0.5)) { t.status[sp.status] = 3; pop(t, statusName(sp.status), '#c0a0ff'); } }
       else if (sp.effect === 'heal') { if (sp.cure) t.status = {}; applyHeal(t, Math.round(sp.power * (1 + u.mgc / 80))); }
       else if (sp.effect === 'revive') { if (t.hp <= 0) { t.hp = Math.round(t.mhp * (sp.power || 0.5)); pop(t, 'Revived', '#7fe07a'); } else applyHeal(t, Math.round(t.mhp * 0.5)); }
       else if (sp.effect === 'cure') { t.status = {}; pop(t, 'Cured', '#7fe07a'); if (sp.power) applyHeal(t, Math.round(sp.power * (1 + u.mgc / 80))); }
@@ -712,7 +769,7 @@
       await strike(u, style, targets, dx, dy, dirX, true);
       var anyCrit = false;
       targets.forEach(function (t) {
-        var r = physDamage(u, t, sk.power, sk);
+        var r = physDamage(u, t, sk.power * (!single && u.side === 'party' && bt.sweep || 1), sk);
         if (r.miss) { pop(t, 'Miss', '#c0c0c0'); return; }
         if (r.crit) anyCrit = true;
         pop(t, r.dmg, r.crit ? '#ffd040' : '#ffe0a0', r.crit);
@@ -830,10 +887,11 @@
       bt.party.forEach(function (u) {
         if (u.hp <= 0) { gains.push({ u: u, exp: 0 }); return; }
         var c = WM.state.chars[u.id], ex = 0;
-        bt.enemies.forEach(function (e) { ex += S.expFor(c.lv, e.lv, e.def.exp || 60); });
+        bt.enemies.forEach(function (e) { ex += S.expFor(c.lv, e.expLv || e.lv, e.def.exp || 60); });
         ex = Math.min(1000, Math.round(ex / Math.max(1, Math.sqrt(bt.enemies.length) * 0.9)));
+        var from = c.lv, exp0 = c.exp, before = S.stats(u.id), mm = S.maxMp(u.id);
         var up = S.gainExp(u.id, ex);
-        gains.push({ u: u, exp: ex, up: up, lv: c.lv });
+        gains.push({ u: u, exp: ex, up: up, lv: c.lv, from: from, exp0: exp0, before: before, skills: up ? S.newSkills(u.id, mm) : [] });
       });
       WM.state.gold += gold;
       drops.forEach(function (d) { S.give(d, 1); });
@@ -855,34 +913,133 @@
     bt.resolve(result);
   }
 
+  // The spoils, then everyone who fought: portrait, stats, level and EXP, three to a row in their order of march. EXP
+  // counts up; whoever gains a level has a flash of light across their portrait, which keeps a soft golden glow, and the
+  // stats that rose come up one by one beside it.
+  var VW = 296, VH = 246;
+  var VSTATS = [['pwr', 'PWR'], ['skl', 'SKL'], ['def', 'DEF'], ['spd', 'SPD'], ['mgc', 'MGC'], ['luk', 'LUCK']];
   function victoryScreen(bt, gold, drops, gains) {
+    var lines = [];
+    if (gold > 0) lines.push({ t: 'Got ' + gold + ' taels', size: 22, col: G.COL.text });
+    if (drops.length) lines.push({ t: 'Found: ' + drops.map(function (d) { return WM.data.items[d].name; }).join(', '), size: 20, col: '#bfe0ff' });
+    var bh = 58 + lines.length * 30, n = gains.length, rows = Math.ceil(n / 3), CH = VH + (gains.some(function (g) { return g.skills && g.skills.length; }) ? 28 : 0), top = Math.max(16, (720 - bh - 10 - rows * (CH + 8)) / 2), raised = 0;
+    var cells = gains.map(function (g, i) {
+      var row = Math.floor(i / 3), inRow = Math.min(3, n - row * 3), c = WM.state.chars[g.u.id], now = S.stats(g.u.id);
+      return {
+        g: g, h: CH, down: g.u.hp <= 0, lv: c.lv, exp: c.exp, now: now, was: g.before || now, up: !!g.up,
+        x: 480 - (inRow * (VW + 8) - 8) / 2 + (i % 3) * (VW + 8), y: top + bh + 10 + row * (CH + 8),
+        at: 1.05 + (g.up ? raised++ * 0.16 : 0), from: g.from || c.lv, exp0: g.exp0 == null ? c.exp : g.exp0, skills: (g.skills || []).map(function (k) { return k.name; }).join(', ')
+      };
+    });
+    var end = raised ? 1.05 + (raised - 1) * 0.16 + 1.1 : 0.9;
     return new Promise(function (resolve) {
-      var t0 = WM.time;
+      var t0 = WM.time, skip = 0;
       var w = {
-        update: function () { if (WM.time - t0 > 0.6 && (I.pressed('ok') || I.pressed('cancel'))) { I.clear(); UI.remove(w); resolve(); } },
+        update: function () {
+          var t = WM.time - t0 + skip;
+          cells.forEach(function (k) { if (k.up && t >= k.at && !k.rang) { k.rang = true; if (!w.rung || t - w.rung > 0.3) { w.rung = t; WM.audio.sfx('levelup'); } } });
+          if (!(I.pressed('ok') || I.pressed('cancel')) || t < 0.35) return;
+          I.clear();
+          if (t < end) { skip += end - t; return; }   // the first press brings it all up at once
+          UI.remove(w); resolve();
+        },
         draw: function () {
-          // the banner is as tall as its lines (no "0 taels"); the EXP tags never sit on it
-          var lines = [];
-          if (gold > 0) lines.push({ t: 'Got ' + gold + ' taels', size: 22, col: G.COL.text });
-          if (drops.length) lines.push({ t: 'Found: ' + drops.map(function (d) { return WM.data.items[d].name; }).join(', '), size: 20, col: '#bfe0ff' });
-          var bottom = 70 + 52 + lines.length * 32;
-          G.window(200, 70, 560, bottom - 70);
-          G.text('Victory', 480, 82, { size: 30, bold: true, align: 'center', color: G.COL.gold });
-          lines.forEach(function (l, i) { G.text(l.t, 480, 120 + i * 32, { size: l.size, align: 'center', color: l.col }); });
-          gains.forEach(function (g) {
-            var x = g.u.pos[0], y = g.u.pos[1] - 140;
-            if (y - 6 < bottom + 8) y = g.u.pos[1] + 12;   // no room above the head: show it at the feet
-            if (g.u.hp <= 0) return;
-            var tx = g.up ? 'LV UP! ' + g.lv : '+' + g.exp + ' EXP';
-            var tw = G.measure(tx, 20, true) + 24;
-            G.window(x - tw / 2, y - 6, tw, 36, { top: g.up ? '#5a3a10' : '#1d2846' });
-            G.text(tx, x, y + 2, { size: 20, bold: true, align: 'center', color: g.up ? '#ffe080' : G.COL.text });
-            if (g.up && !g.sfx) { g.sfx = 1; WM.audio.sfx('levelup'); }
-          });
+          var t = WM.time - t0 + skip, c = G.ctx, a = U.clamp(t / 0.25, 0, 1);
+          c.fillStyle = 'rgba(6,8,16,' + (0.6 * a).toFixed(3) + ')'; c.fillRect(0, 0, 960, 720);
+          c.save(); c.globalAlpha = a;
+          G.window(250, top, 460, bh, { alpha: 0.96 * a });
+          G.text('Victory', 480, top + 12, { size: 30, bold: true, align: 'center', color: G.COL.gold });
+          lines.forEach(function (l, i) { G.text(l.t, 480, top + 50 + i * 30, { size: l.size, align: 'center', color: l.col }); });
+          c.restore();
+          cells.forEach(function (k, i) { drawGrowth(c, k, t, i); });
         }
       };
       UI.push(w);
     });
+  }
+  function fitSize(text, size, bold, maxW) { while (size > 13 && G.measure(text, size, bold) > maxW) size--; return size; }
+  function drawGrowth(c, k, t, i) {
+    var a = U.clamp((t - 0.08 - i * 0.04) / 0.25, 0, 1); if (!a) return;
+    var x = k.x, y = k.y + (1 - a) * (1 - a) * 14, s = k.up ? t - k.at : -1, lit = s >= 0;   // s: since the level came
+    var px = x + 16, py = y + 16, pw = 132, ph = 148, breath = lit ? Math.min(1, s * 2) * (0.72 + 0.28 * Math.sin(s * 2.4)) : 0;
+    c.save(); c.globalAlpha = a;
+    G.window(x, y, VW, k.h, lit ? { top: '#2b2c44', bottom: '#12121f', alpha: 0.97 * a } : { alpha: 0.96 * a });
+    c.globalAlpha = a;
+    // the portrait, in a gold frame; a soft halo round it once they have risen
+    if (lit) {
+      c.save(); c.shadowColor = 'rgba(255,214,130,' + (0.95 * breath).toFixed(3) + ')'; c.shadowBlur = 26;
+      c.fillStyle = '#d8b36a'; c.fillRect(px, py, pw, ph); c.restore();
+    }
+    var img = WM.portraits.get(k.g.u.id, k.down ? 'sad' : lit ? 'smile' : 'normal');
+    c.save(); c.beginPath(); c.rect(px, py, pw, ph); c.clip();
+    c.fillStyle = '#26304a'; c.fillRect(px, py, pw, ph);
+    if (img.isOverride) WM.portraits.drawOverride(img, px, py, pw, ph); else { c.imageSmoothingEnabled = false; c.drawImage(img, 8, 4, 32, 36, px, py, pw, ph); }
+    if (k.down) { c.fillStyle = 'rgba(60,0,0,0.5)'; c.fillRect(px, py, pw, ph); }
+    if (lit) {
+      c.globalCompositeOperation = 'lighter';
+      var warm = c.createLinearGradient(0, py + ph, 0, py); warm.addColorStop(0, 'rgba(255,190,90,' + (0.22 * breath).toFixed(3) + ')'); warm.addColorStop(0.6, 'rgba(255,190,90,0)');
+      c.fillStyle = warm; c.fillRect(px, py, pw, ph);
+      if (s < 0.9) {   // a band of light passes across
+        var sw = U.clamp((s - 0.08) / 0.75, 0, 1), bx = px - 70 + (pw + 140) * (1 - Math.pow(1 - sw, 2)), ga = Math.sin(sw * Math.PI) * 0.75;
+        var sh = c.createLinearGradient(bx - 34, 0, bx + 34, 24); sh.addColorStop(0, 'rgba(255,245,215,0)'); sh.addColorStop(0.5, 'rgba(255,245,215,' + ga.toFixed(3) + ')'); sh.addColorStop(1, 'rgba(255,245,215,0)');
+        c.fillStyle = sh; c.fillRect(px, py, pw, ph);
+      }
+      if (s < 0.55) { var fl = Math.pow(1 - s / 0.55, 2); c.fillStyle = 'rgba(255,240,200,' + (0.85 * fl).toFixed(3) + ')'; c.fillRect(px, py, pw, ph); }
+      for (var m = 0; m < 7; m++) {   // motes drifting up
+        var mp = (s * 0.32 + m / 7 + U.hash2(m, i, 5) * 0.2) % 1, ma = Math.sin(mp * Math.PI) * 0.75 * Math.min(1, s);
+        c.fillStyle = 'rgba(255,226,150,' + ma.toFixed(3) + ')';
+        c.beginPath(); c.arc(px + 8 + U.hash2(m, i, 9) * (pw - 16) + Math.sin(s * 1.5 + m) * 4, py + ph - mp * ph, 1.2 + U.hash2(m, i, 3) * 1.3, 0, 7); c.fill();
+      }
+    }
+    c.restore();
+    c.strokeStyle = lit ? '#f2d68a' : G.COL.goldD; c.lineWidth = 2; c.strokeRect(px, py, pw, ph);
+    if (lit && s < 0.8) {   // and a thin frame of light opens out from it
+      var q = 1 - Math.pow(1 - s / 0.8, 3), e = q * 12;
+      c.strokeStyle = 'rgba(255,226,150,' + (0.8 * (1 - s / 0.8)).toFixed(3) + ')'; c.lineWidth = 2; c.strokeRect(px - e, py - e, pw + e * 2, ph + e * 2);
+    }
+    // the stats: those that rose with an arrow, and what they came to
+    var sx = x + 164, vx = x + VW - 18;
+    VSTATS.forEach(function (st, n) {
+      var yy = y + 17 + n * 25, d = k.now[st[0]] - k.was[st[0]], seen = k.up ? U.clamp((s - 0.25 - n * 0.07) / 0.2, 0, 1) : 0;
+      G.text(st[1], sx, yy, { size: 18, color: G.COL.dim });
+      if (seen && d > 0) {
+        c.globalAlpha = a * seen;
+        G.text(String(k.now[st[0]]), vx, yy, { size: 19, bold: true, align: 'right', color: G.COL.text });
+        arrow(c, vx - 46, yy + 10 + (1 - seen) * 6);
+        c.globalAlpha = a;
+      } else G.text(k.up && seen ? String(k.now[st[0]]) : '—', vx, yy, { size: 18, align: 'right', color: G.COL.dim });
+    });
+    // name and health; level and EXP
+    var hpUp = k.now.mhp - k.was.mhp, hs = k.up ? U.clamp((s - 0.7) / 0.2, 0, 1) : 0, name = k.g.u.name;
+    G.text(name, x + 16, y + 173, { size: fitSize(name, 20, true, 134), bold: true, color: k.down ? '#c06050' : lit ? '#ffe7ae' : G.COL.text });
+    G.text('HP', sx, y + 174, { size: 18, color: G.COL.dim });
+    if (hs && hpUp > 0) { c.globalAlpha = a * hs; G.text(String(k.now.mhp), vx, y + 173, { size: 19, bold: true, align: 'right' }); arrow(c, vx - 46, y + 183); c.globalAlpha = a; }
+    else G.text('—', vx, y + 174, { size: 18, align: 'right', color: G.COL.dim });
+    var run = U.clamp((t - 0.35) / 0.65, 0, 1); run = 1 - Math.pow(1 - run, 2);
+    var total = (k.lv - k.from) * S.EXP_PER_LV + k.exp - k.exp0, shown = k.exp0 + Math.round(total * run), lvNow = lit ? k.lv : k.from;
+    var expNow = lit ? k.exp : k.up ? Math.min(S.EXP_PER_LV, shown) : shown;
+    G.text('LV', x + 16, y + 202, { size: 18, color: G.COL.dim });
+    G.text(String(lvNow), x + 44, y + 200, { size: 21, bold: true, color: lit ? '#ffe080' : G.COL.green });
+    if (!k.down) G.text('+' + k.g.exp, x + 148, y + 202, { size: 17, align: 'right', color: G.COL.dim });
+    G.text('EXP', sx, y + 202, { size: 18, color: G.COL.dim });
+    G.text(String(expNow), vx, y + 200, { size: 20, bold: true, align: 'right', color: G.COL.green });
+    var sk = lit && k.skills ? U.clamp((s - 0.85) / 0.25, 0, 1) : 0;
+    if (sk) {   // the skill it opened, along the foot
+      c.globalAlpha = a * sk;
+      var label = G.measure('New skill', 15) + 10, size = fitSize(k.skills, 18, true, VW - 36 - label), w2 = label + G.measure(k.skills, size, true), lx = x + (VW - w2) / 2;
+      var rib = c.createLinearGradient(x + 12, 0, x + VW - 12, 0); rib.addColorStop(0, 'rgba(216,179,106,0)'); rib.addColorStop(0.5, 'rgba(216,179,106,0.2)'); rib.addColorStop(1, 'rgba(216,179,106,0)');
+      c.fillStyle = rib; c.fillRect(x + 12, y + 238, VW - 24, 26);
+      G.text('New skill', lx, y + 251, { size: 15, baseline: 'middle', color: '#ffe080' });
+      G.text(k.skills, lx + label, y + 251, { size: size, bold: true, baseline: 'middle', color: '#bcd2ff' });
+    }
+    c.globalAlpha = a;   // (below, a thin bar: how far to the next level)
+    c.fillStyle = 'rgba(255,255,255,0.1)'; c.fillRect(x + 16, y + 229, VW - 34, 3);
+    c.fillStyle = lit ? '#f2d68a' : G.COL.green; c.fillRect(x + 16, y + 229, (VW - 34) * U.clamp(expNow / S.EXP_PER_LV, 0, 1), 3);
+    c.restore();
+  }
+  function arrow(c, x, y) {
+    c.fillStyle = '#ffd870';
+    c.beginPath(); c.moveTo(x, y - 7); c.lineTo(x + 6, y); c.lineTo(x + 2, y); c.lineTo(x + 2, y + 6); c.lineTo(x - 2, y + 6); c.lineTo(x - 2, y); c.lineTo(x - 6, y); c.closePath(); c.fill();
   }
 
   // ---------- drawing ----------
@@ -969,7 +1126,7 @@
       }
     }
     c.restore();
-    var top = u.img ? u.img.height * PX : 125;
+    var top = u.img ? (u.img.isStatic ? u.img.height / u.img.artScale * PX : u.img.height * PX) : 125;
     if (bt.active === u) { G.cursor(x - 14, y - top - 14 + Math.sin(WM.time * 6) * 3); }
     if (u.defending && !ko) G.text('Guard', x, y - top - 20, { size: 16, align: 'center', color: '#a0d0ff' });
     if (u.status.sleep && !ko) G.text('z z', x + 20, y - top - (WM.time * 20 % 20), { size: 20, color: '#c0c0ff' });

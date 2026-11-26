@@ -8,7 +8,7 @@
   // ---------------- Huazhou ----------------
   var h = L.grid(46, 38, '.');
   h.border('#', 1, [{ side: 's', from: 21, to: 24 }]); h.rect(21, 37, 4, 1, 'G');
-  h.rect(21, 1, 4, 36, '='); h.rect(1, 18, 44, 2, '=');
+  h.rect(21, 12, 4, 25, '='); h.rect(5, 18, 35, 2, '=');   // (the avenue runs from the gate up to the hall's and jail's paved ways; the cross street spans the houses, short of the walls)
   for (var x = 1; x < 45; x++) h.set(x, 13, '~'); h.rect(21, 13, 4, 1, 'B');      // the canal, and the bridge where Lu Zhishen waited
   var hall = h.house(5, 3, 14, 6, { roof: 'Z', wall: 'R', door: 7 }); h.set(4, 8, 'L'); h.set(19, 8, 'L'); h.rect(hall.x - 1, 9, 2, 4, '='); h.hline(hall.x, 20, 12, '=');   // (paved the width of the hall's double door)
   var jail = h.house(29, 3, 11, 6, { roof: 'v', wall: '▤', door: 5 }); h.vline(jail.x, 9, 12, '='); h.hline(25, jail.x, 12, '=');
@@ -29,6 +29,8 @@
   // ---------------- the Wei River crossing ----------------
   var w = L.grid(32, 20, '.');
   for (var y = 9; y < 20; y++) for (x = 0; x < 32; x++) w.set(x, y, y < 11 ? '~' : 'w');
+  w.hline(1, 6, 11, '~'); w.hline(10, 13, 11, '~'); w.hline(18, 24, 11, '~'); w.hline(28, 31, 11, '~');
+  w.hline(20, 22, 12, '~');
   w.scatter('r', 0.25, 532, '~', [0, 9, 32, 2]);
   w.rect(14, 8, 4, 3, 'B'); w.set(13, 12, 'o'); w.set(18, 12, 'o'); w.set(16, 14, 'o'); w.set(15, 14, 'o');
   w.rect(0, 4, 32, 2, ':'); w.vline(15, 6, 8, ':'); w.vline(16, 6, 8, ':');

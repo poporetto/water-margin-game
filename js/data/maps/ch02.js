@@ -39,14 +39,14 @@
   var t = L.grid(34, 26, '.');
   t.border('P', 1, [{ side: 's', from: 16, to: 17 }, { side: 'n', from: 16, to: 17 }]);
   t.rect(16, 0, 2, 26, ':');
-  t.rect(1, 12, 32, 2, ':');
+  t.rect(6, 12, 21, 2, ':');
   var smith = t.house(3, 3, 8, 5, { roof: 'z', door: 3, windows: [6] });
   t.stamp(11, 6, ['j', 'j']);
   var tavern = t.house(22, 3, 9, 5, { roof: 'z', door: 4, windows: [1, 7] });
   var store = t.house(3, 16, 7, 5, { roof: 'z', door: 3, windows: [1] });
   var tinn = t.house(22, 16, 9, 5, { roof: '^', door: 4, windows: [1, 7] });
   [smith, tavern].forEach(function (d) { t.vline(d.x, d.y + 1, 11, ':'); });
-  t.hline(2, 31, 22, ':'); t.vline(12, 14, 22, ':'); t.vline(20, 14, 22, ':');
+  t.hline(6, 26, 22, ':');   // (the lanes run between the houses' doors and the mountain road)
   [store, tinn].forEach(function (d) { t.vline(d.x, d.y + 1, 22, ':'); });
   t.stamp(27, 9, ['j.u.J']);                       // a little tavern stall at the edge of town
   t.scatter('P', 0.1, 61, '.', [1, 1, 32, 24]); t.scatter('m', 0.03, 62, '.', [1, 1, 32, 24]);
@@ -77,25 +77,30 @@
   walk(function (x, yy) { w.set(x, yy, ':'); w.set(x + 1, yy, ':'); });
   w.scatter('P', 0.2, 71, '.'); L.clearAround(w, ':', 'Pm', '.');
   // half-way pavilion
-  w.rect(8, 29, 4, 3, '.'); w.house(8, 29, 3, 3, { roof: 'v', wall: 'R', door: false, wallRows: 1 }); w.set(9, 31, '.'); w.rect(9, 32, 3, 1, '.'); w.set(11, 31, 'j');   // (no tree in front of the wine peddler, a wine jar beside his pavilion)
+  w.rect(8, 28, 4, 4, '.'); w.stamp(8, 28, ['.=.', '.=.', 'R=R', 'R=R']);   // (the rest pavilion: only its pillars stand in the way; the roof is overhead, so it can be walked through)
+  w.rect(9, 32, 3, 1, '.'); w.set(11, 31, 'j');
   // monastery terrace
   w.rect(3, 2, 30, 20, '.');
   w.frame(3, 2, 30, 20, '▥');
   // the mountain gate: a gate hall in the wall, the two guardian kings standing in its wings, facing out
   w.rect(16, 21, 4, 1, 'G'); w.set(15, 22, 'U'); w.set(20, 22, 'U');   // the lions stand in front, so the gate hall meets the wall on both sides
   w.rect(16, 15, 4, 6, '=');
-  w.set(14, 20, 'L'); w.set(21, 20, 'L');
+  w.set(12, 19, 'L'); w.set(23, 19, 'L');   // flank the gate clear of the raised courtyard coping
   var mainHall = w.house(11, 3, 14, 7, { roof: 'Z', wall: 'R', door: 7 });
   w.rect(17, 10, 2, 5, '=');
   var medHall = w.house(5, 11, 9, 5, { roof: 'v', wall: 'W', door: 4, windows: [1, 7] });
   var abbotH = w.house(23, 11, 8, 5, { roof: 'v', wall: 'W', door: 4, windows: [1, 6] });
-  w.hline(8, 16, 16, ':'); w.hline(19, 28, 16, ':'); w.set(16, 16, '='); w.set(19, 16, '=');   // (the paving meets the side paths without a patch of pebbles between) w.set(8, 16, ':'); w.set(28, 16, ':');
+  w.hline(8, 16, 16, ':'); w.hline(19, 28, 16, ':'); w.set(16, 16, '='); w.set(19, 16, '=');   // (the paving meets the side paths without a patch of pebbles between)
+  w.set(8, 16, ':'); w.set(28, 16, ':');
   w.set(26, 5, 'L'); w.set(9, 5, 'L');
   w.stamp(4, 3, ['PP', 'P.']); w.stamp(30, 3, ['PP', '.P']); w.stamp(4, 18, ['f.P']); w.stamp(29, 18, ['P.f']);
   w.set(31, 8, 'p');
   WM.defMap('wutai', {
     name: 'Mount Wutai — Manjusri Monastery', theme: 'autumn', music: 'palace', rows: w.rows(), spawn: [17, 40], battleBg: 'temple',
-    buildingArt: [{ x: 11, y: mainHall.y - 4, w: 14, h: 5, roofOverhang: 1, sheet: 'wutaiHall' }],
+    buildingArt: [
+      { x: 11, y: mainHall.y - 4, w: 14, h: 5, roofOverhang: 1, sheet: 'wutaiHall' },
+      { x: 8, y: 28, w: 3, h: 4, sortAtBase: true, sheet: 'wutaiRestPavilion' }
+    ],
     exits: [{ x: 16, y: 41, w: 3, h: 1, to: 'wutai_town', tx: 16, ty: 1, dir: 'down' }]
   });
   // town north gap leads up the mountain
@@ -185,7 +190,8 @@
   L.link({ map: 'kaifeng', x: d.x, y: d.y }, { map: 'xiangguo', x: 7, y: 27, w: 2, inside: { x: 7, y: 26, dir: 'up' } });
   var xi = L.grid(24, 10, 'x');
   var xR = { zhiqing: xi.room(1, 1, 12, 8, { floor: 'n' }), hut: xi.room(14, 1, 9, 7) };
-  xi.stamp(2, 3, ['h..111...h', '...222....', '..........']);   // the Buddha hall xi.stamp(15, 3, ['k...j..', '.......', '..t....']);
+  xi.stamp(2, 3, ['h..111...h', '...222....', '..........']);   // the Buddha hall
+  xi.stamp(15, 3, ['k...j..', '.......', '..t....']);   // the vegetable-garden keeper's hut
   WM.defMap('xiangguo_in', { name: '', interior: true, theme: 'spring', music: 'field', rows: xi.rows(), spawn: [6, 7] });
   L.link({ map: 'xiangguo', x: zhiqing.x, y: zhiqing.y }, { map: 'xiangguo_in', x: xR.zhiqing.x, y: xR.zhiqing.y });
   L.link({ map: 'xiangguo', x: hut.x, y: hut.y }, { map: 'xiangguo_in', x: xR.hut.x, y: xR.hut.y });

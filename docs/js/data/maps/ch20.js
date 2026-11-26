@@ -11,5 +11,6 @@
   t.rect(16, 19, 4, 11, ':');
   t.scatter('T', 0.05, 561, '.', [4, 19, 28, 11]); L.clearAround(t, ':', 'T', '.');
   WM.defMap('taishan', { name: 'Temple of the Eastern Peak, Mount Tai', theme: 'spring', music: 'palace', rows: t.rows(), spawn: [17, 28], battleBg: 'palace',
+    buildingArt: [{ x: 12, y: 12, w: 12, h: 5, sheet: 'wrestlingPlatform' }],
     exits: [WM.toWorld('taishan', 16, 29, 4, 1)] });
 })();

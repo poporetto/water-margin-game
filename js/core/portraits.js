@@ -217,6 +217,7 @@
   }
 
   PT.resolveId = function (id) {
+    if (id === 'wusong') return WM.sprites.resolveId(id);
     if (id !== 'linchong') return id;
     var state = WM.state;
     return state && ((state.flags && state.flags.ch3_exiled) || state.chapter > 3)
@@ -227,7 +228,7 @@
     return (assets.portraitVariants || {})[id] || (assets.portraitSheets || {})[id];
   };
   PT.get = function (id, expr) {
-    var characterId = id.indexOf('linchong_') === 0 ? 'linchong' : id;
+    var characterId = id.indexOf('linchong_') === 0 ? 'linchong' : id === 'wusong-traveler' ? 'wusong' : id;
     id = PT.resolveId(id);
     expr = expr || 'normal';
     if (PT.overrides[id + ':' + expr]) return PT.overrides[id + ':' + expr];

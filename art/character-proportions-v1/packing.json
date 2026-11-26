@@ -1,0 +1,348 @@
+[
+  {
+    "id": "wusong-traveler",
+    "reference": "art/wusong-classic-motion-v2/wusong-walking.png",
+    "generated": "wusong-before-walking.png",
+    "placements": [
+      {
+        "row": 0,
+        "col": 0,
+        "source": "wusong-before-walking.png",
+        "scale": 0.6015831134564644,
+        "width": 109,
+        "height": 230,
+        "x": 42,
+        "y": 26
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "source": "wusong-before-walking.png",
+        "scale": 0.6015831134564644,
+        "width": 112,
+        "height": 229,
+        "x": 40,
+        "y": 27
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "source": "wusong-before-walking.png",
+        "scale": 0.6015831134564644,
+        "width": 112,
+        "height": 229,
+        "x": 41,
+        "y": 27
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "source": "wusong-before-walking.png",
+        "scale": 0.6031746031746031,
+        "width": 69,
+        "height": 230,
+        "x": 54,
+        "y": 26
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "source": "wusong-before-walking.png",
+        "scale": 0.6031746031746031,
+        "width": 119,
+        "height": 224,
+        "x": 34,
+        "y": 32
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "source": "wusong-before-walking.png",
+        "scale": 0.6031746031746031,
+        "width": 126,
+        "height": 223,
+        "x": 36,
+        "y": 33
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "source": "wusong-before-walking.png",
+        "scale": 0.6047745358090185,
+        "width": 68,
+        "height": 230,
+        "x": 65,
+        "y": 25
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "source": "wusong-before-walking.png",
+        "scale": 0.6047745358090185,
+        "width": 135,
+        "height": 223,
+        "x": 26,
+        "y": 32
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "source": "wusong-before-walking.png",
+        "scale": 0.6047745358090185,
+        "width": 141,
+        "height": 223,
+        "x": 33,
+        "y": 33
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "source": "wusong-before-walking.png",
+        "scale": 0.6053333333333333,
+        "width": 110,
+        "height": 229,
+        "x": 41,
+        "y": 27
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "source": "wusong-before-walking.png",
+        "scale": 0.6053333333333333,
+        "width": 109,
+        "height": 226,
+        "x": 41,
+        "y": 28
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "source": "wusong-before-walking.png",
+        "scale": 0.6053333333333333,
+        "width": 114,
+        "height": 226,
+        "x": 36,
+        "y": 29
+      }
+    ]
+  },
+  {
+    "id": "wusong",
+    "reference": "art/wusong-classic-motion-v2/wusong-walking.png",
+    "generated": "wusong-after-walking.png",
+    "placements": [
+      {
+        "row": 0,
+        "col": 0,
+        "original": true
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "source": "wusong-after-walking.png",
+        "scale": 0.6096256684491979,
+        "width": 113,
+        "height": 226,
+        "x": 39,
+        "y": 30
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "source": "wusong-after-walking.png",
+        "scale": 0.6096256684491979,
+        "width": 113,
+        "height": 220,
+        "x": 41,
+        "y": 36
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "original": true
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "source": "wusong-after-walking.png",
+        "scale": 0.608,
+        "width": 124,
+        "height": 218,
+        "x": 34,
+        "y": 38
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "source": "wusong-after-walking.png",
+        "scale": 0.608,
+        "width": 126,
+        "height": 217,
+        "x": 28,
+        "y": 39
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "original": true
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "source": "wusong-after-walking.png",
+        "scale": 0.6096256684491979,
+        "width": 138,
+        "height": 228,
+        "x": 27,
+        "y": 27
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "source": "wusong-after-walking.png",
+        "scale": 0.6096256684491979,
+        "width": 147,
+        "height": 227,
+        "x": 31,
+        "y": 29
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "original": true
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "source": "wusong-after-walking.png",
+        "scale": 0.6168478260869565,
+        "width": 116,
+        "height": 223,
+        "x": 37,
+        "y": 32
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "source": "wusong-after-walking.png",
+        "scale": 0.6168478260869565,
+        "width": 115,
+        "height": 220,
+        "x": 35,
+        "y": 35
+      }
+    ]
+  },
+  {
+    "id": "chaijin",
+    "reference": "art/chaijin-classic-motion-v1/chaijin-walking.png",
+    "generated": "chaijin-raw.png",
+    "placements": [
+      {
+        "row": 0,
+        "col": 0,
+        "source": "chaijin-raw.png",
+        "scale": 0.6185286103542235,
+        "width": 110,
+        "height": 229,
+        "x": 40,
+        "y": 26
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "source": "chaijin-raw.png",
+        "scale": 0.6185286103542235,
+        "width": 112,
+        "height": 228,
+        "x": 42,
+        "y": 28
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "source": "chaijin-raw.png",
+        "scale": 0.6185286103542235,
+        "width": 108,
+        "height": 228,
+        "x": 41,
+        "y": 28
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "source": "chaijin-raw.png",
+        "scale": 0.6219178082191781,
+        "width": 85,
+        "height": 229,
+        "x": 54,
+        "y": 26
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "source": "chaijin-raw.png",
+        "scale": 0.6219178082191781,
+        "width": 138,
+        "height": 227,
+        "x": 28,
+        "y": 27
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "source": "chaijin-raw.png",
+        "scale": 0.6219178082191781,
+        "width": 134,
+        "height": 228,
+        "x": 28,
+        "y": 28
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "source": "chaijin-raw.png",
+        "scale": 0.6202185792349727,
+        "width": 91,
+        "height": 229,
+        "x": 48,
+        "y": 27
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "source": "chaijin-raw.png",
+        "scale": 0.6202185792349727,
+        "width": 117,
+        "height": 228,
+        "x": 38,
+        "y": 28
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "source": "chaijin-raw.png",
+        "scale": 0.6202185792349727,
+        "width": 115,
+        "height": 226,
+        "x": 37,
+        "y": 30
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "original": true
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "original": true
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "original": true
+      }
+    ]
+  }
+]

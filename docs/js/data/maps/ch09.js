@@ -19,7 +19,15 @@
   // ---------------- Jieyang town and the river ----------------
   var y = L.grid(44, 30, '.');
   for (var yy = 22; yy < 30; yy++) for (var xx = 0; xx < 44; xx++) y.set(xx, yy, yy < 24 ? '~' : 'w');
-  y.scatter('r', 0.2, 341, '~', [0, 22, 44, 2]);
+  // Grassy points and shallow shelves shape the riverbank around the landing.
+  [[3, 4], [11, 3], [29, 3], [39, 4]].forEach(function (run) { y.rect(run[0], 22, run[1], 1, '.'); });
+  [[8, 2], [15, 2], [33, 2]].forEach(function (run) { y.rect(run[0], 21, run[1], 1, '~'); });
+  [[1, 7], [10, 7], [24, 9], [37, 6]].forEach(function (run) { y.rect(run[0], 24, run[1], 1, '~'); });
+  y.rect(12, 25, 3, 1, '~'); y.rect(27, 25, 3, 1, '~');
+  [[2, 22], [3, 23], [6, 23], [10, 22], [11, 23], [13, 23], [15, 22], [16, 22],
+   [28, 22], [29, 23], [31, 23], [33, 22], [34, 22], [38, 22], [41, 23]].forEach(function (point) {
+    y.set(point[0], point[1], 'r');
+  });
   y.rect(0, 8, 44, 2, ':'); y.rect(20, 0, 3, 22, ':');
   y.rect(14, 10, 14, 5, '=');                                        // the market square where Xue Yong performs
   var mu = y.house(30, 2, 12, 5, { roof: '^', door: 6, windows: [2, 9] });   // the Mu family manor
@@ -27,7 +35,7 @@
   var yinn = y.house(3, 2, 9, 5, { roof: 'z', door: 4, windows: [1, 7] });
   y.house(3, 12, 6, 4, { roof: 'z', door: false, windows: [2] }); y.house(32, 12, 6, 4, { roof: '^', door: false, windows: [3] });
   y.rect(18, 15, 6, 7, ':'); y.rect(19, 22, 4, 2, 'B'); y.set(17, 23, 'o'); y.set(24, 23, 'o'); y.set(26, 22, 'o');
-  y.scatter('b', 0.06, 342, '.', [0, 0, 44, 22]); y.scatter('T', 0.05, 343, '.', [0, 0, 44, 22]);
+  y.scatter('b', 0.06, 342, '.', [0, 0, 44, 21]); y.scatter('T', 0.05, 343, '.', [0, 0, 44, 21]);
   L.clearAround(y, ':', 'Tb', '.'); L.clearAround(y, '=', 'Tb', '.');
   WM.defMap('jieyang', { name: 'Jieyang Town', theme: 'south', music: 'town_jieyang', rows: y.rows(), spawn: [1, 8], battleBg: 'river', exits: [WM.toWorld('jieyang', 0, 8, 1, 2)] });
   var yi = L.grid(30, 10, 'x'); var yR = { mu: yi.room(1, 1, 14, 9, { floor: 'N' }), inn: yi.room(16, 1, 12, 8) };
@@ -42,6 +50,9 @@
   g.border('#', 2, [{ side: 'n', from: 26, to: 29 }]);
   g.rect(26, 0, 4, 2, 'G');
   for (yy = 36; yy < 44; yy++) for (xx = 0; xx < 56; xx++) g.set(xx, yy, yy < 38 ? '~' : 'w');   // the Xunyang River (Yangtze) to the south
+  // Leave the quay clear for the fishermen, with sandbars extending out on either side.
+  [[3, 6], [13, 5], [21, 4], [30, 7], [42, 5], [51, 5]].forEach(function (run) { g.hline(run[0], run[0] + run[1] - 1, 38, '~'); });
+  g.hline(32, 34, 39, '~'); g.hline(44, 45, 39, '~');
   g.hline(0, 55, 35, 's'); g.hline(0, 55, 34, '#'); g.rect(26, 34, 4, 1, 'G');
   g.rect(26, 2, 4, 32, '='); g.rect(2, 18, 52, 3, '=');
   var prefect = g.house(4, 4, 14, 6, { roof: 'Z', wall: 'R', door: 7 }); g.set(3, 9, 'L'); g.set(18, 9, 'L');
@@ -81,6 +92,7 @@
   var w = L.grid(30, 22, '.');
   for (yy = 14; yy < 22; yy++) for (xx = 0; xx < 30; xx++) w.set(xx, yy, yy < 16 ? '~' : 'w');
   w.scatter('r', 0.3, 361, '~');
+  w.hline(2, 6, 16, '~'); w.hline(9, 12, 16, '~'); w.hline(18, 22, 16, '~'); w.hline(26, 29, 16, '~'); w.hline(20, 22, 17, '~');
   var wt = w.house(9, 2, 12, 6, { roof: 'v', wall: 'R', door: 6 }); w.rect(14, 8, 3, 6, ':'); w.rect(13, 14, 4, 2, 'B');
   w.set(8, 6, 'L'); w.set(21, 6, 'L');
   w.scatter('T', 0.12, 362, '.', [0, 0, 30, 14]); L.clearAround(w, ':', 'T', '.');

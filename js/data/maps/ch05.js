@@ -7,7 +7,7 @@
   // ---------------- East Creek Village (Chao Gai's manor) ----------------
   var d = L.grid(36, 30, '.');
   d.border('T', 1, [{ side: 's', from: 16, to: 18 }]);
-  d.rect(16, 18, 3, 12, ':'); d.rect(3, 17, 30, 2, ':');
+  d.rect(16, 18, 3, 12, ':'); d.rect(8, 17, 23, 2, ':');
   // the creek with the stone pagoda Chao Gai carried across
   d.rect(1, 22, 34, 2, '~'); d.rect(16, 22, 3, 2, 'B');
   // Chao Gai's manor
@@ -21,16 +21,18 @@
   d.vline(30, 8, 16, ':');
   // Wu Yong's schoolhouse
   var school = d.house(26, 24, 7, 4, { roof: 'z', door: 3, windows: [1, 5] });
-  d.vline(29, 19, 23, ':'); d.set(29, 22, 'B'); d.set(29, 23, 'B');
+  d.vline(25, 19, 28, ':'); d.set(25, 22, 'B'); d.set(25, 23, 'B'); d.hline(25, 29, 28, ':');   // (its door faces south: the path crosses the creek beside it and comes round to the front)
   d.house(3, 25, 6, 4, { roof: 'z', door: false, windows: [2] });
   d.rect(10, 25, 6, 4, 'y');
   d.scatter('T', 0.08, 181, '.', [1, 1, 34, 28]); d.scatter('f', 0.04, 182, '.', [1, 1, 34, 28]);
   L.clearAround(d, ':', 'T', '.');
+  d.set(23, 21, 'Q');   // the little stone pagoda beside East Creek
   WM.defMap('dongxi', { name: 'East Creek Village', theme: 'summer', music: 'field', rows: d.rows(), spawn: [17, 28], battleBg: 'plains', exits: [WM.toWorld('dongxi', 16, 29, 3, 1)] });
   var di = L.grid(40, 12, 'x');
   var dR = { manor: di.room(1, 1, 18, 10, { floor: 'N' }), temple: di.room(20, 1, 8, 7, { floor: 'N' }), school: di.room(29, 1, 10, 8) };
   di.stamp(2, 3, ['h..A......A..hkk', '..............kk', '..t...KKKK......', '......KKKK......', '................']);
-  di.stamp(21, 3, ['.777..', '.888..']);   // the village shrine di.stamp(30, 3, ['h..h..h.', '........', '.t.t.t..', '.t.t.t..']);
+  di.stamp(21, 3, ['.777..', '.888..']);   // the village shrine
+  di.stamp(30, 3, ['h..h..h.', '........', '.t.t.t..', '.t.t.t..']);   // Wu Yong's schoolhouse: shelves of books, the pupils' desks
   WM.defMap('dongxi_in', { name: '', interior: true, theme: 'summer', music: 'field', rows: di.rows(), spawn: [10, 9] });
   L.link({ map: 'dongxi', x: manor.x, y: manor.y }, { map: 'dongxi_in', x: dR.manor.x, y: dR.manor.y });
   L.link({ map: 'dongxi', x: temple.x, y: temple.y }, { map: 'dongxi_in', x: dR.temple.x, y: dR.temple.y });
@@ -102,7 +104,7 @@
   var c = L.grid(44, 34, '.');
   c.border('#', 1, [{ side: 's', from: 20, to: 23 }]);
   c.rect(20, 33, 4, 1, 'G');
-  c.rect(20, 9, 4, 24, '='); c.rect(1, 16, 42, 2, '=');   // (the avenue runs from the county office's door to the south gate)
+  c.rect(20, 9, 4, 24, '='); c.rect(7, 16, 30, 2, '=');   // (the avenue runs from the county office's door to the south gate)
   var office = c.house(14, 3, 16, 6, { roof: 'v', wall: 'R', door: 8 });     // the county yamen, where Song Jiang is a clerk
   c.set(13, 7, 'L'); c.set(30, 7, 'L');
   var tea = c.house(3, 10, 8, 5, { roof: '^', door: 4, windows: [1, 6] });   // the teahouse opposite the yamen
@@ -112,16 +114,16 @@
   var store2 = c.house(26, 20, 7, 5, { roof: 'z', door: 3, windows: [1, 5] });
   var wine = c.house(34, 20, 7, 5, { roof: 'z', door: 3, windows: [1, 5] }); c.set(35, 25, 'J');   // the wine flag on its pole out front, beside the door
   [tea, yan].forEach(function (q) { c.vline(q.x, q.y + 1, 15, ':'); });
-  c.hline(2, 41, 26, ':'); [inn, shop, store2, wine].forEach(function (q) { c.vline(q.x, q.y + 1, 26, ':'); });
+  c.hline(7, 37, 26, ':'); [inn, shop, store2, wine].forEach(function (q) { c.vline(q.x, q.y + 1, 26, ':'); });
   c.vline(22, 9, 9, '=');
   c.scatter('T', 0.07, 221, '.', [1, 1, 42, 32]); c.scatter('f', 0.04, 222, '.', [1, 1, 42, 32]);
   L.clearAround(c, ':', 'T', '.'); L.clearAround(c, '=', 'T', '.');
   c.set(18, 30, 'I');
-  var stage = c.house(27, 28, 11, 4, { roof: 'z', wall: 'R', door: 5, windows: [2, 8] }); c.set(31, 32, 'Y'); c.set(33, 32, 'Y');   // banners either side of its door; the theatre (勾欄) the Bai family open in chapter 13
+  var stage = c.house(27, 28, 11, 4, { roof: 'z', wall: 'R', door: 5, windows: [2, 8] }); c.set(26, 31, 'Y'); c.set(33, 32, 'Y'); c.hline(24, 32, 32, ':');   // a banner at its corner and one beside its door, and a lane along the wall to the avenue (its door opens almost on the wall); the theatre (勾欄) the Bai family open in chapter 13
   WM.defMap('yuncheng', { name: 'Yuncheng County', theme: 'summer', music: 'town', rows: c.rows(), spawn: [21, 31], battleBg: 'town', exits: [WM.toWorld('yuncheng', 20, 33, 4, 1)] });
   var ci = L.grid(92, 12, 'x');
   var cR = { office: ci.room(1, 1, 16, 10, { floor: 'N' }), tea: ci.room(18, 1, 10, 8), yan: ci.room(29, 1, 12, 9), inn: ci.room(42, 1, 10, 8), shop: ci.room(53, 1, 7, 8), store2: ci.room(61, 1, 5, 8), wine: ci.room(80, 1, 10, 8), stage: ci.room(67, 1, 12, 10) };
-  ci.stamp(68, 3, ['..........', '..........', '.t...t..t.', '..........', '...t...t..', '..........']);   // the theatre: tables set apart, room to walk between them
+  ci.stamp(68, 3, ['.LqqqqqqL.', '..........', '.t...t..t.', '..........', '...t...t..', '..........']);   // the theatre: the singers' stage at the back between two lamps, tables set apart before it
   // the county office: the magistrate's desk on the middle line before a painted screen, the clerks' desks in two
   // rows down either side, files shelved in the back corners
   ci.stamp(2, 3, ['hh..EEEEEE..hh', '......00......', '.....aaaa.....', '..............', '.t.........t..', '..............', '.t.........t..']);

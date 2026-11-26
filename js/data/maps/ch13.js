@@ -30,7 +30,7 @@
   var g = L.grid(50, 40, '.');
   g.border('#', 1, [{ side: 's', from: 23, to: 26 }]);
   g.rect(23, 39, 4, 1, 'G');
-  g.rect(23, 9, 4, 30, '='); g.rect(1, 20, 48, 2, '=');   // (the avenue runs from the yamen's door to the south gate)
+  g.rect(23, 9, 4, 30, '='); g.rect(6, 20, 36, 2, '=');   // (the avenue runs from the yamen's door to the south gate)
   var yamen = g.house(15, 3, 18, 6, { roof: 'Z', wall: 'R', door: 9 }); g.set(14, 8, 'L'); g.set(33, 8, 'L');   // (its double door opens straight onto the avenue)
   // the prison yard, and the old dry well in its corner
   g.frame(34, 3, 14, 12, '#'); g.rect(40, 14, 2, 1, 'G'); g.vline(40, 15, 19, ':'); g.vline(41, 15, 19, ':');
@@ -59,7 +59,7 @@
   var gR = { chai: gi.room(1, 1, 14, 9), yamen: gi.room(16, 1, 18, 10, { floor: 'N' }), jail: gi.room(35, 1, 14, 9, { floor: 'N' }) };
   gi.stamp(2, 3, ['h..A......kk', '..........kk', '..t.........', '............']);
   gi.stamp(17, 3, ['h....EEEEEE....h', '......q00q......', '..t...aaaa...t..', '......KKKK......', '......KKKK']);   // the prefect's hall
-  gi.stamp(36, 3, ['--.F--.F--.F', '--.F--.F--.F', 'F+FFF+FFF+FF', '.h........h.']);
+  gi.stamp(36, 3, ['--.F--.F--.F', '--.F--.F--.F', 'F+FFF+FFF+FF', '...t......j.']);   // (the jailer's table and a water jar outside the cells, not shelves standing loose before the bars)
   WM.defMap('gaotang_in', { name: '', interior: true, theme: 'summer', music: 'town_gaotang', rows: gi.rows(), spawn: [8, 8] });
   [[chai, gR.chai], [yamen, gR.yamen], [jail, gR.jail]].forEach(function (p) { L.link({ map: 'gaotang', x: p[0].x, y: p[0].y }, { map: 'gaotang_in', x: p[1].x, y: p[1].y }); });
   WM.data.gaotang = { doors: { chai: chai, yamen: yamen, jail: jail, inn: inn }, rooms: gR, well: [45, 12] };
@@ -97,7 +97,7 @@
   WM.defMap('wugang', { name: 'Wugang Market', theme: 'summer', music: 'town_wugang', rows: m.rows(), spawn: [0, 10], battleBg: 'town',
     exits: [WM.toWorld('wugang', 0, 10, 1, 2)] });
   var mi = L.grid(12, 8, 'x'); var mR = mi.room(1, 1, 10, 7);
-  mi.stamp(2, 3, ['.h.jj.h.', '..t.....', '........']);
+  mi.stamp(2, 3, ['.h.jj.h.', '...t....', '........']);   // (the table clear of the corner, so no pocket is shut in behind it)
   WM.defMap('wugang_in', { name: 'Smithy', interior: true, theme: 'summer', music: 'town_wugang', rows: mi.rows(), spawn: [6, 6] });
   L.link({ map: 'wugang', x: smithy.x, y: smithy.y }, { map: 'wugang_in', x: mR.x, y: mR.y });
 })();

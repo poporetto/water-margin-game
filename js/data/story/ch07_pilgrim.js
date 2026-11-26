@@ -286,14 +286,14 @@
       await s.say(null, '(Find out how Wu Dalang died. The coroner, He Jiu, lives in the north-west of town.)');
     } },
     // Granny Wang at home, next door to Wu Dalang
-    { id: 'ch7_wangpo1', aside: true, x: 29, y: 5, npc: 'wangpo', dir: 'down', cond: function (S2) { return S2.has('ch7_home') && !S2.has('ch7_away'); }, run: async function (s) {
+    { id: 'ch7_wangpo1', aside: true, x: 30, y: 5, npc: 'wangpo', dir: 'down', cond: function (S2) { return S2.has('ch7_home') && !S2.has('ch7_away'); }, run: async function (s) {
       await s.say('wangpo:smile', 'Ah, the tiger-killer himself, in my humble house! Sit, sit. A cup of plum tea?');
       await s.say('wangpo', 'Your sister-in-law next door — have you ever seen a face like hers? Skin like fresh bean curd, a waist you could close your hand around. And married to your brother, three feet tall and selling pancakes in the street!');
       await s.say('wangpo:smile', 'A fresh flower stuck in a heap of cow dung, that\'s what the whole street says. Such a waste. Such a waste...');
       await s.say('wusong:angry', 'Watch your tongue, old woman. That is my brother you are talking about.');
       await s.say('wangpo', 'Hee hee... I meant no harm, Constable. An old woman talks.');
     } },
-    { id: 'ch7_wangpo2', aside: true, x: 29, y: 5, npc: 'wangpo', dir: 'down', cond: function (S2) { return S2.has('ch7_return') && !S2.has('ch7_tolion'); }, run: async function (s) {
+    { id: 'ch7_wangpo2', aside: true, x: 30, y: 5, npc: 'wangpo', dir: 'down', cond: function (S2) { return S2.has('ch7_return') && !S2.has('ch7_tolion'); }, run: async function (s) {
       await s.say('wangpo:sad', 'C-Constable Wu! Such a terrible thing, your poor brother. A pain in the heart, just like that. I helped the widow with everything, I did...');
       await s.say('wusong', '(She will not meet my eyes.)');
     } },
@@ -648,6 +648,7 @@
       setWeapon('wusong', null);
       WM.state.chars.wusong.weapon = null;
       WM.state.chars.wusong.equip.body = 'monkrobe';
+      s.flag('ch7_isPilgrim');
       await s.notice('Wu Song became the Pilgrim. (Twin Snowflake Blades)', { auto: 2 });
       await s.say('zhangqing2', 'Go to Mount Erlong. Lu Zhishen and Yang Zhi hold it. They\'ll take you in.');
       s.despawn('h1', { leave: true }); s.despawn('h2', { leave: true });
@@ -655,7 +656,6 @@
       await s.walkTo('player', 8, 7);
       s.hide('player');
       s.despawn('erniang'); s.despawn('zhangqing2');
-      s.flag('ch7_isPilgrim');
       await s.fadeOut(0.8);
       s.show('player');
       await s.narrate('So Wu Song the Pilgrim set out for Mount Erlong. It was the tenth month, and the nights were cold. As he crossed Centipede Ridge in the moonlight, he saw a light in a hermitage among the pines, and heard a woman laughing — and a man.');

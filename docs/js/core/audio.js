@@ -6,8 +6,11 @@
   var A = WM.audio = { musicVol: 0.55, sfxVol: 0.7, current: null, enabled: true };
   var ctx = null, master = null, musicBus = null, sfxBus = null, noiseBuf = null;
 
-  A.unlock = function () {
-    if (ctx) { if (ctx.state === 'suspended') ctx.resume(); return; }
+  function playPending() {
+    if (ctx.state === 'running' && A.pending) A.play(A.pending);
+  }
+
+  function initAudio() {
     var AC = window.AudioContext || window.webkitAudioContext;
     if (!AC) return;
     ctx = new AC();
@@ -23,7 +26,14 @@
     musicBus.connect(conv); conv.connect(wet); wet.connect(master);
     noiseBuf = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
     var nd = noiseBuf.getChannelData(0); for (i = 0; i < nd.length; i++) nd[i] = Math.random() * 2 - 1;
-    if (A.pending) { var p = A.pending; A.pending = null; A.play(p); }
+    ctx.addEventListener('statechange', playPending);
+  }
+
+  A.unlock = function () {
+    if (!ctx) initAudio();
+    if (!ctx) return;
+    if (ctx.state === 'suspended') ctx.resume().catch(function () {}); // A later gesture can retry.
+    playPending();
   };
   A.setVolumes = function (m, s) {
     A.musicVol = m; A.sfxVol = s;
@@ -292,7 +302,10 @@
   A.play = function (id, opt) {
     if (!id) { A.stop(); return; }
     if (A.current === id && sched) return;
-    if (!ctx) { A.pending = id; A.current = id; return; }
+    if (!ctx || ctx.state !== 'running') {
+      if (sched) A.stop(true);
+      A.pending = id; A.current = id; return;
+    }
     A.stop(true);
     var tr = A.tracks[id]; if (!tr) return;
     A.current = id;
@@ -309,7 +322,7 @@
     var s = { bus: bus, start: start, loop: 0, id: id };
     // per-channel cursors
     chans.forEach(function (ch) { ch.idx = 0; ch.pos = 0; });
-    s.timer = setInterval(function () {
+    function schedule() {
       var now = ctx.currentTime, ahead = now + 0.25, alive = false;
       chans.forEach(function (ch) {
         while (true) {
@@ -330,8 +343,10 @@
         }
       });
       if (tr.once && !alive) clearInterval(s.timer);
-    }, 60);
+    }
+    s.timer = setInterval(schedule, 60);
     sched = s;
+    schedule();
   };
   // Render a track offline for so many seconds (debug: to listen to it as a file, or measure its loudness).
   A.renderOffline = function (id, secs) {
@@ -359,6 +374,7 @@
     return off.startRendering();
   };
   A.stop = function (quick) {
+    A.pending = null;
     if (!sched) { A.current = null; return; }
     var s = sched; sched = null; A.current = null;
     clearInterval(s.timer);

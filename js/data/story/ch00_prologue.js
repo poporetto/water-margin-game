@@ -21,14 +21,16 @@
   var demon = g.house(23, 8, 3, 5, { roof: '^', wall: 'R', door: 1 });   // the Hall of Subdued Demons: a red hall of its own, clear of the main hall and the temple wall
   g.house(6, 15, 6, 4, { roof: 'z', door: false, windows: [2] });   // (a step in from the temple wall)
   g.house(6, 20, 6, 4, { roof: 'z', door: false, windows: [3] });
-  g.rect(20, 16, 6, 3, '~'); g.set(19, 17, 'r');
-  g.set(13, 19, '3'); g.set(18, 19, '3');   // bronze censers in the courtyard
+  g.rect(20, 16, 6, 3, '~'); g.rect(19, 17, 1, 2, '='); g.set(19, 16, '.');   // (the paving runs right up to the pond: no reed or strip of grass between; the corner tile above stays grass, so the pond's top-left corner blends into grass)
+  g.rect(13, 17, 6, 4, '='); g.set(15, 19, '3');   // one great bronze censer in the middle of the courtyard, the paving widened round it so the way up to the hall goes either side
   g.set(14, 14, 'L'); g.set(17, 14, 'L'); g.set(14, 23, 'L'); g.set(17, 23, 'L');
   g.stamp(6, 9, ['P', 'P']); g.stamp(24, 21, ['PP', 'P.']);
   g.rect(15, 26, 2, 4, ':'); g.rect(2, 26, 15, 1, ':'); g.vline(2, 2, 26, ':'); g.vline(3, 2, 26, ':');
   g.scatter('P', 0.18, 5, '.', [2, 2, 28, 4]);
   g.scatter('T', 0.12, 6, '.', [17, 26, 13, 2]);
   g.set(14, 27, 'I');
+  g.set(19, 16, '.'); g.set(18, 15, ':'); g.set(18, 16, ':');   // (the dirt path from the demon hall turns down one tile earlier onto the paving, so grass runs up to the pond's top-left corner)
+  g.set(14, 28, '.'); g.set(14, 29, '.');   // (no pine standing under the signboard)
   WM.defMap('longhu', {
     name: 'Shangqing Temple, Dragon-Tiger Mountain', theme: 'summer', music: 'palace', rows: g.rows(), spawn: [15, 27],
     buildingArt: [
@@ -54,8 +56,8 @@
     { id: 'lh_elder2', x: 5, y: 4, npc: 'daoistElder', dir: 'right', cond: opened, text: [
       'A hundred and eight stars of Heaven and Earth. I watched them go up out of that pit like black smoke and scatter to the four quarters.',
       'They will be born as men. And then the world will know their names.'] },
-    { id: 'lh_dao1', x: 3, y: 7, npc: 'daoistA', dir: 'right', cond: unsealed, text: ['Every Celestial Master since the founder has added a seal to that door. Nobody alive has seen inside it, and nobody wants to.'] },
-    { id: 'lh_dao1b', x: 3, y: 7, npc: 'daoistA', dir: 'right', cond: opened, text: ['We have sealed the empty hall again. Like locking the stable after the horses are gone.'] },
+    { id: 'lh_dao1', x: 4, y: 7, npc: 'daoistA', dir: 'right', cond: unsealed, text: ['Every Celestial Master since the founder has added a seal to that door. Nobody alive has seen inside it, and nobody wants to.'] },
+    { id: 'lh_dao1b', x: 4, y: 7, npc: 'daoistA', dir: 'right', cond: opened, text: ['We have sealed the empty hall again. Like locking the stable after the horses are gone.'] },
     { id: 'lh_dao2', x: 12, y: 7, npc: 'daoistA', dir: 'left', cond: unsealed, text: ['The novices dare each other to put an ear to the sealed door at night. They say you can hear something breathing. I don\'t listen. I burn incense here and pray the seals hold.'] },
     { id: 'lh_dao2b', x: 12, y: 7, npc: 'daoistA', dir: 'left', cond: opened, text: ['The Marshal laughed at us, and rode away to the capital. The abbot has not slept since.'] }
   ]);
@@ -87,10 +89,10 @@
     'XXXXXXXXXXXXXXX',
     'XXXXXXXXXXXXXXX',
     'XNNNNNNNNNNNNNX',
-    'XNNNNNNQQNNNNNX',
+    'XNhNNNQQQNNhNNX',
     'XNNNNNNNNNNNNNX',
+    'XNCNNNNNNNNCNNX',
     'XNNNNNNNNNNNNNX',
-    'XNLNNNNNNNNNLNX',
     'XNNNNNNNNNNNNNX',
     'XNNNNNNNNNNNNNX',
     'XNNNNNNNNNNNNNX',
@@ -106,25 +108,41 @@
   function vapor(s, dur) {
     var t0 = WM.time;
     var F = WM.field;
+    var pixel = 6;
     var rays = [];
     for (var i = 0; i < 108; i++) rays.push({ a: Math.random() * Math.PI * 2, v: 60 + Math.random() * 140, d: Math.random() * 0.8, gold: true });
     F.draw.hook = function () {
       var t = WM.time - t0, c = WM.gfx.ctx;
       var px = (7 * 16 + 8 - F.cam.x) * 3, py = (3 * 16 + 8 - F.cam.y) * 3;
       c.save();
-      // black vapour column
-      for (var k = 0; k < 40; k++) {
-        var yy = py - ((t * 260 + k * 37) % 700), xx = px + Math.sin(k * 1.7 + t * 3) * (20 + (py - yy) * 0.12);
-        c.fillStyle = 'rgba(10,6,16,' + Math.max(0, 0.6 - (py - yy) / 1400) + ')';
-        c.beginPath(); c.arc(xx, yy, 30 + (py - yy) * 0.05, 0, 7); c.fill();
+      // Smoke billows are stepped pixel clusters, with no antialiased circles.
+      for (var k = 0; k < 34; k++) {
+        var yy = py - ((t * 244 + k * 25) % 700);
+        var xx = px + Math.sin(k * 1.7 + t * 2.5) * (15 + (py - yy) * 0.07);
+        var qx = Math.round(xx / pixel) * pixel, qy = Math.round(yy / pixel) * pixel;
+        var radius = 4 + Math.floor((py - yy) / 180) + k % 3;
+        var fade = Math.max(0, 0.4 - (py - yy) / 2000);
+        c.fillStyle = 'rgba(51,42,65,' + fade * 1.2 + ')';
+        for (var row = -radius; row <= radius; row++) {
+          var inset = Math.floor(Math.abs(row) * 0.58), span = radius - inset;
+          var drift = Math.round(Math.sin(k * 2.3 + row * 1.8) * 1.5);
+          c.fillRect(qx + (drift - span) * pixel, qy + row * pixel, (span * 2 + 1) * pixel, pixel);
+        }
+        c.fillStyle = 'rgba(105,87,119,' + fade * 0.4 + ')';
+        c.fillRect(qx - radius * pixel, qy - pixel, pixel * 2, pixel);
       }
-      // a hundred and eight golden rays scattering to every quarter
+      // The hundred and eight escaping stars break into square gold motes.
       if (t > 1.5) rays.forEach(function (r) {
         var tt = t - 1.5 - r.d; if (tt < 0) return;
         var dist = tt * r.v * 3;
         var rx = px + Math.cos(r.a) * dist, ry = py - 200 + Math.sin(r.a) * dist * 0.6 - tt * 80;
-        c.strokeStyle = 'rgba(255,220,120,' + Math.max(0, 1 - tt / 3) + ')'; c.lineWidth = 3;
-        c.beginPath(); c.moveTo(rx, ry); c.lineTo(rx - Math.cos(r.a) * 24, ry - Math.sin(r.a) * 14 + 8); c.stroke();
+        var alpha = Math.max(0, 1 - tt / 3);
+        c.fillStyle = 'rgba(236,198,105,' + alpha + ')';
+        c.fillRect(Math.round(rx / pixel) * pixel, Math.round(ry / pixel) * pixel, pixel * (r.v > 105 ? 2 : 1), pixel);
+        if (r.v > 130) {
+          c.fillStyle = 'rgba(255,224,151,' + alpha * 0.7 + ')';
+          c.fillRect(Math.round(rx / pixel) * pixel, Math.round(ry / pixel) * pixel, pixel, pixel);
+        }
       });
       c.restore();
     };
@@ -170,12 +188,12 @@
       await s.move('player', 'U1');
     } },
     { id: 'pondmsg', x: 14, y: 27, trigger: 'check', text: ['Shangqing Temple, seat of the Celestial Masters of the Zhang family since the Han dynasty.'] },
-    { id: 'dao1', x: 11, y: 17, npc: 'daoistA', wander: true, cond: function (S2) { return S2.has('pro_climb'); }, text: ['The Hall of Subdued Demons? The first Celestial Master sealed something there long ago. Every Master since has added a seal. No one goes near it.'] },
+    { id: 'dao1', x: 13, y: 18, npc: 'daoistA', wander: true, cond: function (S2) { return S2.has('pro_climb'); }, text: ['The Hall of Subdued Demons? The first Celestial Master sealed something there long ago. Every Master since has added a seal. No one goes near it.'] },
     { id: 'dao2', x: 24, y: 15, npc: 'daoistA', cond: function (S2) { return S2.has('pro_climb'); }, text: ['On the mountain there are tigers and serpents, Excellency. But they say a man with a sincere heart passes untouched.'] },
     // return from the mountain
     { id: 'returned', trigger: 'auto', once: true, x: 0, y: 0, cond: function (S2) { return S2.has('pro_met') && WM.state.map === 'longhu'; }, run: async function (s) {
-      s.spawn('abbotT', 'abbot', 3, 6, 'down');
-      await s.move('abbotT', 'D3', { speed: 90 });
+      s.spawn('abbotT', 'abbot', 3, 14, 'up');   // (he comes up the road from the temple to meet the Marshal)
+      await s.move('abbotT', 'U10', { speed: 90 });
       s.faceEach('player', 'abbotT');
       await s.say('abbot:concerned', 'Your Excellency! Did you meet the Master?');
       await s.say('hongxin:angry', 'Your mountain nearly killed me twice over! First a great tiger with hanging eyes and a white forehead sprang at me from the pines. Then a snake as thick as a rice bucket came hissing out of the bamboo. If my life were not so precious to the dynasty, I would be bones on that path now.');
@@ -205,7 +223,7 @@
       s.despawn('abbotT');
       s.flag('pro_tour');
     } },
-    { id: 'abbot2', x: 25, y: 14, npc: 'abbot', cond: function (S2) { return S2.has('pro_tour') && !S2.has('pro_opened'); }, text: ['Your Excellency... I beg you once more. Let it be.'] }
+    { id: 'abbot2', x: 23, y: 14, dir: 'up', npc: 'abbot', cond: function (S2) { return S2.has('pro_tour') && !S2.has('pro_opened'); }, text: ['Your Excellency... I beg you once more. Let it be.'] }
   ]);
 
   WM.defEvents('longhu_path', [
@@ -242,14 +260,14 @@
       s.music('field');
       s.spawnBeast('oxboy', 'oxboy', 11, 0, 'right');
       await s.say(null, '(From around the bend comes the sound of a flute, sweet and clear.)');
-      await s.move('oxboy', 'D2', { speed: 30 });
+      await s.move('oxboy', 'D4', { speed: 30 });   // (far enough down the path that the boy's face is in view)
       await s.say('oxboy_boy:smile', 'Are you the man who has come to see the Celestial Master?');
       await s.say('hongxin', 'You are only a herd-boy. How would you know who I am?');
       await s.say('oxboy_boy', 'This morning the Master said to me, "The emperor has sent Marshal Hong with a decree for me to go to the capital and pray away the plague. I shall ride a crane there at once." He has gone already. There is no one up the mountain to see, and there are many tigers and serpents on these paths. You had better go back down before you lose your life.');
       await s.say('hongxin:angry', 'Wretched boy! Don\'t lie to me!');
       await s.say('oxboy_boy:smile', '...');
       s.sfx('wind');
-      await s.move('oxboy', 'U2', { speed: 40 });
+      await s.move('oxboy', 'U4', { speed: 40 });
       s.despawn('oxboy');
       await s.say('hongxin', 'How could a child know of the decree? Unless... Bah. The summit is still far and my legs are finished. I shall go down and ask the abbot.');
       s.flag('pro_met');
@@ -277,8 +295,8 @@
       'Look at the writing on that tablet, sir. Like dragons and tadpoles. Not one of us can read a word of it.',
       'The old monks say that on still nights you can hear something breathing under the floor. ...I always thought they were joking.'
     ] },
-    { id: 'tablet', x: 7, y: 3, w: 2, trigger: 'check', cond: beforeOpening, run: async function (s) {
-      await s.say(null, 'In the middle of the empty hall stands a stone tablet five or six feet high, set on a stone turtle half buried in the earth. The front is covered in ancient seal characters no one can read.');
+    { id: 'tablet', x: 6, y: 3, w: 3, trigger: 'check', cond: beforeOpening, run: async function (s) {
+      await s.say(null, 'In the middle of the long sealed hall stands a stone tablet five or six feet high, set on a stone turtle half buried in the earth. Dusty scripture racks and locked ritual chests line the walls. The front is covered in ancient seal characters no one can read.');
       await s.say('hongxin', 'Bring torches round the back. Is there writing there too?');
       await s.say(null, 'On the back, four large characters are cut deep into the stone: 遇洪而開 — "Opened when Hong arrives."');
       await s.say('hongxin:smile', 'Ha! Ha ha ha! Do you see? Hundreds of years ago it was written that I, Hong, would open this hall! It was fated! The demons are surely beneath this stone. Dig it up!');

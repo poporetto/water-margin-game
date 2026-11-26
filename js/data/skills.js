@@ -1,5 +1,5 @@
-// Battle skills: every hero who fights has three, drawn from what they do in the novel. They replace talismans.
-// Skill 1 is known from the start, skill 2 opens at level 8 and skill 3 (the hero's signature) at level 18. Each
+// Battle skills: every hero who fights has three (and a fourth, in skills-mastery.js), drawn from what they do in the novel. They replace talismans.
+// Skill 1 is known from the start, skill 2 opens at level 8 and skill 3 (the hero's signature) at level 18; the fourth opens at 30. Each
 // level of skill has its own uses, as runes have charges in Suikoden; an inn or Calming Incense restores them.
 //
 // effect 'phys': a weapon blow at `power` times a normal attack. `hits` strikes the target that many times;

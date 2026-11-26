@@ -10,7 +10,7 @@
   g.border('T', 1, [{ side: 's', from: 13, to: 15 }, { side: 'n', from: 30, to: 31 }]);
   // main road from the south gap up to the manor gate, and a lane east to the north gap
   g.rect(13, 20, 3, 12, ':');
-  g.rect(4, 20, 34, 2, ':');
+  g.rect(5, 20, 27, 2, ':');
   g.rect(30, 1, 2, 19, ':');
   // the manor: fenced compound
   g.frame(5, 3, 22, 16, 'F');
@@ -19,23 +19,26 @@
   g.house(6, 11, 5, 4, { roof: 'z', door: false, windows: [2] });       // granary
   g.house(22, 11, 4, 4, { roof: 'z', door: false, windows: [1] });      // stable
   g.rect(12, 11, 9, 6, '=');                                             // practice yard
-  g.set(12, 11, 'j'); g.set(20, 11, 'j'); g.set(13, 16, '⚔'); g.set(20, 16, 'L'); g.set(12, 13, 'L');
+  g.set(12, 11, '⚔'); g.set(20, 11, 'j');   // (the weapon rack stands in the north-west corner of the yard, where a wine jar was)
+  g.set(20, 16, 'L'); g.set(12, 13, 'L');
   g.rect(16, 10, 1, 1, ':');
   g.vline(16, 10, 10, ':');
   g.stamp(6, 16, ['ff.', 'T..']); g.stamp(24, 16, ['.T']);
   // village houses and fields
   var houseA = g.house(2, 23, 6, 4, { roof: 'z', door: 3 });
-  var shopH = g.house(9, 23, 6, 4, { roof: 'z', door: 3, windows: [1] });
+  var shopH = g.house(9, 23, 4, 4, { roof: 'z', door: 2, windows: [0] });   // (narrowed so its roof stops short of the road at x 13)
   var houseB = g.house(18, 23, 6, 4, { roof: 'z', door: 2, windows: [4] });
   g.rect(26, 23, 11, 7, 'y'); g.frame(25, 22, 13, 9, 'F'); g.set(31, 22, ':');
   g.rect(2, 28, 9, 3, 'y');
   g.rect(28, 4, 6, 4, '~'); g.set(27, 5, 'r'); g.set(34, 6, 'r'); g.rect(30, 4, 2, 4, 'B');   // the north road crosses the pond on a bridge
   g.house(33, 10, 5, 4, { roof: 'z', door: false, windows: [2] });
   g.set(17, 28, 'p');
+  g.hline(5, 12, 27, ':'); g.hline(16, 20, 27, ':'); g.hline(32, 35, 14, ':');   // (lanes from the house doors out to the roads)
   g.scatter('T', 0.1, 21, '.', [1, 1, 38, 30]);
   g.scatter('f', 0.05, 22, '.', [1, 1, 38, 30]);
   L.clearAround(g, ':', 'T', '.');
   g.set(12, 21, 'I');
+  g.rect(32, 18, 3, 2, '.');   // (open ground off the end of the road, where the villagers gather in chapter 1)
   if (burnt) {
     g.rect(9, 4, 14, 6, '@'); g.rect(6, 11, 5, 4, '@'); g.rect(22, 11, 4, 4, '@');
     g.rect(12, 11, 9, 6, '$'); g.rect(16, 10, 1, 1, '$');
@@ -63,7 +66,7 @@
   var I = L.grid(48, 22, 'x');
   var R = {};
   R.hall = I.room(1, 1, 20, 11, { floor: 'n' });
-  I.stamp(2, 3, ['h..A.....A..h.....', '..................', '......KKKK........', '......KKKK....t...', '..................', '..................', 'j................j']);
+  I.stamp(2, 3, ['h..A........h.....', '..................', '......KKKK........', '..¤t¤.KKKK..¤t¤...', '..................', '..................', 'j................j']);
   I.stamp(15, 3, ['k..k', '....', '....']);
   R.houseA = I.room(22, 1, 8, 7); I.stamp(23, 3, ['k..j..', '......', '..t...']);
   R.shop = I.room(31, 1, 8, 7); I.stamp(32, 3, ['hhhhh.', '......', 'ccc...']);
@@ -78,8 +81,8 @@
 
   WM.defEvents('shivillage_in', [
     L.shop('vstore', 33, 4, 'village', 'shopkeep', 'Buns, beef and a few odds and ends. We are a long way from the capital.'),
-    { id: 'housewife', x: 25, y: 5, npc: 'woman', cond: function (S2) { return !S2.has('ch1_escaped'); }, text: ['The young master trains with that staff from dawn until dark. The Taigong despairs of him ever minding the farm.'] },
-    { id: 'housewife2', x: 25, y: 5, npc: 'woman', cond: function (S2) { return S2.has('ch1_escaped'); }, text: ['The manor is ashes, and the young master has gone up Mount Shaohua with the bandit chiefs. The Taigong would have wept to see it. And Li Ji the hunter, who sold him to the constables for a reward — the young master cut him down in the gateway.'] }
+    { id: 'housewife', x: 24, y: 5, dir: 'right', npc: 'woman', cond: function (S2) { return !S2.has('ch1_escaped'); }, text: ['The young master trains with that staff from dawn until dark. The Taigong despairs of him ever minding the farm.'] },
+    { id: 'housewife2', x: 24, y: 5, dir: 'right', npc: 'woman', cond: function (S2) { return S2.has('ch1_escaped'); }, text: ['The manor is ashes, and the young master has gone up Mount Shaohua with the bandit chiefs. The Taigong would have wept to see it. And Li Ji the hunter, who sold him to the constables for a reward — the young master cut him down in the gateway.'] }
   ]);
 
   // ---------------- Mount Shaohua ----------------

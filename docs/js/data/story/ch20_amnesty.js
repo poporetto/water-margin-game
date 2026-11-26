@@ -257,8 +257,8 @@
       await s.fadeOut(0.6);
       await s.warp('liangshan', 24, 40, 'down', { noFade: true });
       s.hide('player');
-      s.spawn('rq', 'ruanxiaoqi', 18, 45, 'right'); s.boat('rq');
-      s.spawn('cz', 'chenzongshan', 17, 45, 'right'); s.spawn('zg', 'zhangganban', 16, 45, 'right'); s.boat('cz'); s.boat('zg');
+      s.spawn('rq', 'ruanxiaoqi', 18, 45, 'right'); s.boat('rq', 'ride');
+      s.spawn('cz', 'chenzongshan', 17, 45, 'right'); s.spawn('zg', 'zhangganban', 16, 45, 'right'); s.boat('cz', 3); s.boat('zg', 'ride');
       await s.camera(18, 43, 0.05);
       await s.fadeIn(0.6);
       await s.say('ruanxiaoqi', '(rowing) Ai! A leak! The boat\'s sprung a leak! Your Excellencies — look, there, at the stern! Bail, bail!', { top: true });

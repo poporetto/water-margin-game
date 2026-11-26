@@ -336,8 +336,12 @@
   SP.battles = {};
   // Resolve on every lookup so exile, save loading and chapter selection update existing actors too.
   SP.resolveId = function (id) {
-    if (id !== 'linchong') return id;
     var state = WM.state;
+    if (id === 'wusong') {
+      return state && state.chapter <= 7 && !(state.flags && state.flags.ch7_isPilgrim)
+        ? 'wusong-traveler' : 'wusong';
+    }
+    if (id !== 'linchong') return id;
     return state && ((state.flags && state.flags.ch3_exiled) || state.chapter > 3)
       ? 'linchong-exile' : 'linchong-official';
   };

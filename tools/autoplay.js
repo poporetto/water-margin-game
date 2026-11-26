@@ -38,6 +38,7 @@
     const out = [];
     for (const map in D.events) for (const ev of D.events[map]) {
       if (!ev.run || ev.resident || DEAD.test(ev.id)) continue;
+      if (ev.treasure) continue;   // (a find lying on the ground moves no story on)
       const talk = !ev.trigger || ev.trigger === 'talk';
       if (!(ev.trigger === 'auto' || ev.trigger === 'touch' || ev.trigger === 'check' || talk)) continue;
       if (ev.once ? S.has('ev:' + ev.map + ':' + ev.id) : (!ev.cond || !/^(ch\d+_|tablet$)/.test(ev.id))) continue;   // repeatable: only chapter story, never shops and keepers (one that changes nothing is ignored below)
@@ -284,6 +285,8 @@
       if (sceneName() === 'title' && WM.state && WM.state.flags.ending_done) { note('done', 'reached the ending'); break; }
       if (sceneName() === 'title' && (WM.ui.busy() || WM.script.running)) { await handleNonField(); continue; }
       if (sceneName() === 'title') { note('fail', 'game over or kicked to title'); if (curCh >= to) break; if (!opt.skipOnFail) break; curCh = Math.min(24, curCh + 1); WM.debug.jump(curCh); await frames(60); continue; }
+      // (a player who loses Wu Yong's purse at the Ruans' dice bowl wins it back in road battles; the bot does not grind, so it is handed the silver)
+      if (WM.state.flags.ch5_ruanlost && !WM.state.flags.ch5_ruansjoin && WM.state.gold < 100 && !WM.script.running) { WM.state.gold = 150; note('info', 'lost at the dice bowl: given 150 taels in place of road battles'); }
       if (WM.lastError) { note('error', String(WM.lastError && WM.lastError.stack || WM.lastError)); WM.lastError = null; }
       if (WM.state.chapter !== lastCh) {
         if (lastCh >= 0) note('chapter', 'chapter ' + lastCh + ' done in ' + Math.round((Date.now() - chStart) / 1000) + 's');

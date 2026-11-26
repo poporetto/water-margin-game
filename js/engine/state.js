@@ -19,6 +19,7 @@
   S.STATS = ['pwr', 'skl', 'def', 'spd', 'mgc', 'luk'];
   S.STAT_NAMES = { pwr: 'PWR', skl: 'SKL', def: 'DEF', spd: 'SPD', mgc: 'MGC', luk: 'LUCK' };
   S.EXP_PER_LV = 1000;
+  S.SKILL_LV = [1, 8, 18, 30];   // the level that opens each of a hero's skills
   S.MAX_LV = 99;
   S.MAX_WLV = 16;
 
@@ -54,7 +55,7 @@
   };
   S.catchUp = function (id) {
     var c = WM.state && WM.state.chars[id]; if (!c) return;
-    c.wlv = Math.max(c.wlv || 1, S.floorWlv(c.lv));
+    c.wlv = Math.max(c.wlv || 1, Math.min(S.MAX_WLV, S.floorWlv(c.lv) + (c.edge || 0)));   // what the smith put on it (c.edge) is kept
     var kit = S.kit(c.lv), IT = WM.data.items;
     ['body', 'head'].forEach(function (slot) {
       var want = kit[slot], have = c.equip[slot];
@@ -151,6 +152,20 @@
   S.restoreParty = function () { WM.state.party.forEach(S.restore); };
   S.restoreAll = function () { WM.state.recruited.concat(WM.state.party).forEach(function (id) { if (WM.state.chars[id]) S.restore(id); }); };
 
+  // the skills a hero has now that they had not when their uses were `was` (S.maxMp)
+  S.newSkills = function (id, was) {
+    var mm = S.maxMp(id);
+    return (WM.data.skills[id] || []).filter(function (sk, i) { return mm[i] > 0 && !(was[i] > 0); });
+  };
+  // How far the story expects a party to have come by each chapter: foes on the road keep pace a little under
+  // the party (further under someone walking alone) up to a little beyond this, where wandering stops paying. They are worth
+  // the EXP of foes of the party's own level (S.roadUnder is the difference): 8 to 10 fights to a level
+  S.STORY_LV = [4, 5, 9, 10, 12, 14, 15, 18, 19, 22, 23, 23, 24, 25, 26, 28, 29, 31, 33, 34, 35, 36, 38, 41, 41];
+  S.roadUnder = function () { return WM.state.party.length > 1 ? 2 : 4; };
+  S.roadLv = function () {
+    var st = WM.state, cap = S.STORY_LV[Math.min(st.chapter || 0, S.STORY_LV.length - 1)] + 3;
+    return Math.min(cap, S.partyAvgLv()) - S.roadUnder();
+  };
   S.gainExp = function (id, amt) {
     var c = WM.state.chars[id];
     if (!c || c.lv >= S.MAX_LV) return false;
@@ -253,7 +268,7 @@
       var loaded = JSON.parse(raw);
       var defaults = S.newGame(); // forward-compat defaults for fields added after the save was made
       for (var k in defaults) if (loaded[k] === undefined) loaded[k] = defaults[k];
-      WM.state = loaded;
+      WM.state = loaded; if (WM.field) WM.field.growth = [];
       return true;
     } catch (e) { console.warn('load failed', e); return false; }
   };

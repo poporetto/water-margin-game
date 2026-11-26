@@ -26,6 +26,7 @@
   d.rect(10, 25, 6, 4, 'y');
   d.scatter('T', 0.08, 181, '.', [1, 1, 34, 28]); d.scatter('f', 0.04, 182, '.', [1, 1, 34, 28]);
   L.clearAround(d, ':', 'T', '.');
+  d.set(23, 21, 'Q');   // the little stone pagoda beside East Creek
   WM.defMap('dongxi', { name: 'East Creek Village', theme: 'summer', music: 'field', rows: d.rows(), spawn: [17, 28], battleBg: 'plains', exits: [WM.toWorld('dongxi', 16, 29, 3, 1)] });
   var di = L.grid(40, 12, 'x');
   var dR = { manor: di.room(1, 1, 18, 10, { floor: 'N' }), temple: di.room(20, 1, 8, 7, { floor: 'N' }), school: di.room(29, 1, 10, 8) };

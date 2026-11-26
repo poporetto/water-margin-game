@@ -26,7 +26,7 @@
   var g = L.grid(48, 40, '.');
   g.border('#', 1, [{ side: 's', from: 22, to: 24 }]);
   g.rect(22, 39, 3, 1, 'G');
-  g.rect(22, 1, 3, 38, '='); g.rect(1, 22, 46, 2, '=');
+  g.rect(22, 15, 3, 24, '='); g.rect(5, 22, 37, 2, '=');   // (the avenue runs from the gate to where the prefecture's and temple's lanes meet it; the cross street spans the houses, short of the walls)
   for (var x0 = 1; x0 < 47; x0++) g.set(x0, 16, '~');                         // the canal
   g.rect(22, 16, 3, 1, 'B');                                                    // the state bridge (州橋)
   var prefect = g.house(5, 3, 12, 6, { roof: 'Z', wall: 'R', door: 6 }); g.set(4, 8, 'L'); g.set(17, 8, 'L');

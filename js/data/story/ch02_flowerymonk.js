@@ -285,7 +285,7 @@
       await s.say('luzhishen:angry', 'Strokes? You\'ll strike me? Come and try!');
       await s.battle('ch2_monks1', { bg: 'temple' });
       await s.narrate('The monks scattered, howling. Zhishen rampaged through the monastery, scattering the brethren in every direction, until the Abbot himself came out with several elders.');
-      s.despawn('m1', { leave: true }); s.despawn('m2', { leave: true });
+      s.despawn('m1', { to: [17, 10] }); s.despawn('m2', { to: [18, 10] });   // (they scatter up the paved way, north, out of the top of the screen, not back out through the gate)
       await s.walkTo('player', 18, 18);   // up from the gate, out from under its roof, so he can be seen
       s.face('player', 'up');
       s.spawn('zhizhen', 'zhizhen', 17, 15, 'down');
@@ -293,8 +293,9 @@
       await s.say('zhizhen:angry', 'Zhishen! Stop this at once.');
       await s.say('luzhishen', '...Abbot. I had a little wine, but I didn\'t pick the quarrel. They hit me first.');
       await s.say('zhizhen', 'Go and sleep. We will speak tomorrow.');
+      s.despawn('zhizhen', { to: [17, 10] }); await s.wait(1.6);   // the Abbot walks away up the paved way
+      await s.fadeOut(0.8); await s.wait(0.6); await s.fadeIn(0.8);   // (the night passes)
       await s.narrate('Next day the Abbot called him in and spoke to him gravely. "Squire Zhao brought you here to be a monk. Wine brings confusion; it is the first of the precepts. If it happens again, you cannot stay." Zhishen knelt and said he would never dare again.');
-      s.despawn('zhizhen', { leave: true });
       s.flag('ch2_scolded');
       await s.narrate('For three or four months after that, he did not dare leave the monastery. But one warm day in the second month he strolled out of the gate, and looking down from the hill, he saw the market town at the foot of the mountain, and heard the ring of a smith\'s hammer.');
       s.mark([{ map: 'wutai', x: 16, y: 41, w: 3 }, { map: 'wutai_town', x: 6, y: 7, sparks: true }], 'ch2_staff');   // down the mountain, to the smithy
@@ -412,13 +413,14 @@
       // the gatekeepers, terrified, draw the bolt, and he tumbles in through the gate
       await s.narrate('Inside, the gatekeepers heard the guardian come down and thought the whole gate would follow. They drew back the bolt and ran — and Zhishen, who was leaning on the leaves, tumbled in head first.');
       s.unflag('shut:wutai'); s.sfx('door');
-      await s.moveTo('player', 17, 19, { run: true });
+      await s.moveTo('player', 17, 18, { run: true });   // (out from under the gate roof, so he can be seen)
       s.move('m2', 'R1', { wait: false }); await s.move('m1', 'L1');   // the gatekeepers fall back to either side
       s.spawn('m3', 'wutaimonk', 17, 16, 'down');                       // and a third comes running between them
       await s.say('wutaimonk:angry', 'Brothers! Take up your staves! He\'s pulled down the guardian kings!');
       await s.battle('ch2_monks2', { bg: 'temple' });
       await s.narrate('Zhishen cleared the hall with his staff. The monks who had tried to block him were laid out on every side, and he smashed his way into the meditation hall, where he flung pieces of dog meat into the faces of the meditating monks and stuffed it into one old monk\'s mouth.');
-      s.despawn('m1', { leave: true }); s.despawn('m2', { leave: true }); s.despawn('m3', { leave: true });
+      s.despawn('m1', { to: [17, 10] }); s.despawn('m2', { to: [18, 10] });   // (they scatter up the paved way, north, out of the top of the screen, not back out through the gate)
+      s.despawn('m3', { to: [16, 10] });
       s.spawn('zhizhen', 'zhizhen', 17, 15, 'down');
       await s.move('zhizhen', 'D2');
       await s.say('zhizhen', 'Zhishen.');
@@ -428,7 +430,7 @@
       await s.say('zhizhen', '"Meet forest, and rise. Meet mountain, and prosper. Meet water, and flourish. Meet river, and stop."');
       await s.say('luzhishen', '...I will remember them, Abbot.');
       await s.say('luzhishen:sad', '(I made a fool of the old man in front of everyone, and he still sends me off with a letter and a blessing.)');
-      s.despawn('zhizhen', { leave: true });
+      s.despawn('zhizhen', { to: [17, 10] });   // (the Abbot goes north, up the paved way)
       s.flag('ch2_expelled');
       WM.unlock('peach', 'waguan', 'kaifeng');
       s.give('medicine', 3, true); s.gold(50, true);

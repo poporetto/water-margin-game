@@ -80,7 +80,20 @@
     this.set(ex, y + h - 1, 'D');
     return { x: ex, y: y + h - 1, fx: x + 1, fy: y + 2 };
   };
-  Grid.prototype.rows = function () { this.bannersToFront(); return this.c.map(function (r) { return r.join(''); }); };
+  Grid.prototype.rows = function () { this.bannersToFront(); this.clearFronts(); return this.c.map(function (r) { return r.join(''); }); };
+  // No tree grows hard against a house front or crowds a doorway: a scattered tree that lands on the strip of ground
+  // along a front wall, or beside the doorstep, is taken out (open ground like its neighbours takes its place).
+  Grid.prototype.clearFronts = function () {
+    var g = this, TREE = 'THbe', FRONT = 'WOdD', GROUND = '.,f:s';
+    var ground = function (x, y) { var n = [g.get(x - 1, y), g.get(x + 1, y), g.get(x, y + 1)].filter(function (q) { return q && GROUND.indexOf(q) >= 0; }); return n[0] || '.'; };
+    // (a red or stone wall is a house front only under a roof: a compound wall keeps the trees along it)
+    var front = function (x, y) { var c = g.get(x, y); if (!c) return false; if (FRONT.indexOf(c) >= 0) return true; if ('R▥▤'.indexOf(c) < 0) return false; for (var k = 1; k <= 3; k++) { var q = g.get(x, y - k); if (q && '^vzZ'.indexOf(q) >= 0) return true; if (!q || 'R▥▤'.indexOf(q) < 0) return false; } return false; };
+    for (var y = 1; y < g.h; y++) for (var x = 0; x < g.w; x++) {
+      var up = g.get(x, y - 1);
+      if (TREE.indexOf(g.get(x, y)) >= 0 && front(x, y - 1)) g.set(x, y, ground(x, y));
+      if (up === 'D' || up === 'd') for (var j = 0; j <= 1; j++) for (var i = -1; i <= 1; i++) if (TREE.indexOf(g.get(x + i, y + j)) >= 0) g.set(x + i, y + j, ground(x + i, y + j));
+    }
+  };
   // A tavern's wine banner ('J') set beside the roof stands behind the house; it belongs out beside the front wall,
   // where people see it from the street and it doesn't stand in their way. (Swapped with the open ground there.)
   Grid.prototype.bannersToFront = function () {
@@ -137,7 +150,7 @@
     return { id: id, x: x, y: y, kind: 'shop', shop: shopId, npc: npc || 'shopkeep', run: async function (s) { if (line) await s.say(npc || 'shopkeep', line); await s.shop(shopId); } };
   };
   L.smith = function (id, x, y, maxLv, npc, line) {
-    return { id: id, x: x, y: y, kind: 'smith', npc: npc || 'smith', run: async function (s) { await s.say(npc || 'smith', line || 'Want that blade of yours sharper? I can take it as far as level ' + maxLv + '.'); await s.smith(maxLv, npc || 'smith'); } };
+    return { id: id, x: x, y: y, kind: 'smith', npc: npc || 'smith', run: async function (s) { await s.say(npc || 'smith', line || 'Want that blade of yours sharper? I can put on as good an edge as your arm can use.'); await s.smith(maxLv, npc || 'smith'); } };
   };
   L.talis = function (id, x, y, shopId, npc) {
     return { id: id, x: x, y: y, kind: 'talis', npc: npc || 'talismaster', run: async function (s) { await s.say(npc || 'talismaster', 'A fighter\'s great blows spend the spirit. Burn incense, and it returns.'); await s.shop(shopId); } };

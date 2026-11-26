@@ -55,7 +55,7 @@
   d.frame(2, 11, 14, 9, 'F'); d.rect(3, 12, 12, 7, 'f'); var mao = d.house(4, 12, 8, 4, { roof: '^', door: 4, windows: [1, 6] });   // Squire Mao's manor and garden
   d.set(8, 19, ':'); d.set(9, 19, ':');
   d.frame(18, 12, 20, 22, '#'); d.rect(37, 20, 1, 3, 'G'); d.rect(27, 33, 3, 1, 'G');
-  d.rect(19, 20, 18, 2, '='); d.rect(27, 13, 3, 20, '=');
+  d.rect(23, 20, 14, 2, '='); d.rect(27, 20, 3, 13, '=');   // (the street runs from the yamen's lane to the east gate, the avenue from it to the south gate)
   // (the yamen and the prison stand a step clear of the city wall, so their walls don't run into it)
   var yamen = d.house(20, 14, 7, 5, { roof: 'Z', wall: 'R', door: 3 });
   var jail = d.house(31, 14, 5, 5, { roof: 'v', wall: '▤', door: 2 });
@@ -72,7 +72,7 @@
   var di = L.grid(40, 11, 'x');
   var dR = { mao: di.room(1, 1, 12, 8, { floor: 'n' }), jail: di.room(14, 1, 12, 9, { floor: 'N' }), tavern: di.room(27, 1, 10, 8) };
   di.stamp(2, 3, ['h..A...h..', '.t........', '..........']);
-  di.stamp(15, 3, ['--.F--.F..', '--.F--.F..', 'F+FFF+FF..', '........h.']);   // two cells, each with room to stand beside the pallet
+  di.stamp(15, 3, ['--.F--.F..', '--.F--.F..', 'F+FFF+FF..', '........t.']);   // two cells, each with room to stand beside the pallet; the jailer's table outside them
   di.stamp(28, 3, ['j..j..k.', 't..t....', '........', 'ccc.....']);
   WM.defMap('dengzhou_in', { name: '', interior: true, theme: 'autumn', music: 'town_dengzhou', rows: di.rows(), spawn: [31, 7] });
   [[mao, dR.mao], [jail, dR.jail], [gdt, dR.tavern]].forEach(function (p) { L.link({ map: 'dengzhou', x: p[0].x, y: p[0].y }, { map: 'dengzhou_in', x: p[1].x, y: p[1].y }); });

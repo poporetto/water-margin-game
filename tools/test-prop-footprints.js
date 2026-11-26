@@ -15,4 +15,12 @@ assert.equal(Object.keys(W.tiles.propLayout(unloaded).occupied).length,0,'missin
 m=map(['..........','..........','..........','...b......','..........']);
 l=W.tiles.propLayout(m);assert.equal(l.anchors['3,3'].w,2);assert(W.tiles.solidAt(m,4,3));assert(!W.tiles.solidAt(m,4,2),'bamboo canopy does not block the ground above');
 for(const theme of ['spring','autumn','snow']){m.theme=theme;assert.equal(W.TILE_ART.tiles['b@'+theme].object.h,64);assert.equal(W.tiles.propLayout(m).anchors['3,3'].w,2);}
+for (const theme of ['spring', 'autumn', 'snow']) {
+ m = map(['.......', '...:...', '...I...', '.......']);
+ m.theme = theme;
+ assert.equal(W.TILE_ART.tiles['I@'+theme].object.h, 32);
+ assert.equal(W.tiles.noticeBoardBaseY(m, 3, 1), 2, 'the upper half points to the notice event at the base');
+ assert(W.tiles.solidAt(m, 3, 1) && W.tiles.solidAt(m, 3, 2), 'both rows of the notice board block movement');
+ assert(!W.tiles.solidAt(m, 2, 1) && !W.tiles.solidAt(m, 4, 1) && !W.tiles.solidAt(m, 3, 3), 'the reading approaches stay open');
+}
 console.log('PASS: shared render/collision footprint, 2-wide table, protected event access, 2x2 bed, 3x2 tent, corridor and seasonal fallback.');

@@ -247,10 +247,10 @@
     var mm = S.maxMp(id);
     (WM.data.skills[id] || []).forEach(function (sk, i) {
       var open = mm[i] > 0;
-      G.text(open ? sk.name + '  (' + c.mp[i] + ')' : '— opens at level ' + [1, 8, 18][i] + ' —', x + 120, y + i * 28, { size: 19, color: open ? G.COL.text : G.COL.dim });
+      G.text(open ? sk.name + '  (' + c.mp[i] + ')' : '— opens at level ' + S.SKILL_LV[i] + ' —', x + 120, y + i * 24, { size: 18, color: open ? G.COL.text : G.COL.dim });
     });
     if (!(WM.data.skills[id] || []).length) G.text('—', x + 120, y, { size: 19 });
-    y += 96;
+    y += 110;
     G.text('Equipment', x, y, { size: 20, color: G.COL.dim });
     SLOTS.forEach(function (s, i) { var it = c.equip[s[0]] && WM.data.items[c.equip[s[0]]]; G.text(s[1] + ': ' + (it ? it.name : '—'), x + 120, y + i * 28, { size: 19 }); });
     y += 124;

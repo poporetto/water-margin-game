@@ -648,6 +648,7 @@
       setWeapon('wusong', null);
       WM.state.chars.wusong.weapon = null;
       WM.state.chars.wusong.equip.body = 'monkrobe';
+      s.flag('ch7_isPilgrim');
       await s.notice('Wu Song became the Pilgrim. (Twin Snowflake Blades)', { auto: 2 });
       await s.say('zhangqing2', 'Go to Mount Erlong. Lu Zhishen and Yang Zhi hold it. They\'ll take you in.');
       s.despawn('h1', { leave: true }); s.despawn('h2', { leave: true });
@@ -655,7 +656,6 @@
       await s.walkTo('player', 8, 7);
       s.hide('player');
       s.despawn('erniang'); s.despawn('zhangqing2');
-      s.flag('ch7_isPilgrim');
       await s.fadeOut(0.8);
       s.show('player');
       await s.narrate('So Wu Song the Pilgrim set out for Mount Erlong. It was the tenth month, and the nights were cold. As he crossed Centipede Ridge in the moonlight, he saw a light in a hermitage among the pines, and heard a woman laughing — and a man.');

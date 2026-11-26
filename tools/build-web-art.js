@@ -15,7 +15,7 @@ var CELL_H = 504, QUALITY = 85;
 
 global.WM = {};
 require(path.join(root, 'assets/manifest.js'));
-var sheets = WM.ASSETS.portraitSheets || {};
+var sheets = Object.assign({}, WM.ASSETS.portraitSheets, WM.ASSETS.portraitVariants);
 var gridOf = {};   // sheet file name -> spec (a sheet may be shared through spec.file)
 Object.keys(sheets).forEach(function (id) { gridOf[(sheets[id].file || id) + '-expressions.png'] = sheets[id]; });
 

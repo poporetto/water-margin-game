@@ -32,6 +32,7 @@ function load(opts) {
     Image: function () { this.onload = null; this.onerror = null; },
     requestAnimationFrame: () => 0,
     addEventListener() {},
+    removeEventListener() {},
     innerWidth: 960, innerHeight: 720
   };
   sandbox.window = sandbox;

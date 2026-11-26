@@ -1,0 +1,28 @@
+[
+  {
+    "id": "wusong-traveler",
+    "reference": "art/wusong-classic-motion-v2/wusong-walking.png",
+    "input": "wusong-before-walking.png"
+  },
+  {
+    "id": "wusong",
+    "reference": "art/wusong-classic-motion-v2/wusong-walking.png",
+    "input": "wusong-after-walking.png",
+    "keep": [
+      0,
+      3,
+      6,
+      9
+    ]
+  },
+  {
+    "id": "chaijin",
+    "reference": "art/chaijin-classic-motion-v1/chaijin-walking.png",
+    "input": "chaijin-raw.png",
+    "keep": [
+      9,
+      10,
+      11
+    ]
+  }
+]

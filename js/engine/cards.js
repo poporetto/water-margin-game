@@ -4,212 +4,332 @@
   var G = WM.gfx, I = WM.input, U = WM.util, S = WM.S, UI = WM.ui;
   var C = WM.cards = {};
 
-  // ---------- the title's picture: the marsh at dusk under the hundred and eight stars ----------
-  var HORIZON = 404, MX = 812, MY = 112, PKX = 800;
-  function rnd(i) { var x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
-  function ridgeY(x, base, amp, f, seed) {
-    return base - amp * (0.5 + 0.5 * Math.sin(x * f + seed)) - amp * 0.45 * Math.sin(x * f * 2.7 + seed * 1.9) - amp * 0.18 * Math.sin(x * f * 6.3 + seed * 3.1);
-  }
-  // Liangshan itself: one tall mass on the right, under the moon
-  function peakY(x) {
-    var d = (x - PKX) / 190, bell = Math.exp(-d * d * 1.9);
-    return HORIZON - 4 - bell * 150 - Math.sin(x * 0.045) * 7 * bell - Math.sin(x * 0.11 + 1) * 3 * bell;
-  }
-  var STARS = [];
-  (function () {
-    for (var i = 0; i < 108; i++) {
-      var big = i < 36;   // thirty-six Heavenly Spirits burn brighter than the seventy-two Earthly Fiends
-      STARS.push({ x: 14 + rnd(i * 3 + 1) * 932, y: 12 + Math.pow(rnd(i * 3 + 2), 1.25) * 300, r: big ? 1.5 + rnd(i * 3 + 3) * 1.1 : 0.7 + rnd(i * 3 + 3) * 0.7, big: big, ph: rnd(i + 500) * 6.28, sp: 0.6 + rnd(i + 900) * 1.6 });
-    }
-  })();
-  var backdrop = null, vignette = null;
-  function buildBackdrop() {
-    var cv = document.createElement('canvas'); cv.width = WM.W; cv.height = WM.H;
-    var c = cv.getContext('2d'), i, x;
-    // dusk sky: indigo overhead, the last light lying along the hills
-    var gr = c.createLinearGradient(0, 0, 0, HORIZON);
-    gr.addColorStop(0, '#070b1c'); gr.addColorStop(0.42, '#152244'); gr.addColorStop(0.72, '#3b3a5c'); gr.addColorStop(0.9, '#8a5a56'); gr.addColorStop(1, '#d09a6a');
-    c.fillStyle = gr; c.fillRect(0, 0, WM.W, HORIZON);
-    // the moon's wide halo
-    var mg = c.createRadialGradient(MX, MY, 30, MX, MY, 250);
-    mg.addColorStop(0, 'rgba(255,240,205,0.30)'); mg.addColorStop(0.35, 'rgba(240,215,180,0.10)'); mg.addColorStop(1, 'rgba(240,215,180,0)');
-    c.fillStyle = mg; c.fillRect(0, 0, WM.W, HORIZON);
-    // far ridges, each sinking into mist at its foot
-    [['#4a4c70', 'rgba(190,150,130,0.55)', 352, 46, 0.0052, 0.6], ['#33385a', 'rgba(150,125,125,0.5)', 378, 52, 0.0081, 2.3], ['#20264a', 'rgba(110,100,115,0.45)', 398, 40, 0.0118, 4.4]].forEach(function (L) {
-      var top = L[2] - L[3] * 1.7;
-      var g2 = c.createLinearGradient(0, top, 0, HORIZON + 4); g2.addColorStop(0, L[0]); g2.addColorStop(1, L[1]);
-      c.fillStyle = g2; c.beginPath(); c.moveTo(0, HORIZON + 4);
-      for (x = 0; x <= WM.W; x += 4) c.lineTo(x, ridgeY(x, L[2], L[3], L[4], L[5]));
-      c.lineTo(WM.W, HORIZON + 4); c.closePath(); c.fill();
-    });
-    // Liangshan
-    var pg = c.createLinearGradient(0, 240, 0, HORIZON + 4); pg.addColorStop(0, '#0f1430'); pg.addColorStop(0.75, '#1a1f3c'); pg.addColorStop(1, 'rgba(70,66,90,0.9)');
-    c.fillStyle = pg; c.beginPath(); c.moveTo(PKX - 320, HORIZON + 4);
-    for (x = PKX - 320; x <= WM.W; x += 3) c.lineTo(x, peakY(x));
-    c.lineTo(WM.W, HORIZON + 4); c.closePath(); c.fill();
-    // the stockade on its shoulder: palisade, gate tower, the Hall of Loyalty and Righteousness
-    c.fillStyle = '#0b0f26';
-    for (x = PKX - 78; x < PKX - 26; x += 5) { var py = peakY(x); c.fillRect(x, py - 9, 4, 12); c.beginPath(); c.moveTo(x, py - 9); c.lineTo(x + 2, py - 13); c.lineTo(x + 4, py - 9); c.fill(); }
-    function roof(cx, y, w, h) { c.beginPath(); c.moveTo(cx - w / 2 - 7, y + 2); c.quadraticCurveTo(cx - w / 2, y - 1, cx - w / 4, y - h); c.lineTo(cx + w / 4, y - h); c.quadraticCurveTo(cx + w / 2, y - 1, cx + w / 2 + 7, y + 2); c.closePath(); c.fill(); }
-    var HX = PKX + 10, hy = peakY(HX); c.fillRect(HX - 20, hy - 22, 40, 26); roof(HX, hy - 22, 46, 11); c.fillRect(HX - 14, hy - 40, 28, 10); roof(HX, hy - 40, 32, 9);
-    var TX = PKX - 42, ty = peakY(TX); c.fillRect(TX - 6, ty - 30, 13, 32); roof(TX + 0.5, ty - 30, 15, 8);
-    // lit windows
-    c.fillStyle = 'rgba(255,196,110,0.95)'; c.fillRect(HX - 11, hy - 14, 4, 6); c.fillRect(HX - 2, hy - 14, 4, 6); c.fillRect(HX + 7, hy - 14, 4, 6); c.fillRect(TX - 2, ty - 22, 4, 5);
-    var wg = c.createRadialGradient(HX, hy - 11, 2, HX, hy - 11, 44); wg.addColorStop(0, 'rgba(255,190,100,0.28)'); wg.addColorStop(1, 'rgba(255,190,100,0)');
-    c.fillStyle = wg; c.fillRect(HX - 52, hy - 60, 110, 100);
-    // pines along the ridge
-    c.fillStyle = '#0b0f26';
-    for (i = 0; i < 26; i++) {
-      x = PKX - 250 + rnd(i + 40) * 410; if (x > PKX - 88 && x < PKX + 38) continue;
-      var by = peakY(x) + 2, h = 9 + rnd(i + 70) * 9;
-      c.beginPath(); c.moveTo(x, by - h); c.lineTo(x + h * 0.36, by); c.lineTo(x - h * 0.36, by); c.fill();
-    }
-    // the water: it holds the sky's last light at the far shore, and goes to ink at our feet
-    var wgr = c.createLinearGradient(0, HORIZON, 0, WM.H);
-    wgr.addColorStop(0, '#9a705e'); wgr.addColorStop(0.05, '#55495e'); wgr.addColorStop(0.3, '#1c2444'); wgr.addColorStop(1, '#04060e');
-    c.fillStyle = wgr; c.fillRect(0, HORIZON, WM.W, WM.H - HORIZON);
-    // the mountain's reflection
-    var rg = c.createLinearGradient(0, HORIZON, 0, HORIZON + 130); rg.addColorStop(0, 'rgba(12,16,38,0.6)'); rg.addColorStop(1, 'rgba(12,16,38,0)');
-    c.fillStyle = rg; c.beginPath(); c.moveTo(PKX - 300, HORIZON);
-    for (x = PKX - 300; x <= WM.W; x += 6) c.lineTo(x, HORIZON + (HORIZON - peakY(x)) * 0.62 + Math.sin(x * 0.21) * 2.5);
-    c.lineTo(WM.W, HORIZON); c.closePath(); c.fill();
-    // a far shore line and its mist
-    var sg = c.createLinearGradient(0, HORIZON - 26, 0, HORIZON + 26);
-    sg.addColorStop(0, 'rgba(225,190,160,0)'); sg.addColorStop(0.5, 'rgba(225,190,160,0.34)'); sg.addColorStop(1, 'rgba(225,190,160,0)');
-    c.fillStyle = sg; c.fillRect(0, HORIZON - 26, WM.W, 52);
-    backdrop = cv;
-    // the corners darken, as on an old painting
-    var vv = document.createElement('canvas'); vv.width = WM.W; vv.height = WM.H;
-    var vc = vv.getContext('2d'), vg = vc.createRadialGradient(480, 330, 300, 480, 360, 660);
-    vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.62)');
-    vc.fillStyle = vg; vc.fillRect(0, 0, WM.W, WM.H);
-    vignette = vv;
-  }
-  function titleScene(t) {
-    var c = G.ctx, i, x, y;
-    if (!backdrop) buildBackdrop();
-    c.drawImage(backdrop, 0, 0);
-    // the hundred and eight stars
-    for (i = 0; i < STARS.length; i++) {
-      var s = STARS[i], tw = 0.55 + 0.45 * Math.sin(t * s.sp + s.ph);
-      var dm = Math.hypot(s.x - MX, s.y - MY); if (dm < 96) continue;   // (the moon outshines its neighbours)
-      var fadeLow = U.clamp((330 - s.y) / 90, 0, 1);
-      c.globalAlpha = (s.big ? 0.55 + 0.45 * tw : 0.25 + 0.5 * tw) * fadeLow * U.clamp(dm / 240, 0.35, 1);
-      c.fillStyle = s.big ? '#fff3d0' : '#cfd8f0';
-      c.beginPath(); c.arc(s.x, s.y, s.r * (s.big ? 0.8 + 0.3 * tw : 1), 0, 7); c.fill();
-      if (s.big) { c.globalAlpha *= 0.5; c.fillRect(s.x - s.r * 3.2 * tw, s.y - 0.5, s.r * 6.4 * tw, 1); c.fillRect(s.x - 0.5, s.y - s.r * 3.2 * tw, 1, s.r * 6.4 * tw); }
-    }
-    c.globalAlpha = 1;
-    // now and then a star falls to earth, as they did when Marshal Hong opened the hall
-    var cyc = 9, ft = t % cyc, fn = Math.floor(t / cyc);
-    if (ft < 1.1 && t > 3) {
-      var fx = 120 + rnd(fn + 7) * 420, fy = 30 + rnd(fn + 17) * 90, k = ft / 1.1, hx = fx + k * 230, hy2 = fy + k * 120;
-      var fg = c.createLinearGradient(hx - 90, hy2 - 47, hx, hy2);
-      fg.addColorStop(0, 'rgba(255,240,200,0)'); fg.addColorStop(1, 'rgba(255,240,200,' + (0.9 * Math.sin(k * Math.PI)) + ')');
-      c.strokeStyle = fg; c.lineWidth = 2; c.beginPath(); c.moveTo(hx - 90, hy2 - 47); c.lineTo(hx, hy2); c.stroke();
-    }
-    // the moon, and thin cloud crossing it
-    c.fillStyle = '#f6ecd0'; c.beginPath(); c.arc(MX, MY, 50, 0, 7); c.fill();
-    c.fillStyle = 'rgba(190,170,140,0.16)';
-    c.beginPath(); c.arc(MX - 16, MY - 14, 13, 0, 7); c.fill(); c.beginPath(); c.arc(MX + 18, MY + 16, 9, 0, 7); c.fill(); c.beginPath(); c.arc(MX + 10, MY - 20, 6, 0, 7); c.fill();
-    for (i = 0; i < 3; i++) {
-      x = ((t * (7 + i * 3) + i * 420) % (WM.W + 700)) - 350; y = MY - 22 + i * 34;
-      var cg = c.createLinearGradient(x - 260, 0, x + 260, 0);
-      cg.addColorStop(0, 'rgba(30,36,66,0)'); cg.addColorStop(0.5, 'rgba(30,36,66,0.5)'); cg.addColorStop(1, 'rgba(30,36,66,0)');
-      c.fillStyle = cg; c.fillRect(x - 260, y, 520, 7 + i * 3);
-    }
-    // the apricot-yellow banner over the stockade
-    var px = PKX + 10, pTop = peakY(px) - 78, pBot = peakY(px) - 40;
-    c.strokeStyle = '#0b0f26'; c.lineWidth = 2; c.beginPath(); c.moveTo(px, pBot); c.lineTo(px, pTop); c.stroke();
-    c.fillStyle = '#d9a23c'; c.beginPath(); c.moveTo(px, pTop);
-    for (i = 0; i <= 8; i++) c.lineTo(px + i * 3.4, pTop + Math.sin(t * 3.2 - i * 0.8) * (i * 0.35));
-    for (i = 8; i >= 0; i--) c.lineTo(px + i * 3.4, pTop + 15 + Math.sin(t * 3.2 - i * 0.8 + 0.5) * (i * 0.35));
-    c.closePath(); c.fill();
-    // moonlight on the water
-    for (i = 0; i < 46; i++) {
-      var d = i / 46; y = HORIZON + 8 + d * d * 250;
-      var wv = (18 + d * 110) * (0.35 + 0.65 * Math.abs(Math.sin(t * 1.2 + i * 1.7)));
-      x = MX + Math.sin(t * 0.7 + i * 2.3) * (6 + d * 46);
-      c.globalAlpha = (0.42 - d * 0.3) * (0.5 + 0.5 * Math.sin(t * 2.1 + i * 0.9));
-      c.fillStyle = '#f6e2b8'; c.fillRect(x - wv / 2, y, wv, 1.5 + d * 1.5);
-    }
-    // long slow ripples
-    c.fillStyle = '#c8d0f0';
-    for (i = 0; i < 34; i++) {
-      d = rnd(i + 200); y = HORIZON + 14 + d * 300;
-      x = ((rnd(i + 300) * 1200 + t * (5 + d * 14)) % 1200) - 120;
-      c.globalAlpha = 0.03 + 0.07 * d; c.fillRect(x, y, 50 + d * 130, 1 + d);
-    }
-    c.globalAlpha = 1;
-    // mist drifting along the far shore
-    for (i = 0; i < 6; i++) {
-      x = ((t * (9 + i * 2) + i * 230) % (WM.W + 500)) - 250; y = HORIZON - 6 + (i % 3) * 16;
-      var m2 = c.createRadialGradient(x, y, 8, x, y, 230);
-      m2.addColorStop(0, 'rgba(220,205,200,0.13)'); m2.addColorStop(1, 'rgba(220,205,200,0)');
-      c.save(); c.translate(x, y); c.scale(1, 0.22); c.translate(-x, -y); c.fillStyle = m2; c.fillRect(x - 230, y - 230, 460, 460); c.restore();
-    }
-    // a fishing boat with its lantern lit: one of the Ruans, perhaps
-    var bx = 168 + Math.sin(t * 0.17) * 26, by = 592 + Math.sin(t * 1.1) * 1.5;
-    var lg = c.createRadialGradient(bx + 34, by - 20, 1, bx + 34, by - 20, 70);
-    lg.addColorStop(0, 'rgba(255,190,96,' + (0.5 + 0.08 * Math.sin(t * 9)) + ')'); lg.addColorStop(1, 'rgba(255,190,96,0)');
-    c.fillStyle = lg; c.fillRect(bx - 40, by - 92, 150, 150);
-    for (i = 0; i < 7; i++) { c.globalAlpha = 0.34 - i * 0.045; c.fillStyle = '#ffbe60'; var rw = 15 - i * 1.2; c.fillRect(bx + 34 - rw / 2 + Math.sin(t * 2.4 + i) * 3, by + 14 + i * 6, rw, 2); }
-    c.globalAlpha = 1; c.fillStyle = '#05070f';
-    c.beginPath(); c.moveTo(bx - 66, by - 4); c.quadraticCurveTo(bx, by + 16, bx + 70, by - 6); c.lineTo(bx + 56, by + 6); c.quadraticCurveTo(bx, by + 20, bx - 52, by + 6); c.closePath(); c.fill();
-    c.beginPath(); c.moveTo(bx - 34, by + 2); c.quadraticCurveTo(bx - 14, by - 26, bx + 8, by + 2); c.fill();   // the mat awning
-    c.fillRect(bx - 50, by - 34, 9, 34); c.beginPath(); c.arc(bx - 45.5, by - 39, 5.5, 0, 7); c.fill();   // the boatman
-    c.beginPath(); c.moveTo(bx - 60, by - 42); c.lineTo(bx - 45.5, by - 50); c.lineTo(bx - 31, by - 42); c.fill();   // his rain hat
-    c.strokeStyle = '#05070f'; c.lineWidth = 2; c.beginPath(); c.moveTo(bx - 38, by - 58); c.lineTo(bx - 72, by + 22); c.stroke();   // the pole
-    c.beginPath(); c.moveTo(bx + 34, by - 2); c.lineTo(bx + 34, by - 30); c.stroke();
-    c.fillStyle = '#ffd890'; c.fillRect(bx + 31, by - 25, 6, 9);
-    // wild geese going south
-    c.strokeStyle = 'rgba(8,10,22,0.8)'; c.lineWidth = 1.6;
-    for (i = 0; i < 7; i++) {
-      var gx = ((t * 22) % (WM.W + 360)) - 180 + (i < 4 ? i * 22 : (7 - i) * 22) - 40, gy = 262 + Math.abs(i - 3) * 11 + Math.sin(t * 3 + i) * 1.5, fl = Math.sin(t * 7 + i) * 3.5;
-      c.beginPath(); c.moveTo(gx - 7, gy - fl); c.lineTo(gx, gy); c.lineTo(gx + 7, gy - fl); c.stroke();
-    }
-    // reeds in the near shallows
-    c.strokeStyle = '#03040a'; c.fillStyle = '#03040a';
-    for (i = 0; i < 96; i++) {
-      var rx = (i * 41 + rnd(i) * 30) % WM.W, edge = Math.abs(rx - 480) / 480, rh = 26 + rnd(i + 11) * 44 + edge * edge * 120, sway = Math.sin(t * 1.1 + i * 0.7) * (4 + rh * 0.05);
-      c.lineWidth = 1.5 + rnd(i + 5) * 1.6;
-      c.beginPath(); c.moveTo(rx, 724); c.quadraticCurveTo(rx + sway * 0.4, 724 - rh / 2, rx + sway, 724 - rh); c.stroke();
-      if (i % 3 === 0) { c.save(); c.translate(rx + sway, 724 - rh); c.rotate(sway * 0.03 + 0.25); c.fillRect(-2, -13, 4, 15); c.restore(); }
-    }
-    // fireflies among them
-    for (i = 0; i < 14; i++) {
-      x = (rnd(i + 30) * WM.W + Math.sin(t * 0.3 + i * 2.1) * 46 + WM.W) % WM.W; y = 610 + rnd(i + 60) * 90 + Math.sin(t * 0.5 + i * 1.3) * 16;
-      var fa = Math.max(0, Math.sin(t * (0.8 + rnd(i) * 0.9) + i * 3));
-      c.globalAlpha = fa * 0.22; c.fillStyle = '#e8f08a'; c.beginPath(); c.arc(x, y, 7, 0, 7); c.fill();
-      c.globalAlpha = fa * 0.95; c.fillStyle = '#f6ffb0'; c.beginPath(); c.arc(x, y, 1.6, 0, 7); c.fill();
-    }
-    c.globalAlpha = 1;
-    c.drawImage(vignette, 0, 0);
-  }
-
   // ---------- Title ----------
   var T = WM.scenes.title = {};
+  var titleArt, titleBoat, titleWordmark, titleLayers;
+  var TITLE_CENTER = WM.W / 2, TITLE_ACTION_Y = 438;
+
+  function titleLayout() {
+    var compact = G.canvas.clientWidth < 560;
+    var width = compact ? 356 : 296, height = compact ? 62 : 51;
+    return { x: TITLE_CENTER - width / 2, width: width, height: height, stride: height + 10, text: compact ? 33 : 30 };
+  }
+
+  function titleClick(event) {
+    if (WM.scene !== T || WM.script.running || UI.busy()) return;
+    if (T.mode !== 'press' && T.mode !== 'menu') return;
+    var rect = G.canvas.getBoundingClientRect(), layout = titleLayout();
+    var x = (event.clientX - rect.left) * WM.W / rect.width - layout.x;
+    var y = (event.clientY - rect.top) * WM.H / rect.height - TITLE_ACTION_Y;
+    var index = Math.floor(y / layout.stride);
+    var count = T.mode === 'press' ? 1 : T.list.items.length;
+    if (x < 0 || x > layout.width || index < 0 || index >= count || y % layout.stride >= layout.height) return;
+    if (T.mode === 'menu') T.list.idx = index;
+    I.press('ok', event.pointerType === 'touch' ? 'touch' : 'mouse');
+    I.release('ok');
+  }
+
+  function titleLayer(x, y, width, height) {
+    var mask = U.makeCanvas(width, height), ctx = mask.getContext('2d');
+    var horizontal = ctx.createLinearGradient(0, 0, width, 0);
+    horizontal.addColorStop(0, 'transparent');
+    horizontal.addColorStop(0.14, '#fff');
+    horizontal.addColorStop(0.86, '#fff');
+    horizontal.addColorStop(1, 'transparent');
+    ctx.fillStyle = horizontal;
+    ctx.fillRect(0, 0, width, height);
+    var vertical = ctx.createLinearGradient(0, 0, 0, height);
+    vertical.addColorStop(0, 'transparent');
+    vertical.addColorStop(0.24, '#fff');
+    vertical.addColorStop(0.79, '#fff');
+    vertical.addColorStop(1, 'transparent');
+    ctx.globalCompositeOperation = 'destination-in';
+    ctx.fillStyle = vertical;
+    ctx.fillRect(0, 0, width, height);
+    var image = U.makeCanvas(width, height);
+    return { x: x, y: y, image: image, ctx: image.getContext('2d'), mask: mask };
+  }
+
+  function titleGlow(rgb) {
+    var image = U.makeCanvas(64, 64), c = image.getContext('2d');
+    var glow = c.createRadialGradient(32, 32, 0, 32, 32, 32);
+    glow.addColorStop(0, 'rgb(' + rgb + ')');
+    glow.addColorStop(0.48, 'rgba(' + rgb + ',0.3)');
+    glow.addColorStop(1, 'rgba(' + rgb + ',0)');
+    c.fillStyle = glow;
+    c.fillRect(0, 0, 64, 64);
+    return image;
+  }
+
+  function titleMist(seed, height) {
+    var image = U.makeCanvas(WM.W, height), c = image.getContext('2d');
+    var rand = U.rng(seed), glow = titleGlow('166,198,214');
+    c.imageSmoothingEnabled = true;
+    // Let wisps cross the texture edges so the layer can drift continuously.
+    for (var i = 0; i < 27; i++) {
+      var x = (i + rand()) * WM.W / 27;
+      var y = height * (0.5 + Math.sin(i * Math.PI * 4 / 27) * 0.12 + (rand() - 0.5) * 0.22);
+      var width = 85 + rand() * 245, depth = height * (0.13 + rand() * 0.48);
+      c.globalAlpha = 0.09 + rand() * 0.30;
+      c.drawImage(glow, x - width / 2, y - depth / 2, width, depth);
+      if (x < width / 2) c.drawImage(glow, x + WM.W - width / 2, y - depth / 2, width, depth);
+      if (x + width / 2 > WM.W) c.drawImage(glow, x - WM.W - width / 2, y - depth / 2, width, depth);
+    }
+    return image;
+  }
+
+  function drawTitleMist(c, image, t, y, speed, offset, opacity) {
+    var x = ((offset + t * speed) % WM.W + WM.W) % WM.W - WM.W;
+    var top = y - image.height / 2 + Math.sin(t * 0.24 + offset) * 3;
+    c.globalAlpha = opacity;
+    c.drawImage(image, x, top);
+    c.drawImage(image, x + WM.W, top);
+  }
+
+  function titleFlame(t, phase) {
+    return 0.68 + Math.sin(t * 2.1 + phase) * 0.19 + Math.sin(t * 3.7 + phase * 1.3) * 0.09;
+  }
+
+  function drawTitleLamp(c, x, y, radius, strength, flame) {
+    c.save();
+    c.globalCompositeOperation = 'screen';
+    c.globalAlpha = strength * flame;
+    c.drawImage(titleLayers.lamp, x - radius, y - radius, radius * 2, radius * 2);
+    c.globalAlpha = strength * flame * 0.85;
+    c.drawImage(titleLayers.flame, x - radius * 0.23, y - radius * 0.34, radius * 0.46, radius * 0.68);
+    c.restore();
+  }
+
+  // The water masks leave the painted shore and foreground reeds stationary.
+  function titleRipples(c, layer, t) {
+    var image = layer.image, ctx = layer.ctx, width = image.width, height = image.height;
+    var sx = titleArt.naturalWidth / WM.W, sy = titleArt.naturalHeight / WM.H;
+    ctx.clearRect(0, 0, width, height);
+    ctx.globalCompositeOperation = 'source-over';
+    for (var y = 0; y < height; y += 6) {
+      var h = Math.min(6, height - y);
+      var ripple = Math.sin(t * 1.2 + y * 0.19) * 1.15 + Math.sin(t * 0.62 - y * 0.095) * 0.85;
+      ctx.drawImage(titleArt, (layer.x + ripple) * sx, (layer.y + y) * sy, width * sx, h * sy, 0, y, width, h);
+    }
+    ctx.globalCompositeOperation = 'destination-in';
+    ctx.drawImage(layer.mask, 0, 0);
+    c.drawImage(image, layer.x, layer.y);
+  }
+
+  function drawTitleCloud(c, layer, t, phase) {
+    var image = layer.image, ctx = layer.ctx;
+    var sx = titleArt.naturalWidth / WM.W, sy = titleArt.naturalHeight / WM.H;
+    var x = layer.x + Math.sin(t * 0.15 + phase) * 28;
+    var y = layer.y + Math.sin(t * 0.10 + phase) * 3;
+    ctx.clearRect(0, 0, image.width, image.height);
+    ctx.globalCompositeOperation = 'source-over';
+    ctx.imageSmoothingEnabled = true;
+    ctx.drawImage(titleArt, x * sx, y * sy, image.width * sx, image.height * sy, 0, 0, image.width, image.height);
+    ctx.globalCompositeOperation = 'destination-in';
+    ctx.drawImage(layer.mask, 0, 0);
+    c.drawImage(image, layer.x, layer.y);
+  }
+
+  function drawTitleBoat(c, t) {
+    if (!titleBoat.naturalWidth) return;
+    var width = 236, height = width * titleBoat.naturalHeight / titleBoat.naturalWidth;
+    var x = 789 + Math.sin(t * 0.18) * 40, waterline = 571 + Math.sin(t * 1.12) * 2.4;
+    var tilt = Math.sin(t * 0.84) * 0.013, lanternX = -width * 0.33, lanternY = -height * 0.63;
+    var lampX = x + lanternX * Math.cos(tilt) - lanternY * Math.sin(tilt);
+    var flame = titleFlame(t, 0.7);
+
+    // The broken reflection follows the lantern, with extra spread toward the viewer.
+    c.globalAlpha = flame * 0.20;
+    c.drawImage(titleLayers.lamp, lampX - 21, waterline + 1, 42, 91);
+    c.fillStyle = '#f6bb72';
+    for (var i = 0; i < 16; i++) {
+      var wave = Math.sin(t * 1.8 + i * 1.7);
+      var spread = (6 + i * 1.45) * (0.75 + wave * 0.25);
+      var rippleX = lampX + Math.sin(t * 0.84 + i * 0.82) * (3 + i * 0.7);
+      c.globalAlpha = flame * (0.56 + wave * 0.17) * (1 - i * 0.051);
+      c.fillRect(rippleX - spread / 2, waterline + 4 + i * 4.4, spread, 0.9 + i * 0.035);
+    }
+
+    c.save();
+    c.globalAlpha = 1;
+    c.translate(x, waterline);
+    c.rotate(tilt);
+    c.drawImage(titleBoat, -width / 2, -height, width, height);
+    drawTitleLamp(c, lanternX, lanternY, 25, 0.54, flame);
+    c.restore();
+  }
+
+  var TITLE_LAMPS = [
+    [834, 271, 24, 0.48], [881, 267, 24, 0.48], // Gate lanterns
+    [806, 336, 17, 0.42], [761, 366, 18, 0.44], // Steps
+    [845, 216, 12, 0.27], [877, 211, 12, 0.25], [900, 208, 12, 0.24], [755, 275, 13, 0.22] // Windows
+  ];
+  var TITLE_STARS = [[458, 33, true], [849, 23, true]];
+  for (var i = 0; i < 62; i++) {
+    var starX = 31 + U.hash2(i, 4, 13) * 898;
+    // Leave room for the moon, the ridgeline, and the title itself.
+    var skyDepth = starX < 260 ? 176 : starX < 690 ? 62 : 29;
+    TITLE_STARS.push([starX, 28 + U.hash2(i, 9, 41) * skyDepth, i % 7 === 0]);
+  }
+
+  function drawTitleLayers(c, t) {
+    if (!titleLayers) {
+      titleLayers = {
+        lake: titleLayer(134, 510, 530, 120),
+        reflection: titleLayer(673, 576, 166, 72),
+        clouds: [titleLayer(35, 46, 370, 111), titleLayer(418, 43, 180, 53)],
+        shoreMist: titleMist('shore', 138),
+        lakeMist: titleMist('lake', 104),
+        lamp: titleGlow('255,153,62'),
+        flame: titleGlow('255,216,150')
+      };
+    }
+    titleLayers.clouds.forEach(function (cloud, i) { drawTitleCloud(c, cloud, t, i * 2.1); });
+    titleRipples(c, titleLayers.lake, t);
+    titleRipples(c, titleLayers.reflection, t);
+
+    c.save();
+    c.imageSmoothingEnabled = true;
+    TITLE_STARS.forEach(function (star, i) {
+      var x = star[0], y = star[1], bright = star[2];
+      var glimmer = Math.pow(0.5 + 0.5 * Math.sin(t * (0.65 + i % 5 * 0.17) + i * 2.8), 3);
+      if (bright) {
+        c.globalAlpha = glimmer * 0.45;
+        c.drawImage(titleLayers.lamp, x - 6, y - 6, 12, 12);
+        c.fillStyle = '#f3dfb6';
+        var reach = 1.7 + glimmer * 2.6;
+        c.fillRect(x - reach, y - 0.4, reach * 2, 0.8);
+        c.fillRect(x - 0.4, y - reach, 0.8, reach * 2);
+      }
+      var size = bright ? 1.65 : 1.05;
+      c.globalAlpha = 0.14 + glimmer * (bright ? 0.72 : 0.43);
+      c.fillStyle = bright ? '#fff0cb' : '#c2dae8';
+      c.fillRect(x - size / 2, y - size / 2, size, size);
+    });
+    c.globalAlpha = 1;
+    TITLE_LAMPS.forEach(function (lamp, i) {
+      drawTitleLamp(c, lamp[0], lamp[1], lamp[2], lamp[3], titleFlame(t, i * 2.1));
+    });
+    drawTitleMist(c, titleLayers.shoreMist, t, 481, 6, 100, 0.75);
+    drawTitleMist(c, titleLayers.lakeMist, t, 508, 11, 425, 0.64);
+    drawTitleBoat(c, t);
+    // Foreground mist passes over the hull and the lantern reflection.
+    drawTitleMist(c, titleLayers.shoreMist, t, 550, 17, 250, 0.53);
+    drawTitleMist(c, titleLayers.lakeMist, t, 580, 23, 540, 0.55);
+    c.restore();
+  }
+
+  function titleBackdrop(c) {
+    c.fillStyle = '#102638';
+    c.fillRect(0, 0, WM.W, WM.H);
+    if (titleArt.naturalWidth) {
+      c.imageSmoothingEnabled = true;
+      c.drawImage(titleArt, 0, 0, WM.W, WM.H);
+      c.imageSmoothingEnabled = false;
+      drawTitleLayers(c, T.reducedMotion ? 0 : WM.time);
+    }
+    var shade = c.createRadialGradient(TITLE_CENTER, 238, 54, TITLE_CENTER, 242, 470);
+    shade.addColorStop(0, 'rgba(3,11,18,0.67)');
+    shade.addColorStop(0.54, 'rgba(3,11,18,0.47)');
+    shade.addColorStop(1, 'rgba(3,11,18,0)');
+    c.fillStyle = shade;
+    c.fillRect(0, 0, WM.W, WM.H);
+    c.strokeStyle = 'rgba(220,194,145,0.33)';
+    c.lineWidth = 1;
+    c.strokeRect(20.5, 20.5, WM.W - 41, WM.H - 41);
+  }
+
+  function titleSeal(c) {
+    c.save();
+    c.translate(TITLE_CENTER + 211, 182);
+    c.rotate(-0.05);
+    c.fillStyle = '#932e22';
+    c.fillRect(-22, -22, 44, 44);
+    c.strokeStyle = '#e0b58d';
+    c.lineWidth = 1;
+    c.strokeRect(-18.5, -18.5, 37, 37);
+    G.font(15, '700', G.FONT_ZH);
+    c.textAlign = 'center';
+    c.textBaseline = 'middle';
+    c.fillStyle = '#fae4bc';
+    c.fillText('替', 8, -8); c.fillText('天', 8, 8);
+    c.fillText('行', -8, -8); c.fillText('道', -8, 8);
+    c.restore();
+  }
+
+  function titleAction(c, layout, row, label, selected) {
+    var x = layout.x, y = TITLE_ACTION_Y + row * layout.stride, mid = y + layout.height / 2;
+    var lacquer = c.createLinearGradient(0, y, 0, y + layout.height);
+    lacquer.addColorStop(0, selected ? '#9b4030' : 'rgba(18,39,48,0.94)');
+    lacquer.addColorStop(1, selected ? '#572019' : 'rgba(6,20,29,0.94)');
+    c.save();
+    c.shadowColor = 'rgba(3,9,16,0.75)';
+    c.shadowBlur = 10;
+    c.shadowOffsetY = 3;
+    c.fillStyle = lacquer;
+    G.roundRect(c, x, y, layout.width, layout.height, 8);
+    c.fill();
+    c.restore();
+    c.strokeStyle = selected ? '#e5bd7b' : 'rgba(228,197,145,0.5)';
+    c.lineWidth = selected ? 1.5 : 1;
+    G.roundRect(c, x + 0.5, y + 0.5, layout.width - 1, layout.height - 1, 8);
+    c.stroke();
+    c.strokeStyle = selected ? 'rgba(238,188,120,0.51)' : 'rgba(221,189,135,0.16)';
+    c.lineWidth = 1;
+    G.roundRect(c, x + 5, y + 5, layout.width - 10, layout.height - 10, 5);
+    c.stroke();
+    G.text(label, TITLE_CENTER, mid, {
+      size: layout.text, weight: '700', font: G.FONT_TITLE, align: 'center', baseline: 'middle', color: '#fff1d3'
+    });
+    if (selected) {
+      c.fillStyle = '#e8c68d';
+      [x + 29, x + layout.width - 29].forEach(function (edge) {
+        c.beginPath(); c.moveTo(edge, mid - 4); c.lineTo(edge + 4, mid);
+        c.lineTo(edge, mid + 4); c.lineTo(edge - 4, mid); c.closePath(); c.fill();
+      });
+    }
+  }
+  function startTitleAudio(event) {
+    if (WM.scene === T && (!event || event.type === 'DOMContentLoaded' || event.isTrusted)) WM.audio.unlock();
+  }
+
   T.enter = function () {
-    T.t = 0; T.mode = 'press'; T.list = null; T.menuT = 0;
+    if (!titleArt) {
+      titleArt = new Image(); titleArt.src = 'assets/backgrounds-web/title-liangshan-clean.webp';
+      titleBoat = new Image(); titleBoat.src = 'assets/backgrounds-web/title-liangshan-skiff.webp';
+      titleWordmark = new Image(); titleWordmark.src = 'assets/backgrounds-web/title-liangshan-calligraphy.webp';
+    }
+    G.canvas.addEventListener('click', titleClick);
+    T.reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    T.t = 0; T.mode = 'press'; T.list = null;
     WM.audio.play('theme');
+    // Restore the saved sound setting before attempting playback on the first load.
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', startTitleAudio, { once: true });
+    else startTitleAudio();
+    window.addEventListener('click', startTitleAudio, true);
+    window.addEventListener('keydown', startTitleAudio, true);
     WM.script.running = 0;
     UI.stack.length = 0;
     G.fade = 0;
+  };
+  T.exit = function () {
+    window.removeEventListener('click', startTitleAudio, true);
+    window.removeEventListener('keydown', startTitleAudio, true);
   };
   T.update = function (dt) {
     T.t += dt;
     if (WM.script.running) return;   // a chapter is being started (debug picker): the title takes no input
     if (T.mode === 'press') {
       if (I.pressed('ok')) {
-        I.clear(); WM.audio.unlock(); WM.audio.sfx('ok'); WM.audio.play('theme');
-        T.mode = 'menu'; T.menuT = T.t; T.t = Math.max(T.t, REVEAL_END);
-        var items = [{ label: 'New Game', v: 'new', help: 'Begin at the beginning: Marshal Hong climbs the Mountain of Dragons and Tigers' }];
+        I.clear(); WM.audio.sfx('ok');
+        T.mode = 'menu';
+        var items = [{ label: 'New Game', v: 'new', help: 'Begin with Marshal Hong at Mount Longhu.' }];
         if (S.anySave()) {
           var p = S.peek(latestSlot());
           items.unshift({ label: 'Continue', v: 'cont', help: p ? 'Chapter ' + p.chapter + (p.chapterTitle ? ' · ' + p.chapterTitle : '') + (p.stars ? ' · ' + p.stars + (p.stars === 1 ? ' Star' : ' Stars') : '') + ' · ' + U.fmtTime(p.time) : '' });
-          items.push({ label: 'Load', v: 'load', help: 'Choose among the written records' });
+          items.push({ label: 'Load', v: 'load', help: 'Choose a saved game.' });
         }
-        T.list = new UI.List(items, { x: 360, y: 470, w: 240, cancel: false });   // (the list keeps the cursor; the title draws it in its own hand)
+        T.list = new UI.List(items, { cancel: false });
       }
     } else if (T.mode === 'menu') {
       var r = T.list.handle(); if (!r) return;
@@ -229,70 +349,63 @@
       WM.fadeIn(0.6);
     });
   }
-  var REVEAL_END = 3.4;   // the title has finished writing itself by now
-  function ease(k) { k = U.clamp(k, 0, 1); return k * k * (3 - 2 * k); }
   T.draw = function () {
-    var c = G.ctx, t = T.t, i;
-    titleScene(t);
-    // 水滸傳, written one character at a time
-    var zh = ['水', '滸', '傳'], zx = [344, 480, 616];
-    for (i = 0; i < 3; i++) {
-      var k = ease((t - 0.5 - i * 0.42) / 0.7); if (k <= 0) continue;
-      c.save(); c.globalAlpha = k; c.translate(zx[i], 142 + (1 - k) * 14);
-      G.font(118, '700', G.FONT_ZH); c.textAlign = 'center'; c.textBaseline = 'middle';
-      c.shadowColor = 'rgba(4,6,18,0.9)'; c.shadowBlur = 18; c.shadowOffsetY = 4;
-      var tg = c.createLinearGradient(0, -60, 0, 60); tg.addColorStop(0, '#fff8e4'); tg.addColorStop(0.55, '#f1dfb4'); tg.addColorStop(1, '#c9a468');
-      c.fillStyle = tg; c.fillText(zh[i], 0, 0);
-      c.restore();
+    var c = G.ctx, layout = titleLayout();
+    c.save();
+    titleBackdrop(c);
+    c.save();
+    c.shadowColor = 'rgba(3,9,17,0.82)';
+    c.shadowBlur = 13;
+    c.shadowOffsetY = 4;
+    if (titleWordmark.naturalWidth) {
+      var width = 367, height = width * titleWordmark.naturalHeight / titleWordmark.naturalWidth;
+      c.imageSmoothingEnabled = true;
+      c.imageSmoothingQuality = 'high';
+      c.drawImage(titleWordmark, TITLE_CENTER - width / 2, 155 - height / 2, width, height);
+    } else {
+      G.font(111, '700', G.FONT_ZH);
+      c.textAlign = 'center';
+      c.textBaseline = 'top';
+      c.fillStyle = '#f2dbac';
+      c.fillText('水滸傳', TITLE_CENTER, 96);
     }
-    // the seal: 替天行道, "to carry out the Way on Heaven's behalf"
-    var ks = ease((t - 1.9) / 0.35);
-    if (ks > 0) {
-      c.save(); c.globalAlpha = ks; c.translate(704, 190); c.rotate(-0.05); c.scale(1 + (1 - ks) * 0.5, 1 + (1 - ks) * 0.5);
-      c.fillStyle = '#a8261a'; c.fillRect(-23, -23, 46, 46);
-      c.strokeStyle = 'rgba(255,232,200,0.85)'; c.lineWidth = 1.5; c.strokeRect(-19.5, -19.5, 39, 39);
-      G.font(16, '700', G.FONT_ZH); c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = '#ffeed6';
-      c.fillText('替', 9, -8); c.fillText('天', 9, 10); c.fillText('行', -9, -8); c.fillText('道', -9, 10);   // (read from the right, downwards)
-      c.restore();
-    }
-    var ke = ease((t - 2.2) / 0.8);
-    if (ke > 0) {
-      c.globalAlpha = ke;
-      lozengeRule(c, 480, 232, 190, 'rgba(226,196,140,0.85)');
-      spaced('OUTLAWS OF THE MARSH', 480, 250, { size: 44, weight: '600', font: G.FONT_TITLE, color: '#f6ead0' }, 7);
-      G.text('The One Hundred and Eight Stars of Destiny', 480, 306, { size: 23, weight: '500', italic: true, font: G.FONT_TITLE, align: 'center', color: '#d8c49a' });
-      c.globalAlpha = 1;
-    }
-    if (T.mode === 'press' && t > REVEAL_END - 0.6) {
-      c.globalAlpha = ease((t - REVEAL_END + 0.6) / 0.6) * (0.72 + 0.28 * Math.sin(t * 2.6));
-      spaced(WM.input.lastDevice === 'touch' ? 'TAP  A  TO BEGIN' : 'PRESS  Z  OR  ENTER', 480, 486, { size: 19, weight: '600', font: G.FONT_TITLE, color: '#f6ead0' }, 4);
-      c.globalAlpha = 1;
-    }
-    if (T.list && (T.mode === 'menu' || T.mode === 'busy')) {
-      var n = T.list.items.length, y0 = 452 - (n - 1) * 8;
-      for (i = 0; i < n; i++) {
-        var it = T.list.items[i], on = i === T.list.idx, y = y0 + i * 50;
-        c.globalAlpha = ease((t - T.menuT - i * 0.08) / 0.3);
-        if (on) {
-          var w = 96 + 8 * Math.sin(t * 3);
-          var bg = c.createLinearGradient(480 - w - 60, 0, 480 + w + 60, 0);
-          bg.addColorStop(0, 'rgba(168,38,26,0)'); bg.addColorStop(0.5, 'rgba(168,38,26,0.7)'); bg.addColorStop(1, 'rgba(168,38,26,0)');
-          c.fillStyle = bg; c.fillRect(480 - w - 60, y - 3, (w + 60) * 2, 40);
-          c.fillStyle = '#e6c88c';
-          [-1, 1].forEach(function (sd) { var lx = 480 + sd * (w + 22); c.beginPath(); c.moveTo(lx, y + 9); c.lineTo(lx + 6, y + 17); c.lineTo(lx, y + 25); c.lineTo(lx - 6, y + 17); c.closePath(); c.fill(); });
-        }
-        spaced(it.label.toUpperCase(), 480, y + 2, { size: on ? 28 : 25, weight: '600', font: G.FONT_TITLE, color: on ? '#fff6dc' : 'rgba(226,212,180,0.62)' }, on ? 4 : 3);
+    c.restore();
+    titleSeal(c);
+    lozengeRule(c, TITLE_CENTER, 246, 160, 'rgba(221,184,122,0.91)');
+    G.text('Outlaws of the Marsh', TITLE_CENTER, 270, {
+      size: 69, weight: '700', font: G.FONT_TITLE, align: 'center', color: '#fff4dd'
+    });
+    G.text('The One Hundred and Eight Stars of Destiny', TITLE_CENTER, 357, {
+      size: 25, weight: '500', italic: true, font: G.FONT_TITLE, align: 'center', color: '#eed6aa'
+    });
+    if (T.mode === 'press') {
+      titleAction(c, layout, 0, 'Begin', true);
+      var prompt = I.lastDevice === 'touch' || I.lastDevice === 'pad' ? 'A to confirm' : 'Z or Enter to begin';
+      G.text(prompt, TITLE_CENTER, TITLE_ACTION_Y + layout.height + 16, { size: 19, align: 'center', color: '#ede0c9' });
+    } else if (T.list) {
+      T.list.items.forEach(function (item, row) {
+        titleAction(c, layout, row, item.label, row === T.list.idx);
+      });
+      var current = T.list.items[T.list.idx];
+      if (current && current.help) {
+        var helpY = TITLE_ACTION_Y + layout.stride * T.list.items.length + 8;
+        G.wrap(current.help, 390, 17).forEach(function (line, row) {
+          G.text(line, TITLE_CENTER, helpY + row * 19, { size: 17, align: 'center', color: '#e9d9bc' });
+        });
       }
-      c.globalAlpha = 1;
-      var cur = T.list.items[T.list.idx];
-      if (cur && cur.help) G.text(cur.help, 480, y0 + n * 50 + 8, { size: 18, italic: true, font: G.FONT_TITLE, weight: '500', align: 'center', color: 'rgba(226,212,180,0.8)' });
     }
-    G.text(WM.input.lastDevice === 'touch' ? 'A: confirm   B: cancel   Menu: menu   hold Dash to run   L / R: turn pages' : 'Z / Enter: confirm   X / Esc: cancel & menu   Shift: dash   Arrows / WASD: move', 480, 692, { size: 14, align: 'center', color: 'rgba(240,230,200,0.42)' });
-    // the picture comes up out of the dark
-    if (t < 1.2) { c.globalAlpha = 1 - ease(t / 1.2); c.fillStyle = '#000'; c.fillRect(0, 0, WM.W, WM.H); c.globalAlpha = 1; }
+    if (!T.reducedMotion && T.t < 0.6 && T.mode === 'press') {
+      c.globalAlpha = 1 - T.t / 0.6;
+      c.fillStyle = '#07121b';
+      c.fillRect(0, 0, WM.W, WM.H);
+    }
+    c.restore();
   };
 
   // ---------- chapter card ----------
+  var chapterInk = new Image(), chapterSeal = new Image();
+  chapterInk.src = 'assets/backgrounds-web/chapter-woodcut.jpg';
+  chapterSeal.src = 'assets/backgrounds-web/chapter-zhongyi-seal.png';
   C.chapter = function (n) {
     var ch = WM.data.chapters[n];
     if (!ch) return Promise.resolve();
@@ -309,9 +422,7 @@
     });
   };
 
-  // The chapter card: a sheet of old paper on a dark ground, as a page of a printed novel opens a chapter — the
-  // chapter number set in spaced capitals, the couplet title in Chinese, a rule with a lozenge, the English couplet
-  // in an italic book face (one line of it above the other, as couplets are), and the publisher's seal.
+  // A hanging-paper chapter leaf, framed like a restrained Song woodblock page.
   var grain = null;
   function paperGrain() {
     if (grain) return grain;
@@ -343,62 +454,92 @@
     c.fillRect(x + 6 * sx, y + 6 * sy, 12 * sx, 2 * sy); c.fillRect(x + 6 * sx, y + 6 * sy, 2 * sx, 12 * sy);
     c.fillRect(x + 12 * sx, y + 12 * sy, 4 * sx, 4 * sy);
   }
+  function verticalCouplet(text, x, top) {
+    var chars = Array.from(text), step = 31;
+    for (var i = 0; i < chars.length; i++) G.text(chars[i], x, top + i * step, {
+      size: 27, weight: '700', font: G.FONT_ZH, align: 'center', color: '#29251e', shadow: false
+    });
+  }
   function drawChapterCard(n, ch, t) {
     var c = G.ctx, W = WM.W, H = WM.H, cx = W / 2;
-    // the ground: near black, warmer at the centre
     var bg = c.createRadialGradient(cx, H / 2, 60, cx, H / 2, W * 0.75);
-    bg.addColorStop(0, '#2a1f16'); bg.addColorStop(1, '#070504');
+    bg.addColorStop(0, '#202526'); bg.addColorStop(1, '#080b0d');
     c.fillStyle = bg; c.fillRect(0, 0, W, H);
     var a = U.clamp(t / 0.9, 0, 1), rise = (1 - a) * (1 - a) * 18;
     c.save(); c.globalAlpha = a; c.translate(0, rise);
-    var pw = 640, ph = 500, px = cx - pw / 2, py = (H - ph) / 2;
-    // the sheet, with a soft shadow under it
-    c.save(); c.shadowColor = 'rgba(0,0,0,0.6)'; c.shadowBlur = 40; c.shadowOffsetY = 12;
-    c.fillStyle = '#e9dcbc'; c.fillRect(px, py, pw, ph); c.restore();
-    var gr = c.createLinearGradient(0, py, 0, py + ph); gr.addColorStop(0, '#f3e9d0'); gr.addColorStop(0.55, '#eadcb8'); gr.addColorStop(1, '#dccaa0');
+    var pw = 700, ph = 510, px = cx - pw / 2, py = (H - ph) / 2;
+    // The paper hangs between two dark lacquered rollers.
+    c.save(); c.shadowColor = 'rgba(0,0,0,0.65)'; c.shadowBlur = 28; c.shadowOffsetY = 14;
+    c.fillStyle = '#d9c7a3'; c.fillRect(px, py, pw, ph); c.restore();
+    var gr = c.createLinearGradient(0, py, 0, py + ph); gr.addColorStop(0, '#f2e9d4'); gr.addColorStop(0.55, '#e9dec4'); gr.addColorStop(1, '#d8c8a8');
     c.fillStyle = gr; c.fillRect(px, py, pw, ph);
+    if (chapterInk.complete && chapterInk.naturalWidth) {
+      var sw = chapterInk.naturalHeight * pw / ph;
+      c.save(); c.globalAlpha = 0.20; c.globalCompositeOperation = 'multiply';
+      c.drawImage(chapterInk, (chapterInk.naturalWidth - sw) / 2, 0, sw, chapterInk.naturalHeight, px, py, pw, ph);
+      c.restore();
+    }
     c.fillStyle = c.createPattern(paperGrain(), 'repeat'); c.fillRect(px, py, pw, ph);
-    var vg = c.createRadialGradient(cx, py + ph / 2, ph * 0.35, cx, py + ph / 2, pw * 0.72);   // the edges browned with age
-    vg.addColorStop(0, 'rgba(120,80,30,0)'); vg.addColorStop(1, 'rgba(120,80,30,0.28)');
+    var vg = c.createRadialGradient(cx, py + ph / 2, ph * 0.3, cx, py + ph / 2, pw * 0.75);
+    vg.addColorStop(0, 'rgba(89,63,39,0)'); vg.addColorStop(1, 'rgba(89,63,39,0.24)');
     c.fillStyle = vg; c.fillRect(px, py, pw, ph);
-    // the printed border: a heavy rule and a hairline inside it, with fret corners
-    var ink = '#6e2a18', m = 22;
-    c.strokeStyle = ink; c.lineWidth = 3; c.strokeRect(px + m, py + m, pw - 2 * m, ph - 2 * m);
-    c.lineWidth = 1; c.strokeRect(px + m + 7, py + m + 7, pw - 2 * m - 14, ph - 2 * m - 14);
-    var k = m + 13;
-    corner(c, px + k, py + k, 1, 1, ink); corner(c, px + pw - k, py + k, -1, 1, ink);
-    corner(c, px + k, py + ph - k, 1, -1, ink); corner(c, px + pw - k, py + ph - k, -1, -1, ink);
-    // the chapter number
+    c.fillStyle = '#3c2119'; c.fillRect(px - 12, py - 10, pw + 24, 13); c.fillRect(px - 12, py + ph - 3, pw + 24, 15);
+    c.fillStyle = '#9b734a'; c.fillRect(px - 12, py - 10, pw + 24, 2); c.fillRect(px - 12, py + ph + 10, pw + 24, 2);
+    c.fillStyle = '#a78355'; [-12, pw + 4].forEach(function (side) {
+      c.fillRect(px + side, py - 14, 8, 21); c.fillRect(px + side, py + ph - 7, 8, 23);
+    });
+    // Ink frame and two narrow vertical couplet panels.
+    var ink = '#574132';
+    c.strokeStyle = ink; c.lineWidth = 1.5; c.strokeRect(px + 25, py + 28, pw - 50, ph - 56);
+    c.strokeStyle = 'rgba(87,65,50,0.42)'; c.lineWidth = 1;
+    c.strokeRect(px + 31, py + 34, pw - 62, ph - 68);
+    c.beginPath(); c.moveTo(px + 127, py + 105); c.lineTo(px + 127, py + ph - 91);
+    c.moveTo(px + pw - 127, py + 105); c.lineTo(px + pw - 127, py + ph - 91); c.stroke();
     var label = ch.label || (n === 0 ? 'Prologue' : 'Chapter ' + roman(n));
-    spaced(label.toUpperCase(), cx, py + 62, { size: 22, weight: '600', font: G.FONT_TITLE, color: '#8a2a1a', shadow: false }, 6);
-    // the Chinese couplet
     if (ch.zh) {
       var halves = ch.zh.split(/\s+/);
-      spaced(halves.join('　'), cx, py + 104, { size: 30, weight: '700', font: G.FONT_ZH, color: '#2e1c10', shadow: false }, 3);
+      verticalCouplet(halves[0], px + pw - 79, py + 130);
+      if (halves[1]) verticalCouplet(halves[1], px + 79, py + 130);
+    } else {
+      verticalCouplet('水滸傳', px + pw - 79, py + 130);
+      verticalCouplet('忠義', px + 79, py + 130);
     }
-    lozengeRule(c, cx, py + 164, 150, '#8a2a1a');
-    // the English couplet, a line of it to each half
-    var y = py + 196;
-    (ch.title || []).forEach(function (ln, i) {
-      if (i) { c.fillStyle = 'rgba(138,42,26,0.55)'; c.fillRect(cx - 3, y + 6, 6, 6); y += 30; }   // a small dot between the halves
+    var titleSize = ch.short.length > 20 ? 32 : 39;
+    G.font(titleSize, '700', G.FONT_TITLE);
+    var shortLines = wrapWith(ch.short, pw - 300), storyLines = (ch.title || []).map(function (ln) {
       var txt = ln.replace(/[;,.]\s*$/, '');
-      G.font(31, '500', G.FONT_TITLE, true);
-      var wl = wrapWith(txt, pw - 150);
-      wl.forEach(function (l2) { G.text(l2, cx, y, { size: 31, weight: '500', italic: true, font: G.FONT_TITLE, align: 'center', color: '#2a1a0e', shadow: false }); y += 38; });
+      G.font(25, '500', G.FONT_TITLE);
+      return wrapWith(txt, pw - 302);
     });
-    if (ch.chapters) spaced('AFTER THE NOVEL · CHAPTERS ' + ch.chapters.replace(/[–-]/, ' – '), cx, py + ph - 74, { size: 13, weight: '600', font: G.FONT_TITLE, color: '#7a5a3a', shadow: false }, 2.5);
-    // the seal, stamped a little askew, its red uneven where the ink took
-    c.save(); c.translate(px + pw - 86, py + ph - 108); c.rotate(-0.06);
-    c.fillStyle = 'rgba(168,36,24,0.88)'; c.fillRect(-26, -26, 52, 52);
-    c.fillStyle = 'rgba(243,233,208,0.9)'; c.fillRect(-21, -21, 42, 1); c.fillRect(-21, 20, 42, 1); c.fillRect(-21, -21, 1, 42); c.fillRect(20, -21, 1, 42);
-    G.text('忠', 0, -19, { size: 18, weight: '700', font: G.FONT_ZH, align: 'center', color: '#f6e6c4', shadow: false });
-    G.text('義', 0, 0, { size: 18, weight: '700', font: G.FONT_ZH, align: 'center', color: '#f6e6c4', shadow: false });
-    c.globalCompositeOperation = 'destination-out'; c.globalAlpha = 0.25;
-    for (var i = 0; i < 40; i++) c.fillRect(-26 + U.hash2(n, i, 7) * 50, -26 + U.hash2(i, n, 8) * 50, 2, 1);
+    var lineCount = storyLines.reduce(function (sum, lines) { return sum + lines.length; }, 0);
+    var blockHeight = 34 + 20 + shortLines.length * 38 + 10 + 24 + lineCount * 29 + Math.max(0, storyLines.length - 1) * 18;
+    var blockTop = py + 75 + (346 - blockHeight) / 2;
+    c.fillStyle = '#8f3025'; c.fillRect(cx - 82, blockTop, 164, 34);
+    spaced(label.toUpperCase(), cx, blockTop + 7, { size: 16, weight: '700', font: G.FONT_TITLE, color: '#f6e9cd', shadow: false }, 3.5);
+    var shortY = blockTop + 54;
+    shortLines.forEach(function (line, i) {
+      G.text(line, cx, shortY + i * 38, { size: titleSize, weight: '700', font: G.FONT_TITLE, align: 'center', color: '#30251b', shadow: false });
+    });
+    var ruleY = shortY + shortLines.length * 38 + 10;
+    lozengeRule(c, cx, ruleY, 117, '#9a3a2d');
+    var y = ruleY + 24;
+    storyLines.forEach(function (lines, i) {
+      if (i) { c.fillStyle = '#a34332'; c.fillRect(cx - 2, y + 3, 4, 4); y += 18; }
+      lines.forEach(function (line) {
+        G.text(line, cx, y, { size: 25, weight: '500', font: G.FONT_TITLE, align: 'center', color: '#3b3025', shadow: false });
+        y += 29;
+      });
+    });
+    c.strokeStyle = 'rgba(87,65,50,0.5)'; c.lineWidth = 1;
+    c.beginPath(); c.moveTo(cx - 115, py + ph - 73); c.lineTo(cx + 115, py + ph - 73); c.stroke();
+    if (ch.chapters) spaced('AFTER THE NOVEL · CHAPTERS ' + ch.chapters.replace(/[–-]/, ' – '), cx, py + ph - 56, { size: 12, weight: '700', font: G.FONT_TITLE, color: '#715741', shadow: false }, 1.5);
+    if (chapterSeal.complete && chapterSeal.naturalWidth) {
+      c.save(); c.translate(px + pw - 105, py + ph - 118); c.rotate(-0.055);
+      c.drawImage(chapterSeal, 0, 0, 64, 64);
+      c.restore();
+    }
     c.restore();
-    c.restore();
-    // a hint to go on, once the card has settled
-    if (t > 1.2) { c.globalAlpha = 0.35 + 0.25 * Math.sin(t * 3); G.text('▼', cx, py + ph + 26 - rise, { size: 14, align: 'center', color: '#c8a870', shadow: false }); c.globalAlpha = 1; }
+    if (t > 1.2) { c.globalAlpha = 0.35 + 0.25 * Math.sin(t * 3); G.text('▼', cx, py + ph + 30 - rise, { size: 14, align: 'center', color: '#c8a870', shadow: false }); c.globalAlpha = 1; }
   }
   function wrapWith(text, maxW) {   // wrap in the font already set
     var words = text.split(' '), out = [], cur = '';

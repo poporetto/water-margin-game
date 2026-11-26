@@ -75,7 +75,11 @@
     keepFlankingLanterns: true,   // the avenue's lanterns stand in pairs, facing each other across it
    
     name: 'The Eastern Capital', theme: 'spring', music: 'town_kaifeng', rows: g.rows(), battleBg: 'town', spawn: [29, 40],
-    buildingArt: [{ x: 44, y: 27, w: 9, h: 4, sheet: 'xiangguoCityHall', ground: '=' }],
+    buildingArt: [
+      { x: 24, y: 3, w: 12, h: 5, roofOverhang: 1, sheet: 'kaifengImperialPalace', ground: '=' },
+      { x: 27, y: 7.5, w: 6, h: 3.5, sheet: 'kaifengXuandeGate', ground: '=' },
+      { x: 44, y: 27, w: 9, h: 4, sheet: 'xiangguoCityHall', ground: '=' }
+    ],
     exits: [WM.toWorld('kaifeng', 28, 44, 4, 2)]   // out of the south gate, onto the road below the Eastern Capital on the world map
   });
   WM.data.kaifengDoors = { gao: gaoDoor, fan: fanDoor, li: liDoor, shop: shopDoor, smith: smithDoor, inn: innDoor, tal: talDoor, luqian: luDoor, yue: yueDoor, xiangguo: xgDoor, wang: wangDoor, lin: linDoor, xu: xuDoor };

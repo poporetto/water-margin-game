@@ -197,6 +197,12 @@
       if (g.get(x, y) !== 'w') continue;
       for (var oy = -1; oy <= 1; oy++) for (var ox = -1; ox <= 1; ox++) { var q = g.get(x + ox, y + oy); if (q && q !== 'w' && q !== '~') { g.set(x, y, '~'); oy = 2; break; } }
     }
+    // Widen the shallows in patches so the edge of the shelf doesn't trace the coast at a fixed distance.
+    var shelves = [];
+    for (y = 0; y < H; y++) for (x = 0; x < W; x++) {
+      if (g.get(x, y) !== 'w' || vnoise(x, y, 7, 36) < 0.54) continue;
+      if (g.get(x - 1, y) === '~' || g.get(x + 1, y) === '~' || g.get(x, y - 1) === '~' || g.get(x, y + 1) === '~') shelves.push([x, y]);
+    }
     // rivers
     var P = function (pts) { return pts.map(function (q) { return proj(q[0], q[1]); }); };
     polyline(g, P(RIVERS.yellow), '~', 2, 0.8);
@@ -415,6 +421,10 @@
         if (comp.length < 16) comp.forEach(function (c) { g.set(c[0], c[1], g.get(c[0], c[1]) === 'B' ? ':' : '.'); });   // (a bridge left over such water is just road)
       }
     })();
+    // Apply coastal depth after routing so the roads and bridges keep their original paths.
+    shelves.forEach(function (point) {
+      if (g.get(point[0], point[1]) === 'w') g.set(point[0], point[1], '~');
+    });
     return g.rows();
   }
 

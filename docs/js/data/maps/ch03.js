@@ -87,8 +87,8 @@
   f.rect(0, 11, 10, 3, ':');
   f.frame(14, 4, 18, 16, 'F');
   f.set(14, 12, ':'); f.hline(10, 14, 12, ':');
-  // haystacks (drawn as thatch blocks) and the old hut
-  [[17, 6], [22, 6], [27, 6], [17, 14], [22, 14]].forEach(function (q) { f.rect(q[0], q[1], 3, 3, 'z'); });
+  // snow-capped hay ricks and the old hut
+  [[17, 6], [22, 6], [27, 6], [17, 14], [22, 14]].forEach(function (q) { f.rect(q[0], q[1], 2, 2, 'g'); });
   var hut = f.house(26, 13, 5, 4, { roof: 'z', door: 2 });
   // the Mountain God's temple, half a li east of the depot... here, in the trees to the north-west
   var temple = f.house(4, 3, 6, 4, { roof: 'v', wall: 'R', door: 3 });

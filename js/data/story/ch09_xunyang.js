@@ -260,8 +260,11 @@
       // a ferryman's boat at the foot of the landing, and the torches coming down the lane behind
       escortsIn(s, 'e1', 'e2', [19, 20], [21, 20]);
       // a long sampan lying off the end of the jetty, out on the open water
-      s.spawn('zhangheng', 'zhangheng', 21, 24, 'up'); s.boat('zhangheng', 5);
+      s.spawn('zhangheng', 'zhangheng', 8, 28, 'right'); s.boat('zhangheng', 5);
       s.face('player', 'down');
+      // he sculls in slowly out of the dark, along the water and up to the end of the jetty
+      await s.moveTo('zhangheng', 21, 28, { speed: 34 });
+      s.face('zhangheng', 'up'); await s.moveTo('zhangheng', 21, 24, { speed: 26 });
       await s.say('zhangheng', 'Need a boat? Hop in, quick — I see torches behind you!');
       // down the jetty at a run, and over the side into the boat, one seat each
       s.walkTo('e1', 19, 23, { run: true }); s.walkTo('e2', 22, 23, { run: true }); await s.walkTo('player', 20, 23, { run: true });
@@ -390,7 +393,7 @@
       await s.narrate('On land Li Kui pinned the fish-broker under his fists — until the white-skinned man twisted free.');
       // into a boat at the water's edge, and out of reach
       await s.walkTo('zhangshun', 33, 35, { run: true });
-      s.jump('zhangshun', 4); await s.moveTo('zhangshun', 33, 36); s.boat('zhangshun', 3);   // a fisherman's sampan, room for three s.face('zhangshun', 'left');
+      s.jump('zhangshun', 4); await s.moveTo('zhangshun', 33, 36); s.boat('zhangshun', 3); s.face('zhangshun', 'left');
       await s.say('zhangshun:smile', 'Come on, black ox! Your fish is out here. Come and fetch it — if you dare!');
       await s.emote('likui', 'anger', 0.8);
       await s.say('likui:angry', 'You think I\'m scared of a little water?!');
@@ -692,8 +695,9 @@
       await s.say('zhangshun', 'Brother Song Jiang! We heard in Jieyang that they meant to behead you today — we came as fast as the current would carry us!');
       // one by one over the side onto the jetty boards, and up the jetty onto the bank (never a step on the water)
       var land = { zs: [13, 13], zh: [10, 13], ll: [13, 12], lj: [17, 13], tw: [10, 12], tm: [18, 13], mh: [17, 12], mc: [18, 12], xy: [19, 13] };
-      for (var bi = 0; bi < boats.length; bi++) {
-        var bk = boats[bi][0], jx = dock[bk] < 13 ? 13 : 16;
+      var disembark = ['zh', 'll', 'zs', 'tw', 'tm', 'lj', 'mc', 'xy', 'mh'];
+      for (var bi = 0; bi < disembark.length; bi++) {
+        var bk = disembark[bi], jx = dock[bk] < 13 ? 13 : 16;
         s.boat(bk, false); s.jump(bk, 5); s.place(bk, jx, 15, 'up');
         s.walkTo(bk, jx, 13).then((function (k) { return function () { return s.walkTo(k, land[k][0], land[k][1]); }; })(bk));
         await s.wait(0.35);

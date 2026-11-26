@@ -77,14 +77,15 @@
   walk(function (x, yy) { w.set(x, yy, ':'); w.set(x + 1, yy, ':'); });
   w.scatter('P', 0.2, 71, '.'); L.clearAround(w, ':', 'Pm', '.');
   // half-way pavilion
-  w.rect(8, 29, 4, 3, '.'); w.house(8, 29, 3, 3, { roof: 'v', wall: 'R', door: false, wallRows: 1 }); w.set(9, 31, '.'); w.rect(9, 32, 3, 1, '.'); w.set(11, 31, 'j');   // (no tree in front of the wine peddler, a wine jar beside his pavilion)
+  w.rect(8, 28, 4, 4, '.'); w.stamp(8, 28, ['vvv', 'vvv', 'R=R', 'R=R']);
+  w.rect(9, 32, 3, 1, '.'); w.set(11, 31, 'j');
   // monastery terrace
   w.rect(3, 2, 30, 20, '.');
   w.frame(3, 2, 30, 20, '▥');
   // the mountain gate: a gate hall in the wall, the two guardian kings standing in its wings, facing out
   w.rect(16, 21, 4, 1, 'G'); w.set(15, 22, 'U'); w.set(20, 22, 'U');   // the lions stand in front, so the gate hall meets the wall on both sides
   w.rect(16, 15, 4, 6, '=');
-  w.set(14, 20, 'L'); w.set(21, 20, 'L');
+  w.set(12, 19, 'L'); w.set(23, 19, 'L');   // flank the gate clear of the raised courtyard coping
   var mainHall = w.house(11, 3, 14, 7, { roof: 'Z', wall: 'R', door: 7 });
   w.rect(17, 10, 2, 5, '=');
   var medHall = w.house(5, 11, 9, 5, { roof: 'v', wall: 'W', door: 4, windows: [1, 7] });
@@ -95,7 +96,10 @@
   w.set(31, 8, 'p');
   WM.defMap('wutai', {
     name: 'Mount Wutai — Manjusri Monastery', theme: 'autumn', music: 'palace', rows: w.rows(), spawn: [17, 40], battleBg: 'temple',
-    buildingArt: [{ x: 11, y: mainHall.y - 4, w: 14, h: 5, roofOverhang: 1, sheet: 'wutaiHall' }],
+    buildingArt: [
+      { x: 11, y: mainHall.y - 4, w: 14, h: 5, roofOverhang: 1, sheet: 'wutaiHall' },
+      { x: 8, y: 28, w: 3, h: 4, sortAtBase: true, sheet: 'wutaiRestPavilion' }
+    ],
     exits: [{ x: 16, y: 41, w: 3, h: 1, to: 'wutai_town', tx: 16, ty: 1, dir: 'down' }]
   });
   // town north gap leads up the mountain

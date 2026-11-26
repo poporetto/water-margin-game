@@ -10,6 +10,7 @@
     if (y < 7) z.set(x, y, y < 3 ? 'w' : '~');
     else if (y === 7) z.set(x, y, U.hash2(x, y, 3) > 0.4 ? 'r' : '~');
   }
+  z.hline(1, 5, 2, '~'); z.hline(9, 12, 2, '~'); z.hline(17, 22, 2, '~'); z.hline(26, 29, 2, '~');
   z.scatter('r', 0.4, 151, '~', [0, 3, 30, 5]);
   z.rect(13, 3, 2, 5, 'B'); z.set(15, 4, '<'); z.set(16, 4, '['); z.set(17, 4, '>'); z.set(18, 4, '>'); z.set(11, 6, 'o');   // the landing: Liangshan's sampan tied up at the end of the pier, a fisherman's skiff by the reeds
   var tav = z.house(4, 10, 10, 5, { roof: 'z', door: 5, windows: [1, 3, 7] }); z.set(15, 10, 'J');
@@ -76,6 +77,9 @@
   // a workshop is built once its keeper joins; after the Grand Assembly the building stands even if the keeper is gone
   function open(slot) { var sl = SLOTS[slot]; return sl.always || (WM.castle && WM.castle.has(sl.keeper)) || (S.has('grand_assembly') && S.isRecruited(sl.keeper)); }
 
+  var hallSite = { x: 15, y: 6, w: 20, h: 6 };
+  var hallArt = { '^': 'liangshanLodge', v: 'liangshanFortifiedHall', Z: 'liangshanLoyaltyHall' };
+
   function build() {
     var lv = level();
     var g = L.grid(W, H, 'w');
@@ -91,6 +95,8 @@
     // shore & jetty
     g.rect(17, 40, 16, 2, 's');
     for (xx = 16; xx <= 33; xx++) { if (g.get(xx, 42) !== 'B') g.set(xx, 42, '~'); if (g.get(xx, 39) === '~' || g.get(xx, 39) === 'r') g.set(xx, 39, '.'); }   // a clean line of shallows along the beach, and grass behind it
+    for (xx = 18; xx <= 22; xx++) if (g.get(xx, 44) === 'w') g.set(xx, 44, '~');
+    for (xx = 28; xx <= 32; xx++) if (g.get(xx, 44) === 'w') g.set(xx, 44, '~');
     g.rect(23, 42, 4, 5, 'B'); g.set(21, 44, 'o'); g.set(20, 42, 'o');
     g.set(27, 45, '<'); g.set(28, 45, '['); g.set(29, 45, '>'); g.set(30, 45, '>');   // the ferry sampan that plies to Zhu Gui's pier, tied up at the jetty
     // main path
@@ -119,7 +125,8 @@
     Object.keys(doors).forEach(function (k) { var d = doors[k]; g.set(d.x, d.y + 1, ':'); });
     // the great hall
     var hallRoof = lv >= 3 ? 'Z' : lv >= 2 ? 'v' : '^';
-    var hall = g.house(15, 6, 20, 6, { roof: hallRoof, wall: lv >= 2 ? 'R' : 'W', door: 10, windows: lv >= 2 ? [] : [3, 16] });
+    var hall = g.house(hallSite.x, hallSite.y, hallSite.w, hallSite.h,
+      { roof: hallRoof, wall: lv >= 2 ? 'R' : 'W', door: 10, windows: lv >= 2 ? [] : [3, 16] });
     doors.hall = hall; g.set(hall.x - 1, hall.y, 'D'); g.set(hall.x - 1, hall.y + 1, ':');   // (a double door, two tiles wide, in line with the two-tile road up to it)
     g.set(23, 12, 'L'); g.set(26, 12, 'L');
     if (S.has('loyaltyhall')) { g.set(20, 13, 'Y'); g.set(29, 13, 'Y'); }   // "Act on Heaven's behalf"
@@ -142,6 +149,10 @@
 
   WM.defMap('liangshan', {
     name: 'Liangshan', theme: 'marsh', rows: build, spawn: [24, 40], entry: [24, 40], battleBg: 'marsh',
+    buildingArt: Object.keys(hallArt).map(function (roof) {
+      return Object.assign({}, hallSite, { sheet: hallArt[roof], roofOverhang: 1,
+        when: function (map) { return map.get(hallSite.x, hallSite.y) === roof; } });
+    }),
     cacheKey: function () { return (S.has('stage:digpit') ? 'pit|' : '') + (S.has('stage:tablet') ? 'tab|' : '') + level() + '|' + Object.keys(SLOTS).filter(open).join(',') + '|' + S.has('loyaltyhall') + S.has('grand_assembly') + (WM.castle && WM.castle.has('huangfuduan')) + (WM.castle && WM.castle.has('lingzhen')); },
     music: function (S2) { return S2.has('lsWangLun') ? 'tense' : S2.has('castle') ? 'stronghold' : 'castle'; },   // once it is the brothers' own, the bustling stronghold tune
     get exits() {

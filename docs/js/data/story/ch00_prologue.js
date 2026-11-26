@@ -88,9 +88,9 @@
     'XXXXXXXXXXXXXXX',
     'XXXXXXXXXXXXXXX',
     'XNNNNNNNNNNNNNX',
-    'XNNNNNQQQNNNNNX',
+    'XNhNNNQQQNNhNNX',
     'XNNNNNNNNNNNNNX',
-    'XNNNNNNNNNNNNNX',
+    'XNCNNNNNNNNCNNX',
     'XNNNNNNNNNNNNNX',
     'XNNNNNNNNNNNNNX',
     'XNNNNNNNNNNNNNX',
@@ -107,25 +107,41 @@
   function vapor(s, dur) {
     var t0 = WM.time;
     var F = WM.field;
+    var pixel = 6;
     var rays = [];
     for (var i = 0; i < 108; i++) rays.push({ a: Math.random() * Math.PI * 2, v: 60 + Math.random() * 140, d: Math.random() * 0.8, gold: true });
     F.draw.hook = function () {
       var t = WM.time - t0, c = WM.gfx.ctx;
       var px = (7 * 16 + 8 - F.cam.x) * 3, py = (3 * 16 + 8 - F.cam.y) * 3;
       c.save();
-      // black vapour column
-      for (var k = 0; k < 40; k++) {
-        var yy = py - ((t * 260 + k * 37) % 700), xx = px + Math.sin(k * 1.7 + t * 3) * (20 + (py - yy) * 0.12);
-        c.fillStyle = 'rgba(10,6,16,' + Math.max(0, 0.6 - (py - yy) / 1400) + ')';
-        c.beginPath(); c.arc(xx, yy, 30 + (py - yy) * 0.05, 0, 7); c.fill();
+      // Smoke billows are stepped pixel clusters, with no antialiased circles.
+      for (var k = 0; k < 34; k++) {
+        var yy = py - ((t * 244 + k * 25) % 700);
+        var xx = px + Math.sin(k * 1.7 + t * 2.5) * (15 + (py - yy) * 0.07);
+        var qx = Math.round(xx / pixel) * pixel, qy = Math.round(yy / pixel) * pixel;
+        var radius = 4 + Math.floor((py - yy) / 180) + k % 3;
+        var fade = Math.max(0, 0.4 - (py - yy) / 2000);
+        c.fillStyle = 'rgba(51,42,65,' + fade * 1.2 + ')';
+        for (var row = -radius; row <= radius; row++) {
+          var inset = Math.floor(Math.abs(row) * 0.58), span = radius - inset;
+          var drift = Math.round(Math.sin(k * 2.3 + row * 1.8) * 1.5);
+          c.fillRect(qx + (drift - span) * pixel, qy + row * pixel, (span * 2 + 1) * pixel, pixel);
+        }
+        c.fillStyle = 'rgba(105,87,119,' + fade * 0.4 + ')';
+        c.fillRect(qx - radius * pixel, qy - pixel, pixel * 2, pixel);
       }
-      // a hundred and eight golden rays scattering to every quarter
+      // The hundred and eight escaping stars break into square gold motes.
       if (t > 1.5) rays.forEach(function (r) {
         var tt = t - 1.5 - r.d; if (tt < 0) return;
         var dist = tt * r.v * 3;
         var rx = px + Math.cos(r.a) * dist, ry = py - 200 + Math.sin(r.a) * dist * 0.6 - tt * 80;
-        c.strokeStyle = 'rgba(255,220,120,' + Math.max(0, 1 - tt / 3) + ')'; c.lineWidth = 3;
-        c.beginPath(); c.moveTo(rx, ry); c.lineTo(rx - Math.cos(r.a) * 24, ry - Math.sin(r.a) * 14 + 8); c.stroke();
+        var alpha = Math.max(0, 1 - tt / 3);
+        c.fillStyle = 'rgba(236,198,105,' + alpha + ')';
+        c.fillRect(Math.round(rx / pixel) * pixel, Math.round(ry / pixel) * pixel, pixel * (r.v > 105 ? 2 : 1), pixel);
+        if (r.v > 130) {
+          c.fillStyle = 'rgba(255,224,151,' + alpha * 0.7 + ')';
+          c.fillRect(Math.round(rx / pixel) * pixel, Math.round(ry / pixel) * pixel, pixel, pixel);
+        }
       });
       c.restore();
     };
@@ -279,7 +295,7 @@
       'The old monks say that on still nights you can hear something breathing under the floor. ...I always thought they were joking.'
     ] },
     { id: 'tablet', x: 6, y: 3, w: 3, trigger: 'check', cond: beforeOpening, run: async function (s) {
-      await s.say(null, 'In the middle of the empty hall stands a stone tablet five or six feet high, set on a stone turtle half buried in the earth. The front is covered in ancient seal characters no one can read.');
+      await s.say(null, 'In the middle of the long sealed hall stands a stone tablet five or six feet high, set on a stone turtle half buried in the earth. Dusty scripture racks and locked ritual chests line the walls. The front is covered in ancient seal characters no one can read.');
       await s.say('hongxin', 'Bring torches round the back. Is there writing there too?');
       await s.say(null, 'On the back, four large characters are cut deep into the stone: 遇洪而開 — "Opened when Hong arrives."');
       await s.say('hongxin:smile', 'Ha! Ha ha ha! Do you see? Hundreds of years ago it was written that I, Hong, would open this hall! It was fated! The demons are surely beneath this stone. Dig it up!');

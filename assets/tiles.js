@@ -12,6 +12,8 @@
 //                                           a piece chosen by which neighbours are the same kind (shorelines, roads,
 //                                           fences): add N=1, E=2, S=4, W=8 for each matching neighbour; any number
 //                                           left out falls back to 'ground' (if given) or to the code
+//                                           repeat picks variants in a square world-aligned period;
+//                                           underlay draws a ground tile beneath transparent edges
 //   { tall: { at: [c, r], w: 16, h: 38 } }  a tall object (tree, banner, statue), bottom-aligned on its tile and
 //                                           centred across it; 'at' may be a list of variants; dx/dy nudge it
 //   { tall: { run: [[c, r], [c, r], [c, r]], h: 43 } }
@@ -34,15 +36,23 @@
 // In the browser console, WM.tiles.reloadArt() reloads this list's sheets and WM.tiles.artStatus() says what loaded.
 WM.TILE_ART = {
   size: 32,
-  sheets: { tiles: 'assets/tiles/32/ground.png', trees: 'assets/tiles/32/trees.png', water: 'assets/tiles/32/water.png', deepWater: 'assets/tiles/32/deep-water.png', buildingRoofs: 'assets/tiles/32/building-roofs.png', buildingWalls: 'assets/tiles/32/building-walls.png', buildingGate: 'assets/tiles/32/building-gate.png' },
+  sheets: { tiles: 'assets/tiles/32/ground.png', trees: 'assets/tiles/32/trees.png', water: 'assets/tiles/32/water.png', deepWater: 'assets/tiles/32/deep-water.png', buildingRoofs: 'assets/tiles/32/building-roofs.png', buildingWalls: 'assets/tiles/32/building-walls.png', songFrontGates: 'assets/tiles/32/song-temple-gates-v2.png', cityFrontGates: 'assets/tiles/32/song-city-gates-v2.png' },
   tiles: {}
 };
 WM.TILE_ART.sheets.subduedDemonsHall = 'assets/tiles/32/subdued-demons-hall-v2.png';
 WM.TILE_ART.sheets.woodenFence = 'assets/tiles/32/wooden-fence.png';
 WM.TILE_ART.sheets.shangqingHall = 'assets/tiles/32/shangqing-hall.png';
 WM.TILE_ART.sheets.templeWall = 'assets/tiles/32/temple-wall.png';
+WM.TILE_ART.sheets.wutaiCourtWall = 'assets/tiles/32/wutai-tall-court-wall.png';
 Object.assign(WM.TILE_ART.sheets, {
   wutaiHall: 'assets/tiles/32/buddhist/wutai.png',
+  wutaiRestPavilion: 'assets/tiles/32/buddhist/wutai-rest-pavilion-v2.png',
+  liangshanLodge: 'assets/tiles/32/liangshan-lodge.png',
+  liangshanFortifiedHall: 'assets/tiles/32/liangshan-fortified-hall.png',
+  liangshanLoyaltyHall: 'assets/tiles/32/liangshan-loyalty-hall.png',
+  liangshanTerraceGate: 'assets/tiles/32/liangshan-terrace-gate.png',
+  kaifengImperialPalace: 'assets/tiles/32/kaifeng-imperial-palace.png',
+  kaifengXuandeGate: 'assets/tiles/32/kaifeng-xuande-gate.png',
   waguanHall: 'assets/tiles/32/buddhist/waguan.png',
   xiangguoHall: 'assets/tiles/32/buddhist/xiangguo.png',
   xiangguoCityHall: 'assets/tiles/32/buddhist/xiangguo-city.png',
@@ -53,8 +63,12 @@ Object.assign(WM.TILE_ART.sheets, {
   liuhePagoda: 'assets/tiles/32/buddhist/liuhe-pagoda.png'
 });
 WM.TILE_ART.tiles['▥'] = { sheet: 'templeWall', building: 'boundary' };
+WM.TILE_ART.tiles['▥@wutai'] = { sheet: 'wutaiCourtWall', building: 'courtyard' };
+WM.TILE_ART.tiles.G = { sheet: 'songFrontGates', building: 'gate' };
+WM.TILE_ART.tiles['G@liangshan'] = { sheet: 'liangshanTerraceGate', building: 'gate', gateSize: [64, 64] };
 WM.TILE_ART.sheets.cityWalls = 'assets/tiles/32/song-city-walls-v3.png';
-WM.TILE_ART.sheets.sideGateRoof = 'assets/tiles/32/song-side-gate-roof.png';
+WM.TILE_ART.sheets.sideGateRoof = 'assets/tiles/32/song-city-side-gates-v2.png';
+WM.TILE_ART.sheets.redHouseFacade = 'assets/tiles/32/red-house-facade.png';
 WM.TILE_ART.tiles['#'] = { sheet: 'cityWalls', building: 'city-wall' };
 (function () {
   var masks = [], cells = {}, roads = {};
@@ -80,6 +94,7 @@ WM.TILE_ART.tiles['#'] = { sheet: 'cityWalls', building: 'city-wall' };
   // Other seasons and the silk world map retain their own art direction.
   ['spring', 'summer'].forEach(function (theme) { Object.keys(entries).forEach(function (ch) { WM.TILE_ART.tiles[ch + '@' + theme] = entries[ch]; }); });
 })();
+
 (function () {
   var entries = {
     '^': { sheet: 'buildingRoofs', building: 'roof', style: 0 },
@@ -90,7 +105,7 @@ WM.TILE_ART.tiles['#'] = { sheet: 'cityWalls', building: 'city-wall' };
     R: { sheet: 'buildingWalls', building: 'red' }, '▤': { sheet: 'buildingWalls', building: 'stone' },
     D: { sheet: 'buildingWalls', building: 'door' }, d: { sheet: 'buildingWalls', building: 'door' },
     F: { sheet: 'woodenFence', building: 'boundary' }, p: { sheet: 'buildingWalls', building: 'well' },
-    '=': { sheet: 'buildingWalls', building: 'paving' }, G: { sheet: 'buildingGate', building: 'gate' }
+    '=': { sheet: 'buildingWalls', building: 'paving' }
   };
   // Snow keeps its procedural treatment; the silk world map and interior exits are separate styles.
   ['spring', 'summer', 'autumn', 'dusk', 'marsh', 'south', 'north'].forEach(function (theme) {
@@ -99,16 +114,27 @@ WM.TILE_ART.tiles['#'] = { sheet: 'cityWalls', building: 'city-wall' };
 })();
 (function () {
   WM.TILE_ART.sheets.objects = 'assets/tiles/32/objects.png';
+  WM.TILE_ART.sheets.militaryBanner = 'assets/tiles/32/objects/military-banner-hanging.png';
+  WM.TILE_ART.sheets.townNoticeboard = 'assets/tiles/32/objects/town-noticeboard-v2.png';
+  WM.TILE_ART.sheets.streetLantern = 'assets/tiles/32/objects/street-lantern-triple.png';
+  WM.TILE_ART.sheets.indoorLantern = 'assets/tiles/32/objects/indoor-paper-lantern-v2.png';
+  WM.TILE_ART.sheets.templePillar = 'assets/tiles/32/objects/temple-pillar.png';
+  WM.TILE_ART.tiles['L@outdoors'] = { sheet: 'streetLantern', base: 'grass', object: { at: [0, 0], w: 22, h: 39 } };
+  WM.TILE_ART.tiles['L@indoors'] = { sheet: 'indoorLantern', base: 'floor', indoors: true, object: { at: [0, 0], w: 16, h: 34 } };
   function cell(i) { return [(i % 8) * 4, Math.floor(i / 8) * 5]; }
   function object(i,w,h,base,extra) { return {sheet:'objects',base:base||'grass',object:Object.assign({at:cell(i),w:w||16,h:h||16},extra||{})}; }
   var entries = {
     H:object(1,24,38), l:object(3,48,60), b:object(4,32,64,'grass',{footprint:[2,1]}), e:object(5), m:object(6,16,16,'grass',{variants:[cell(6),cell(7)]}),
     u:object(8,32,32,'grass',{variants:[cell(8),cell(9),cell(10)]}), L:object(11,16,28),
-    Y:object(12,32,41), J:object(14,24,38), I:object(15,24,28), Q:object(16,24,31),
+    Y:{sheet:'militaryBanner',base:'grass',object:{at:[0,0],w:24,h:41}},
+    J:object(14,24,38),
+    I:{sheet:'townNoticeboard',base:'grass',object:{at:[0,0],w:24,h:32}},
+    Q:object(16,24,31),
     g:object(17,32,20), V:object(18,48,40), o:object(19,32,20,'water'), '[':object(20,64,28,'water'), U:object(21,16,22,'floor'),
     t:object(22,32,28,'floor',{variants:[cell(22),cell(23)]}), c:object(24,32,28,'floor'),
     k:object(25,32,32,'floor',{bed:true}), h:object(26,32,28,'floor',{variants:[cell(26),cell(27)]}),
-    j:object(28,16,16,'floor'), A:object(29,32,28,'floor'), '4':object(30,16,16,'floor'), i:object(31,16,39,'floor'),
+    j:object(28,16,16,'floor'), A:object(29,32,28,'floor'), '4':object(30,16,16,'floor'),
+    i:{sheet:'templePillar',base:'floor',object:{at:[0,0],w:16,h:31}},
     '1':object(32,48,43,'floor',{run:true}), '2':object(33,48,23,'floor',{run:true}), '3':object(34,16,16,'floor'),
     '5':object(35,48,42,'floor',{run:true}), '6':object(36,24,48,'floor'), '7':object(37,24,48,'floor'),
     '8':object(38,48,23,'floor',{run:true}), E:object(39,48,34,'floor',{run:true}),
@@ -194,15 +220,22 @@ WM.TILE_ART.tiles['#'] = { sheet: 'cityWalls', building: 'city-wall' };
  ['marsh','south','dusk','autumn','snow','world'].forEach(function(theme,row){
   var ground='regional_'+theme;cfg.sheets[ground]='assets/tiles/32/regional-'+theme+'.png';
   if(row<3){cfg.tiles['.@'+theme]={sheet:ground,ground:[[0,0],[1,0],[2,0],[3,0]]};cfg.tiles[',@'+theme]={sheet:ground,ground:[[4,0],[5,0]]};cfg.tiles['f@'+theme]={sheet:ground,ground:[[6,0],[7,0]]};}
-  if(theme!=='world'){var roads=cells(8);roads[255]=[[7,6],[0,7],[1,7]];cfg.tiles[':@'+theme]={sheet:ground,auto:{same:roadSame,diagonal:true,cells:roads}};}
-  ['~','w'].forEach(function(ch,d){var key='water_'+theme+'_'+d;cfg.sheets[key]='assets/tiles/32/water-'+theme+(d?'-deep':'')+'.png';cfg.tiles[ch+'@'+theme]={sheet:key,fps:3,sync:true,auto:{same:'~wrBo[<>',diagonal:true,cells:cells(0),frames:theme==='world'?[[0,0],[0,6]]:[[0,0],[0,6],[0,12]]}};});
+  if(theme!=='world'&&theme!=='south'){var roads=cells(8);roads[255]=[[7,6],[0,7],[1,7]];cfg.tiles[':@'+theme]={sheet:ground,auto:{same:roadSame,diagonal:true,cells:roads}};}
+  ['~','w'].forEach(function(ch,d){var key='water_'+theme+'_'+d;cfg.sheets[key]='assets/tiles/32/water-'+theme+(d?'-deep':'')+'.png';cfg.tiles[ch+'@'+theme]={sheet:key,fps:3,sync:true,auto:{same:'~wrBo[<>',diagonal:true,borderless:true,cells:cells(0),frames:theme==='world'?[[0,0],[0,6]]:[[0,0],[0,6],[0,12]]}};});
  });
  cfg.sheets.regionalTrees='assets/tiles/32/regional-trees.png';
+ cfg.sheets.southRoad='assets/tiles/32/road-south.png';
+ var southRoadCells={};
+ for(var mask=0;mask<256;mask++){
+  var first=masks.indexOf(canon(mask))*9;
+  southRoadCells[mask]=Array.from({length:9},function(_,phase){
+   var i=first+phase;return [i%16,Math.floor(i/16)];
+  });
+ }
+ cfg.tiles[':@south']={sheet:'southRoad',auto:{same:roadSame,diagonal:true,cells:southRoadCells,repeat:3,underlay:'.'}};
  ['marsh','south','dusk'].forEach(function(theme,row){['T','P'].forEach(function(ch,i){cfg.tiles[ch+'@'+theme]={base:'grass',sheet:'regionalTrees',object:{at:[i*2,row*3],variants:[[i*2,row*3],[i*2+1,row*3]],w:16,h:i?38:28}};});});
  cfg.tiles['y@autumn']={sheet:'regional_autumn',ground:[[2,7],[3,7]]};cfg.tiles['=@snow']={sheet:'regional_snow',ground:[[2,7],[3,7]]};
  cfg.sheets.part2='assets/tiles/32/part2-objects.png';cfg.sheets.part2Extra='assets/tiles/32/part2-extra.png';
- cfg.sheets.snowGate='assets/tiles/32/gate-snow.png';cfg.sheets.autumnGate='assets/tiles/32/gate-autumn.png';
- cfg.tiles['G@snow']={sheet:'snowGate',building:'gate'};cfg.tiles['G@autumn']={sheet:'autumnGate',building:'gate'};
  cfg.tiles['L@snow']={sheet:'part2',base:'grass',object:{at:[8,6],w:16,h:28}};
  cfg.tiles['r@snow']={sheet:'part2Extra',base:'water',object:{at:[2,2],variants:[[2,2],[4,2]],w:16,h:16}};
  cfg.tiles['o@snow']={sheet:'part2Extra',base:'water',object:{at:[0,2],w:32,h:20,footprint:[2,1]}};
@@ -221,12 +254,19 @@ WM.TILE_ART.tiles['#'] = { sheet: 'cityWalls', building: 'city-wall' };
 (function(){
  var cfg=WM.TILE_ART;
  cfg.sheets.longCounter='assets/tiles/32/counter-refined.png';
- cfg.sheets.buddhistStatues='assets/tiles/32/statues-wood-refined.png';
+ cfg.sheets.buddhistStatues='assets/tiles/32/objects/buddha-triad.png';
+ cfg.sheets.buddhaSolo='assets/tiles/32/objects/buddha-solo.png';
+ cfg.sheets.fahuaBuddhas='assets/tiles/32/objects/fahua-buddhas.png';
  cfg.sheets.taoistStatues='assets/tiles/32/taoist-wood-refined.png';
+ cfg.tiles['5@longhu_in']={sheet:'taoistStatues',base:'floor',object:{at:[0,0],w:72,h:68,footprint:[5,1],offsetX:8}};
  cfg.sheets.refinedPaving='assets/tiles/32/paving-refined.png';
- cfg.sheets.largeCenser='assets/tiles/32/censer-refined.png';
+ cfg.sheets.largeCenser='assets/tiles/32/censer-refined-v2.png';
+ var buddhaSolo={sheet:'buddhaSolo',base:'floor',object:{at:[0,0],w:16,h:26}};
+ cfg.tiles['1@jingyang_shrine']=buddhaSolo;
+ cfg.tiles['9']=buddhaSolo;
+ cfg.tiles['9@zengtou_in']={sheet:'fahuaBuddhas',base:'floor',object:{at:[0,0],w:48,h:31,run:true}};
  ['spring','summer','autumn','dusk','marsh','south','north','snow'].forEach(function(theme){
-  cfg.tiles['1@'+theme]={sheet:'buddhistStatues',base:'floor',object:{at:[0,0],w:72,h:68,footprint:[5,1]}};
+  cfg.tiles['1@'+theme]={sheet:'buddhistStatues',base:'floor',object:{at:[0,0],w:56,h:48,footprint:[5,1]}};
   cfg.tiles['5@'+theme]={sheet:'taoistStatues',base:'floor',object:{at:[0,0],w:72,h:68,footprint:[5,1]}};
   cfg.tiles['3@'+theme]={sheet:'largeCenser',base:'floor',object:{at:[0,0],w:32,h:32,footprint:[2,2]}};
   ['6','7'].forEach(function(ch){var old=cfg.tiles[ch+'@'+theme];if(old)cfg.tiles[ch+'@'+theme]=Object.assign({},old,{object:Object.assign({},old.object,{pedestal:true})});});
@@ -236,12 +276,19 @@ WM.TILE_ART.tiles['#'] = { sheet: 'cityWalls', building: 'city-wall' };
 
 WM.TILE_ART.sheets.sealedTablet='assets/tiles/32/sealed-tablet-refined.png';
 WM.TILE_ART.tiles['Q@demonhall']={sheet:'sealedTablet',base:'floor',object:{at:[0,0],w:32,h:48,run:true}};
+WM.TILE_ART.sheets.sealedScrollRack='assets/tiles/32/objects/shelves-scrolls.png';
+WM.TILE_ART.sheets.sealedRitualChests='assets/tiles/32/objects/ritual-chests.png';
+WM.TILE_ART.tiles['h@demonhall']={sheet:'sealedScrollRack',base:'floor',object:{at:[0,0],w:32,h:28,footprint:[2,1]}};
+WM.TILE_ART.tiles['C@demonhall']={sheet:'sealedRitualChests',base:'floor',object:{at:[0,0],w:32,h:16,footprint:[2,1]}};
 
-// Complete empty boat silhouettes; winter rowboat retains its snow covering.
-(function(){var cfg=WM.TILE_ART;cfg.sheets.completeRowboat='assets/tiles/32/rowboat-complete-refined.png';cfg.sheets.emptySampan='assets/tiles/32/sampan-empty-refined.png';
- ['spring','summer','autumn','dusk','marsh','south','north'].forEach(function(theme){
-  cfg.tiles['o@'+theme]={sheet:'completeRowboat',base:'water',object:{at:[0,0],w:32,h:20,footprint:[2,1]}};
-  cfg.tiles['[@'+theme]={sheet:'emptySampan',base:'water',object:{at:[0,0],w:64,h:28}};
+// The same side-on hulls are used in the water scenes and at the landing.
+(function(){var cfg=WM.TILE_ART;
+ cfg.sheets.sideSkiff='assets/tiles/32/boat-skiff-side.png';
+ cfg.sheets.sideFerry='assets/tiles/32/boat-ferry-side.png';
+ cfg.sheets.sideSampan='assets/tiles/32/boat-sampan-side.png';
+ ['spring','summer','autumn','dusk','marsh','south','north','snow'].forEach(function(theme){
+  cfg.tiles['o@'+theme]={sheet:'sideSkiff',base:'water',object:{at:[0,0],w:32,h:12,footprint:[2,1]}};
+  cfg.tiles['[@'+theme]={sheet:'sideSampan',base:'water',object:{at:[0,0],w:64,h:28}};
  });
 })();
 
@@ -254,9 +301,137 @@ WM.TILE_ART.sheets.governorChair='assets/tiles/32/governor-chair-refined.png';
 ['spring','summer','autumn','snow','dusk','marsh','south','north'].forEach(function(theme){WM.TILE_ART.tiles['0@'+theme]={sheet:'governorChair',base:'floor',object:{at:[0,0],w:32,h:32,run:true,singleSeat:true}};});
 
 WM.TILE_ART.sheets.uprootedWillow='assets/tiles/32/willow-uprooted-refined.png';
+// painted water of every season: no brown rim or white foam line round it
+Object.keys(WM.TILE_ART.tiles).forEach(function (k) { var t = WM.TILE_ART.tiles[k]; if ((k[0] === '~' || k[0] === 'w') && k[1] === '@' && t.auto) t.auto.borderless = true; });
+// Keep each region's water palette and let deep water blend in at its shallower edges.
+(function () {
+  var cfg = WM.TILE_ART;
+  ['spring', 'summer', 'marsh', 'south', 'dusk', 'autumn', 'snow', 'world'].forEach(function (theme) {
+    var palette = theme === 'summer' ? 'spring' : theme;
+    var deepId = 'w@' + theme, deep = cfg.tiles[deepId], depthKey = 'depthWater_' + palette;
+    cfg.sheets[depthKey] = 'assets/tiles/32/water-depth-' + palette + '.png';
+    cfg.tiles[deepId] = Object.assign({}, deep, { sheet: depthKey, auto: Object.assign({}, deep.auto, { same: 'w', borderless: false }) });
+
+    var shoreId = '~@' + theme, shore = cfg.tiles[shoreId], shoreKey = 'shoreWater_' + palette;
+    cfg.sheets[shoreKey] = 'assets/tiles/32/water-shore-' + palette + '.png';
+    cfg.tiles[shoreId] = Object.assign({}, shore, { sheet: shoreKey,
+      auto: Object.assign({}, shore.auto, { borderless: false, underlay: '.', sandyBank: theme !== 'world' }) });
+    if (theme === 'world') {
+      [deepId, shoreId].forEach(function (id) {
+        var auto = cfg.tiles[id].auto, cells = {};
+        Object.keys(auto.cells).forEach(function (mask) {
+          var cell = auto.cells[mask];
+          cells[mask] = [0, 8, 16, 24].map(function (page) { return [cell[0] + page, cell[1]]; });
+        });
+        auto.cells = cells;
+        auto.repeat = 2;
+      });
+    }
+  });
+})();
 // the cesspit of the Xiangguo vegetable garden: the river's banks and ripples, recoloured to sludge (tools/build-cesspit-tiles.js)
 (function () {
   var w = WM.TILE_ART.tiles['~'] || WM.TILE_ART.tiles['~@spring']; if (!w || !w.auto) return;
   WM.TILE_ART.sheets.cesspit = 'assets/tiles/32/cesspit.png';
   WM.TILE_ART.tiles.C = { sheet: 'cesspit', fps: 2, sync: true, auto: { same: 'C', diagonal: true, cells: w.auto.cells, frames: w.auto.frames } };
+})();
+
+// Ground textures repeat in world coordinates. Separate masks soften only the
+// edge where a loose surface meets another material.
+(function () {
+  var cfg = WM.TILE_ART, tiles = cfg.tiles;
+  var meadow = '.,fTPbHlemg';
+  var grass = '.fTPbHlemg';
+  var looseGround = meadow + 's!$';
+  cfg.sheets.courtyardFlowers = 'assets/tiles/32/courtyard-flowers.png';
+  cfg.sheets.terrainTexture = 'assets/tiles/32/terrain-textures.png';
+  cfg.sheets.terrainJoins = 'assets/tiles/32/terrain-joins.png';
+  cfg.terrainMasks = tiles['~@spring'].auto.cells;
+
+  function block(col, row, width, height) {
+    return Array.from({length: width * height}, function (_, i) {
+      return [col + i % width, row + Math.floor(i / width)];
+    });
+  }
+  function patch(col, row, transition) {
+    return { sheet: 'terrainTexture', ground: block(col * 3, row * 3, 3, 3), period: [3, 3], transition: transition };
+  }
+
+  var palette = { spring: 0, summer: 0, autumn: 1, snow: 2, dusk: 3, marsh: 4, south: 5, north: 6, world: 7 };
+  Object.keys(palette).forEach(function (theme) {
+    var col = palette[theme];
+    tiles['.@' + theme] = patch(col, 0);
+    tiles[',@' + theme] = theme === 'world' ? tiles['.@world'] : patch(col, 1, { against: grass, style: 0 });
+    if (theme === 'world') tiles['f@world'] = tiles['.@world'];
+    else {
+      delete tiles['f@' + theme];
+      tiles['s@' + theme] = patch(0, 3, { against: meadow, style: 0 });
+      if (theme !== 'snow') {
+        tiles['=@' + theme] = { sheet: 'refinedPaving', ground: block(0, 0, 2, 2), period: [2, 2] };   // (a clean paved edge: no ragged join letting the neighbouring ground bleed in)
+      }
+      var cliff = theme === 'snow' ? 4 : theme === 'autumn' ? 2 : 0;
+      tiles['M@' + theme] = { sheet: 'cliffFaces', ground: block(0, cliff, 4, 2), period: [4, 2],
+        transition: { against: looseGround + ':=', bases: 's:!$', style: 2 } };
+      ['y', '%'].forEach(function (ch) {
+        var field = tiles[ch + '@' + theme] || tiles[ch] || tiles['y@spring'];
+        tiles[ch + '@' + theme] = Object.assign({}, field,
+          { transition: { against: looseGround, bases: 's', style: 1 } });
+      });
+      tiles['!@' + theme] = tiles['$@' + theme] = patch(1, 3, { against: meadow + 's', bases: 's', style: 0 });
+    }
+    tiles[':@' + theme] = patch(col, 2,
+      { against: looseGround, bases: 's!$', style: 0 });
+  });
+  tiles['s@armycamp'] = patch(4, 3, { against: meadow, style: 0 });
+  cfg.sheets.campShore = 'assets/tiles/32/water-shore-armycamp.png';
+  tiles['~@armycamp'] = Object.assign({}, tiles['~@autumn'], { sheet: 'campShore' });
+  tiles.n = patch(2, 3);
+  tiles.N = patch(3, 3);
+})();
+
+// Native-pixel artwork completing the third tile-art brief.
+(function () {
+  var cfg = WM.TILE_ART, a = cfg.tiles, s = cfg.sheets, dir = 'assets/tiles/32/part3/';
+  function sheet(key, file) { s[key] = dir + file + '.png'; }
+  function prop(key, file, base, w, h, extra) {
+    sheet(key, file);
+    return { sheet: key, base: base, object: Object.assign({ at: [0, 0], w: w, h: h }, extra || {}) };
+  }
+  sheet('winterCityWalls', 'city-walls-snow');
+  sheet('winterCityGates', 'city-gates-snow');
+  sheet('sideGateRoofSnow', 'side-gates-snow');
+  sheet('sideGateFloor', 'side-gate-floor');
+  sheet('sideGateShut', 'side-gate-shut');
+  sheet('winterFence', 'wattle-fence-snow');
+  a['#@snow'] = { sheet: 'winterCityWalls', building: 'city-wall', snow: true };
+  a['G@snow'] = { sheet: 'winterCityGates', building: 'gate' };
+  a['F@snow'] = { sheet: 'winterFence', building: 'boundary' };
+  a['V@snow'] = prop('winterTent', 'tent-snow', 'grass', 48, 40, { footprint: [3, 2] });
+  a['Y@snow'] = prop('winterBanner', 'banner-snow', 'grass', 32, 41);
+  a['I@snow'] = prop('winterNotice', 'notice-snow', 'grass', 24, 32);
+  a['p@snow'] = prop('winterWell', 'well-snow', 'grass', 16, 16);
+  a['g@snow'] = prop('winterGrave', 'grave-snow', 'grass', 32, 20, { footprint: [2, 1] });
+  a['J@snow'] = prop('winterWineFlag', 'wine-flag-snow', 'grass', 24, 38);
+  a['u@snow'] = prop('winterStall', 'stall-snow', 'grass', 32, 32, { footprint: [2, 2] });
+  a['Q@snow'] = prop('winterStele', 'stele-snow', 'grass', 24, 31);
+  a['g@fodder'] = prop('winterHay', 'hay-rick-snow', 'grass', 32, 28, { footprint: [2, 2] });
+  sheet('summerHay', 'hay-rick');
+  a['_@yishui'] = prop('summerCave', 'cave-mouth', 'grass', 32, 24, { footprint: [2, 1] });
+  a['_@qingxi'] = a['_@yishui'];
+  sheet('winterCave', 'cave-mouth-snow');
+  sheet('caveWall', 'cave-wall'); sheet('caveEarth', 'cave-earth');
+  a['_@gaowell'] = { sheet: 'caveWall', ground: [0, 0] };
+  a['N@gaowell'] = { sheet: 'caveEarth', ground: [0, 0] };
+  a['k@wutai_in'] = prop('monkPlatform', 'monk-platform', 'floor', 48, 24, { footprint: [3, 2], platform: true });
+  a['Q@dongxi'] = prop('eastCreekPagoda', 'stone-pagoda', 'grass', 16, 32);
+  sheet('eastCreekPagodaSnow', 'stone-pagoda-snow');
+  sheet('templePagoda', 'temple-pagoda'); sheet('templePagodaSnow', 'temple-pagoda-snow');
+  sheet('liuhePagodaSnow', 'liuhe-pagoda-snow');
+  sheet('wrestlingPlatform', 'wrestling-platform');
+  a['&'] = prop('ancestralShrine', 'ancestral-shrine', 'floor', 32, 28, { footprint: [2, 1] });
+  a['¡'] = prop('roadsideShrine', 'roadside-shrine', 'grass', 16, 24);
+  a['¤'] = prop('plainChair', 'plain-chair', 'floor', 16, 16);
+  sheet('waterGrating', 'water-grating');
+  sheet('capsizedSampan', 'capsized-sampan');
+  sheet('openCellDoor', 'open-cell-door');
 })();

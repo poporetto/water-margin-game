@@ -6,9 +6,9 @@
   g.border('#', 1, [{ side: 's', from: 19, to: 22 }]);
   g.rect(19, 31, 4, 1, 'G');
   // streets
-  g.rect(19, 1, 4, 30, '=');
-  g.rect(1, 10, 40, 2, '=');
-  g.rect(1, 24, 40, 2, ':');
+  g.rect(19, 10, 4, 21, '=');   // (the high street runs up from the gate and ends at the cross street; no gate on the north wall)
+  g.rect(6, 10, 27, 2, '=');   // (the cross street runs between the tea house and Pan's tavern lanes)
+  g.rect(6, 24, 29, 2, ':');
   // a canal with the Zhuangyuan Bridge
   g.rect(1, 15, 40, 2, '~');
   g.rect(19, 15, 4, 2, 'B'); g.rect(31, 15, 2, 2, 'B');
@@ -19,6 +19,7 @@
   var pan = g.house(25, 2, 11, 6, { roof: 'v', door: 5, windows: [1, 3, 7, 9], windowsUpper: [2, 8] });
   g.set(24, 5, 'L'); g.set(36, 5, 'L');
   g.stamp(37, 2, ['T.', 'fT', 'T.']);
+  g.stamp(19, 2, ['T..f', '.f.T', 'T...']);   // a little grove where the high street stops short of the north wall
   [tea, garrison, pan].forEach(function (d) { g.vline(d.x, d.y + 1, 9, ':'); });
   // market square
   g.rect(23, 12, 7, 2, '=');
@@ -32,7 +33,7 @@
   [inn, butcher].forEach(function (d) { g.vline(d.x, d.y + 1, 23, ':'); });
   g.stamp(3, 26, ['T..f..T...TT.', '..f......f...', 'T....T.....T.']);
   g.stamp(26, 26, ['f..T..f..T..T', '...........f.', 'T..f..T......']);
-  for (var y = 2; y < 30; y += 5) { if (y >= 10 && y <= 17) continue; g.set(18, y, 'L'); g.set(23, y, 'L'); }
+  for (var y = 22; y < 30; y += 5) { if (y >= 10 && y <= 17) continue; g.set(18, y, 'L'); g.set(23, y, 'L'); }
   g.set(17, 29, 'I');
   WM.defMap('weizhou', {
     name: 'Weizhou', keepFlankingLanterns: true, theme: 'autumn', music: 'market', rows: g.rows(), battleBg: 'town', spawn: [20, 29],
