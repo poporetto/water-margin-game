@@ -40,6 +40,14 @@ WM.ASSETS.portraitGroups = {
   chapter17: ["ligu","jiashi","zhangwang","liqiaonu","wangfather","lujunyi","likui","luzhishen","wusong","linchong","guansheng","songjiang","jiaoting","shantinggui","wuyong","qinming","hantao","huarong","husanniang","sunerniang","gudasao","lingzhen","suochao","xuanzan","haosiwen","leiheng","fanrui","shiqian","xiezhen","xiebao","andaoquan","wangdingliu","yanqing","caifu","caiqing","weidingguo","baoxu","zhugui","guard","gongsunsheng","lijun","constable","dongchao","xueba","shixiu","chaogai","zhangshun","chaijin","yuehe","zouyuan","zourun","duanjingzhu"],
   chapter18: ["shiqian","liruilan","chengprefect","zengnong","lujunyi","shiwengong","xuning","dongping","songjiang","wuyong","gongsunsheng","fanrui","yanqing","huarong","lufang","guosheng","zhutong","leiheng","xiezhen","xiebao","zengtu","linchong","ruanxiaoer","ruanxiaowu","ruanxiaoqi","zhangshun","zhangheng","zhangqing","guansheng","yubaosi","gongwang","dingdesun","huangfuduan","zhugui","likui","shijin","husanniang","gudasao","luzhishen","wusong"]
 };
+WM.ASSETS.portraitGroups.lateStory = ["qiongying","caijing","hanbolong","tongguan","chenzongshan","renyuan","ouyang","wuyanguang","liaosoldier","tianhu","qiaodaoqing","fangla","fangmao","shibao"];
+WM.ASSETS.portraitGroups.additionalTownPortraits = ["daoist","talismaster","officer"];
+WM.ASSETS.portraitGroups.expeditions = ["exp_falsechief","exp_taxofficer","exp_pirate","exp_steward","exp_murongaide","exp_slaver","exp_convoy","exp_rockagent","exp_divine","exp_suding","exp_wanghuan","exp_hancunbao","exp_liaocaptain","exp_shanshiqi","exp_liumin"];
+WM.ASSETS.portraitGroups.expeditions.forEach(function (id) {
+  var spriteId = 'npc:' + id;
+  WM.ASSETS.sprites.push(spriteId);
+  WM.ASSETS.spriteScales[spriteId] = 8;
+});
 Object.keys(WM.ASSETS.portraitGroups).reduce(function (ids, group) {
   return ids.concat(WM.ASSETS.portraitGroups[group]);
 }, []).forEach(function (id) {

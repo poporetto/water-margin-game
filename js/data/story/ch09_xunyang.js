@@ -226,7 +226,7 @@
       await s.move('om9', 'D1');
       await s.say('songjiang', 'Venerable sir, we are travellers caught by the dark, with nowhere to sleep. Could you spare us a corner for the night?');
       await s.say('oldman', 'A convict and two escorts, out on the road at this hour? Poor fellows. Come in, come in — there\'s a room by the gate, and rice in the pot.');
-      await s.narrate('At last, in the dark, they found a big manor and begged a night\'s lodging from a kind old man.');
+      await s.narrate('So they ate the old man\'s rice and lay down by the gate to sleep — never asking whose manor it was.');
       await s.move('om9', 'U1'); s.hide('om9');
       s.walkTo('ez9', 36, 8); s.walkTo('el9', 36, 8); await s.walkTo('player', 36, 7);
       s.hide('player'); WM.data.clear(s, ['om9', 'ez9', 'el9']);   // (inside, in the little room by the gate)
@@ -244,7 +244,7 @@
       s.spawn('ez9b', ESCORTS[0], 40, 7, 'right'); s.spawn('el9b', ESCORTS[1], 39, 7, 'right');
       await s.fadeIn(0.6);
       s.sfx('door'); await s.wait(0.3);
-      s.move('el9b', 'R3', { run: true }); await s.wait(0.25); s.move('ez9b', 'R2', { run: true }); await s.wait(0.25); await s.move('player', 'R1', { run: true });   // through the back gate in the fence
+      await s.move('player', 'R1', { run: true }); s.move('ez9b', 'R1', { run: true }); await s.move('el9b', 'R1', { run: true });   // through the back gate in the fence, single file, Song Jiang first
       s.walkTo('ez9b', 19, 19, { run: true }); s.walkTo('el9b', 21, 19, { run: true }); await s.walkTo('player', 20, 20, { run: true });
       s.face('player', 'up');
       // behind them, the Mu brothers burst out of the gate with torches
@@ -378,7 +378,7 @@
       await s.emote('fb1', '!', 0.6);
       await s.move('likui', 'R4', { run: true }); s.face('likui', 'right'); s.sfx('splash'); s.jump('likui', 4); await s.wait(0.3);
       await s.emote('fb2', 'anger', 0.6);
-      await s.narrate('— by grabbing it from the fishermen\'s boats. The fishermen ran for their master, the fish-broker of the river.');
+      await s.narrate('Li Kui got his fish anyway — he grabbed it out of the fishermen\'s boats. The fishermen ran for their master, the fish-broker of the river.');
       s.move('fb1', 'L6', { run: true, wait: false }); await s.move('fb2', 'R6', { run: true });
       s.hide('fb1'); s.hide('fb2');
       // and here he comes, along the sand

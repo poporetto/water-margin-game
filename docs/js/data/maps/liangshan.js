@@ -94,6 +94,7 @@
     for (xx = 0; xx < W; xx++) for (yy = 0; yy < 8; yy++) if (g.get(xx, yy) === '.' && (yy < 4 || U.hash2(xx, yy, 9) > 0.55)) g.set(xx, yy, yy < 3 ? 'M' : 'P');
     // shore & jetty
     g.rect(17, 40, 16, 2, 's');
+    g.rect(17, 41, 2, 1, '網'); g.rect(31, 41, 2, 1, '簍');
     for (xx = 16; xx <= 33; xx++) { if (g.get(xx, 42) !== 'B') g.set(xx, 42, '~'); if (g.get(xx, 39) === '~' || g.get(xx, 39) === 'r') g.set(xx, 39, '.'); }   // a clean line of shallows along the beach, and grass behind it
     for (xx = 18; xx <= 22; xx++) if (g.get(xx, 44) === 'w') g.set(xx, 44, '~');
     for (xx = 28; xx <= 32; xx++) if (g.get(xx, 44) === 'w') g.set(xx, 44, '~');
@@ -104,6 +105,7 @@
     // Duanjin Pavilion near the landing
     g.house(14, 36, 3, 3, { roof: 'v', wall: 'R', door: false, wallRows: 1 }); g.set(15, 38, '.');
     g.hline(17, 23, 37, ':');
+    g.hline(13, 23, 39, ':');   // shore path to the drill ground, below the pavilion
     // first pass (lower wall)
     var wallCh = lv >= 3 ? '#' : 'F';
     g.hline(5, 44, 34, wallCh); g.rect(24, 34, 2, 1, lv >= 3 ? 'G' : ':');
@@ -111,6 +113,7 @@
     g.hline(5, 44, 24, wallCh); g.rect(24, 24, 2, 1, lv >= 3 ? 'G' : ':');
     // drill ground (lower terrace, west of the path) and the meadow
     g.rect(6, 35, 8, 4, lv >= 2 ? '=' : ':'); g.set(5, 35, 'Y'); g.set(5, 38, 'Y');   // the practice ground, its banners at the corners
+    g.set(7, 35, '靶'); g.set(12, 35, '樁');
     // terraces: buildings
     var doors = {};
     Object.keys(SLOTS).forEach(function (k) {
@@ -130,9 +133,13 @@
     doors.hall = hall; g.set(hall.x - 1, hall.y, 'D'); g.set(hall.x - 1, hall.y + 1, ':');   // (a double door, two tiles wide, in line with the two-tile road up to it)
     g.set(23, 12, 'L'); g.set(26, 12, 'L');
     if (S.has('loyaltyhall')) { g.set(20, 13, 'Y'); g.set(29, 13, 'Y'); }   // "Act on Heaven's behalf"
-    if (S.has('grand_assembly')) g.set(31, 14, 'Q');                    // the stone tablet from heaven
+    if (S.has('grand_assembly') && !S.has('stage:tablet')) g.set(31, 14, 'Q');  // the tablet's permanent courtyard spot
     // stables (Huangfu Duan) on the east meadow
-    if (WM.castle && WM.castle.has('huangfuduan')) { g.frame(37, 35, 8, 4, 'F'); g.set(37, 37, ':'); g.house(39, 35, 4, 3, { roof: 'z', door: false, wallRows: 1 }); }
+    if (WM.castle && WM.castle.has('huangfuduan')) {
+      g.frame(33, 35, 12, 4, 'F'); g.rect(34, 36, 5, 2, '.'); g.set(33, 37, ':');
+      g.rect(34, 36, 2, 1, '槽'); g.rect(36, 36, 2, 1, '馬');
+      g.house(39, 35, 4, 3, { roof: 'z', door: false, wallRows: 1 });
+    }
     // artillery (Ling Zhen) on the lower wall
     if (WM.castle && WM.castle.has('lingzhen')) { g.set(10, 33, 'j'); g.set(39, 33, 'j'); }
     // trees and flowers, more as the fortress grows
@@ -152,7 +159,8 @@
     buildingArt: Object.keys(hallArt).map(function (roof) {
       return Object.assign({}, hallSite, { sheet: hallArt[roof], roofOverhang: 1,
         when: function (map) { return map.get(hallSite.x, hallSite.y) === roof; } });
-    }),
+    }).concat([{ x: 31, y: 13, w: 2, h: 1, ground: '.', sheet: 'luotianDugEarth',
+      when: function (map) { return map.get(31, 13) === '_' && map.get(32, 13) === '_'; } }]),
     cacheKey: function () { return (S.has('stage:digpit') ? 'pit|' : '') + (S.has('stage:tablet') ? 'tab|' : '') + level() + '|' + Object.keys(SLOTS).filter(open).join(',') + '|' + S.has('loyaltyhall') + S.has('grand_assembly') + (WM.castle && WM.castle.has('huangfuduan')) + (WM.castle && WM.castle.has('lingzhen')); },
     music: function (S2) { return S2.has('lsWangLun') ? 'tense' : S2.has('castle') ? 'stronghold' : 'castle'; },   // once it is the brothers' own, the bustling stronghold tune
     get exits() {
@@ -172,14 +180,14 @@
   ROOMS.hall = I.room(1, 1, 30, 16, { floor: 'N' });
   I.stamp(2, 3, ['h....L.AA.00..00.AA.L.....h.', '...........KKKK.............', '...........KKKK.............', '............................', '..t......................t..', '............................', '............................', '..t......................t..', '............................', '............................', 'j..........................j']);   // two great chairs side by side at the head of the hall, an incense altar either side; the side tables set well apart
   ROOMS.store = I.room(32, 1, 9, 7); I.stamp(33, 3, ['hhhhh..', '.......', 'ccc....']);
-  ROOMS.smithy = I.room(42, 1, 9, 7); I.stamp(43, 3, ['jj..jj.', '.......', '.cccc..']);
+  ROOMS.smithy = I.room(42, 1, 9, 7); I.stamp(43, 3, ['j...鍛鍛.', '....鍛鍛.', '.cccc..']);
   ROOMS.tailor = I.room(52, 1, 9, 7); I.stamp(53, 3, ['hhhhhh.', '.......', '.cccc..']);
   // the hostel (its own room, apart from the others): four beds evenly along the back wall, corner to corner; the
   // innkeeper behind his long counter, and the recorder at his desk
   ROOMS.barracks = I.room(72, 1, 13, 10); I.stamp(73, 3, ['kk.kk.kk.kk', 'kk.kk.kk.kk', '...........', '...........', '.cccc....t.']);
   ROOMS.clinic = I.room(32, 10, 9, 7); I.stamp(33, 12, ['k.h.k..', '.......', '..t....']);
   ROOMS.engrave = I.room(42, 10, 9, 7, { floor: 'N' }); I.stamp(43, 12, ['h.A.h..', '.......', '.ccc...']);
-  ROOMS.records = I.room(52, 10, 9, 7); I.stamp(53, 12, ['hhhhhh.', '.......', '..t....']);
+  ROOMS.records = I.room(52, 10, 9, 7); I.stamp(53, 12, ['hhhhhh.', '.......', '..書....']);
   ROOMS.banquet = I.room(1, 18, 20, 10, { floor: 'N' }); I.stamp(2, 20, ['h...L......L...h.', '..................', '.t..t..t..t..t..t.', '..................', '.t..t..t..t..t..t.', '..................']);
   // Song Jiang's own chamber, behind the hall: a bed in the corner, his desk and his books (only scenes come here)
   ROOMS.chamber = I.room(22, 18, 10, 8, { floor: 'N' }); I.stamp(23, 20, ['kk...L.h', 'kk......', '........', '....t...']);

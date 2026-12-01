@@ -36,7 +36,7 @@
   WM.defEvents('liangshan_in', [
     { id: 'ch15_counsel', trigger: 'auto', once: true, x: 0, y: 0, cond: function (S2) { return S2.has('ch15_rest') && !S2.has('ch15_done') && WM.state.x < 31 && WM.state.y < 17; }, run: async function (s) {
       s.music('stronghold');
-      s.spawn('wy', 'wuyong', 7, 8, 'left'); s.spawn('zw', 'zhuwu', 5, 7, 'left'); s.spawn('cg', 'chaogai', 15, 5, 'down');
+      s.spawn('wy', 'wuyong', 7, 8, 'left'); s.spawn('zw', 'zhuwu', 6, 7, 'left'); s.spawn('cg', 'chaogai', 15, 5, 'down');   // (Zhu Wu beside the map table, not in it)
       await s.walkTo('player', 15, 8); s.faceEach('cg', 'player');
       await s.say('chaogai:smile', 'Mangdang, and not a brother lost! Sit, sit. ...No, go and see the Professor first. He and the new man have been bent over that table since cock-crow, and they will not let anyone move the teacups.');
       s.face('wy', 'right');
@@ -44,7 +44,7 @@
       await s.say('wuyong', 'Brother Song Jiang! Come and look. And mind the teacup. That is Daming.');
       await s.walkTo('player', 8, 8); s.face('player', 'left'); s.face('wy', 'left');
       await explain(s, async function (b) {
-        if (b === 'map') { s.walkTo('wy', 6, 8); await s.walkTo('player', 6, 7); s.face('player', 'left'); s.faceEach('wy', 'zw'); s.sfx('item'); }
+        if (b === 'map') { s.walkTo('wy', 6, 8); await s.walkTo('player', 7, 7); s.face('player', 'left'); s.face('zw', 'right'); s.face('wy', 'up'); s.sfx('item'); }
         if (b === 'accounts') { s.spawn('jj', 'jiangjing', 10, 10, 'left'); await s.walkTo('jj', 8, 8); s.face('jj', 'left'); s.face('player', 'down'); await s.emote('jj', '...'); s.face('player', 'left'); }
         if (b === 'likui') { s.spawn('lk', 'likui', 14, 11, 'left'); await s.walkTo('lk', 9, 9, { run: true }); await s.jump('lk', 8); s.emote('zw', '!'); s.face('jj', 'down'); }
         if (b === 'laugh') { s.emote('lk', 'note'); s.emote('zw', 'note'); await s.emote('wy', 'note'); }
@@ -54,18 +54,18 @@
       s.despawn('lk', { leave: true }); s.despawn('jj', { leave: true });
       await s.walkTo('wy', 10, 7); s.face('wy', 'left');
       await s.say('wuyong', 'There is no hurry about the next march. Rest, fit yourself out, try an expedition or two. When you are ready to go on, tell me.');
-      WM.data.clear(s, ['wy', 'zw', 'cg', 'lk', 'jj']);
+      WM.data.clear(s, ['wy', 'zw', 'cg']);   // (Li Kui and Jiang Jing have already walked off)
       await start(s);
     } },
     { id: 'ch15_onward', x: 10, y: 7, char: 'wuyong', dir: 'left', cond: function (S2) { return S2.has('ch15_rest') && S2.has('camp_open') && !S2.has('ch15_done'); }, run: async function (s) {
-      var k = await s.ask('wuyong', 'A man called Duan Jingzhu is waiting on the road with a tale about a horse. Shall we hear him?', ['Go on (Chapter 16)', 'Not yet']);
+      var k = await s.ask('wuyong', 'A man called Duan Jingzhu has come to the mountain with a tale about a horse. Shall we hear him?', ['Go on (Chapter 16)', 'Not yet']);
       if (k !== 0) { await s.say('wuyong', 'No hurry. Zhu Wu has the map.'); return; }
       s.flag('ch15_done');
       await s.endChapter();
       if (WM.data.chapters[16].begin) await WM.data.chapters[16].begin(s);
     } },
     // Zhu Wu at the map table, from then on
-    { id: 'ls_zhuwu', x: 5, y: 7, char: 'zhuwu', dir: 'left', cond: function (S2) {
+    { id: 'ls_zhuwu', x: 6, y: 7, char: 'zhuwu', dir: 'left', cond: function (S2) {
       return S2.has('castle') && !S2.has('lsWangLun') && WM.castle.has('zhuwu') && WM.state.party.indexOf('zhuwu') < 0 && !S2.has('stage:noresidents') && WM.state.chapter < 24 && (open(S2) || WM.state.chapter > 15);
     }, run: async function (s) {
       if (!home()) { await s.say('zhuwu', 'A formation is a poem written with men. You are not of our verse yet, friend.'); return; }

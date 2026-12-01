@@ -413,7 +413,7 @@
     { id: 'ch7_lion', trigger: 'auto', once: true, x: 0, y: 0, cond: function (S2) { return S2.has('ch7_tolion') && WM.state.x >= 45 && WM.state.x <= 58; }, run: async function (s) {
       // Ximen Qing at his wine upstairs, a bodyguard at either hand
       s.spawn('ximen', 'ximenqing', 52, 4, 'down'); s.spawn('xg1', 'gambler', 49, 4, 'right'); s.spawn('xg2', 'gambler', 55, 4, 'left');
-      await s.say('ximenqing:smile', 'Drink, drink! The whole street is talking, and what can they do? The dwarf is ashes, and his brother is off in the capital. Tonight Ximen Qing pays for everything!');
+      await s.say('ximenqing:smile', 'Drink, drink! The whole street is talking, and what can they do? The dwarf is ashes, and his brother went crying to the magistrate — and the magistrate dines at my table. Tonight Ximen Qing pays for everything!');
       s.emote('xg1', 'note'); await s.emote('xg2', 'note');
       await s.emote('ximen', '!');
       await s.say('ximenqing:shock', 'Wu Song!');
@@ -455,14 +455,14 @@
       await s.say('zhangqing2', 'Hero, spare her! She is my wife!');
       await s.say('zhangqing2', 'I am Zhang Qing, called the Gardener. We keep this inn, but we have three rules: never harm wandering monks, singing girls, or convicts on their way to exile — and we broke the third today. Forgive us! Aren\'t you Wu Song, who killed the tiger of Jingyang Ridge?');
       await s.say('wusong', 'I am. ...You honour a code, at least. Get up.');
-      await s.narrate('So they became sworn brothers. Zhang Qing told Wu Song of the two monks who held Mount Erlong — Lu Zhishen and Yang Zhi — and Wu Song stayed three days before going on to Mengzhou.');
+      await s.narrate('So they became sworn brothers. Zhang Qing told Wu Song of the two chiefs who held Mount Erlong — the monk Lu Zhishen and Yang Zhi — and Wu Song stayed three days before going on to Mengzhou.');
       ['fol_0', 'fol_1'].forEach(function (k) { if (WM.field.actors && WM.field.findActor(k)) s.lie(k, false); });   // the escorts are brought round with an antidote
       s.hide('erniang'); s.hide('zhangqing2'); s.despawn('erniang'); s.despawn('zhangqing2');   // (their standing selves below take over)
       s.flag('ch7_slope');
     } },
     // the inn at Cross Slope afterwards: the landlady, beaten and now a sworn sister, and her husband
     { id: 'ch7_erniang2', aside: true, x: 8, y: 4, char: 'sunerniang', dir: 'down', cond: function (S2) { return S2.has('ch7_slope') && !S2.has('ch7_fugitive'); }, run: async function (s) {
-      await s.say('sunerniang:smile', 'My wrists still ache! Twenty years I\'ve kept this inn, and no man ever pinned me like that. You\'ve a grip like a tiger, brother.');
+      await s.say('sunerniang:smile', 'My wrists still ache! All the years I\'ve kept this inn, and no man ever pinned me like that. You\'ve a grip like a tiger, brother.');
       await s.say('sunerniang', 'Don\'t worry — your dumplings tonight are beef. Real beef. On my honour as your sister.');
       await s.say('wusong', '...I\'ll still look before I bite.');
       await s.say('sunerniang:smile', 'Ha! Clever man. If you\'re ever in trouble on this road, come to Cross Slope. We look after our own.');

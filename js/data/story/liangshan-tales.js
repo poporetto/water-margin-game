@@ -32,7 +32,8 @@
       ['likui', '...It was good soup.'],
       ['zhangshun', 'Then let us not fight. I will make the soup, you will eat it, and our brother here can carry some on the road.'],
       ['likui:smile', 'Hm! Fine! But one day — in a puddle! A small one!']] },
-    { id: 'wrestling', title: 'Two Wrestlers', who: ['yanqing', 'jiaoting'], at: [[21, 22], [22, 22]], give: ['gauntlet', 1], lines: [
+    { id: 'wrestling', title: 'Two Wrestlers', who: ['yanqing', 'jiaoting'], at: [[21, 22], [22, 22]], when: function () { return S.has('ch20_wrestle'); },   // (after Ren Yuan is thrown at Mount Tai)
+      give: ['gauntlet', 1], lines: [
       ['jiaoting', 'They say the Prodigy threw the champion Ren Yuan off the stage at Mount Tai. Nobody throws Jiao Ting.'],
       ['yanqing:smile', 'Nobody? Li Kui says you threw him, once. Shall we see?'],
       ['jiaoting', 'Hah! Come!'],
@@ -65,7 +66,7 @@
       ['ruanxiaoqi', 'And when the officials come, they end up in the lake themselves! Ha!'],
       ['ruanxiaowu', 'Remember when Wu Yong came to the village, pretending he wanted carp for a banquet? And talked us into robbing the birthday gifts over one jug of wine?'],
       ['ruanxiaoer', 'Best jug of wine we ever drank.'],
-      ['ruanxiaoqi', 'Mother still asks about Chao Gai. Every time.'],
+      ['ruanxiaoqi', 'Mother still talks about the night Chao Gai first came to the village. Every time.'],
       ['ruanxiaowu', '...Let\'s fish. Brother — take some of today\'s catch. Zhang Shun says it makes good soup.']] },
     { id: 'pupil', title: 'Wind, Sand and Thunder', who: ['gongsunsheng', 'fanrui'], at: [[53, 22], [54, 22]], when: function () { return WM.data.lsEastBuilt(); }, give: ['incense', 2], lines: [
       ['fanrui', 'Master, when I called the wind on Mount Mangdang, the sand flew so thick the sun went out. And you answered with thunder.'],
@@ -87,7 +88,8 @@
       ['jiangjing', 'Written it down! The Divine Accountant cannot count silver that walks away without a receipt.'],
       ['chaijin:smile', 'At my manor in Cangzhou I gave away more than this every month. Lin Chong could tell you.'],
       ['jiangjing', 'At your manor you had a manor! ...Very well. Brother — Lord Chai has decided you need travelling money as well. I have decided not to argue.']] },
-    { id: 'charms', title: 'The Magic Walking Charms', who: ['daizong', 'likui'], at: [[13, 33], [14, 33]], give: ['legcharm', 1], lines: [
+    { id: 'charms', title: 'The Magic Walking Charms', who: ['daizong', 'likui'], at: [[13, 33], [14, 33]], when: function () { return S.has('ch13_gsback'); },   // (after the journey to Mount Erxian)
+      give: ['legcharm', 1], lines: [
       ['likui:angry', 'Dai Zong! Don\'t you dare put those paper charms on my legs again!'],
       ['daizong:smile', 'You ate beef behind my back on the road to Mount Erxian. The charms know. I told you: no meat while they are on.'],
       ['likui', 'My legs ran on by themselves for a whole day! Through a wood! Over a stream! I begged them to stop!'],
@@ -148,7 +150,8 @@
       ['yanqing', 'You raised me from a child. What is a little driving out, against that?'],
       ['lujunyi', 'I was the richest man in Daming, and I was a fool. My only real wealth was the boy I took in.'],
       ['yanqing:smile', 'The master is talking foolishly again. Brother, here: ginseng from the master\'s old stores. He will not admit he bought it for me.']] },
-    { id: 'go', title: 'A Game of Weiqi', who: ['wuyong', 'zhuwu'], at: [[33, 14], [34, 14]], give: ['incense', 2], lines: [
+    { id: 'go', title: 'A Game of Weiqi', who: ['wuyong', 'zhuwu'], at: [[33, 14], [34, 14]], when: function () { return S.has('camp_open'); },   // (once Zhu Wu has the expeditions)
+      give: ['incense', 2], lines: [
       ['zhuwu', 'You play the corners like a man robbing birthday gifts. Quick in, quick out, and leave the other fellow holding an empty box.'],
       ['wuyong:smile', 'And you play the centre like a man who has read every book on formations and trusts none of them.'],
       ['zhuwu', 'A formation is a poem written with men. But the men are not words; they bleed. I do not like to waste them.'],
@@ -181,7 +184,7 @@
   // instead. Each is swapped for a stand-in on the same tile, which the scene then sends away (a new party member
   // falls in with the leader rather than leaving). match(actor) picks them out.
   WM.data.walkOff = function (s, match, opt) {
-    var f = WM.field;
+    var f = WM.field; if (!f || !f.actors) return;
     f.actors.filter(function (a) { return a.ev && !a.ev.temp && a.visible && match(a); }).forEach(function (a, i) {
       var t = a.tile(), who = a.sheetId, key = 'walkoff_' + who + '_' + i;
       f.actors = f.actors.filter(function (o) { return o !== a; });

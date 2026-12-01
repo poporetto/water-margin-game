@@ -53,13 +53,14 @@
   y.vline(lion.x, lion.y + 1, 10, ':'); y.vline(33, 13, 14, ':'); y.vline(hejiu.x, hejiu.y + 1, 14, ':');
   y.scatter('T', 0.06, 251, '.', [1, 1, 40, 32]); y.scatter('f', 0.04, 252, '.', [1, 1, 40, 32]);
   L.clearAround(y, ':', 'T', '.'); L.clearAround(y, '=', 'T', '.');
+  y.set(16, 23, '茶');   // on the teashop frontage, clear of the door and the story's lookout spot
   WM.defMap('yanggu', { name: 'Yanggu County', theme: 'autumn', music: 'town_yanggu', rows: y.rows(), spawn: [21, 31], battleBg: 'town',
     exits: [WM.toWorld('yanggu', 20, 33, 3, 1)] });
   var yi = L.grid(70, 12, 'x');
   var yR = { office: yi.room(1, 1, 12, 9, { floor: 'N' }), dalang: yi.room(14, 1, 10, 9), wang: yi.room(25, 1, 8, 8), ximen: yi.room(34, 1, 10, 8), lion: yi.room(45, 1, 14, 10), hejiu: yi.room(60, 1, 8, 8) };
   yi.stamp(2, 3, ['.EEEEEE.h', '..q00q...', '..aaaa...']);   // the county hall
   yi.stamp(15, 3, ['k...j...', '........', '..t.....', '........']);
-  yi.stamp(26, 3, ['k...j.', '......', '...t..', '......']);   // Granny Wang's house: her bed in the corner, a jar, one table (the teashop is out front)
+  yi.stamp(26, 3, ['k...j.', '......', '...t..', '......']);   // Granny Wang's house, behind the teashop
   yi.stamp(35, 3, ['hhhhhh..', '........', 'cccc....']);
   yi.stamp(46, 3, ['h..L....L.h.', '............', '..t..t..t...', '............', '..t..t..t...']);   // the Lion Bridge tavern: two even rows of tables, the shelves clear of them
   yi.stamp(61, 3, ['k..j..', '......', '..t...']);
@@ -99,7 +100,7 @@
   WM.defMap('crossslope', { name: 'Cross Slope', theme: 'autumn', music: 'tense', rows: c.rows(), spawn: [13, 18], battleBg: 'plains', exits: [WM.toWorld('crossslope', 12, 19, 3, 1)] });
   var ci = L.grid(16, 9, 'x');
   var cR = ci.room(1, 1, 14, 8);
-  ci.stamp(2, 3, ['h..j....j.kk', '..........kk', 't..t......cc', '.........jjj', 't..t........']);   // (the middle kept clear: it is where the drugged escorts fall)
+  ci.stamp(2, 3, ['h..j....j.kk', '..........kk', 't..t......灶灶', '.........jjj', 't..t........']);   // (the middle kept clear: it is where the drugged escorts fall)
   WM.defMap('crossslope_in', { name: 'Cross Slope Inn', interior: true, theme: 'autumn', music: 'tense', rows: ci.rows(), spawn: [8, 7] });
   L.link({ map: 'crossslope', x: cs.x, y: cs.y }, { map: 'crossslope_in', x: cR.x, y: cR.y });
 

@@ -1405,7 +1405,7 @@
     var terrain=T.worldTerrainLayout(map);
     for (var ty = 0; ty < h; ty++) for (var tx = 0; tx < w; tx++) {
       var stamp = buildingArtAt(map, tx, ty);
-      var ch = stamp ? (stamp.ground || '.') :
+      var ch = stamp && !stamp.preserveGround ? (stamp.ground || '.') :
         (worldSymbolAt(map,tx,ty) || terrain.occupied[tx+','+ty]) ? '.' : map.get(tx, ty);
       var d = T.DEF[ch] || T.DEF['.'];
       if(map.def && map.def.world && ch==='r'&&SHEETS.part2Extra){water(c,tx*S,ty*S,tx,ty,th,map);U.drawArt(c,SHEETS.part2Extra,(U.hash2(tx,ty,44)>.5?32:0),64,16,16,tx*S,ty*S,16,16);continue;}
@@ -1893,7 +1893,7 @@
     // an army tent is painted small in its cell: drawn half again as large, it stands taller than the soldiers around it
     var grow = o.scale || (ch === 'V' ? 1.5 : 1); drawW *= grow; drawH *= grow;
     // Freestanding props only: structural pieces and water props have no floor shadow.
-    if (e.base !== 'water' && 'utckhjAIQVU1235678E0a⚔LYJg'.indexOf(ch) >= 0 && o.shadow !== false) {
+    if (e.base !== 'water' && o.shadow !== false && (o.shadow || 'utckhjAIQVU1235678E0a⚔LYJg'.indexOf(ch) >= 0)) {
       var shadowWidth = 'LYJ'.indexOf(ch) >= 0 ? Math.min(drawW, 10) : drawW;
       propContactShadow(c, dx + w / 2, baseY - (ch === 'k' ? 3 * fit : fit),
         shadowWidth, Math.max(0.8, Math.min(3, shadowWidth * 0.075)));

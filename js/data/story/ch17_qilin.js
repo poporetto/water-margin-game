@@ -177,7 +177,7 @@
       s.face('lu', 'down');
       await s.say('wuyong', 'The charm is written; my work is done. Farewell, Squire — remember: a thousand li to the south-east.');
       s.face('player', 'down');
-      await s.move('player', 'D2', { run: true });   // the fortune-teller is gone before anyone thinks to stop him
+      await s.move('player', 'D1', { run: true });   // the fortune-teller is out of the door before anyone thinks to stop him
       s.hide('player');
       s.despawn('lg', { leave: true });
       await s.emote('yq', '!');
@@ -252,7 +252,7 @@
     ['qinming', 34, 13, ['Not this way, Squire. Your carts and your men are safe on the mountain — no one has touched a single coin.']],
     ['huyanzhuo', 34, 15, ['I came to this marsh to destroy it, with the emperor\'s own chained horses. Now I hold its roads. Think on that, Squire.']],
     ['xuning', 33, 13, ['My hooked lances broke the chained horses on a road like this one. We will not let you pass.']],
-    ['yangzhi', 33, 15, ['I lost the birthday gifts on Yellow Mud Ridge and could never go home. You still can, Squire — by way of the mountain.']]
+    ['yangzhi', 33, 15, ['I lost the birthday gifts on Yellow Earth Ridge and could never go home. You still can, Squire — by way of the mountain.']]
   ];
   BLOCK.forEach(function (b, i) {
     WM.defEvents('lsroad', [{ id: 'ch17_block' + i, x: b[1], y: b[2], char: b[0], dir: 'right', cond: function (S2) { return S2.has('ch17_flee') && !S2.has('ch17_taken'); }, text: b[3] }]);
@@ -729,7 +729,7 @@
       s.faceEach('sc', 'yz');
       await s.emote('sc', '!');
       await s.say('suochao', 'Yang Zhi? ...So it\'s true — you ride with them now. Brother, I am an officer of Daming.');
-      await s.say('yangzhi', 'So was I. Then the birthday gifts were stolen on Yellow Mud Ridge, and there was no going home. Liangshan does not ask where a man came from — only whether he will stand by his brothers.');
+      await s.say('yangzhi', 'So was I. Then the birthday gifts were stolen on Yellow Earth Ridge, and there was no going home. Liangshan does not ask where a man came from — only whether he will stand by his brothers.');
       await s.emote('sc', '...', 1.2);
       await s.say('suochao', '...You always could talk me out of a charge. Take me to your Song Jiang.');
       await s.fadeOut(0.8);

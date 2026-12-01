@@ -97,7 +97,7 @@
   WM.defMap('wugang', { name: 'Wugang Market', theme: 'summer', music: 'town_wugang', rows: m.rows(), spawn: [0, 10], battleBg: 'town',
     exits: [WM.toWorld('wugang', 0, 10, 1, 2)] });
   var mi = L.grid(12, 8, 'x'); var mR = mi.room(1, 1, 10, 7);
-  mi.stamp(2, 3, ['.h.jj.h.', '...t....', '........']);   // (the table clear of the corner, so no pocket is shut in behind it)
+  mi.stamp(2, 3, ['.鍛鍛...h.', '.鍛鍛.....', '...t....']);   // the forge to the left, with Tang Long behind his worktable
   WM.defMap('wugang_in', { name: 'Smithy', interior: true, theme: 'summer', music: 'town_wugang', rows: mi.rows(), spawn: [6, 6] });
   L.link({ map: 'wugang', x: smithy.x, y: smithy.y }, { map: 'wugang_in', x: mR.x, y: mR.y });
 })();

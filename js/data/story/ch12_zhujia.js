@@ -539,7 +539,7 @@
     { id: 'ch12_staged', trigger: 'auto', once: true, x: 0, y: 0, cond: function (S2) { return S2.has('ch12_inside') && WM.state.x < 19; }, run: async function (s) {
       s.spawn('sz', 'squirezhu', 10, 4, 'down'); s.spawn('zl', 'zhulong', 7, 5, 'right'); s.spawn('zh', 'zhuhu', 13, 5, 'left'); s.spawn('zb', 'zhubiao', 13, 6, 'left'); s.spawn('lt', 'luantingyu', 7, 6, 'right');
       await s.say('squirezhu:smile', 'Commander Sun, you honour my house. With you and Instructor Luan, Liangshan will break its teeth on us.');
-      await s.say('zhubiao', 'We have seven of their chiefs in the cages already. When we have Song Jiang, we\'ll send them all to the capital together.');
+      await s.say('zhubiao', 'We have six of their chiefs in the cages already. When we have Song Jiang, we\'ll send them all to the capital together.');
       await s.narrate('On the third day the Liangshan army came again, and a chief rode out to the bridge and challenged the manor. It was Shi Xiu.');
       await s.say('sunli', 'Let me go out. I\'ll show the Zhu family what a Dengzhou commander can do.');
       s.despawn('zl'); s.despawn('zh'); s.despawn('zb'); s.despawn('lt');

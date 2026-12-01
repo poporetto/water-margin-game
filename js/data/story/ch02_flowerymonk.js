@@ -434,7 +434,7 @@
       s.flag('ch2_expelled');
       WM.unlock('peach', 'waguan', 'kaifeng');
       s.give('medicine', 3, true); s.gold(50, true);
-      await s.narrate('So Lu Zhishen took his leave of Mount Wutai, with the Abbot\'s letter, ten taels of silver, his staff and his precept knife. In the town below he waited some days for the smith to finish, then set out for the Eastern Capital, more than half a month away to the south-east, by way of Peach Blossom Village.');
+      await s.narrate('So Lu Zhishen took his leave of Mount Wutai, with the Abbot\'s letter, ten taels of silver, his staff and his precept knife. He set out for the Eastern Capital, more than half a month away to the south-east, by way of Peach Blossom Village.');
     } }
   ]);
 

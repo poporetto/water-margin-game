@@ -276,6 +276,9 @@ WM.TILE_ART.tiles['#'] = { sheet: 'cityWalls', building: 'city-wall' };
 
 WM.TILE_ART.sheets.sealedTablet='assets/tiles/32/sealed-tablet-refined.png';
 WM.TILE_ART.tiles['Q@demonhall']={sheet:'sealedTablet',base:'floor',object:{at:[0,0],w:32,h:48,run:true}};
+WM.TILE_ART.sheets.luotianDugEarth = 'assets/tiles/32/objects/luotian-dug-earth.png';
+WM.TILE_ART.sheets.heavenlyTablet = 'assets/tiles/32/objects/heavenly-tablet.png';
+WM.TILE_ART.tiles['Q@liangshan'] = { sheet: 'heavenlyTablet', base: 'grass', object: { at: [0, 0], w: 27, h: 53 } };
 WM.TILE_ART.sheets.sealedScrollRack='assets/tiles/32/objects/shelves-scrolls.png';
 WM.TILE_ART.sheets.sealedRitualChests='assets/tiles/32/objects/ritual-chests.png';
 WM.TILE_ART.tiles['h@demonhall']={sheet:'sealedScrollRack',base:'floor',object:{at:[0,0],w:32,h:28,footprint:[2,1]}};
@@ -389,9 +392,9 @@ Object.keys(WM.TILE_ART.tiles).forEach(function (k) { var t = WM.TILE_ART.tiles[
   tiles.N = patch(3, 3);
 })();
 
-// Native-pixel artwork completing the third tile-art brief.
+// ImageGen artwork packed to the native cells from the third tile-art brief.
 (function () {
-  var cfg = WM.TILE_ART, a = cfg.tiles, s = cfg.sheets, dir = 'assets/tiles/32/part3/';
+  var cfg = WM.TILE_ART, a = cfg.tiles, s = cfg.sheets, dir = 'assets/tiles/32/part3-imagegen/';
   function sheet(key, file) { s[key] = dir + file + '.png'; }
   function prop(key, file, base, w, h, extra) {
     sheet(key, file);
@@ -434,4 +437,29 @@ Object.keys(WM.TILE_ART.tiles).forEach(function (k) { var t = WM.TILE_ART.tiles[
   sheet('waterGrating', 'water-grating');
   sheet('capsizedSampan', 'capsized-sampan');
   sheet('openCellDoor', 'open-cell-door');
+})();
+
+// Workshop furniture and outdoor props, using their authored map footprints.
+(function () {
+  var art = WM.TILE_ART, def = WM.tiles.DEF;
+  var props = [
+    ['鍛', 'forge', 64, 72, 2, 2], ['灶', 'stove', 64, 49, 2, 1],
+    ['骰', 'dice-table', 64, 48, 2, 1], ['砲', 'cannon', 64, 40, 2, 1],
+    ['材', 'timber-stack', 64, 34, 2, 1], ['舟', 'slipway-boat', 64, 44, 2, 1],
+    ['琴', 'guqin', 32, 40, 1, 1], ['鼓', 'drum-stand', 32, 44, 1, 1],
+    ['靶', 'archery-target', 32, 48, 1, 1], ['樁', 'training-post', 32, 44, 1, 1],
+    ['槽', 'horse-trough', 64, 34, 2, 1], ['馬', 'tethered-horse', 64, 64, 2, 1],
+    ['網', 'fishing-net-rack', 64, 54, 2, 1], ['簍', 'fish-baskets', 64, 35, 2, 1],
+    ['架', 'scaffolding', 64, 72, 2, 2], ['書', 'scholar-desk', 32, 39, 1, 1],
+    ['屏', 'folding-screen', 32, 65, 1, 2], ['茶', 'tea-stove', 32, 44, 1, 1]
+  ];
+  props.forEach(function (prop) {
+    var ch = prop[0], name = prop[1];
+    var object = { at: [0, 0], w: prop[2] / 2, h: prop[3] / 2, shadow: true };
+    if (prop[4] > 1 || prop[5] > 1) object.footprint = prop.slice(4, 6);
+    art.sheets[name] = 'assets/tiles/32/objects/' + name + '.png';
+    art.tiles[ch] = { sheet: name, object: object };
+    def[ch] = { draw: def['⚔'].draw, solid: true };
+  });
+  art.sheets.theatreCurtain = 'assets/tiles/32/objects/theatre-curtain.png';
 })();

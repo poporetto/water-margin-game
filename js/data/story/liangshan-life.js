@@ -201,7 +201,7 @@
   var shipyardEv = { id: 'ls_mengkang', x: 60, y: 33, char: 'mengkang', dir: 'down', cond: function () { return free('mengkang'); }, run: async function (s) {
     var known = HARBOURS.filter(function (h) { return WM.data.locations[h[0]] && S.has('loc:' + h[0]); });
     var k = await s.ask('mengkang', 'I built the fleet for the Flower-and-Rock convoys once. Now I build for us. A fast boat can take you down the rivers — where to?', known.map(function (h) { return h[1]; }).concat(['Stay here']));
-    if (k < 0 || k >= known.length) { await s.say('mengkang', 'Then mind the timber on your way out. It is seasoning, not furniture.'); return; }
+    if (k < 0 || k >= known.length) { await s.say('mengkang', 'Then mind the pitch jars on your way out. That stuff never comes off.'); return; }
     await s.say('mengkang', 'Ruan Xiaoqi has the tiller today. Hold on to your hat.');
     s.sfx('splash');
     var p = WM.worldAt(known[k][0]);

@@ -8,6 +8,16 @@ const { load } = require('./headless.js');
 const VERBOSE = process.argv.includes('--verbose');
 const sb = load();
 const WM = sb.WM, S = WM.S, D = WM.data;
+// the dice table animates its throws frame by frame, which the walker does not run: a table that only stands there
+// (scenes then tell each throw in narration, as they do without one)
+// Zhu Wu's expedition planner is a run of menus played with the keys: its own screens, nothing for the walker to see
+// the title and ending cards listen for clicks on the game's canvas
+if (WM.gfx && !WM.gfx.canvas) WM.gfx.canvas = { addEventListener() {}, removeEventListener() {} };
+if (WM.expedition) WM.expedition.run = function () { return Promise.resolve(); };
+// the walker follows the story, not the luck of the bowl: the house always throws one-two-three, so a game is won
+// (a lost one would send Wu Yong to win silver back in road battles, which the walker does not fight)
+if (WM.data.ceelo) WM.data.ceelo.roll = function () { return [1, 2, 3]; };
+if (WM.diceTable) WM.diceTable.open = function () { return { close() {}, mark() {}, show() {}, throw() { return Promise.resolve(); } }; };
 // lay out the drawn props as the game does (a table or bed can cover more than its own tile): see T.headlessArt
 WM.tiles.headlessArt = true; WM.tiles.reloadArt();
 // time never passes headless: make engine timing helpers resolve at once
@@ -38,7 +48,7 @@ function seamOut() {
   head.forEach((l) => console.log('  > ' + cut(l))); if (lines.length > 5) console.log('  ...'); tail.forEach((l) => console.log('  < ' + cut(l)));
 }
 const HINTS = process.argv.includes('--hints'); const flowLog = []; let hinted = false, spoken = '';
-let curEvent = '(none)', curEv = null;
+let curEvent = '(none)', curEv = null; const asks = {};
 function err(msg) { errors.push('[' + curEvent + '] ' + msg); }
 
 // ---------- map helpers ----------
@@ -52,7 +62,8 @@ function rowsOf(mid) {
   }
   return rowsCache[mid] || (rowsCache[mid] = m.rows);
 }
-function tile(mid, x, y) { const r = rowsOf(mid); if (!r || y < 0 || x < 0 || !r[y] || x >= r[y].length) return null; const c = r[y][x]; return c === ' ' ? (D.maps[mid].fill || '.') : c; }
+function tile(mid, x, y) { x = Math.floor(x); y = Math.floor(y); const r = rowsOf(mid);   // (a seat between two tiles stands on the left one)
+   if (!r || y < 0 || x < 0 || !r[y] || x >= r[y].length) return null; const c = r[y][x]; return c === ' ' ? (D.maps[mid].fill || '.') : c; }
 // The map as the game builds it (js/engine/field.js buildMap), for asking the tile code what is solid there: besides the
 // tile itself, a prop's wider footprint, a world-map icon, or a roof row the compact roof art leaves walkable.
 // Props keep clear of the spot the player came in at, so the layout depends on it (entry).
@@ -80,6 +91,7 @@ function blocker(mid, x, y) { const c = tile(mid, x, y); return WM.tiles.solid(c
 // interiors hold several rooms walled off by void ('x'): which room a tile is in (-1 outside any, or not an interior)
 const roomCache = {};
 function roomOf(mid, x, y) {
+  x = Math.floor(x); y = Math.floor(y);   // (someone seated between two tiles is in the room of the left one)
   const m = D.maps[mid]; if (!m || !m.interior) return -1;
   let R = roomCache[mid];
   if (!R) {
@@ -199,7 +211,9 @@ function mkApi(ctx) {
       return resolved;
     },
     narrate(text) { if (!text) err('empty narrate'); if (!firstLine) firstLine = text; spoken += ' ' + (text || ''); lines.push('* ' + (text || '')); return resolved; },
-    ask(who, text, options) { checkSpeaker(who); return Promise.resolve(0); },
+    // the first choice, as a player pressing on would; but a menu that keeps asking (dice, songs, a shop loop) is
+    // answered with its last choice in the end ("Walk away", "Not now"), so the walker is not caught going round it
+    ask(who, text, options) { checkSpeaker(who); asks[curEvent] = (asks[curEvent] || 0) + 1; return Promise.resolve(asks[curEvent] > 12 && options && options.length ? options.length - 1 : 0); },
     choose(options) { return Promise.resolve(0); },
     notice() { hinted = true; return resolved; }, wait() { return resolved; }, fadeOut() { return resolved; }, fadeIn() { return resolved; },
     actor(key) {   // (with tile(), as the game's actors have, for scenes that ask where someone stands)
@@ -229,7 +243,7 @@ function mkApi(ctx) {
     place(key, tx, ty) {
       const a = findActor(key); if (!a) { err('place: no actor "' + key + '" on ' + cur.map); return; }
       a.x = tx; a.y = ty; if (arguments[3]) a.dir = arguments[3];
-      if (key === 'player' || key === WM.state.leader) { if (!a.boat && !walkable(cur.map, tx, ty)) err('place player on solid tile ' + cur.map + '(' + tx + ',' + ty + ') "' + blocker(cur.map, tx, ty) + '"'); }
+      if (key === 'player' || key === WM.state.leader) { if (!a.boat && !walkable(cur.map, tx, ty) && tile(cur.map, tx, ty) !== '0') err('place player on solid tile ' + cur.map + '(' + tx + ',' + ty + ') "' + blocker(cur.map, tx, ty) + '"'); }
     },
     face(key, dir) { const a = findActor(key); if (!a) err('face: no actor "' + key + '"'); else if (dir) { a.dir = dir; a.faced = true; } },
     faceEach(a, b) { const A = findActor(a), B = findActor(b); if (!A) err('faceEach: no actor "' + a + '"'); if (!B) err('faceEach: no actor "' + b + '"'); if (A && B) { A.faced = B.faced = true; const dx = B.x - A.x, dy = B.y - A.y; if (Math.abs(dx) > Math.abs(dy)) { A.dir = dx > 0 ? 'right' : 'left'; B.dir = dx > 0 ? 'left' : 'right'; } else { A.dir = dy > 0 ? 'down' : 'up'; B.dir = dy > 0 ? 'up' : 'down'; } } },
@@ -281,7 +295,7 @@ function mkApi(ctx) {
     camera() { return resolved; }, cameraReset() {},
     warp(map, tx, ty) {
       if (!D.maps[map]) { err('warp to unknown map ' + map); return resolved; }
-      if (!walkable(map, tx, ty, { x: tx, y: ty })) err('warp lands on solid tile ' + map + '(' + tx + ',' + ty + ') "' + blocker(map, tx, ty) + '"');
+      if (!walkable(map, tx, ty, { x: tx, y: ty }) && tile(map, tx, ty) !== '0') err('warp lands on solid tile ' + map + '(' + tx + ',' + ty + ') "' + blocker(map, tx, ty) + '"');
       cur = { map: map, x: tx, y: ty, entry: { x: tx, y: ty } }; temp = {}; WM.state.map = map; WM.state.x = tx; WM.state.y = ty; freezeActors(); syncField();
       return resolved;
     },
@@ -534,7 +548,7 @@ function placeNames(mid) {
   return Array.from(new Set(out.filter((n) => n && n.length > 3 && !/^(The|Mount|Inn)$/.test(n))));
 }
 // scenes may ask which map is loaded (WM.field.map.id): answer as the real field would
-function syncField() { WM.field.map = cur.map ? { id: cur.map } : null; }
+function syncField() { WM.field.map = cur.map ? { id: cur.map } : null; WM.field.player = { x: cur.x * 16 + 8, y: cur.y * 16 + 15, tile: () => ({ x: cur.x, y: cur.y }) }; }   // (and where the player stands, in pixels as the field has it)
 async function runEvent(ev) {
   curEvent = ev.map + ':' + ev.id; curEv = ev; syncField();
   if (VERBOSE) console.log('  run ' + curEvent + ' (ch ' + WM.state.chapter + ')');

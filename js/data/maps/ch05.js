@@ -32,7 +32,7 @@
   var dR = { manor: di.room(1, 1, 18, 10, { floor: 'N' }), temple: di.room(20, 1, 8, 7, { floor: 'N' }), school: di.room(29, 1, 10, 8) };
   di.stamp(2, 3, ['h..A......A..hkk', '..............kk', '..t...KKKK......', '......KKKK......', '................']);
   di.stamp(21, 3, ['.777..', '.888..']);   // the village shrine
-  di.stamp(30, 3, ['h..h..h.', '........', '.t.t.t..', '.t.t.t..']);   // Wu Yong's schoolhouse: shelves of books, the pupils' desks
+  di.stamp(30, 3, ['h..h..h.', '........', '.書.書.書..', '.書.書.書..']);   // Wu Yong's schoolhouse: shelves and pupils' desks
   WM.defMap('dongxi_in', { name: '', interior: true, theme: 'summer', music: 'field', rows: di.rows(), spawn: [10, 9] });
   L.link({ map: 'dongxi', x: manor.x, y: manor.y }, { map: 'dongxi_in', x: dR.manor.x, y: dR.manor.y });
   L.link({ map: 'dongxi', x: temple.x, y: temple.y }, { map: 'dongxi_in', x: dR.temple.x, y: dR.temple.y });
@@ -55,11 +55,12 @@
   [6, 12, 18].forEach(function (by) { for (var bx = 0; bx < 40; bx++) if (s.get(bx, by) === '~') { s.set(bx, by, 'o'); return; } });   // the fishing boats, pulled up at the water's edge
   s.scatter('T', 0.08, 192, '.', [0, 0, 14, 30]);
   L.clearAround(s, ':', 'T', '.');
+  s.rect(12, 6, 2, 1, '網'); s.rect(10, 15, 2, 1, '簍');   // nets and the catch above the shoreline
   WM.defMap('shijie', { name: 'Shijie Village', theme: 'marsh', music: 'field', rows: s.rows(), spawn: [1, 14], battleBg: 'marsh', exits: [WM.toWorld('shijie', 0, 13, 1, 2)] });
   var si = L.grid(34, 10, 'x');   // each house its own room, with void between (the next house is not seen through the wall)
   var sR = { r2: si.room(1, 1, 7, 7), r5: si.room(9, 1, 7, 7), r7: si.room(17, 1, 7, 7), tavern: si.room(25, 1, 8, 8) };
   si.stamp(2, 3, ['k..j.', '.....', '..t..']); si.stamp(10, 3, ['k..j.', '.....', '..t..']); si.stamp(18, 3, ['k..j.', '.....', '..t..']);
-  si.stamp(26, 3, ['h...h.', '......', 't...t.', '......', 'cc....']);
+  si.stamp(26, 3, ['h...h.', '......', 't...t.', '......', '灶灶....']);
   WM.defEvents('shijie_in', [{ id: 'sjwaiter', x: 26, y: 6, npc: 'waiter', dir: 'right', text: ['Fish from the lake this morning, and wine from the jar. Sit wherever you like.'] }]);
   WM.defMap('shijie_in', { name: '', interior: true, theme: 'marsh', music: 'field', rows: si.rows(), spawn: [4, 6] });
   [[r2, sR.r2], [r5, sR.r5], [r7, sR.r7], [tavern, sR.tavern]].forEach(function (p) { L.link({ map: 'shijie', x: p[0].x, y: p[0].y }, { map: 'shijie_in', x: p[1].x, y: p[1].y }); });
@@ -127,13 +128,14 @@
   // the county office: the magistrate's desk on the middle line before a painted screen, the clerks' desks in two
   // rows down either side, files shelved in the back corners
   ci.stamp(2, 3, ['hh..EEEEEE..hh', '......00......', '.....aaaa.....', '..............', '.t.........t..', '..............', '.t.........t..']);
-  ci.stamp(19, 3, ['h..LL.h.', '........', 't.....t.', '........', 'cc......']);
-  ci.stamp(30, 3, ['k...h..Xkk', '.......Xkk', '..t....n..', '.......X..', 'j......X..']);   // her own room behind the partition, its bed in the corner
+  ci.stamp(19, 3, ['h..LL.h.', '........', 't.....t.', '........', 'cc...茶..']);
+  ci.stamp(30, 3, ['k...h..屏kk', '.......屏kk', '..t....n..', '.......屏..', 'j......屏..']);   // a partition with a passage into Yan Poxi's room
   ci.stamp(43, 3, ['...kk.kk', '...kk.kk', 'ccc.....']);
   ci.stamp(54, 3, ['hhhh.', '.....', 'ccc..']);
   ci.stamp(62, 3, ['hh.', '...', 'cc.']);
   ci.stamp(81, 3, ['h..jj.h.', '........', 't..t..t.', '........', 'cc......']);   // the wine shop: jars and shelves, tables, the counter
-  WM.defMap('yuncheng_in', { name: '', interior: true, theme: 'summer', music: 'town', rows: ci.rows(), spawn: [9, 9] });
+  WM.defMap('yuncheng_in', { name: '', interior: true, theme: 'summer', music: 'town', rows: ci.rows(), spawn: [9, 9],
+    buildingArt: [{ x: 70, y: 1, w: 6, h: 2, sheet: 'theatreCurtain', preserveGround: true }] });
   [[office, cR.office], [tea, cR.tea], [yan, cR.yan], [inn, cR.inn], [shop, cR.shop], [store2, cR.store2], [stage, cR.stage], [wine, cR.wine]].forEach(function (p) { L.link({ map: 'yuncheng', x: p[0].x, y: p[0].y }, { map: 'yuncheng_in', x: p[1].x, y: p[1].y }); });
   WM.data.yuncheng = { rooms: cR, doors: { office: office, tea: tea, yan: yan, inn: inn, shop: shop, store2: store2, wine: wine, stage: stage } };
   WM.defEvents('yuncheng_in', [

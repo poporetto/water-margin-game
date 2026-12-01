@@ -362,7 +362,7 @@
       await s.walkTo('player', 27, 17);   // across the yard to the keeper's hut
       s.faceEach('player', 'old');
       await s.say('oldsoldier', 'You\'re the new keeper? Here are the keys, and the tally of the stacks. The hut\'s old — mind the roof in this snow.');
-      await s.say('oldsoldier:smile', 'If you want a drink, go east of here two or three li, past the old temple of the Mountain God, and there\'s a village with wine. Take my gourd. Keep warm.');
+      await s.say('oldsoldier:smile', 'If you want a drink, it\'s two or three li up the road, past the old temple of the Mountain God, and there\'s a village with wine. Take my gourd. Keep warm.');
       s.despawn('old');
       await s.narrate('Lin Chong went into the hut. The wind howled through the cracked walls and the snow drifted in. "This place won\'t last the winter. I\'ll get some wine, and send for a builder tomorrow." He hung the gourd on his spear, locked the hut and set off through the snow.');
       s.flag('ch3_wine');

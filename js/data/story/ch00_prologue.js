@@ -204,11 +204,11 @@
       await s.say('abbot', 'Do not trouble yourself, Excellency. Rest tonight. Tomorrow I will show you the temple grounds.');
       await s.fadeOut(1);
       s.costume('hongxin', null);   // in his robes of office again for the tour
-      s.place('player', 16, 20, 'up'); s.place('abbotT', 17, 20, 'up');
+      s.place('player', 17, 20, 'up'); s.place('abbotT', 18, 20, 'up');   // (a step clear of the censer, whose footprint reaches that far depending on the way in)
       await s.fadeIn(1);
       // the two of them walk round the pond to the sealed hall while the tour is told
-      s.move('abbotT', 'D1 R3 U1 R6 U6 L3', { wait: false });   // round the censer
-      var walk = s.move('player', 'D1 R4 U1 R6 U6 L2');
+      s.move('abbotT', 'D1 R2 U1 R6 U6 L3', { wait: false });   // round the censer
+      var walk = s.move('player', 'D1 R3 U1 R6 U6 L2');
       await s.narrate('The next day the abbot led the Marshal through the Hall of the Three Pure Ones and the halls of the Nine Heavens, and he was greatly impressed. At last they came to the north-east corner of the grounds, where a small hall stood apart, its red walls stained, its doors sealed with a great iron lock and layer upon layer of paper charms.');
       await walk;
       s.face('player', 'up'); s.face('abbotT', 'up');

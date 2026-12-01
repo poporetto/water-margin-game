@@ -456,7 +456,7 @@
       s.spawn('sj', 'songjiang', 15, 6, 'down');
       await s.say('likui:sad', 'Brother... I brought my mother over the Yi Ridge, and the tigers... I killed four tigers, but my mother is gone.');
       await s.say('songjiang:sad', 'Iron Ox... Heaven knows your filial heart. Your mother is at peace. You have brothers here now.');
-      await s.narrate('Song Jiang held a great feast for the four tigers and the new brothers. Li Kui laughed and drank with everyone, and only now and then fell quiet.');
+      await s.narrate('Song Jiang held a great feast to welcome the new brothers, and the whole hall drank to the four tigers. Li Kui laughed and drank with everyone, and only now and then fell quiet.');
       s.despawn('sj');
       WM.state.chars.likui.weapon = null;
       await s.joinMany(['zhufu', 'liyun']);

@@ -41,6 +41,7 @@
     s.flag('stage:digpit'); s.refreshMap();   // the hole opens up
     s.sfx('block'); await s.shake(2, 0.2);
     await s.say('outlaw', 'Stone! The spades have hit stone — three feet down!');
+    if (dg.indexOf('dg1') !== -1) { await s.walkTo('dg1', 35, 13); s.face('dg1', 'left'); }
     s.sfx('earth'); await s.shake(3, 0.4);
     dg.forEach(function (k) { s.jump(k, 5); });
     s.flag('stage:tablet'); s.refreshMap();   // heaved up out of the hole and set on its end
@@ -58,7 +59,7 @@
     dao2.forEach(function (k) { s.despawn(k, { leave: true }); });
     await s.fadeOut(0.6);
     WM.data.clear(s, ['gs', 'lu', 'wy']);
-    s.unflag('stage:digpit'); s.unflag('stage:tablet');   // (the tablet goes up into the hall)
+    s.unflag('stage:digpit'); s.unflag('stage:tablet');   // the pit closes and the tablet takes its permanent spot
     await s.warp('liangshan_in', 15, 4, 'down', { noFade: true });
     s.camera(15, 7, 0.05);
     s.spawn('gs', 'gongsunsheng', 13, 6, 'right'); s.spawn('lu', 'lujunyi', 15, 7, 'up'); s.spawn('wy', 'wuyong', 17, 6, 'left');

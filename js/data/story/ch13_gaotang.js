@@ -570,7 +570,7 @@
       arm.forEach(function (a) { s.spawn(a[0], a[1], a[2], a[3], 'up'); });
       var men = WM.data.troop(s, 'om8', 'outlaw', [[16, 25], [17, 25], [23, 25], [24, 25]], 'up');
       await s.fadeIn(0.6);
-      await s.narrate('Gongsun Sheng came down from Erxian Mountain with Dai Zong and Li Kui, and the army went back before Gaotang.');
+      await s.narrate('Gongsun Sheng reached the camp with Dai Zong, and a few days later Li Kui tramped in with Tang Long the smith. Then the army went back before Gaotang.');
       var goal = { gs8: [19, 12], lk8: [21, 12], dz8: [18, 13], lc8: [22, 13], lh8: [20, 13] };
       s.walkTo('player', 20, 11);
       arm.forEach(function (a) { s.walkTo(a[0], goal[a[0]][0], goal[a[0]][1]); });
