@@ -1,0 +1,247 @@
+{
+  "method": "ImageGen palette revisions of complete directional strips; only the stride frames were packed.",
+  "frameSize": [
+    192,
+    256
+  ],
+  "sheetSize": [
+    576,
+    1024
+  ],
+  "rows": [
+    "front",
+    "left",
+    "right",
+    "back"
+  ],
+  "standingFrames": "Byte-exact from the original sheet.",
+  "recordedDirections": {
+    "xiangchong": {
+      "name": "Xiang Chong",
+      "originalSheet": "art/xiangchong-classic-motion-v1/xiangchong-walking.png",
+      "originalSha256": "c3df7de84302d8594a6b212f76802b5245e6820e12726e64d931c0beeed765c4",
+      "correctedSheet": "xiangchong-walking.png",
+      "correctedSha256": "4d3c03481e1e54fbee5863f5736c597687ce3f7d54bfe3c8aa649225b8435f78",
+      "updatedLivePaths": [
+        "assets/sprites/xiangchong.png",
+        "docs/assets/sprites/xiangchong.png"
+      ],
+      "directions": [
+        {
+          "direction": "left",
+          "nativeSource": "raw/xiangchong-left-raw.png",
+          "nativeSha256": "52d7d85f33cf7125169b5c596d5d618a9200be0c52e0931a5472db820581059c",
+          "prompt": "raw/xiangchong-left-prompt.txt"
+        }
+      ]
+    },
+    "tongmeng": {
+      "name": "Tong Meng",
+      "originalSheet": "art/tongmeng-classic-motion-v2/tongmeng-walking.png",
+      "originalSha256": "924ba38ba3761c51caa031ccaceda0002d41dc5d0ce6187fcc72190f6da5f2c0",
+      "correctedSheet": "tongmeng-walking.png",
+      "correctedSha256": "416666b928dcbe0bc6c52072d1f1048daf87a4e2b12872161635e651b27d6d11",
+      "updatedLivePaths": [
+        "assets/sprites/tongmeng.png",
+        "docs/assets/sprites/tongmeng.png"
+      ],
+      "directions": [
+        {
+          "direction": "front",
+          "nativeSource": "raw/tongmeng-front-raw.png",
+          "nativeSha256": "7a807b8b2049fbfcf8cbe0ad435281cdaf910acad85f4f95286cdcb7e4c17d62",
+          "prompt": "raw/tongmeng-front-prompt.txt"
+        },
+        {
+          "direction": "left",
+          "nativeSource": "raw/tongmeng-left-raw.png",
+          "nativeSha256": "b27dd96c51392a560a214d1aea7e97ca5728f8edcbf5ff1abda1daa869568769",
+          "prompt": "raw/tongmeng-left-prompt.txt"
+        }
+      ]
+    },
+    "taozongwang": {
+      "name": "Tao Zongwang",
+      "originalSheet": "art/taozongwang-classic-motion-v2/taozongwang-walking.png",
+      "originalSha256": "508d6a97e1ff488b22dca5a9fa36697c912fee341dfca1c84e2be6e8bdd13ec0",
+      "correctedSheet": "taozongwang-walking.png",
+      "correctedSha256": "47da5a5e7cc04d494741d8b06ecb469d41a0a04ce7ae6cac6e624c178d2b9447",
+      "updatedLivePaths": [
+        "assets/sprites/taozongwang.png",
+        "docs/assets/sprites/taozongwang.png"
+      ],
+      "directions": [
+        {
+          "direction": "front",
+          "nativeSource": "raw/taozongwang-front-raw.png",
+          "nativeSha256": "b340949f0299c6838a1761b9e7877474108636b3a5bbc46ad6be952ccd51c2f0",
+          "prompt": "raw/taozongwang-front-prompt.txt"
+        },
+        {
+          "direction": "left",
+          "nativeSource": "raw/taozongwang-left-raw.png",
+          "nativeSha256": "34730fe7420de40618c04ec8a586f92451834b374a3f5d1ea1cc37003ecf95b3",
+          "prompt": "raw/taozongwang-left-prompt.txt"
+        }
+      ]
+    },
+    "npc-luqian": {
+      "name": "Lu Qian",
+      "originalSheet": "art/npc-luqian-classic-motion-v1/npc-luqian-walking.png",
+      "originalSha256": "13f32a6035863f03208f3988e460fb42f9f6a6c509c5b994a6c308ee6da48062",
+      "correctedSheet": "npc-luqian-walking.png",
+      "correctedSha256": "3894bf2eab54ef0fc99e47f330fdb219a416a101880a4dd53fc59fae004808da",
+      "updatedLivePaths": [
+        "assets/sprites/npc-luqian.png",
+        "docs/assets/sprites/npc-luqian.png"
+      ],
+      "directions": [
+        {
+          "direction": "front",
+          "nativeSource": "raw/npc-luqian-front-raw.png",
+          "nativeSha256": "46a2656be3fd08930a549cfa98d93ce48f1ec93b9a787992c9c08b62f783a247",
+          "prompt": "raw/npc-luqian-front-prompt.txt"
+        },
+        {
+          "direction": "back",
+          "nativeSource": "raw/npc-luqian-back-raw.png",
+          "nativeSha256": "3b418aa2fa6dee25c9801f12522ee822348be94753e3cdcd157b7b2145957577",
+          "prompt": "raw/npc-luqian-back-prompt.txt"
+        }
+      ]
+    },
+    "muchun": {
+      "name": "Mu Chun",
+      "originalSheet": "art/muchun-classic-motion-v1/muchun-walking.png",
+      "originalSha256": "957ad3245eb6f5971dd3277fac3fe226da0faa1d075c4e7dfcf1248710bca2e2",
+      "correctedSheet": "muchun-walking.png",
+      "correctedSha256": "e059604f90cd2d745424567afab7d66adc105deaa8810bec754445d3d654f2f2",
+      "updatedLivePaths": [
+        "assets/sprites/muchun.png",
+        "docs/assets/sprites/muchun.png"
+      ],
+      "directions": [
+        {
+          "direction": "front",
+          "nativeSource": "raw/muchun-front-raw.png",
+          "nativeSha256": "8240baa0fb3e7e33aca252d0883ee27c96a1bf6fc789f1c6ed197c182736e91a",
+          "prompt": "raw/muchun-front-prompt.txt"
+        }
+      ]
+    },
+    "npc-zhangjiaotou": {
+      "name": "Instructor Zhang",
+      "originalSheet": "art/npc-zhangjiaotou-classic-motion-v1/npc-zhangjiaotou-walking.png",
+      "originalSha256": "554cb1836acb12cf1963d361aa6478c70036b9fa5010f5aa3be474e800e8ba74",
+      "correctedSheet": "npc-zhangjiaotou-walking.png",
+      "correctedSha256": "b32721e8ddb8d06124e6eac30b6e845c04c88a30c0d505df86b4059328174d99",
+      "updatedLivePaths": [
+        "assets/sprites/npc-zhangjiaotou.png",
+        "docs/assets/sprites/npc-zhangjiaotou.png"
+      ],
+      "directions": [
+        {
+          "direction": "back",
+          "nativeSource": "raw/npc-zhangjiaotou-back-raw.png",
+          "nativeSha256": "68348ef3240ec73e36042b5e3c559368882a65d98440cb52628189ebf471fdc5",
+          "prompt": "raw/npc-zhangjiaotou-back-prompt.txt"
+        }
+      ]
+    },
+    "npc-qiuxiaoyi": {
+      "name": "Qiu Xiaoyi",
+      "originalSheet": "art/npc-qiuxiaoyi-classic-motion-v1/npc-qiuxiaoyi-walking.png",
+      "originalSha256": "a32a71158c5663eb9d5ed16e6af5ef2d7a3096f9ce7daa54296036234311d669",
+      "correctedSheet": "npc-qiuxiaoyi-walking.png",
+      "correctedSha256": "93d00eef3f8741ea7cda614bab5951403fcd08cdde9f670f576a8995e6ffe860",
+      "updatedLivePaths": [
+        "assets/sprites/npc-qiuxiaoyi.png",
+        "docs/assets/sprites/npc-qiuxiaoyi.png"
+      ],
+      "directions": [
+        {
+          "direction": "back",
+          "nativeSource": "raw/npc-qiuxiaoyi-back-raw.png",
+          "nativeSha256": "ed34999c99a7dcbf89bd453008198c2c8ac767209ad48f6007da89278237b51f",
+          "prompt": "raw/npc-qiuxiaoyi-back-prompt.txt"
+        }
+      ]
+    },
+    "npc-laoduguan": {
+      "name": "Old Steward",
+      "originalSheet": "art/classic-batch-remaining-npc-motion-v1/candidates/npc-laoduguan/npc-laoduguan-walking.png",
+      "originalSha256": "e9cbfced55ac174a64a16f219aa8fd079836f17b4f11b7730bb69a045f518379",
+      "correctedSheet": "npc-laoduguan-walking.png",
+      "correctedSha256": "f18729fddef833adcdca38c406649d47c972d7861ab0bc2f746a2dfadd9641d4",
+      "updatedLivePaths": [
+        "assets/sprites/npc-laoduguan.png",
+        "docs/assets/sprites/npc-laoduguan.png"
+      ],
+      "directions": [
+        {
+          "direction": "front",
+          "nativeSource": "raw/npc-laoduguan-front-raw.png",
+          "nativeSha256": "27949b39b8fd9dd424ff36c8bdd197f37660b70e56b50b79dfaec299209e4254",
+          "prompt": "raw/npc-laoduguan-front-prompt.txt"
+        }
+      ]
+    },
+    "npc-squirecao": {
+      "name": "Squire Cao",
+      "originalSheet": "art/classic-batch-remaining-npc-motion-v1/candidates/npc-squirecao/npc-squirecao-walking.png",
+      "originalSha256": "b92941a382a3728314fafb7d6eb9ed59f4a94c5738ce0262c60703f99a213af6",
+      "correctedSheet": "npc-squirecao-walking.png",
+      "correctedSha256": "448c1de3ee97b2d2512e97d9e790a718844f87a21aee925044b34f4553a5cc0c",
+      "updatedLivePaths": [
+        "assets/sprites/npc-squirecao.png",
+        "docs/assets/sprites/npc-squirecao.png"
+      ],
+      "directions": [
+        {
+          "direction": "back",
+          "nativeSource": "raw/npc-squirecao-back-raw.png",
+          "nativeSha256": "48bc385c45701c48a7b615f1a976564c7e5ef54aa22bbe913f6870b43c79bb96",
+          "prompt": "raw/npc-squirecao-back-prompt.txt"
+        }
+      ]
+    },
+    "npc-innkeep": {
+      "name": "Innkeeper",
+      "originalSheet": "art/classic-batch-remaining-npc-motion-v1/candidates/npc-innkeep/npc-innkeep-walking.png",
+      "originalSha256": "f7cad99a7e09860a7b5e80db02ef105b94c035e87a4ca72a2f31a7d8346ef3fa",
+      "correctedSheet": "npc-innkeep-walking.png",
+      "correctedSha256": "e1022be4ace3d93742af32b4a7d2f6771b112c07bc47ab6a2046a575452c8796",
+      "updatedLivePaths": [
+        "assets/sprites/npc-innkeep.png",
+        "docs/assets/sprites/npc-innkeep.png"
+      ],
+      "directions": [
+        {
+          "direction": "left",
+          "nativeSource": "raw/npc-innkeep-left-raw.png",
+          "nativeSha256": "ab8b9846690f956ccf3d7a548df880a1520c6cc4f116983baef7e6134d47843e",
+          "prompt": "raw/npc-innkeep-left-prompt.txt"
+        }
+      ]
+    },
+    "npc-liutaigong": {
+      "name": "Liu Taigong",
+      "originalSheet": "art/npc-liutaigong-classic-motion-v1/npc-liutaigong-walking.png",
+      "originalSha256": "d8e529c4093f49775359888dcca71a1cebe4d7fcc2ae8f1606c27c2c1550e60b",
+      "correctedSheet": "npc-liutaigong-walking.png",
+      "correctedSha256": "a6ca7ae9113f629acfaaac72f098c91c7019a3ca94fd086428d03a80b25c5995",
+      "updatedLivePaths": [
+        "assets/sprites/npc-liutaigong.png",
+        "docs/assets/sprites/npc-liutaigong.png"
+      ],
+      "directions": [
+        {
+          "direction": "back",
+          "nativeSource": "raw/npc-liutaigong-back-raw.png",
+          "nativeSha256": "6dc30e5271e09c3f18e18a735c2130b8c8e702c64e0db40997bb650c3cf3f44a",
+          "prompt": "raw/npc-liutaigong-back-prompt.txt"
+        }
+      ]
+    }
+  }
+}

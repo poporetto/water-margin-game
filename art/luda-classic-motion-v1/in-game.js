@@ -111,7 +111,7 @@
 ,
    {id:'andaoquan',name:'An Daoquan · Walking review',detail:'andaoquan-classic-motion-v1',file:'art/andaoquan-classic-motion-v1/andaoquan-walking.png'}
 ,
-   {id:'xiangchong',name:'Xiang Chong · Walking review',detail:'xiangchong-classic-motion-v1',file:'art/xiangchong-classic-motion-v1/xiangchong-walking.png'}
+   {id:'xiangchong',name:'Xiang Chong · Walking review',detail:'xiangchong-classic-motion-v1',file:'art/classic-walking-tone-refinement-v1/xiangchong-walking.png',compare:'art/classic-walking-tone-refinement-v1/compare.html#xiangchong'}
 ,
    {id:'ligun',name:'Li Gun · Walking review',detail:'ligun-classic-motion-v1',file:'art/ligun-classic-motion-v1/ligun-walking.png'}
 ,
@@ -119,11 +119,11 @@
 ,
    {id:'malin',name:'Ma Lin · Walking review',detail:'malin-classic-motion-v1',file:'art/malin-classic-motion-v1/malin-walking.png'}
 ,
-   {id:'tongmeng',name:'Tong Meng · Consistency revision',detail:'tongmeng-classic-motion-v2',file:'art/tongmeng-classic-motion-v2/tongmeng-walking.png'}
+   {id:'tongmeng',name:'Tong Meng · Consistency revision',detail:'tongmeng-classic-motion-v2',file:'art/classic-walking-tone-refinement-v1/tongmeng-walking.png',compare:'art/classic-walking-tone-refinement-v1/compare.html#tongmeng'}
 ,
    {id:'mengkang',name:'Meng Kang · Walking review',detail:'mengkang-classic-motion-v1',file:'art/mengkang-classic-motion-v1/mengkang-walking.png'}
 ,
-   {id:'taozongwang',name:'Tao Zongwang · Consistency revision',detail:'taozongwang-classic-motion-v2',file:'art/taozongwang-classic-motion-v2/taozongwang-walking.png'}
+   {id:'taozongwang',name:'Tao Zongwang · Consistency revision',detail:'taozongwang-classic-motion-v2',file:'art/classic-walking-tone-refinement-v1/taozongwang-walking.png',compare:'art/classic-walking-tone-refinement-v1/compare.html#taozongwang'}
 ,
    {id:'songqing',name:'Song Qing · Consistency revision',detail:'songqing-classic-motion-v2',file:'art/songqing-classic-motion-v2/songqing-walking.png'}
 ,
@@ -133,7 +133,7 @@
 ,
    {id:'dingdesun',name:'Ding Desun · Walking review',detail:'dingdesun-classic-motion-v1',file:'art/dingdesun-classic-motion-v1/dingdesun-walking.png'}
 ,
-   {id:'muchun',name:'Mu Chun · Walking review',detail:'muchun-classic-motion-v1',file:'art/muchun-classic-motion-v1/muchun-walking.png'}
+   {id:'muchun',name:'Mu Chun · Walking review',detail:'muchun-classic-motion-v1',file:'art/classic-walking-tone-refinement-v1/muchun-walking.png',compare:'art/classic-walking-tone-refinement-v1/compare.html#muchun'}
 ,
    {id:'caozheng',name:'Cao Zheng · Walking review',detail:'caozheng-classic-motion-v1',file:'art/caozheng-classic-motion-v1/caozheng-walking.png'}
 ,
@@ -243,13 +243,13 @@
 ,
    {id:"npc-peddler",name:"Wine Peddler · Walking review",detail:"npc-peddler-classic-motion-v1",file:"art/npc-peddler-classic-motion-v1/npc-peddler-walking.png"}
 ,
-   {id:"npc-liutaigong",name:"Liu Taigong · Walking review",detail:"npc-liutaigong-classic-motion-v1",file:"art/npc-liutaigong-classic-motion-v1/npc-liutaigong-walking.png"}
+   {id:"npc-liutaigong",name:"Liu Taigong · Walking review",detail:"npc-liutaigong-classic-motion-v1",file:"art/classic-walking-tone-refinement-v1/npc-liutaigong-walking.png",compare:'art/classic-walking-tone-refinement-v1/compare.html#npc-liutaigong'}
 ,
    {id:"npc-oldmonk",name:"Old Monk · Standing review",detail:"npc-oldmonk-classic-v1",file:"art/npc-oldmonk-classic-v1/oldmonk-review-sheet.png",standing:true}
 ,
    {id:"npc-cuidaocheng",name:"Cui Daocheng · Walking review",detail:"npc-cuidaocheng-classic-motion-v1",file:"art/npc-cuidaocheng-classic-motion-v1/npc-cuidaocheng-walking.png"}
 ,
-   {id:"npc-qiuxiaoyi",name:"Qiu Xiaoyi · Walking review",detail:"npc-qiuxiaoyi-classic-motion-v1",file:"art/npc-qiuxiaoyi-classic-motion-v1/npc-qiuxiaoyi-walking.png"}
+   {id:"npc-qiuxiaoyi",name:"Qiu Xiaoyi · Walking review",detail:"npc-qiuxiaoyi-classic-motion-v1",file:"art/classic-walking-tone-refinement-v1/npc-qiuxiaoyi-walking.png",compare:'art/classic-walking-tone-refinement-v1/compare.html#npc-qiuxiaoyi'}
 ,
    {id:"npc-zhiqing",name:"Abbot Zhiqing · Standing review",detail:"npc-zhiqing-classic-v1",file:"art/npc-zhiqing-classic-v1/zhiqing-review-sheet.png",standing:true}
 ,
@@ -263,9 +263,9 @@
 ,
    {id:"npc-linwife",name:"Lady Zhang · Walking review",detail:"npc-linwife-classic-motion-v1",file:"art/npc-linwife-classic-motion-v1/npc-linwife-walking.png"}
 ,
-   {id:"npc-zhangjiaotou",name:"Instructor Zhang · Walking review",detail:"npc-zhangjiaotou-classic-motion-v1",file:"art/npc-zhangjiaotou-classic-motion-v1/npc-zhangjiaotou-walking.png"}
+   {id:"npc-zhangjiaotou",name:"Instructor Zhang · Walking review",detail:"npc-zhangjiaotou-classic-motion-v1",file:"art/classic-walking-tone-refinement-v1/npc-zhangjiaotou-walking.png",compare:'art/classic-walking-tone-refinement-v1/compare.html#npc-zhangjiaotou'}
 ,
-   {id:"npc-luqian",name:"Lu Qian · Walking review",detail:"npc-luqian-classic-motion-v1",file:"art/npc-luqian-classic-motion-v1/npc-luqian-walking.png"}
+   {id:"npc-luqian",name:"Lu Qian · Walking review",detail:"npc-luqian-classic-motion-v1",file:"art/classic-walking-tone-refinement-v1/npc-luqian-walking.png",compare:'art/classic-walking-tone-refinement-v1/compare.html#npc-luqian'}
 ,
    {id:"npc-fuan",name:"Fu An · Standing review",detail:"npc-fuan-classic-v1",file:"art/npc-fuan-classic-v1/fuan-review-sheet.png",standing:true}
 ,
@@ -301,7 +301,7 @@
    ,
    {id:"npc-hetao",name:"He Tao \u00b7 Walking review",detail:"classic-batch-remaining-npc-motion-v1/candidates/npc-hetao",file:"art/classic-batch-remaining-npc-motion-v1/candidates/npc-hetao/npc-hetao-walking.png"}
    ,
-   {id:"npc-laoduguan",name:"Old Steward \u00b7 Walking review",detail:"classic-batch-remaining-npc-motion-v1/candidates/npc-laoduguan",file:"art/classic-batch-remaining-npc-motion-v1/candidates/npc-laoduguan/npc-laoduguan-walking.png"}
+   {id:"npc-laoduguan",name:"Old Steward \u00b7 Walking review",detail:"classic-batch-remaining-npc-motion-v1/candidates/npc-laoduguan",file:"art/classic-walking-tone-refinement-v1/npc-laoduguan-walking.png",compare:'art/classic-walking-tone-refinement-v1/compare.html#npc-laoduguan'}
    ,
    {id:"npc-denglong",name:"Deng Long · Standing review",detail:"npc-denglong-classic-v1",file:"art/npc-denglong-classic-v1/denglong-review-sheet.png",standing:true}
    ,
@@ -379,7 +379,7 @@
    ,
    {id:"npc-ligui",name:"Li Gui \u00b7 Walking review",detail:"classic-batch-remaining-npc-motion-v1/candidates/npc-ligui",file:"art/classic-batch-remaining-npc-motion-v1/candidates/npc-ligui/npc-ligui-walking.png"}
    ,
-   {id:"npc-squirecao",name:"Squire Cao \u00b7 Walking review",detail:"classic-batch-remaining-npc-motion-v1/candidates/npc-squirecao",file:"art/classic-batch-remaining-npc-motion-v1/candidates/npc-squirecao/npc-squirecao-walking.png"}
+   {id:"npc-squirecao",name:"Squire Cao \u00b7 Walking review",detail:"classic-batch-remaining-npc-motion-v1/candidates/npc-squirecao",file:"art/classic-walking-tone-refinement-v1/npc-squirecao-walking.png",compare:'art/classic-walking-tone-refinement-v1/compare.html#npc-squirecao'}
    ,
    {id:"npc-zhangbao",name:"Zhang Bao \u00b7 Walking review",detail:"classic-batch-remaining-npc-motion-v1/candidates/npc-zhangbao",file:"art/classic-batch-remaining-npc-motion-v1/candidates/npc-zhangbao/npc-zhangbao-walking.png"}
    ,
@@ -541,7 +541,7 @@
    ,
    {id:"npc-shibao",name:"Shi Bao · Standing review",detail:"npc-shibao-classic-v1",file:"art/npc-shibao-classic-v1/shibao-review-sheet.png",standing:true}
    ,
-   {id:"npc-innkeep",name:"Innkeeper \u00b7 Walking review",detail:"classic-batch-remaining-npc-motion-v1/candidates/npc-innkeep",file:"art/classic-batch-remaining-npc-motion-v1/candidates/npc-innkeep/npc-innkeep-walking.png"}
+   {id:"npc-innkeep",name:"Innkeeper \u00b7 Walking review",detail:"classic-batch-remaining-npc-motion-v1/candidates/npc-innkeep",file:"art/classic-walking-tone-refinement-v1/npc-innkeep-walking.png",compare:'art/classic-walking-tone-refinement-v1/compare.html#npc-innkeep'}
    ,
    {id:"npc-smith",name:"Blacksmith · Standing review",detail:"npc-smith-classic-v1",file:"art/npc-smith-classic-v1/smith-review-sheet.png",standing:true}
    ,
