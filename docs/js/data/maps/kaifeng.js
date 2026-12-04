@@ -87,8 +87,9 @@
   // ---------------- interiors ----------------
   var I = L.grid(64, 30, 'x');
   var R = {};
-  R.wang = I.room(1, 1, 10, 8); I.stamp(2, 3, ['k...h', '.....', '..t..']); I.set(8, 3, 'j');
-  R.lin = I.room(12, 1, 10, 8); I.stamp(13, 3, ['k.h.k', '.....', '..t..']); I.set(20, 3, 'j');
+  // Private homes place bedding at the back and leave a clear route from the door to the living area.
+  R.wang = I.room(1, 1, 10, 8); I.stamp(2, 3, ['kk....hj', 'kk......', '........', '.¤t.....']);
+  R.lin = I.room(12, 1, 10, 8); I.stamp(13, 3, ['h...屏kkj', '....屏kk.', 't.......', '..¤.....']);
   R.luqian = I.room(23, 1, 10, 8); I.stamp(24, 3, ['h..kk', '...kk', '.tt..']);
   R.inn = I.room(34, 1, 12, 9); I.stamp(35, 3, ['.....kk.kk', '.....kk.kk', 'cccc......', '......t..t']);
   R.shop = I.room(47, 1, 8, 7); I.stamp(48, 3, ['hhhhhh', '......', 'cccc..']);
@@ -97,7 +98,7 @@
   R.fan = I.room(11, 11, 15, 10); I.stamp(12, 13, ['h..L.....L.h.', '.............', 't..t...t..t..', '.............', 't..t...t..t..', '.............', 'cccc.........']);   // the aisle up the middle
   R.li = I.room(27, 11, 10, 8, { floor: 'n' }); I.stamp(28, 13, ['kk..h.', 'kk....', '..t...']);
   R.yue = I.room(38, 11, 12, 9, { floor: 'N' }); I.stamp(39, 13, ['L...77...L', '...8888...', '..........', 'j........j']);
-  R.xu = I.room(51, 11, 12, 9); I.stamp(52, 13, ['k..h..j...', '..........', '...t......', 'h.........']);
+  R.xu = I.room(51, 11, 12, 9); I.stamp(52, 13, ['kk.h..j...', 'kk........', '...t......', 'h.........']);
   WM.defMap('kaifeng_in', { name: '', interior: true, theme: 'spring', music: 'town_kaifeng', rows: I.rows(), battleBg: 'interior', spawn: [6, 6] });
   WM.data.kaifengRooms = R;
 

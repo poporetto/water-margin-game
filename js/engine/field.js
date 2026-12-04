@@ -381,6 +381,17 @@
   }
   F.newcomers = {};
 
+  function facingBed() {
+    if (!F.map.interior) return null;
+    var p = F.player, t = p.tile();
+    var step = { up: [0, -1], down: [0, 1], left: [-1, 0], right: [1, 0] }[p.dir];
+    var bed = T.bedAt(F.map, t.x + step[0], t.y + step[1]);
+    if (!bed || F.actors.some(function (a) {
+      return a.visible && a.bed && a.bed.x === bed.x && a.bed.y === bed.y;
+    })) return null;
+    return bed;
+  }
+
   F.update = function (dt) {
     var st = WM.state;
     var scripting = WM.script.running;
@@ -391,7 +402,9 @@
     // player control
     var p = F.player;
     p.moving = false; F.divineRun = false;
-    if (!scripting && !F.transitioning) {
+    if (!scripting && !F.transitioning && p.bed) {
+      if (I.pressed('ok') || I.pressed('cancel')) { I.clear(); p.bed = null; }
+    } else if (!scripting && !F.transitioning) {
       if (I.pressed('menu') || I.pressed('cancel')) { I.clear(); WM.menu.open(); return; }
       if (I.pressed('debug') && WM.debug) { I.clear(); WM.debug.open(); return; }
       var mx = (I.down('right') ? 1 : 0) - (I.down('left') ? 1 : 0);
@@ -619,6 +632,8 @@
     // something lying on the very tile they stand on
     var on = p.tile(), under = evs.filter(function (e) { return e.treasure && e.x === on.x && e.y === on.y && F.evActive(e); })[0];
     if (under) { F.runEvent(under); return; }
+    var bed = facingBed();
+    if (bed) { p.bed = bed; return; }
     // a shut door: someone else's house
     for (k = 0; k < probes.length; k++) {
       var dtx = Math.floor(probes[k].x / TS), dty = Math.floor(probes[k].y / TS), dd = WM.tiles.DEF[F.map.get(dtx, dty)];
@@ -731,7 +746,7 @@
       if (!a.visible) continue;
       if (a.hiddenPlayer || a.hold > 0) continue;
       if (!a.isPlayer && elsewhere(Math.floor(a.x / TS), Math.floor((a.y - 1) / TS))) continue;
-      var depth = a.y + (a.layer || 0);
+      var depth = (a.bed ? a.bed.y + a.bed.h - 2 : a.y) + (a.layer || 0);
       list.push({ y: depth, kind: 'a', a: a });
       // A single foreground hull covers everyone seated alongside its owner.
       if (a.boat && a.boat !== 'ride') list.push({ y: depth + 10, kind: 'b', a: a });
@@ -804,6 +819,13 @@
     }
     if (F.map.def.world) { drawWorldGoal(cx, cy); drawWorldLabel(); } else drawSignLabel(cx, cy);
     if (F.draw.hook) F.draw.hook();
+    if (!WM.script.running && !WM.ui.busy() && !F.transitioning && (F.player.bed || facingBed())) {
+      var key = I.lastDevice === 'touch' || I.lastDevice === 'pad' ? 'A' : 'Z / Enter';
+      var prompt = key + (F.player.bed ? '  Get up' : '  Lie down');
+      var width = G.measure(prompt, 20) + 36;
+      G.window((WM.W - width) / 2, WM.H - 60, width, 40);
+      G.text(prompt, WM.W / 2, WM.H - 51, { size: 20, align: 'center', color: G.COL.text });
+    }
   };
 
   // ---------- what each building is ----------
@@ -1037,7 +1059,22 @@
     G.text(best.name, WM.W / 2, 16 + 24 + 1, { size: 22, bold: true, align: 'center', baseline: 'middle', color: G.COL.gold });   // centred in the plate
   }
 
+  function drawSleeper(c, a, cx, cy) {
+    var b = a.bed, center = Math.round(b.x + b.w / 2 - cx), top = b.y - cy;
+    var sh = a.sheet(), cw = sh.isOverride ? sh.cw : SP.CW, ch = sh.isOverride ? sh.ch : SP.CH;
+    var bodyWidth = Math.min(1, (b.w - 3) / cw), bodyHeight = (b.deck - 1) / ch;
+    c.save();
+    c.beginPath(); c.rect(b.x + 1 - cx, top + 1, b.w - 2, b.deck - 1); c.clip();
+    c.translate(center, top);
+    c.scale(bodyWidth, bodyHeight);
+    SP.draw(c, sh, 'down', 0, 0, sh.isOverride ? ch - 2 : SP.FOOT - 1);
+    c.restore();
+
+    T.drawBedCover(c, b, b.x - cx, top);
+  }
+
   function drawActor(c, a, cx, cy) {
+    if (a.bed) { drawSleeper(c, a, cx, cy); return; }
     var x = Math.round(a.x - cx), y = Math.round(a.y - cy + a.offY);
     y -= 5;   // everyone is drawn a few pixels up the tile, so the feet sit inside it and not on its lower border
     if (a.img) {
@@ -1213,7 +1250,8 @@
   }
 
   function drawEmote(c, a, cx, cy) {
-    var x = Math.round(a.x - cx), y = Math.round(a.y - cy - 32 + a.offY);
+    var x = a.bed ? Math.round(a.bed.x + a.bed.w / 2 - cx) : Math.round(a.x - cx);
+    var y = a.bed ? Math.round(a.bed.y - cy - 3) : Math.round(a.y - cy - 32 + a.offY);
     var b = Math.sin(WM.time * 10) > 0 ? 0 : -1;
     c.fillStyle = '#fff'; c.fillRect(x - 6, y - 8 + b, 12, 11); c.fillRect(x - 5, y - 9 + b, 10, 13);
     c.fillStyle = '#1b130e'; c.fillRect(x - 6, y - 9 + b, 1, 1);

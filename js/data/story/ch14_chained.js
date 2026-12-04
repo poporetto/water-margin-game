@@ -293,7 +293,7 @@
       s.music('tense'); s.night(true);
       // Xu Ning's bedroom by lamplight: Xu Ning asleep, and Shi Qian up on the beam above the red leather box
       s.hide('player'); s.place('player', 61, 17);   // (out of the way: Shi Qian is the one on the beam)
-      s.spawn('xn', 'xuning', 54, 14, 'down'); s.lie('xn'); s.emote('xn', 'zzz', 3);
+      s.spawn('xn', 'xuning', 54, 14, 'down'); s.sleep('xn', 52, 13); s.emote('xn', 'zzz', 3);
       s.spawn('sq', 'shiqian', 56, 14, 'down'); s.actor('sq').offY = -14; s.actor('sq').solid = false;
       for (var i = 0; i < HEIST.length; i++) {
         var h = HEIST[i], tries = 0;

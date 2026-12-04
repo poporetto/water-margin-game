@@ -244,6 +244,13 @@
       jump: function (key, h) { snap(key); var a = actor(key); a.jumpDur = a.jumpT = 0.35; a.jumpH = h || 6; return WM.wait(0.36); },
       show: function (key) { actor(key).visible = true; },
       hide: function (key) { actor(key).visible = false; },
+      sleep: function (key, tx, ty) {
+        snap(key);
+        var a = actor(key);
+        a.bed = WM.tiles.bedAt(F().map, tx, ty);
+        if (!a.bed) throw new Error('No bed at ' + F().map.id + ' (' + tx + ',' + ty + ')');
+      },
+      wake: function (key) { actor(key).bed = null; },
       lie: function (key, on) { snap(key); actor(key).static = on === false ? null : 'down'; },
       refreshMap: function () { if (F().refreshMap) F().refreshMap(); },   // the map's own tiles changed with a story flag (a door broken open)
       swim: function (key, on) { snap(key); var a = actor(key); a.static = on === false ? null : 'swim'; if (on !== false) a.boat = false; },   // in the water, head and shoulders above it

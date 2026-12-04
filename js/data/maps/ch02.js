@@ -134,7 +134,7 @@
   var pi = L.grid(30, 12, 'x');
   var pR = { hall: pi.room(1, 1, 16, 10), bride: pi.room(18, 1, 9, 8) };
   pi.stamp(2, 3, ['h..A....A..h..', '..............', '.....KKKK.....', '.....KKKK....t', '..............', 'j............j']);
-  pi.stamp(19, 3, ['k...h..', '.......', '..t....']);
+  pi.stamp(19, 3, ['kk..h..', 'kk.....', '.....t.']);
   WM.defMap('peach_in', { name: '', interior: true, theme: 'spring', music: 'field', rows: pi.rows(), spawn: [9, 9] });
   L.link({ map: 'peach', x: liu.x, y: liu.y }, { map: 'peach_in', x: pR.hall.x, y: pR.hall.y });
   WM.data.peach = { rooms: pR };

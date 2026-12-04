@@ -131,7 +131,7 @@ WM.TILE_ART.tiles['#'] = { sheet: 'cityWalls', building: 'city-wall' };
     Q:object(16,24,31),
     g:object(17,32,20), V:object(18,48,40), o:object(19,32,20,'water'), '[':object(20,64,28,'water'), U:object(21,16,22,'floor'),
     t:object(22,32,28,'floor',{variants:[cell(22),cell(23)]}), c:object(24,32,28,'floor'),
-    k:object(25,32,32,'floor',{bed:true}), h:object(26,32,28,'floor',{variants:[cell(26),cell(27)]}),
+    h:object(26,32,28,'floor',{variants:[cell(26),cell(27)]}),
     j:object(28,16,16,'floor'), A:object(29,32,28,'floor'), '4':object(30,16,16,'floor'),
     i:{sheet:'templePillar',base:'floor',object:{at:[0,0],w:16,h:31}},
     '1':object(32,48,43,'floor',{run:true}), '2':object(33,48,23,'floor',{run:true}), '3':object(34,16,16,'floor'),
@@ -144,7 +144,6 @@ WM.TILE_ART.tiles['#'] = { sheet: 'cityWalls', building: 'city-wall' };
   ['u','t','c','h','A','g','o'].forEach(function(ch){entries[ch].object.footprint=[2,1];});
   entries.u.object.footprint=[2,2];   // a market stall stands two tiles wide and two deep, as its awning is drawn
   entries.V.object.footprint=[3,2];
-  entries.k.object.footprint=[2,2];
   ['spring','summer','autumn','dusk','marsh','south','north'].forEach(function(theme){
     Object.keys(entries).forEach(function(ch){
       if(theme==='autumn' && 'Hlb'.indexOf(ch)>=0)return;
@@ -427,7 +426,10 @@ Object.keys(WM.TILE_ART.tiles).forEach(function (k) { var t = WM.TILE_ART.tiles[
   sheet('caveWall', 'cave-wall'); sheet('caveEarth', 'cave-earth');
   a['_@gaowell'] = { sheet: 'caveWall', ground: [0, 0] };
   a['N@gaowell'] = { sheet: 'caveEarth', ground: [0, 0] };
-  a['k@wutai_in'] = prop('monkPlatform', 'monk-platform', 'floor', 48, 24, { footprint: [3, 2], platform: true });
+  s.linenBed = 'assets/tiles/32/objects/linen-bed.png';
+  s.roundWoodenStool = 'assets/tiles/32/objects/round-wooden-stool.png';
+  a['¤'] = { sheet: 'roundWoodenStool', base: 'floor', object: { at: [0, 0], w: 14, h: 17, shadow: true } };
+  a['k@wutai_in'] = prop('monkPlatform', 'monk-platform', 'floor', 48, 24, { footprint: [3, 2] });
   a['Q@dongxi'] = prop('eastCreekPagoda', 'stone-pagoda', 'grass', 16, 32);
   sheet('eastCreekPagodaSnow', 'stone-pagoda-snow');
   sheet('templePagoda', 'temple-pagoda'); sheet('templePagodaSnow', 'temple-pagoda-snow');
@@ -435,7 +437,6 @@ Object.keys(WM.TILE_ART.tiles).forEach(function (k) { var t = WM.TILE_ART.tiles[
   sheet('wrestlingPlatform', 'wrestling-platform');
   a['&'] = prop('ancestralShrine', 'ancestral-shrine', 'floor', 32, 28, { footprint: [2, 1] });
   a['¡'] = prop('roadsideShrine', 'roadside-shrine', 'grass', 16, 24);
-  a['¤'] = prop('plainChair', 'plain-chair', 'floor', 16, 16);
   sheet('waterGrating', 'water-grating');
   sheet('capsizedSampan', 'capsized-sampan');
   sheet('openCellDoor', 'open-cell-door');

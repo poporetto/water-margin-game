@@ -259,6 +259,11 @@ function mkApi(ctx) {
     cloud(key) { if (!findActor(key)) err('cloud: no actor "' + key + '"'); },
     swim(key) { if (!findActor(key)) err('swim: no actor "' + key + '"'); },
     sit(key) { if (!findActor(key)) err('sit: no actor "' + key + '"'); },
+    sleep(key, x, y) {
+      if (!findActor(key)) err('sleep: no actor "' + key + '"');
+      if (!WM.tiles.bedAt(mapObj(cur.map), x, y)) err('sleep: no bed at ' + cur.map + '(' + x + ',' + y + ')');
+    },
+    wake(key) { if (!findActor(key)) err('wake: no actor "' + key + '"'); },
     lie(key, on) { if (!findActor(key)) err('lie: no actor "' + key + '"'); if (temp[key]) temp[key].lying = on !== false; },   // the dead and the fallen say nothing
     boat(key, on) { const a = findActor(key); if (!a) err('boat: no actor "' + key + '"'); else { a.boat = on !== false; pendingWet = pendingWet.filter((m) => !m.endsWith('|' + key)); } },
     spawn(key, who, tx, ty) {

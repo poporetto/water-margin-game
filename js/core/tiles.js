@@ -569,20 +569,22 @@
     // a cup and a jug
     if (U.hash2(tx, ty, 90) > 0.4) { px(c, x + 4, y + 4, 3, 3, '#e8e0d0'); px(c, x + 9, y + 3, 4, 4, '#8a6a4a'); px(c, x + 10, y + 2, 2, 1, '#8a6a4a'); }
   }
-  // a plain wooden chair with a low back, for the tables of a house
-  function stoolChair(c, x, y, tx, ty, th, m) {
-    floorUnder(c, x, y, tx, ty, m);
-    px(c, x + 4, y + 2, 8, 3, '#6a3a1c'); px(c, x + 4, y + 2, 8, 1, '#8a5a2c');            // the back rail
-    px(c, x + 4, y + 5, 1, 3, '#4a2810'); px(c, x + 11, y + 5, 1, 3, '#4a2810');
-    px(c, x + 3, y + 8, 10, 4, '#7a4a28'); px(c, x + 3, y + 8, 10, 1, '#9a6a3a');          // the seat
-    px(c, x + 4, y + 12, 2, 3, '#4a2810'); px(c, x + 10, y + 12, 2, 3, '#4a2810');
+  function roundStool(c, x, y) {
+    propContactShadow(c, x + 8, y + 14, 12, 2);
+    px(c, x + 3, y + 5, 2, 9, '#472d1e');
+    px(c, x + 11, y + 5, 2, 9, '#472d1e');
+    px(c, x + 4, y + 6, 1, 7, '#815437');
+    px(c, x + 11, y + 6, 1, 7, '#815437');
+    c.fillStyle = '#5d3c27';
+    c.beginPath(); c.ellipse(x + 8, y + 4, 6, 3.6, 0, 0, Math.PI * 2); c.fill();
+    c.fillStyle = '#aa7a4d';
+    c.beginPath(); c.ellipse(x + 8, y + 2.5, 6, 3, 0, 0, Math.PI * 2); c.fill();
   }
   function counter(c, x, y, tx, ty) {
     floorWood(c, x, y, tx, ty);
     px(c, x, y + 2, S, 12, '#6a3a1c'); px(c, x, y + 2, S, 3, '#8a5a2c'); px(c, x, y + 13, S, 1, '#3a200e');
   }
-  // A bed is a block of 'k' tiles, two deep: drawn whole and cut to each tile. A run four or more wide is beds side
-  // by side, two tiles each; an odd run of three is one long platform bed with a pillow for each sleeper.
+  // Two adjacent columns make one bed. A wide even run is a row of beds side by side.
   function bedBlock(m, tx, ty) {
     var K = function (x, y) { return m.get(x, y) === 'k'; };
     var x0 = tx, x1 = tx, y0 = ty, y1 = ty;
@@ -593,44 +595,62 @@
     if (h > 2) { y0 += Math.floor((ty - y0) / 2) * 2; h = Math.min(2, y1 - y0 + 1); }
     return { x: x0, y: y0, w: w, h: h };
   }
-  function bigBed(c, X, Y, w, h) {
-    // a Song canopy bed seen from above the foot: dark lacquered posts and frame, the canopy along the head,
-    // red curtains tied back at the head posts, a quilt turned down, and a porcelain pillow for each sleeper
-    var W = w * S, H = h * S;
-    c.fillStyle = 'rgba(0,0,0,0.25)'; c.fillRect(X + 2, Y + H - 2, W - 3, 2);
-    px(c, X + 1, Y + 1, W - 2, H - 3, '#3a1e10');                                       // frame
-    px(c, X + 3, Y + 5, W - 6, H - 9, '#e6dcc4');                                       // the mat
-    for (var i = 0; i < w; i++) {                                                         // pillows
-      var pxx = X + Math.round((i + 0.5) * (W - 6) / w) + 3 - 4;
-      px(c, pxx, Y + 6, 8, 3, '#dcd8c0'); px(c, pxx, Y + 8, 8, 1, '#a8a48c'); px(c, pxx + 1, Y + 6, 2, 1, '#f4f0e0');
+  function bedBounds(b) {
+    var inset = b.w === 1 ? 2 : 6, h = b.h * S;
+    return { x: b.x * S + inset, y: b.y * S, w: b.w * S - inset * 2, h: h, deck: Math.round(h * 0.69) };
+  }
+  T.bedAt = function (map, tx, ty) {
+    // The monks' painted meditation platforms are a separate furnishing.
+    if (map.interior && map.id !== 'wutai_in' && map.get(tx, ty) === 'k') return bedBounds(bedBlock(map, tx, ty));
+    return null;
+  };
+  function bedCoverStart(b) { return Math.round(b.h * 0.28); }
+  function drawPaintedBed(c, b, left, top, cover) {
+    var img = SHEETS.linenBed;
+    if (!img || !img.width) return false;
+    var sourceW = img.width / img.artScale, sourceH = img.height / img.artScale;
+    var h = b.h - 1;
+    var w = Math.min(b.w + 6, Math.round(h * sourceW / sourceH));
+    var x = left + (b.w - w) / 2;
+    c.save();
+    if (cover) {
+      // Repaint the exact bedding after drawing the sleeper. The north end stays open for their head.
+      var quilt = bedCoverStart(b);
+      c.beginPath(); c.rect(x, top + quilt, w, h - quilt + 1); c.clip();
     }
-    var qy = Y + Math.max(11, Math.round(H * 0.42));
-    px(c, X + 3, qy, W - 6, Y + H - 4 - qy, '#34466e');                                // quilt
-    px(c, X + 3, qy, W - 6, 2, '#e6dcc4'); px(c, X + 3, qy + 2, W - 6, 1, '#24345a');   // the sheet turned over it
-    for (var q = X + 6; q < X + W - 5; q += 6) px(c, q, qy + 5, 2, 2, '#5a6a94');      // woven flowers
-    px(c, X + 1, Y + 1, W - 2, 4, '#7a2a20'); px(c, X + 1, Y + 1, W - 2, 1, '#9a3a2a'); px(c, X + 1, Y + 4, W - 2, 1, '#4a160e');   // canopy
-    px(c, X + 1, Y + 1, 2, H - 3, '#5a2e18'); px(c, X + W - 3, Y + 1, 2, H - 3, '#5a2e18');   // posts
-    px(c, X + 3, Y + 5, 2, 7, '#a8483a'); px(c, X + W - 5, Y + 5, 2, 7, '#a8483a');           // curtains, tied back
-    px(c, X + 3, Y + 9, 2, 1, '#d8b36a'); px(c, X + W - 5, Y + 9, 2, 1, '#d8b36a');
-    px(c, X + 1, Y + H - 3, W - 2, 1, '#2a140a');                                       // the foot rail
+    U.drawArt(c, img, 0, 0, sourceW, sourceH, x, top + 1, w, h);
+    c.restore();
+    return true;
   }
   function bed(c, x, y, tx, ty, th, m) {
-    var b = m ? bedBlock(m, tx, ty) : { w: 1, h: 1 };
-    if (b.h >= 2) {
-      if (m.get(tx, ty + 1) === 'N' || m.get(tx, ty - 1) === 'N') floorStone(c, x, y, tx, ty); else floorWood(c, x, y, tx, ty);
-      c.save(); c.beginPath(); c.rect(x, y, S, S); c.clip();
-      bigBed(c, x - (tx - b.x) * S, y - (ty - b.y) * S, b.w, b.h);
-      c.restore();
-      return;
-    }
-    // a single tile with no room to grow: a narrow canopied bed
-    floorWood(c, x, y, tx, ty);
-    px(c, x + 1, y + 1, 14, 14, '#4a2614');
-    px(c, x + 1, y + 1, 14, 3, '#7a2a20'); px(c, x + 1, y + 1, 14, 1, '#9a3a2a');   // canopy
-    px(c, x + 1, y + 4, 3, 11, '#a8483a'); px(c, x + 12, y + 4, 3, 11, '#a8483a');   // curtains
-    px(c, x + 4, y + 5, 8, 9, '#d8b06a'); px(c, x + 4, y + 9, 8, 5, '#a86a3a'); px(c, x + 5, y + 10, 6, 1, '#c8885a');
-    px(c, x + 5, y + 5, 6, 2, '#e8e0d0');
+    var b = bedBounds(m ? bedBlock(m, tx, ty) : { x: tx, y: ty, w: 1, h: 1 });
+    var left = x + b.x - tx * S, top = y + b.y - ty * S;
+    var w = b.w, h = b.h;
+    if (m) propGround(c, x, y, tx, ty, m); else floorWood(c, x, y, tx, ty);
+    c.save(); c.beginPath(); c.rect(x, y, S, S); c.clip();
+    if (drawPaintedBed(c, b, left, top, false)) { c.restore(); return; }
+    px(c, left, top + 1, w, h - 2, '#6e492f');
+    px(c, left + 1, top + 1, w - 2, 1, '#a2724e');
+    px(c, left + 2, top + 3, w - 4, h - 6, '#beac90');
+    px(c, left + 3, top + 3, w - 6, Math.max(2, bedCoverStart(b) - 4), '#e0d3b6');
+    drawLinenCover(c, b, left, top);
+    c.restore();
   }
+
+  function drawLinenCover(c, b, left, top) {
+    var y = bedCoverStart(b), h = b.h - y - 3;
+    px(c, left - 1, top + y + 1, b.w + 2, h - 1, '#9f9076');
+    px(c, left, top + y, b.w, h, '#b7aa8e');
+    px(c, left + 1, top + y, b.w - 2, 1, '#cbbda2');
+    for (var row = 3; row < h - 1; row += 4) {
+      px(c, left + 2, top + y + row, b.w - 4, 1, '#afa185');
+    }
+  }
+
+  // Draw the cover above the sleeper with the pillow and head still visible.
+  T.drawBedCover = function (c, b, left, top) {
+    if (!drawPaintedBed(c, b, left, top, true)) drawLinenCover(c, b, left, top);
+  };
 
   // A weeping willow with a crows' nest; a scene can fell it ('felled:<map>'), and then it lies on its side, roots in the air.
   function willowTall(c, x, y, tx, ty, th, m) {
@@ -1289,7 +1309,7 @@
     'X': { draw: interiorWall, solid: true },
     'x': { draw: voidT, solid: true },
     't': { draw: table, solid: true },
-    '¤': { draw: stoolChair, solid: true },                                                                      // a plain chair at a table
+    '¤': { draw: function (c, x, y, tx, ty, th, m) { floorUnder(c, x, y, tx, ty, m); }, tall: roundStool, solid: true },                                                                      // a low round stool at a table
     'c': { draw: counter, solid: true },
     'k': { draw: bed, solid: true },   // a run of 'k' two rows deep is one bed (two wide), or a long sleeping platform
     'h': { draw: shelf, solid: true },
@@ -1513,8 +1533,6 @@
     }
 
     if(T.worldTerrainLayout(map).occupied[tx+','+ty])return true;
-    // a bed is drawn one tile up (over the wall), so the front row of its two is open floor
-    if(map.get(tx,ty)==='k'&&map.get(tx,ty-1)==='k'&&map.get(tx,ty+1)!=='k')return false;
     var layout = T.propLayout(map);
     return !!layout.occupied[tx + ',' + ty] || (!T.isRemovedRoof(map, tx, ty) && T.solid(map.get(tx, ty)));
   };
@@ -1878,14 +1896,10 @@
       if (map.get(tx - 1, ty) === ch) return;
       w = o.singleSeat ? (o.w||S) : runOf(map, tx, ty, ch).n * S; dx = x;
     }
-    if (o.bed && !placement) {
-      if (map.get(tx - 1, ty) === ch || map.get(tx, ty + 1) === ch) return;
-      w = runOf(map, tx, ty, ch).n * S; dx = x;
-    }
     if (ch === '[') dx = x - S;
     if (placement) {
       var bounds=placement.anchors[tx+','+ty];
-      if(bounds){dx=x+(bounds.x-tx)*S;w=bounds.w*S;baseY=y+(bounds.bottom-ty)*S;if(ch==='k'&&!o.platform)baseY-=S;   /* canopy beds overlap the wall; plain platforms stay on the floor */}
+      if(bounds){dx=x+(bounds.x-tx)*S;w=bounds.w*S;baseY=y+(bounds.bottom-ty)*S;}
     }
     dx += o.offsetX || 0;
     // Never stretch an object's width independently of its height to fill a map run.

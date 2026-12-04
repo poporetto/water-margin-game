@@ -754,7 +754,7 @@
       await s.narrate('A boil had risen on Song Jiang\'s back, and he burned with fever. One night as he lay half-asleep in his chamber, a cold wind blew through the room.');
       await s.warp('liangshan_in', 29, 24, 'up', { noFade: true });
       s.hide('player'); s.night(true);
-      s.spawn('sjb', 'songjiang', 24, 21, 'up'); s.lie('sjb');   // on his bed, in the corner
+      s.spawn('sjb', 'songjiang', 24, 22, 'up'); s.sleep('sjb', 24, 21);
       s.camera(26, 22, 0.05);
       await s.fadeIn(0.8);
       await s.emote('sjb', 'sweat', 1.4);
@@ -770,7 +770,7 @@
       s.despawn('cg', { to: [28, 22] }); s.unflag('ghost:chaogai');
       await s.wait(0.6);
       await s.flash(); s.tint(null);
-      s.lie('sjb', false); s.face('sjb', 'down'); await s.jump('sjb', 4);
+      s.wake('sjb'); s.face('sjb', 'down'); await s.jump('sjb', 4);
       await s.say('songjiang:sad', '(...A dream. The lamp has burned down. But I heard every word.) Guards! Fetch Zhang Shun!');
       s.night(false);
       s.spawn('zs', 'zhangshun', 27, 24, 'up');

@@ -36,7 +36,7 @@
   y2.scatter('T', 0.08, 544, '.', [0, 0, 40, 6]); y2.scatter('T', 0.05, 545, '.', [14, 20, 26, 5]); L.clearAround(y2, ':', 'T', '.');
   WM.defMap('yangtze', { name: 'The Yangtze, below Jiankang', theme: 'snow', music: 'snow', rows: y2.rows(), spawn: [1, 1], battleBg: 'river', weather: 'snow' });
   var yi = L.grid(12, 8, 'x'); var yR = yi.room(1, 1, 10, 7);
-  yi.stamp(2, 3, ['h..j..k.', '......k.', 't.....t.', '......cc']);
+  yi.stamp(2, 3, ['h..j..屏k', '.......k', 'cc......', '......t.']);   // serving counter to the left, family's bed screened off at the back
   WM.defMap('yangtze_in', { name: 'Wang Dingliu\'s Tavern', interior: true, theme: 'snow', music: 'inn', rows: yi.rows(), spawn: [6, 6] });
   L.link({ map: 'yangtze', x: wtav.x, y: wtav.y }, { map: 'yangtze_in', x: yR.x, y: yR.y });
 
