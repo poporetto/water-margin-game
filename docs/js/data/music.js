@@ -286,6 +286,25 @@
     ]
   });
 
+  // the dice bowl: a sly, bouncing tune for the gambling den. A plucked pipa leads in quick figures, the ruan walks
+  // under it, a woodblock ticks like the dice, and a clap lands on each fall of the cup
+  A.defTrack('gamble', {
+    bpm: 132, key: 'D',
+    ch: [
+      { inst: 'pipa', oct: 4, vol: 0.19, notes:
+        "6, 1 2 3 2 1 6, 0 | 3 5 6 5 3 2 1 0 | 2 3 5 3 2 1 2 3 | 6, - 1 - 6, 0 0 0 |" +
+        "1' 6 5 6 1' 2' 1' 0 | 6 5 3 5 6 - 5 3 | 2 3 2 1 6, 1 2 3 | 6, 1 6, 5, 6, - 0 0" },
+      { inst: 'ruan', oct: 3, vol: 0.13, notes:
+        "6, 3 6, 3 2 6 2 6 | 3 7, 3 7, 6, 3 6, 3 | 2 6 2 6 5, 2 5, 2 | 6, 3 6, 3 6, - 0 0 |" +
+        "4, 1 4, 1 6, 3 6, 3 | 1 5 1 5 3 7, 3 7, | 2 6 2 6 5, 2 5, 2 | 6, 3 6, 3 6, - 0 0" },
+      { inst: 'bass', oct: 2, vol: 0.15, notes:
+        "6, - - - 2 - - - | 3 - - - 6, - - - | 2 - - - 5, - - - | 6, - - - - - - - |" +
+        "4, - - - 6, - - - | 1 - - - 3 - - - | 2 - - - 5, - - - | 6, - - - - - - -" },
+      { inst: 'muyu', perc: true, vol: 0.12, notes: 'x.x.xx.xx.x.xx.xx.x.xx.xx.x.x...x.x.xx.xx.x.xx.xx.x.xx.xx.x.x...' },
+      { inst: 'clap', perc: true, vol: 0.09, notes: '....x.......x.......x.......x.x.....x.......x.......x.......x.x.' }
+    ]
+  });
+
   // Bai Xiuying sings in the Yuncheng theatre: an erhu carrying the voice in slides over a plucked pipa and the clappers
   A.defTrack('opera', {
     bpm: 76, key: 'G', once: true,

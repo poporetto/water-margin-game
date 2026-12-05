@@ -11,7 +11,7 @@
   r.rect(7, 2, 12, 5, '.'); var rinn = r.house(8, 2, 9, 4, { roof: 'z', door: 4, windows: [1, 7] }); r.set(17, 3, 'J'); r.vline(12, 6, 7, ':');
   r.scatter('.', 0.25, 481, 'T', [0, 0, 26, 16]); r.rect(0, 7, 26, 3, '.'); r.hline(0, 25, 8, ':'); r.vline(12, 6, 7, ':');
   WM.defMap('roadinn', { name: 'Roadside Inn', theme: 'summer', music: 'field', rows: r.rows(), spawn: [1, 8], battleBg: 'forest' });
-  var ri = L.grid(16, 11, 'x'); var rR = ri.room(1, 1, 14, 10);   // (room enough for a band of travellers)
+  var ri = L.grid(16, 11, 'x'); var rR = ri.room(1, 1, 14, 10, { wall: 'plank' });   // (room enough for a band of travellers)
   ri.stamp(2, 3, ['h..L....L.h.', '............', 'cc..........', '............', 't.........t.', '............', 't.........t.']);   // (tables down either wall: travellers meet in the middle of the room in several chapters)
   WM.defEvents('roadinn_in', [{ id: 'riwaiter', x: 11, y: 4, npc: 'waiter', dir: 'down', text: ['Rest your legs, traveller. Wine, noodles, and a bench by the window — sit anywhere.'] }]);
   WM.defMap('roadinn_in', { name: 'Roadside Inn', interior: true, theme: 'summer', music: 'inn', rows: ri.rows(), spawn: [6, 6] });
@@ -30,11 +30,12 @@
   var g = L.grid(50, 40, '.');
   g.border('#', 1, [{ side: 's', from: 23, to: 26 }]);
   g.rect(23, 39, 4, 1, 'G');
-  g.rect(23, 9, 4, 30, '='); g.rect(1, 20, 48, 2, '=');   // (the avenue runs from the yamen's door to the south gate)
+  g.rect(23, 9, 4, 30, '='); g.rect(6, 20, 36, 2, '=');   // (the avenue runs from the yamen's door to the south gate)
   var yamen = g.house(15, 3, 18, 6, { roof: 'Z', wall: 'R', door: 9 }); g.set(14, 8, 'L'); g.set(33, 8, 'L');   // (its double door opens straight onto the avenue)
   // the prison yard, and the old dry well in its corner
   g.frame(34, 3, 14, 12, '#'); g.rect(40, 14, 2, 1, 'G'); g.vline(40, 15, 19, ':'); g.vline(41, 15, 19, ':');
   var jail = g.house(36, 4, 10, 5, { roof: 'v', wall: '▤', door: 4 }); g.set(45, 12, 'p');
+  g.rect(40, 9, 2, 5, ':');   // continue the lane through the prison yard to the door
   // Chai Huangcheng's house and the garden Yin Tianxi covets
   var chai = g.house(4, 23, 10, 5, { roof: '^', door: 5, windows: [1, 8] }); g.frame(2, 22, 14, 14, 'F'); g.rect(3, 29, 12, 6, 'f'); g.rect(8, 35, 3, 1, '.');
   g.set(5, 31, 'p'); g.set(12, 30, 'T'); g.set(4, 33, 'T');
@@ -56,10 +57,10 @@
     exits: [WM.toWorld('gaotang', 18, 25, 4, 1)] });   // (out onto the road, where Gaotang is on the map)
 
   var gi = L.grid(52, 11, 'x');
-  var gR = { chai: gi.room(1, 1, 14, 9), yamen: gi.room(16, 1, 18, 10, { floor: 'N' }), jail: gi.room(35, 1, 14, 9, { floor: 'N' }) };
-  gi.stamp(2, 3, ['h..A......kk', '..........kk', '..t.........', '............']);
-  gi.stamp(17, 3, ['h....EEEEEE....h', '......q00q......', '..t...aaaa...t..', '......KKKK......', '......KKKK']);   // the prefect's hall
-  gi.stamp(36, 3, ['--.F--.F--.F', '--.F--.F--.F', 'F+FFF+FFF+FF', '.h........h.']);
+  var gR = { chai: gi.room(1, 1, 14, 9), yamen: gi.room(16, 1, 18, 10, { floor: 'N', wall: 'official' }), jail: gi.room(35, 1, 14, 9, { floor: 'N', wall: 'stone' }) };
+  gi.stamp(2, 3, ['h..A......kk', '櫃.........kk', '.¤t.........', '..¤.........', '............', '盆..........j']);
+  gi.stamp(17, 3, ['h....EEEEEE....h', '...牌..q00q..牌...', '..書...aaaa...書..', '..椅...KKKK...椅..', '......KKKK', '⚔.............⚔.']);   // the prefect's hall
+  gi.stamp(36, 3, ['--.F--.F--.F', '--.F--.F--.F', 'F+FFF+FFF+FF', '...t......j.', '枷...........']);   // (the jailer's table and a water jar outside the cells, not shelves standing loose before the bars)
   WM.defMap('gaotang_in', { name: '', interior: true, theme: 'summer', music: 'town_gaotang', rows: gi.rows(), spawn: [8, 8] });
   [[chai, gR.chai], [yamen, gR.yamen], [jail, gR.jail]].forEach(function (p) { L.link({ map: 'gaotang', x: p[0].x, y: p[0].y }, { map: 'gaotang_in', x: p[1].x, y: p[1].y }); });
   WM.data.gaotang = { doors: { chai: chai, yamen: yamen, jail: jail, inn: inn }, rooms: gR, well: [45, 12] };
@@ -80,9 +81,9 @@
   e.scatter('m', 0.04, 501, '.'); e.scatter('T', 0.03, 502, '.'); L.clearAround(e, ':', 'PmT', '.');
   WM.defMap('erxian', { name: 'Erxian Mountain', theme: 'summer', music: 'palace', rows: e.rows(), spawn: [16, 34], battleBg: 'forest',
     exits: [WM.toWorld('erxian', 14, 35, 5, 1)] });
-  var ei = L.grid(30, 10, 'x'); var eR = { home: ei.room(1, 1, 8, 7), temple: ei.room(10, 1, 16, 9, { floor: 'N' }) };
-  ei.stamp(2, 3, ['k..j..', '......', '..t...']);
-  ei.stamp(11, 3, ['L....555...L.', '....8888.....', '.............', 'j...........j']);
+  var ei = L.grid(30, 10, 'x'); var eR = { home: ei.room(1, 1, 8, 7, { wall: 'plank' }), temple: ei.room(10, 1, 16, 9, { floor: 'N', wall: 'temple' }) };
+  ei.stamp(2, 3, ['k..j.盆', '......', '..t...']);
+  ei.stamp(11, 3, ['L....555...L.', '....8888.....', '....4.....4..', 'j...........j', '.i.........i.', '鐘...........鼓']);
   WM.defMap('erxian_in', { name: '', interior: true, theme: 'summer', music: 'palace', rows: ei.rows(), spawn: [5, 6] });
   L.link({ map: 'erxian', x: home.x, y: home.y }, { map: 'erxian_in', x: eR.home.x, y: eR.home.y });
   L.link({ map: 'erxian', x: temple.x, y: temple.y }, { map: 'erxian_in', x: eR.temple.x, y: eR.temple.y });
@@ -95,9 +96,9 @@
   m.house(5, 14, 6, 4, { roof: '^', door: false, windows: [2] }); m.house(18, 14, 7, 4, { roof: 'z', door: false, windows: [3] });
   m.scatter('T', 0.05, 511, '.'); L.clearAround(m, ':', 'T', '.');
   WM.defMap('wugang', { name: 'Wugang Market', theme: 'summer', music: 'town_wugang', rows: m.rows(), spawn: [0, 10], battleBg: 'town',
-    exits: [WM.toWorld('wugang', 0, 10, 1, 2)] });
-  var mi = L.grid(12, 8, 'x'); var mR = mi.room(1, 1, 10, 7);
-  mi.stamp(2, 3, ['.鍛鍛...h.', '.鍛鍛.....', '...t....']);   // the forge to the left, with Tang Long behind his worktable
+    exits: [WM.toWorld('wugang', 0, 10, 1, 2), WM.toWorld('wugang', 29, 10, 1, 2)] });
+  var mi = L.grid(12, 8, 'x'); var mR = mi.room(1, 1, 10, 7, { wall: 'plank' });
+  mi.stamp(2, 3, ['.鍛鍛...h.', '.鍛鍛.....', '...t....', '盆.....⚔.']);   // the forge to the left, with Tang Long behind his worktable
   WM.defMap('wugang_in', { name: 'Smithy', interior: true, theme: 'summer', music: 'town_wugang', rows: mi.rows(), spawn: [6, 6] });
   L.link({ map: 'wugang', x: smithy.x, y: smithy.y }, { map: 'wugang_in', x: mR.x, y: mR.y });
 })();

@@ -1,0 +1,226 @@
+{
+  "character": "baoxu",
+  "source": "art/baoxu-classic-motion-v1",
+  "baseline": "art/baoxu-classic-motion-v1/baoxu-walking.png",
+  "targetFrontHeight": 227,
+  "oldFrontHeight": 242,
+  "uniformScaleMultiplier": 0.9380165289256198,
+  "frames": [
+    {
+      "direction": "front",
+      "column": 0,
+      "source": "art/baoxu-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "857b1182902d96a03e3bd16d144e9077897202bba0b77c2bef99005fff0d88b8",
+      "sourceBounds": {
+        "left": 236,
+        "top": 43,
+        "width": 396,
+        "height": 753
+      },
+      "oldScale": 0.32138114209827356,
+      "newScale": 0.301460823373174,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "source": "art/baoxu-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "857b1182902d96a03e3bd16d144e9077897202bba0b77c2bef99005fff0d88b8",
+      "sourceBounds": {
+        "left": 743,
+        "top": 43,
+        "width": 394,
+        "height": 753
+      },
+      "oldScale": 0.32138114209827356,
+      "newScale": 0.301460823373174,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 252
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "source": "art/baoxu-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "857b1182902d96a03e3bd16d144e9077897202bba0b77c2bef99005fff0d88b8",
+      "sourceBounds": {
+        "left": 1254,
+        "top": 45,
+        "width": 394,
+        "height": 755
+      },
+      "oldScale": 0.32138114209827356,
+      "newScale": 0.301460823373174,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 243,
+      "newHeight": 228,
+      "bottom": 252
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "source": "art/baoxu-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "51e913c73f3270dd5af830d1d5e7694b129b6750f10988432b993448ca16cd20",
+      "sourceBounds": {
+        "left": 250,
+        "top": 56,
+        "width": 264,
+        "height": 743
+      },
+      "oldScale": 0.3283983849259758,
+      "newScale": 0.3080431131330434,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 244,
+      "newHeight": 229,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "source": "art/baoxu-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "51e913c73f3270dd5af830d1d5e7694b129b6750f10988432b993448ca16cd20",
+      "sourceBounds": {
+        "left": 701,
+        "top": 56,
+        "width": 412,
+        "height": 743
+      },
+      "oldScale": 0.3283983849259758,
+      "newScale": 0.3080431131330434,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 244,
+      "newHeight": 229,
+      "bottom": 252
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "source": "art/baoxu-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "51e913c73f3270dd5af830d1d5e7694b129b6750f10988432b993448ca16cd20",
+      "sourceBounds": {
+        "left": 1283,
+        "top": 56,
+        "width": 437,
+        "height": 743
+      },
+      "oldScale": 0.3283983849259758,
+      "newScale": 0.3080431131330434,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 244,
+      "newHeight": 229,
+      "bottom": 252
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "source": "art/baoxu-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "c014f1e1fb4649efe66a6f4ff2258ab1b500a74d5c70aff3981a98fda917308d",
+      "sourceBounds": {
+        "left": 257,
+        "top": 48,
+        "width": 281,
+        "height": 751
+      },
+      "oldScale": 0.3249001331557923,
+      "newScale": 0.30476169515026796,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 244,
+      "newHeight": 229,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "source": "art/baoxu-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "c014f1e1fb4649efe66a6f4ff2258ab1b500a74d5c70aff3981a98fda917308d",
+      "sourceBounds": {
+        "left": 753,
+        "top": 55,
+        "width": 447,
+        "height": 744
+      },
+      "oldScale": 0.3249001331557923,
+      "newScale": 0.30476169515026796,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 243,
+      "newHeight": 228,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "source": "art/baoxu-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "c014f1e1fb4649efe66a6f4ff2258ab1b500a74d5c70aff3981a98fda917308d",
+      "sourceBounds": {
+        "left": 1360,
+        "top": 60,
+        "width": 505,
+        "height": 739
+      },
+      "oldScale": 0.3249001331557923,
+      "newScale": 0.30476169515026796,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 241,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "source": "art/baoxu-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "6ce9515c2173c2d00e9d61f69c0eeed7550155e6cecce86d6905ba91ab3523ac",
+      "sourceBounds": {
+        "left": 171,
+        "top": 33,
+        "width": 385,
+        "height": 750
+      },
+      "oldScale": 0.32266666666666666,
+      "newScale": 0.30266666666666664,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 254
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "source": "art/baoxu-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "6ce9515c2173c2d00e9d61f69c0eeed7550155e6cecce86d6905ba91ab3523ac",
+      "sourceBounds": {
+        "left": 746,
+        "top": 36,
+        "width": 387,
+        "height": 747
+      },
+      "oldScale": 0.32266666666666666,
+      "newScale": 0.30266666666666664,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 241,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "source": "art/baoxu-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "6ce9515c2173c2d00e9d61f69c0eeed7550155e6cecce86d6905ba91ab3523ac",
+      "sourceBounds": {
+        "left": 1321,
+        "top": 34,
+        "width": 390,
+        "height": 749
+      },
+      "oldScale": 0.32266666666666666,
+      "newScale": 0.30266666666666664,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 243,
+      "newHeight": 228,
+      "bottom": 253
+    }
+  ]
+}

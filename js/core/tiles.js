@@ -544,11 +544,23 @@
     if(!SHEETS.part2)return false;
     U.drawArt(c,SHEETS.part2,(i%6)*32+(sx||0),Math.floor(i/6)*32+(sy||0),sw||w,sh||h,x,y,w,h);return true;
   }
+  var WALL_ROWS = { plank: 0, stone: 1, temple: 2, official: 3 };
+  // the style of the room whose wall this is: a wall tile belongs to the room rectangle that contains it
+  function wallStyleAt(m, tx, ty) {
+    var w = m.def && m.def.walls; if (!w) return null;
+    for (var i = 0; i < w.length; i++) { var r = w[i]; if (tx >= r.x && tx < r.x + r.w && ty >= r.y && ty < r.y + r.h) return r.style; }
+    return null;
+  }
+  T.wallStyleAt = wallStyleAt;
   function interiorWall(c, x, y, tx, ty, th, m) {
     var below = m.get(tx, ty + 1);
     if(SHEETS.part2){
       var floorAt=function(yy){var q=m.get(tx,yy);return !!q&&q!=='X'&&q!=='x';},lower=floorAt(ty+1),upper=below==='X'&&floorAt(ty+2);   // a face only above the floor; the walls beside and below a room stay plain brown
-      if(lower||upper){var wl=m.get(tx-1,ty)==='X',wr=m.get(tx+1,ty)==='X',idx=!wl&&!wr?1+(ty%2):!wl?0:!wr?4:tx%9===4?3:1+(tx%2);/* a free-standing partition is plain wall, no end posts */part2(c,idx,x,y,16,16,0,lower?16:0,16,16);return;}
+      if(lower||upper){var wl=m.get(tx-1,ty)==='X',wr=m.get(tx+1,ty)==='X',idx=!wl&&!wr?1+(ty%2):!wl?0:!wr?4:tx%9===4?3:1+(tx%2);/* a free-standing partition is plain wall, no end posts */
+        // a room built of plank, stone, temple plaster or yamen timber (mapLib Grid.wallStyle): one row of interior-walls.png each
+        var style=wallStyleAt(m,tx,ty),row=style&&SHEETS.interiorWalls?WALL_ROWS[style]:null;
+        if(row!=null){U.drawArt(c,SHEETS.interiorWalls,idx*16,row*32+(lower?16:0),16,16,x,y,16,16);return;}
+        part2(c,idx,x,y,16,16,0,lower?16:0,16,16);return;}
     }
     if (below && below !== 'X' && below !== 'x') {
       // visible wall face

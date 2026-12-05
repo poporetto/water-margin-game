@@ -9,13 +9,14 @@
   for (var y = 0; y < 32; y++) for (var x = 0; x < 22; x++) h.set(x, y, (x < 2 || y < 2 || y > 29) ? '~' : 'w');   // the West Lake
   for (y = 2; y < 30; y++) { h.set(20, y, '~'); h.set(21, y, '~'); }                 // the shallows along the eastern shore
   h.scatter('r', 0.08, 581, 'w', [2, 2, 18, 28]);
-  h.rect(4, 14, 18, 1, 'B'); h.set(10, 13, 'B'); h.set(10, 15, 'B');          // Xiling bridge and causeway, out from the eastern shore
+  h.rect(2, 10, 5, 9, '.'); h.set(3, 11, 'T'); h.set(5, 11, 'T'); h.set(2, 17, 'T'); h.set(6, 17, 'T'); h.set(4, 12, 'L');   // Solitary Hill, the island in the lake
+  h.rect(7, 14, 15, 1, 'B'); h.set(10, 13, 'B'); h.set(10, 15, 'B');          // Xiling bridge and causeway, out from the eastern shore to it
   h.rect(22, 0, 2, 32, '.');
   h.frame(26, 1, 21, 30, '#'); h.rect(26, 14, 1, 3, 'G');                     // the city wall; the Yongjin Gate faces the lake
   h.rect(22, 14, 4, 3, ':'); h.set(23, 13, 'Y'); h.set(23, 17, 'Y');
   h.rect(24, 11, 2, 3, '~'); h.rect(24, 17, 2, 3, '~');                         // the pools of the water-grating, either side of the road to the gate
   h.house(29, 3, 14, 6, { roof: 'Z', wall: 'R', door: false }); h.house(29, 21, 7, 4, { roof: 'z', door: false }); h.house(38, 21, 7, 4, { roof: '^', door: false });
-  h.rect(27, 14, 19, 3, '=');
+  h.rect(27, 14, 16, 3, '='); h.rect(36, 17, 2, 8, ':'); h.hline(32, 41, 25, ':');   // (the street in from the gate, and a lane down between the two houses and along their doors)
   WM.defMap('hangzhou', { name: 'Hangzhou — the West Lake', theme: 'spring', music: 'tense', rows: h.rows(), spawn: [23, 28], battleBg: 'river', tint: 'night',
     exits: [WM.toWorld('hangzhou', 22, 31, 2, 1)] });
 
@@ -44,8 +45,8 @@
       { x: 24, y: 3, w: 3, h: 6, sheet: 'liuhePagoda' }
     ],
     exits: [WM.toWorld('liuhe', 15, 17, 4, 1)] });
-  var ti = L.grid(16, 10, 'x'); var tR = ti.room(1, 1, 14, 9, { floor: 'N' });
-  ti.stamp(2, 3, ['L...111...kk', '....222...kk', '...4.3.4....', '............']);   // the Buddha hall of the Liuhe Temple
+  var ti = L.grid(16, 10, 'x'); var tR = ti.room(1, 1, 14, 9, { floor: 'N', wall: 'temple' });
+  ti.stamp(2, 3, ['L...111...kk', '....222...kk', '...4.3.4....', '............', '.i........i.', '鐘...........']);   // the Buddha hall of the Liuhe Temple
   WM.defMap('liuhe_in', { name: 'The Liuhe Temple', interior: true, theme: 'autumn', music: 'sad', rows: ti.rows(), spawn: [8, 8] });
   L.link({ map: 'liuhe', x: hall.x, y: hall.y }, { map: 'liuhe_in', x: tR.x, y: tR.y });
 })();

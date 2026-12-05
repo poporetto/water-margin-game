@@ -1,0 +1,26 @@
+{
+  "character": "npc-lisi",
+  "method": "mirror",
+  "sourceSheet": "art/npc-lisi-classic-motion-v1/npc-lisi-walking.png",
+  "changedRow": "right",
+  "frames": [
+    {
+      "column": 0,
+      "oldSHA256": "54ed0c37073be0ca5a9e1fd7c92c3732ab2e707324e4d640a3087acf4134fb6a",
+      "newSHA256": "f81b3ce385ea3dee6c0132dac1009477fdae7ff377a2f3ec6a53d064b7c29c94",
+      "method": "approved left frame mirrored cell by cell"
+    },
+    {
+      "column": 1,
+      "oldSHA256": "ad02db369bab801e0ca1b835c7e3f93c67e5bc90586ba33fe5343a488e2414e3",
+      "newSHA256": "92b891f34a4123eddf8d73035d8179347ee6897d7bbb0d9f88737e1c101e9f2e",
+      "method": "approved left frame mirrored cell by cell"
+    },
+    {
+      "column": 2,
+      "oldSHA256": "943ef63e7b7c6d05bbf7307c52a9c46913e7c4456ee8835a06487e48bdccbf80",
+      "newSHA256": "89c8410316c4a6ac0b04330d6cf9fb4964c1262d2903dcd86a9244eb9ebf326f",
+      "method": "approved left frame mirrored cell by cell"
+    }
+  ]
+}

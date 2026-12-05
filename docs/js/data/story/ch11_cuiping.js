@@ -245,7 +245,7 @@
       await s.fadeIn(0.6);
       await s.say('yangxiong', 'Wife, Father — this is Shi Xiu, my sworn younger brother. He lives with us from today.');
       await s.say('qiaoyun:smile', 'Welcome, Uncle. My husband has never brought a brother home before.');
-      await s.say('pangong', 'Shi Xiu — you said you\'ve been a butcher? I was one myself. Let\'s open a shop at the front of the house. You keep it, I\'ll help.');
+      await s.say('pangong', 'Shi Xiu — Yang Xiong says you grew up in a butcher\'s family? I was a butcher myself. Let\'s open a shop at the front of the house. You keep it, I\'ll help.');
       await s.say('shixiu', 'Gladly, Uncle. I know the trade well.');
       s.despawn('yx', { leave: true }); s.despawn('qy'); s.despawn('pg');
       await s.narrate('So the butcher\'s shop opened at the front of Yang Xiong\'s house, and Shi Xiu kept it.');
@@ -331,7 +331,7 @@
       s.night(true);
       await s.warp('jizhou_in', 8, 8, 'up', { noFade: true });
       s.hide('player');   // (after the warp: loading the room makes the player anew)
-      s.spawn('qy', 'qiaoyun', 11, 4, 'down'); s.spawn('yx', 'yangxiong', 8, 8, 'up');
+      s.spawn('qy', 'qiaoyun', 11, 4, 'down'); s.spawn('yx', 'yangxiong', 9, 8, 'up');
       await s.fadeIn(0.8);
       await s.walkTo('yx', 9, 5);
       await s.emote('yx', 'anger');
@@ -637,7 +637,7 @@
       s.walkTo('yx', 10, 16); await s.walkTo('player', 9, 16); s.face('player', 'up');
       s.sfx('door'); s.spawn('sy', 'shiyong', 9, 14, 'down'); await s.move('sy', 'D1');
       await s.say('shiyong', 'Wine? Meat? ...You two have come a long way, by the look of your boots. Where are you headed?');
-      await s.say('shixiu', 'To Liangshan. I am Shi Xiu of Jinling, and this is my sworn brother Yang Xiong of Jizhou. Dai Zong of Liangshan once asked me to join him.');
+      await s.say('shixiu', 'To Liangshan. I am Shi Xiu of Jiankang, and this is my sworn brother Yang Xiong of Jizhou. Dai Zong of Liangshan once asked me to join him.');
       await s.emote('sy', '!', 0.8);
       await s.say('shiyong:smile', 'Shi Xiu, the Daredevil! Brother Dai Zong told us about you. I\'m Shi Yong, the Stone General — I keep this tavern for the mountain. Wait here.');
       // down to the water's edge, and a whistling arrow across the marsh

@@ -42,8 +42,8 @@
 
   // ---------------- the Hall of the Three Pure Ones (inside the main hall) ----------------
   var hi0 = L.grid(18, 12, 'x');
-  var hallIn = hi0.room(1, 1, 16, 10, { floor: 'N' });
-  hi0.stamp(2, 3, ['h.L..555..L..h', '....88888.....', '.i..4...4..i..', '......3.......', '.i.........i..', '..............']);
+  var hallIn = hi0.room(1, 1, 16, 10, { floor: 'N', wall: 'temple' });
+  hi0.stamp(2, 3, ['h.L..555..L..h', '....88888.....', '.i..4...4..i..', '......3.......', '.i.........i..', '..............', '鐘............鼓']);
   WM.defMap('longhu_in', { name: 'Hall of the Three Pure Ones', interior: true, theme: 'summer', music: 'palace', rows: hi0.rows(), spawn: [hallIn.x, hallIn.y - 1] });
   L.link({ map: 'longhu', x: hall.x - 1, y: hall.y, w: 2 }, { map: 'longhu_in', x: hallIn.x, y: hallIn.y });
   WM.npc('daoistElder', 'Elder Daoist', { skin: '#e8b48a', hairStyle: 'daoist', crown: '#c8a040', beard: 'long', beardColor: '#e8e8e0', hair: '#d8d8d0', body: '#3a4a6a', trim: '#e8e0d0' });
@@ -98,7 +98,7 @@
     'XNNNNNNNNNNNNNX',
     'XXXXXXXDXXXXXXX'
   ]);
-  WM.defMap('demonhall', { name: 'Hall of Subdued Demons', interior: true, theme: 'summer', music: 'dungeon', tint: 'dark', rows: d, spawn: [7, 9] });
+  WM.defMap('demonhall', { name: 'Hall of Subdued Demons', interior: true, theme: 'summer', music: 'dungeon', tint: 'dark', rows: d, walls: [{ x: 0, y: 0, w: 15, h: 11, style: 'temple' }], spawn: [7, 9] });
   L.link({ map: 'longhu', x: demon.x, y: demon.y }, { map: 'demonhall', x: 7, y: 10 }, {
     cond: function (S2) { return S2.has('pro_tour'); },
     blocked: { text: 'The doors are bolted and pasted over with layer upon layer of seals.' }

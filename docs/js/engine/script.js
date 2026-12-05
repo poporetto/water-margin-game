@@ -368,6 +368,7 @@
       join: function (id, opt) {
         opt = opt || {};
         var fresh = S.recruit(id, opt.lv);
+        if (fresh || WM.state.party.indexOf(id) < 0) F().newcomers[id] = true;
         if (opt.party) S.addToParty(id);
         if (!fresh || opt.silent) return Promise.resolve();
         var d = S.def(id);
@@ -382,11 +383,16 @@
         return chain;
       },
       party: function (ids) { S.setParty(ids); if (F().player) F().setLeader(WM.state.leader); dropFollowers(); },
-      addParty: function (id) { if (!WM.state.chars[id]) S.initChar(id); S.addToParty(id); },
+      addParty: function (id) { if (!WM.state.chars[id]) S.initChar(id); if (WM.state.party.indexOf(id) < 0) F().newcomers[id] = true; S.addToParty(id); },   // (someone just joining is brought up to the party's level without a level-up notice)
       removeParty: function (id) { S.removeFromParty(id); if (WM.state.leader === id && WM.state.party.length) F().setLeader(WM.state.party[0]); dropFollowers(); },
       setLeader: function (id) { WM.state.leader = id; if (F().player) F().setLeader(id); },
       inParty: function (id) { return WM.state.party.indexOf(id) >= 0; },
-      level: function (id, lv) { var c = WM.state.chars[id] || S.initChar(id, lv); if (c.lv < lv) { c.lv = lv; S.catchUp(id); S.restore(id); } },
+      level: function (id, lv) {
+        var c = WM.state.chars[id] || S.initChar(id, lv); if (c.lv >= lv) return;
+        var from = c.lv, mm = S.maxMp(id);
+        c.lv = lv; S.catchUp(id); S.restore(id);
+        if (!F().newcomers[id]) F().noteGrowth(id, from, lv, S.newSkills(id, mm));   // told once the scene is over, if they are in the party (not for someone who has only just joined)
+      },
       heal: function () { S.restoreParty(); WM.audio.sfx('heal'); },
       kill: function (id) { // story death
         WM.state.dead[id] = true; S.removeFromParty(id);
@@ -513,7 +519,7 @@
     var turnToLeader = function (who) {
       var f = F(), id = typeof who === 'string' ? who.split(':')[0] : null;
       if (!id || id === WM.state.leader || !f.player || !f.actors || f.player.visible === false) return;
-      var a = f.actors.filter(function (o) { return o !== f.player && o.visible !== false && (o.sheetWho === id || (o.ev && (o.ev.char === id || o.ev.npc === id))); })[0];
+      var a = onStage(id);
       if (!a || a.faced || a.static || a.following || a.boat || a.entering || (a.path && a.path.length)) return;
       var t = a.tile(), p = f.player.tile(), dx = p.x - t.x, dy = p.y - t.y;
       if (!(dx || dy) || Math.abs(dx) + Math.abs(dy) > 5) return;
@@ -528,6 +534,8 @@
     var onStage = function (id) {
       var f = F(); if (!id || !f.player || !f.actors) return null;
       if (id === WM.state.leader) return f.player.visible === false ? null : f.player;
+      var ta = ctx && ctx.actor;   // (the one spoken to: with two workmen in the room, the right one answers, not the first on the list)
+      if (ta && ta !== f.player && ta.visible !== false && (ta.sheetWho === id || (ta.ev && (ta.ev.char === id || ta.ev.npc === id)))) return ta;
       return f.actors.filter(function (o) { return o !== f.player && o.visible !== false && (o.sheetWho === id || (o.ev && (o.ev.char === id || o.ev.npc === id))); })[0] || null;
     };
     var turnTo = function (a, b) {
@@ -555,7 +563,7 @@
       return say0.apply(this, arguments);
     };
     // the scene is over: anyone sent off at its very end stays where they are (new party members still fall in)
-    s._end = function () { hideShown(); var p = pending; pending = []; p.forEach(function (a) { if (a.quiet) drop(a); else if (a.img || (a.sheetWho && WM.state.party.indexOf(a.sheetWho) >= 0)) go(a); else stay(a, lines); }); };
+    s._end = function () { hideShown(); var p = pending; pending = []; p.forEach(function (a) { if (a.quiet) drop(a); else if (a.img || a.leaveOpt || (a.sheetWho && WM.state.party.indexOf(a.sheetWho) >= 0)) go(a); else stay(a, lines); }); };
     return s;
   }
   SC.makeApi = makeApi;

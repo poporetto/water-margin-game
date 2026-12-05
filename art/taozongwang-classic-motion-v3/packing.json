@@ -1,0 +1,226 @@
+{
+  "character": "taozongwang",
+  "source": "art/taozongwang-classic-motion-v2",
+  "baseline": "art/taozongwang-classic-motion-v2/taozongwang-walking.png",
+  "targetFrontHeight": 227,
+  "oldFrontHeight": 244,
+  "uniformScaleMultiplier": 0.930327868852459,
+  "frames": [
+    {
+      "direction": "front",
+      "column": 0,
+      "source": "art/taozongwang-classic-motion-v2/front-raw.png",
+      "sourceSHA256": "b6daf3ae322d594bc98d3b266c9e11eb5f87cdee784f5106f977c218212d71ec",
+      "sourceBounds": {
+        "left": 232,
+        "top": 58,
+        "width": 327,
+        "height": 733
+      },
+      "oldScale": 0.3315143246930423,
+      "newScale": 0.30841701518574016,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 244,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "source": "art/taozongwang-classic-motion-v2/front-raw.png",
+      "sourceSHA256": "b6daf3ae322d594bc98d3b266c9e11eb5f87cdee784f5106f977c218212d71ec",
+      "sourceBounds": {
+        "left": 774,
+        "top": 58,
+        "width": 334,
+        "height": 737
+      },
+      "oldScale": 0.3315143246930423,
+      "newScale": 0.30841701518574016,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 244,
+      "newHeight": 227,
+      "bottom": 252
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "source": "art/taozongwang-classic-motion-v2/front-raw.png",
+      "sourceSHA256": "b6daf3ae322d594bc98d3b266c9e11eb5f87cdee784f5106f977c218212d71ec",
+      "sourceBounds": {
+        "left": 1324,
+        "top": 58,
+        "width": 325,
+        "height": 737
+      },
+      "oldScale": 0.3315143246930423,
+      "newScale": 0.30841701518574016,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 245,
+      "newHeight": 228,
+      "bottom": 252
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "source": "art/taozongwang-classic-motion-v2/left-raw.png",
+      "sourceSHA256": "8b7d4c67b765ab8740869e2cdfe125a4f38ae87cef9e71e205cada12863b70df",
+      "sourceBounds": {
+        "left": 337,
+        "top": 91,
+        "width": 193,
+        "height": 689
+      },
+      "oldScale": 0.35123367198838895,
+      "newScale": 0.3267624735301815,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 243,
+      "newHeight": 225,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "source": "art/taozongwang-classic-motion-v2/left-raw.png",
+      "sourceSHA256": "8b7d4c67b765ab8740869e2cdfe125a4f38ae87cef9e71e205cada12863b70df",
+      "sourceBounds": {
+        "left": 724,
+        "top": 91,
+        "width": 365,
+        "height": 689
+      },
+      "oldScale": 0.35123367198838895,
+      "newScale": 0.3267624735301815,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 242,
+      "newHeight": 225,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "source": "art/taozongwang-classic-motion-v2/left-raw.png",
+      "sourceSHA256": "8b7d4c67b765ab8740869e2cdfe125a4f38ae87cef9e71e205cada12863b70df",
+      "sourceBounds": {
+        "left": 1263,
+        "top": 91,
+        "width": 362,
+        "height": 689
+      },
+      "oldScale": 0.35123367198838895,
+      "newScale": 0.3267624735301815,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 242,
+      "newHeight": 225,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "source": "art/taozongwang-classic-motion-v2/right-raw.png",
+      "sourceSHA256": "19ef69c57ce8d0ed2e0a4c14e1ae435b7af91d89002dcadcbd42ba3017e1308e",
+      "sourceBounds": {
+        "left": 244,
+        "top": 95,
+        "width": 201,
+        "height": 669
+      },
+      "oldScale": 0.3617339312406577,
+      "newScale": 0.336531157342743,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 243,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "source": "art/taozongwang-classic-motion-v2/right-raw.png",
+      "sourceSHA256": "19ef69c57ce8d0ed2e0a4c14e1ae435b7af91d89002dcadcbd42ba3017e1308e",
+      "sourceBounds": {
+        "left": 735,
+        "top": 94,
+        "width": 376,
+        "height": 667
+      },
+      "oldScale": 0.3617339312406577,
+      "newScale": 0.336531157342743,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 243,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "source": "art/taozongwang-classic-motion-v2/right-raw.png",
+      "sourceSHA256": "19ef69c57ce8d0ed2e0a4c14e1ae435b7af91d89002dcadcbd42ba3017e1308e",
+      "sourceBounds": {
+        "left": 1312,
+        "top": 95,
+        "width": 359,
+        "height": 670
+      },
+      "oldScale": 0.3617339312406577,
+      "newScale": 0.336531157342743,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 244,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "source": "art/taozongwang-classic-motion-v2/back-raw.png",
+      "sourceSHA256": "2607f6587d1f6822aa2cf3ef52392c76e2bf88c1fc84fd1eb92fad98ff4b658d",
+      "sourceBounds": {
+        "left": 277,
+        "top": 87,
+        "width": 300,
+        "height": 698
+      },
+      "oldScale": 0.3467048710601719,
+      "newScale": 0.3225492038141763,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 242,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "source": "art/taozongwang-classic-motion-v2/back-raw.png",
+      "sourceSHA256": "2607f6587d1f6822aa2cf3ef52392c76e2bf88c1fc84fd1eb92fad98ff4b658d",
+      "sourceBounds": {
+        "left": 778,
+        "top": 88,
+        "width": 303,
+        "height": 702
+      },
+      "oldScale": 0.3467048710601719,
+      "newScale": 0.3225492038141763,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 244,
+      "newHeight": 227,
+      "bottom": 252
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "source": "art/taozongwang-classic-motion-v2/back-raw.png",
+      "sourceSHA256": "2607f6587d1f6822aa2cf3ef52392c76e2bf88c1fc84fd1eb92fad98ff4b658d",
+      "sourceBounds": {
+        "left": 1274,
+        "top": 87,
+        "width": 310,
+        "height": 698
+      },
+      "oldScale": 0.3467048710601719,
+      "newScale": 0.3225492038141763,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 243,
+      "newHeight": 226,
+      "bottom": 253
+    }
+  ]
+}

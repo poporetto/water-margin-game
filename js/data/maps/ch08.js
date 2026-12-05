@@ -17,8 +17,8 @@
   [[9, 10], [20, 10]].forEach(function (p) { L.clearAround(m, 'V', 'P', '.'); for (var dy = -1; dy <= 1; dy++) for (var dx = -1; dx <= 1; dx++) if (m.get(p[0] + dx, p[1] + dy) === 'P') m.set(p[0] + dx, p[1] + dy, '.'); });   // (room for the tents to stand full size, not squeezed by the pines)
   WM.defMap('qingfengshan', { name: 'Qingfeng Mountain', theme: 'snow', music: 'dungeon', rows: m.rows(), spawn: [14, 32], battleBg: 'snow',
     exits: [WM.toWorld('qingfengshan', 12, 33, 6, 1)], encounters: { rate: 0.05, troops: [['wolf2', 'wolf2'], ['bear'], ['roadbandit', 'roadarcher']], cond: function (S2) { return !S2.has('ch8_bandits'); } } });
-  var mi = L.grid(18, 11, 'x'); var mR = mi.room(1, 1, 16, 9, { floor: 'n' });
-  mi.stamp(2, 3, ['h...L....L.h..', '......00......', '.t...KKKK...t.', '..............', 'j............j']);   // the chiefs' great chair at the head of the hall, its carpet before it
+  var mi = L.grid(18, 11, 'x'); var mR = mi.room(1, 1, 16, 9, { floor: 'n', wall: 'plank' });
+  mi.stamp(2, 3, ['h...L....L.h..', '鼓.....00.....鼓', '.t...KKKK...t.', '.¤..........¤.', 'j............j']);   // the chiefs' great chair at the head of the hall, its carpet before it
   WM.defMap('qingfengshan_in', { name: 'Qingfeng Stronghold', interior: true, theme: 'snow', music: 'dungeon', rows: mi.rows(), spawn: [9, 8] });
   L.link({ map: 'qingfengshan', x: hall.x, y: hall.y }, { map: 'qingfengshan_in', x: mR.x, y: mR.y });
 
@@ -36,16 +36,16 @@
   g.house(4, 18, 6, 4, { roof: 'z', door: false, windows: [2] }); g.house(12, 18, 6, 4, { roof: 'z', door: false, windows: [3] });
   g.house(25, 18, 6, 4, { roof: '^', door: false, windows: [2] }); g.house(33, 18, 6, 4, { roof: 'z', door: false, windows: [3] });
   g.scatter('T', 0.05, 321, '.', [1, 1, 40, 28]); g.scatter('f', 0.03, 322, '.', [1, 1, 40, 28]);
-  L.clearAround(g, ':', 'T', '.'); L.clearAround(g, '=', 'T', '.');
+  L.clearAround(g, ':', 'T', '.'); L.clearAround(g, '=', 'T', '.'); L.clearAround(g, 'L', 'T', '.');   // (no tree crowding the festival lanterns)
   WM.defMap('qingfeng', { name: 'Qingfeng Fort', theme: 'snow', music: 'town_qingfeng', rows: g.rows(), spawn: [20, 28], battleBg: 'town', exits: [WM.toWorld('qingfeng', 19, 29, 4, 1)] });
   var gi = L.grid(34, 12, 'x');
-  var gR = { hua: gi.room(1, 1, 15, 10, { floor: 'N' }), liu: gi.room(17, 1, 15, 10, { floor: 'N' }) };
-  gi.stamp(2, 3, ['h..A......Akk', '...........kk', '..t..KKK.....', '.............', '.............']);
-  gi.stamp(18, 3, ['....F..h..h..', '....F........', '....F.....t..', 'FF+FF........']);   // Liu Gao's hall, and in its top-left corner the barred cage where he keeps his prisoners (its door on the south side)
+  var gR = { hua: gi.room(1, 1, 15, 10, { floor: 'N' }), liu: gi.room(17, 1, 15, 10, { floor: 'N', wall: 'official' }) };
+  gi.stamp(2, 3, ['h..A......Akk', '...........kk', '.¤t..KKK.....', '..¤..........', '⚔.........⚔..', '.............', '盆...........櫃']);   // (Hua Rong's racks of bows and spears)
+  gi.stamp(18, 3, ['....F..h..h..', '....F........', '....F.....t..', 'FF+FF........', '.............', '.............', 'j...........j']);   // Liu Gao's hall, and in its top-left corner the barred cage where he keeps his prisoners (its door on the south side)
   // once Hua Rong has wrenched the cage door open, it stays open
   var giRows = gi.rows(), giOpen = giRows.map(function (r) { return r.replace('+', 'N'); });
   var cageOpen = function () { return !!(WM.state && WM.state.flags && WM.state.flags.ch8_cageopen); };
-  WM.defMap('qingfeng_in', { name: '', interior: true, theme: 'snow', music: 'town_qingfeng', spawn: [8, 9],
+  WM.defMap('qingfeng_in', { name: '', interior: true, theme: 'snow', music: 'town_qingfeng', spawn: [8, 9], walls: gi.walls,
     cacheKey: function () { return cageOpen() ? 'open' : 'shut'; }, rows: function () { return cageOpen() ? giOpen : giRows; } });
   L.link({ map: 'qingfeng', x: hua.x, y: hua.y }, { map: 'qingfeng_in', x: gR.hua.x, y: gR.hua.y });
   L.link({ map: 'qingfeng', x: liu.x, y: liu.y }, { map: 'qingfeng_in', x: gR.liu.x, y: gR.liu.y });

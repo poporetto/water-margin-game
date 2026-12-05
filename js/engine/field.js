@@ -826,6 +826,12 @@
       G.window((WM.W - width) / 2, WM.H - 60, width, 40);
       G.text(prompt, WM.W / 2, WM.H - 51, { size: 20, align: 'center', color: G.COL.text });
     }
+    if (WM.state.chapter === 0 && WM.state.flags.pro_climb && !WM.state.flags.pro_met && WM.state.steps < 4 &&
+        !WM.script.running && !WM.ui.busy() && I.lastDevice !== 'touch') {
+      G.window(166, 614, 628, 82);
+      G.text('Move: Arrows / WASD    Talk / examine: Z or Enter', 186, 630, { size: 19, color: G.COL.text });
+      G.text('Menu: C or Esc    Hold Shift to dash', 186, 660, { size: 19, color: G.COL.text });
+    }
   };
 
   // ---------- what each building is ----------
@@ -1121,7 +1127,7 @@
     else SP.shadow(c, x, Math.round(a.y - cy) - 5, a.big ? 7 : 5);
     if (a.alpha != null) c.globalAlpha = a.alpha;
     if (a.boat === 'ride') { c.save(); c.beginPath(); c.rect(x - 24, y - 80, 48, 74); c.clip(); }   // (riding in someone else's sampan: his hull hides the legs)
-    SP.draw(c, a.sheet(), a.dir, a.anim, x, y);
+    SP.draw(c, a.sheet(), a.dir, a.anim, x, y, a.moving);
     if (a.boat === 'ride') c.restore();
     c.globalAlpha = 1;
   }

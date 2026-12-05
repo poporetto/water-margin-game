@@ -313,28 +313,33 @@
     G.fade = 0;
   };
   T.exit = function () {
+    G.canvas.removeEventListener('click', titleClick);
     window.removeEventListener('click', startTitleAudio, true);
     window.removeEventListener('keydown', startTitleAudio, true);
   };
+  function startNewGame() {
+    T.mode = 'busy';
+    WM.audio.stop();
+    WM.fadeOut(1).then(function () { WM.newGame(); });
+  }
   T.update = function (dt) {
     T.t += dt;
     if (WM.script.running) return;   // a chapter is being started (debug picker): the title takes no input
     if (T.mode === 'press') {
       if (I.pressed('ok')) {
         I.clear(); WM.audio.sfx('ok');
+        if (!S.anySave()) { startNewGame(); return; }
         T.mode = 'menu';
         var items = [{ label: 'New Game', v: 'new', help: 'Begin with Marshal Hong at Mount Longhu.' }];
-        if (S.anySave()) {
-          var p = S.peek(latestSlot());
-          items.unshift({ label: 'Continue', v: 'cont', help: p ? 'Chapter ' + p.chapter + (p.chapterTitle ? ' · ' + p.chapterTitle : '') + (p.stars ? ' · ' + p.stars + (p.stars === 1 ? ' Star' : ' Stars') : '') + ' · ' + U.fmtTime(p.time) : '' });
-          items.push({ label: 'Load', v: 'load', help: 'Choose a saved game.' });
-        }
+        var p = S.peek(latestSlot());
+        items.unshift({ label: 'Continue', v: 'cont', help: p ? 'Chapter ' + p.chapter + (p.chapterTitle ? ' · ' + p.chapterTitle : '') + (p.stars ? ' · ' + p.stars + (p.stars === 1 ? ' Star' : ' Stars') : '') + ' · ' + U.fmtTime(p.time) : '' });
+        items.push({ label: 'Load', v: 'load', help: 'Choose a saved game.' });
         T.list = new UI.List(items, { cancel: false });
       }
     } else if (T.mode === 'menu') {
       var r = T.list.handle(); if (!r) return;
       var v = r.ok.v;
-      if (v === 'new') { T.mode = 'busy'; WM.audio.stop(); WM.fadeOut(1).then(function () { WM.newGame(); }); }
+      if (v === 'new') startNewGame();
       if (v === 'cont') { var best = latestSlot(); T.mode = 'busy'; loadSlot(best); }
       if (v === 'load') { T.mode = 'busy'; WM.menu.saveMenu(true).then(function (slot) { if (slot === false || slot == null) { T.mode = 'menu'; return; } loadSlot(slot); }); }
     }

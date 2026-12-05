@@ -90,9 +90,9 @@
       s.spawn('gaoqiu', 'gaoqiu', 5.5, 4, 'down');   // (the chair, desk and carpet stand over the line between two tiles: so do they)
       s.spawn('o1', 'gaoofficer', 3, 6, 'right'); s.spawn('o2', 'gaoofficer', 8, 6, 'left');
       s.spawn('o3', 'officer', 3, 8, 'right'); s.spawn('o4', 'officer', 8, 8, 'left');
+      var P0 = WM.field.player; s.place('player', 5.5, Math.floor(P0.y / 16), 'up');   // (centred on the carpet from the start, so he does not slide over between the narration and his walk in)
       await s.narrate('On his first day as Grand Marshal, Gao Qiu took his seat in the Marshal\'s hall, and all the officers of the Imperial Guard came to pay their respects. Only one name on the roll went unanswered: Wang Jin, arms instructor to the eight hundred thousand guards, who had been sick in bed for half a month.');
       await s.narrate('Gao Qiu flew into a rage. "He mocks me! He pretends to be ill!" He sent men to drag the instructor before him. Wang Jin, still feverish, had no choice but to come.');
-      var P0 = WM.field.player; s.place('player', 5.5, Math.floor(P0.y / 16), 'up');   // (centred on the carpet)
       await s.move('player', 'U4');
       await s.say('gaoqiu:angry', 'So. You are Wang Jin. The son of Wang Sheng, the staff-fighter who used to put on shows in the streets?');
       await s.say('wangjin', 'I am, Your Excellency.');

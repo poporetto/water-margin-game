@@ -1,0 +1,26 @@
+{
+  "character": "zhuwu",
+  "method": "mirror",
+  "sourceSheet": "art/zhuwu-classic-motion-v2/zhuwu-walking.png",
+  "changedRow": "right",
+  "frames": [
+    {
+      "column": 0,
+      "oldSHA256": "391fe013feeeb83324869b3b54fb77a7e247bc579727451f843317d50510f33a",
+      "newSHA256": "31b462598e1e7c169894ca4e9d5f41f7b3ce5f8ef3548cb2cb48bb0bf2e60851",
+      "method": "approved left frame mirrored cell by cell"
+    },
+    {
+      "column": 1,
+      "oldSHA256": "f3ddf26947654d3099098abe118cae654244412657657b633b545bf637527e04",
+      "newSHA256": "45338a64bfc3dfd634c0a0d952b78e0a6428fe15f88a15fa08b309bbf22912b9",
+      "method": "approved left frame mirrored cell by cell"
+    },
+    {
+      "column": 2,
+      "oldSHA256": "8b196346e1e1d8b4371e972ec1298a84b46bfef92aab7f6873fbbbfc22e69b5f",
+      "newSHA256": "831c507969645c89af0b729ac052035fd48b70ed284e018d3913f7e218b1a340",
+      "method": "approved left frame mirrored cell by cell"
+    }
+  ]
+}

@@ -533,21 +533,34 @@
     var textured = surface(c, x, y, [11], tx, ty);
     if (!textured) px(c, x, y, S, S, '#8a2420');
     var K = function (dx, dy) { return m.get(tx + dx, ty + dy) === 'K'; };
-    if (!K(-1, 0)) px(c, x, y, 2, S, '#d8b36a');
-    if (!K(1, 0)) px(c, x + 14, y, 2, S, '#d8b36a');
-    if (!K(0, -1)) px(c, x, y, S, 2, '#d8b36a');
-    if (!K(0, 1)) px(c, x, y + 14, S, 2, '#d8b36a');
+    var E = 'rgba(52,12,10,0.38)';   // a soft darker hem along the carpet's edge, not a hard gold line
+    if (!K(-1, 0)) px(c, x, y, 1, S, E);
+    if (!K(1, 0)) px(c, x + 15, y, 1, S, E);
+    if (!K(0, -1)) px(c, x, y, S, 1, E);
+    if (!K(0, 1)) px(c, x, y + 15, S, 1, E);
     if (!textured && (tx + ty) % 2 === 0) { px(c, x + 6, y + 6, 4, 4, '#a8382c'); px(c, x + 7, y + 7, 2, 2, '#d8b36a'); }
   }
   function part2(c,i,x,y,w,h,sx,sy,sw,sh){
     if(!SHEETS.part2)return false;
     U.drawArt(c,SHEETS.part2,(i%6)*32+(sx||0),Math.floor(i/6)*32+(sy||0),sw||w,sh||h,x,y,w,h);return true;
   }
+  var WALL_ROWS = { plank: 0, stone: 1, temple: 2, official: 3 };
+  // the style of the room whose wall this is: a wall tile belongs to the room rectangle that contains it
+  function wallStyleAt(m, tx, ty) {
+    var w = m.def && m.def.walls; if (!w) return null;
+    for (var i = 0; i < w.length; i++) { var r = w[i]; if (tx >= r.x && tx < r.x + r.w && ty >= r.y && ty < r.y + r.h) return r.style; }
+    return null;
+  }
+  T.wallStyleAt = wallStyleAt;
   function interiorWall(c, x, y, tx, ty, th, m) {
     var below = m.get(tx, ty + 1);
     if(SHEETS.part2){
       var floorAt=function(yy){var q=m.get(tx,yy);return !!q&&q!=='X'&&q!=='x';},lower=floorAt(ty+1),upper=below==='X'&&floorAt(ty+2);   // a face only above the floor; the walls beside and below a room stay plain brown
-      if(lower||upper){var wl=m.get(tx-1,ty)==='X',wr=m.get(tx+1,ty)==='X',idx=!wl&&!wr?1+(ty%2):!wl?0:!wr?4:tx%9===4?3:1+(tx%2);/* a free-standing partition is plain wall, no end posts */part2(c,idx,x,y,16,16,0,lower?16:0,16,16);return;}
+      if(lower||upper){var wl=m.get(tx-1,ty)==='X',wr=m.get(tx+1,ty)==='X',idx=!wl&&!wr?1+(ty%2):!wl?0:!wr?4:tx%9===4?3:1+(tx%2);/* a free-standing partition is plain wall, no end posts */
+        // a room built of plank, stone, temple plaster or yamen timber (mapLib Grid.wallStyle): one row of interior-walls.png each
+        var style=wallStyleAt(m,tx,ty),row=style&&SHEETS.interiorWalls?WALL_ROWS[style]:null;
+        if(row!=null){U.drawArt(c,SHEETS.interiorWalls,idx*16,row*32+(lower?16:0),16,16,x,y,16,16);return;}
+        part2(c,idx,x,y,16,16,0,lower?16:0,16,16);return;}
     }
     if (below && below !== 'X' && below !== 'x') {
       // visible wall face
@@ -1299,7 +1312,7 @@
     '8': { draw: function (c, x, y, tx, ty, th, m) { floorUnder(c, x, y, tx, ty, m); }, tall: daoAltarTall, solid: true },                       // the Daoist altar
     'E': { draw: function (c, x, y, tx, ty, th, m) { floorUnder(c, x, y, tx, ty, m); }, tall: screenTall, solid: true },   // painted screen behind an official's seat
     'q': { draw: dais },                                                                                          // the raised dais
-    '0': { draw: dais, tall: chairTall },                                                                         // the official's chair (he stands on it, as if seated)
+    '0': { draw: dais, tall: chairTall, solid: true },                                                                         // the official's chair (he stands on it, as if seated)
     'a': { draw: function (c, x, y, tx, ty, th, m) { floorUnder(c, x, y, tx, ty, m); }, tall: deskTall, solid: true },    // the judge's desk
     'l': { draw: function (c, x, y, tx, ty, th) { grass(c, x, y, tx, ty, th); }, tall: willowTall, solid: true },   // a weeping willow (crows' nest)   // a column of a great hall
     'n': { draw: floorWood },
@@ -1308,8 +1321,8 @@
     'X': { draw: interiorWall, solid: true },
     'x': { draw: voidT, solid: true },
     't': { draw: table, solid: true },
-    'c': { draw: counter, solid: true },
     '¤': { draw: function (c, x, y, tx, ty, th, m) { floorUnder(c, x, y, tx, ty, m); }, tall: roundStool, solid: true },                                                                      // a low round stool at a table
+    'c': { draw: counter, solid: true },
     'k': { draw: bed, solid: true },   // a run of 'k' two rows deep is one bed (two wide), or a long sleeping platform
     'h': { draw: shelf, solid: true },
     'j': { draw: jar, solid: true },
@@ -1525,7 +1538,7 @@
     return ty;
   };
   T.solidAt = function (map, tx, ty) {
-    if (T.noticeBoardBaseY(map, tx, ty) !== ty) return true;
+    // (the top of a notice board is open ground: you walk behind it, the board drawn over you)
     if (WM.state && WM.state.flags && WM.state.flags['felled:' + map.id]) {
       // Fallen willow spans four ground cells, with foliage overhanging above.
       for (var wx = tx - 2; wx <= tx + 1; wx++) if (map.get(wx, ty) === 'l') return true;
@@ -1991,7 +2004,7 @@
       cell = vs[variantIndex];
     }
     if (!cell) return false;
-    if (!skipJoin && e.transition && drawJoinedGround(c, img, cell, e.transition, x, y, tx, ty, map, frame)) return true;
+    if (!skipJoin && e.transition && drawJoinedGround(c, img, cell, e.transition, x, y, tx, ty, map, frame)) { if (ch === ':') roundCorners(c, x, y, tx, ty, map, ':', frame, 5); return true; }
     var underlay = e.auto && e.auto.underlay;
     if (underlay && m !== 255) {
       if (e.auto.sandyBank) underlay = nearbyMaterial(map, tx, ty, 's', underlay);
@@ -2000,7 +2013,28 @@
       }
     }
     blit(c, img, cell, S, S, x, y);
+    if (e.auto && e.auto.borderless) roundCorners(c, x, y, tx, ty, map, e.auto.same || ch, frame, 6);
+    else if (ch === ':') roundCorners(c, x, y, tx, ty, map, ':', frame, 5);
     return true;
+  }
+  // The square corners of a pond or a dirt path are rounded where grass lies along both sides of them: the corner is
+  // cut away in a quarter circle and the grass shows through.
+  function roundCorners(c, x, y, tx, ty, map, same, frame, R) {
+    var isSame = function (dx, dy) { var q = map.get(tx + dx, ty + dy); return q == null || same.indexOf(q) >= 0; };
+    var isGrass = function (dx, dy) { var q = map.get(tx + dx, ty + dy); return q === '.' || q === 'L'; };
+    [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(function (k) {
+      var sx = k[0], sy = k[1];
+      if (isSame(sx, sy) || isSame(sx, 0) || isSame(0, sy)) return;
+      if (!(isGrass(sx, 0) && isGrass(0, sy)) && !(R === 5 && (isGrass(sx, 0) || isGrass(0, sy)))) return;   // (a dirt path rounds a corner with grass on just one side, too: against a wall on the other)
+      var cx = sx < 0 ? x : x + S, cy = sy < 0 ? y : y + S;   // the tile's corner
+      c.save(); c.beginPath();
+      c.rect(Math.min(cx, cx - sx * R), Math.min(cy, cy - sy * R), R, R); c.clip();   // (just the corner square)
+      c.beginPath(); c.rect(x - 1, y - 1, S + 2, S + 2);
+      c.arc(cx - sx * R, cy - sy * R, R, 0, Math.PI * 2, true);   // (minus the quarter circle that stays)
+      c.clip('evenodd');
+      if (!drawGroundArt(c, x, y, tx, ty, map, '.', frame, true)) T.DEF['.'].draw(c, x, y, tx, ty, THEMES[map.theme] || THEMES.spring, map, '.');
+      c.restore();
+    });
   }
   // animated tiles in view are drawn over the baked ground each frame
   T.animateArt = function (c, map, camX, camY, time) {

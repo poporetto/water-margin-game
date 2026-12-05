@@ -1,0 +1,226 @@
+{
+  "character": "caozheng",
+  "source": "art/caozheng-classic-motion-v1",
+  "baseline": "art/caozheng-classic-motion-v1/caozheng-walking.png",
+  "targetFrontHeight": 227,
+  "oldFrontHeight": 242,
+  "uniformScaleMultiplier": 0.9380165289256198,
+  "frames": [
+    {
+      "direction": "front",
+      "column": 0,
+      "source": "art/caozheng-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "e52b007d2180ed6f5086f662a5f0965e63f62b7c325b358799f1b501830f6dff",
+      "sourceBounds": {
+        "left": 278,
+        "top": 25,
+        "width": 336,
+        "height": 687
+      },
+      "oldScale": 0.3522561863173217,
+      "newScale": 0.3304221251819505,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "source": "art/caozheng-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "e52b007d2180ed6f5086f662a5f0965e63f62b7c325b358799f1b501830f6dff",
+      "sourceBounds": {
+        "left": 865,
+        "top": 25,
+        "width": 340,
+        "height": 687
+      },
+      "oldScale": 0.3522561863173217,
+      "newScale": 0.3304221251819505,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "source": "art/caozheng-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "e52b007d2180ed6f5086f662a5f0965e63f62b7c325b358799f1b501830f6dff",
+      "sourceBounds": {
+        "left": 1469,
+        "top": 25,
+        "width": 333,
+        "height": 687
+      },
+      "oldScale": 0.3522561863173217,
+      "newScale": 0.3304221251819505,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "source": "art/caozheng-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "efcbff1048d3e859f01d4d4ed4a01e5134296f205b42562aaf90676e507c3f6d",
+      "sourceBounds": {
+        "left": 378,
+        "top": 21,
+        "width": 213,
+        "height": 682
+      },
+      "oldScale": 0.3548387096774194,
+      "newScale": 0.3328445747800587,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 243,
+      "newHeight": 227,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "source": "art/caozheng-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "efcbff1048d3e859f01d4d4ed4a01e5134296f205b42562aaf90676e507c3f6d",
+      "sourceBounds": {
+        "left": 876,
+        "top": 21,
+        "width": 393,
+        "height": 680
+      },
+      "oldScale": 0.3548387096774194,
+      "newScale": 0.3328445747800587,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 241,
+      "newHeight": 226,
+      "bottom": 252
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "source": "art/caozheng-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "efcbff1048d3e859f01d4d4ed4a01e5134296f205b42562aaf90676e507c3f6d",
+      "sourceBounds": {
+        "left": 1481,
+        "top": 21,
+        "width": 411,
+        "height": 680
+      },
+      "oldScale": 0.3548387096774194,
+      "newScale": 0.3328445747800587,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "source": "art/caozheng-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "eb6fea3ee677a66f05cb161ec9215c96bae2da149aeeea0299841de2be0404d8",
+      "sourceBounds": {
+        "left": 281,
+        "top": 86,
+        "width": 201,
+        "height": 664
+      },
+      "oldScale": 0.3644578313253012,
+      "newScale": 0.34186746987951805,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 243,
+      "newHeight": 228,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "source": "art/caozheng-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "eb6fea3ee677a66f05cb161ec9215c96bae2da149aeeea0299841de2be0404d8",
+      "sourceBounds": {
+        "left": 703,
+        "top": 94,
+        "width": 400,
+        "height": 654
+      },
+      "oldScale": 0.3644578313253012,
+      "newScale": 0.34186746987951805,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 240,
+      "newHeight": 225,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "source": "art/caozheng-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "eb6fea3ee677a66f05cb161ec9215c96bae2da149aeeea0299841de2be0404d8",
+      "sourceBounds": {
+        "left": 1270,
+        "top": 90,
+        "width": 382,
+        "height": 660
+      },
+      "oldScale": 0.3644578313253012,
+      "newScale": 0.34186746987951805,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "source": "art/caozheng-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "29b7bb7a7f5065df4d6f1923140a3e59e32bc8efea37c8825da29798d5b6f656",
+      "sourceBounds": {
+        "left": 326,
+        "top": 24,
+        "width": 319,
+        "height": 662
+      },
+      "oldScale": 0.36555891238670696,
+      "newScale": 0.3429003021148036,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 243,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "source": "art/caozheng-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "29b7bb7a7f5065df4d6f1923140a3e59e32bc8efea37c8825da29798d5b6f656",
+      "sourceBounds": {
+        "left": 908,
+        "top": 24,
+        "width": 328,
+        "height": 662
+      },
+      "oldScale": 0.36555891238670696,
+      "newScale": 0.3429003021148036,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "source": "art/caozheng-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "29b7bb7a7f5065df4d6f1923140a3e59e32bc8efea37c8825da29798d5b6f656",
+      "sourceBounds": {
+        "left": 1517,
+        "top": 24,
+        "width": 329,
+        "height": 662
+      },
+      "oldScale": 0.36555891238670696,
+      "newScale": 0.3429003021148036,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 253
+    }
+  ]
+}

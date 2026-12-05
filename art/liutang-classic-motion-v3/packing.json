@@ -1,0 +1,226 @@
+{
+  "character": "liutang",
+  "source": "art/liutang-classic-motion-v1",
+  "baseline": "art/liutang-classic-motion-v2/liutang-walking.png",
+  "targetFrontHeight": 227,
+  "oldFrontHeight": 250,
+  "uniformScaleMultiplier": 0.908,
+  "frames": [
+    {
+      "direction": "front",
+      "column": 0,
+      "source": "art/liutang-classic-motion-v2/front-raw.png",
+      "sourceSHA256": "240c255aa5a1167ddc3c4fc64db3b596f5b12b2ca8f18f085e0348407d2bbebc",
+      "sourceBounds": {
+        "left": 153,
+        "top": 121,
+        "width": 321,
+        "height": 648
+      },
+      "oldScale": 0.38271604938271603,
+      "newScale": 0.3475061728395062,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 250,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "source": "art/liutang-classic-motion-v2/front-raw.png",
+      "sourceSHA256": "240c255aa5a1167ddc3c4fc64db3b596f5b12b2ca8f18f085e0348407d2bbebc",
+      "sourceBounds": {
+        "left": 787,
+        "top": 137,
+        "width": 313,
+        "height": 636
+      },
+      "oldScale": 0.38271604938271603,
+      "newScale": 0.3475061728395062,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 244,
+      "newHeight": 221,
+      "bottom": 254
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "source": "art/liutang-classic-motion-v2/front-raw.png",
+      "sourceSHA256": "240c255aa5a1167ddc3c4fc64db3b596f5b12b2ca8f18f085e0348407d2bbebc",
+      "sourceBounds": {
+        "left": 1397,
+        "top": 130,
+        "width": 334,
+        "height": 643
+      },
+      "oldScale": 0.38271604938271603,
+      "newScale": 0.3475061728395062,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 247,
+      "newHeight": 224,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "source": "art/liutang-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "72ec50b742db2b1debcd9e79c183813f8c4ef8423b7d9600914fb668451767ad",
+      "sourceBounds": {
+        "left": 182,
+        "top": 77,
+        "width": 327,
+        "height": 697
+      },
+      "oldScale": 0.35437589670014347,
+      "newScale": 0.3217733142037303,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 248,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "source": "art/liutang-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "72ec50b742db2b1debcd9e79c183813f8c4ef8423b7d9600914fb668451767ad",
+      "sourceBounds": {
+        "left": 676,
+        "top": 79,
+        "width": 405,
+        "height": 695
+      },
+      "oldScale": 0.35437589670014347,
+      "newScale": 0.3217733142037303,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 247,
+      "newHeight": 225,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "source": "art/liutang-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "72ec50b742db2b1debcd9e79c183813f8c4ef8423b7d9600914fb668451767ad",
+      "sourceBounds": {
+        "left": 1318,
+        "top": 79,
+        "width": 387,
+        "height": 695
+      },
+      "oldScale": 0.35437589670014347,
+      "newScale": 0.3217733142037303,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 247,
+      "newHeight": 225,
+      "bottom": 254
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "source": "art/liutang-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "88d576d0ff86aedf5661171d3245c1d1f92075ba9ea81fbde8bac08c628d1d2c",
+      "sourceBounds": {
+        "left": 145,
+        "top": 62,
+        "width": 319,
+        "height": 713
+      },
+      "oldScale": 0.34545454545454546,
+      "newScale": 0.31367272727272727,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 247,
+      "newHeight": 224,
+      "bottom": 254
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "source": "art/liutang-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "88d576d0ff86aedf5661171d3245c1d1f92075ba9ea81fbde8bac08c628d1d2c",
+      "sourceBounds": {
+        "left": 734,
+        "top": 65,
+        "width": 402,
+        "height": 706
+      },
+      "oldScale": 0.34545454545454546,
+      "newScale": 0.31367272727272727,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 245,
+      "newHeight": 222,
+      "bottom": 254
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "source": "art/liutang-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "88d576d0ff86aedf5661171d3245c1d1f92075ba9ea81fbde8bac08c628d1d2c",
+      "sourceBounds": {
+        "left": 1366,
+        "top": 56,
+        "width": 388,
+        "height": 715
+      },
+      "oldScale": 0.34545454545454546,
+      "newScale": 0.31367272727272727,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 248,
+      "newHeight": 225,
+      "bottom": 254
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "source": "art/liutang-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "7798fa72d33b3e73bcfa92853c02695d079728dfd36c0c6ec22147704e2a9207",
+      "sourceBounds": {
+        "left": 193,
+        "top": 44,
+        "width": 368,
+        "height": 731
+      },
+      "oldScale": 0.33695652173913043,
+      "newScale": 0.30595652173913046,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 248,
+      "newHeight": 225,
+      "bottom": 254
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "source": "art/liutang-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "7798fa72d33b3e73bcfa92853c02695d079728dfd36c0c6ec22147704e2a9207",
+      "sourceBounds": {
+        "left": 752,
+        "top": 44,
+        "width": 372,
+        "height": 735
+      },
+      "oldScale": 0.33695652173913043,
+      "newScale": 0.30595652173913046,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 248,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "source": "art/liutang-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "7798fa72d33b3e73bcfa92853c02695d079728dfd36c0c6ec22147704e2a9207",
+      "sourceBounds": {
+        "left": 1306,
+        "top": 43,
+        "width": 366,
+        "height": 736
+      },
+      "oldScale": 0.33695652173913043,
+      "newScale": 0.30595652173913046,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 249,
+      "newHeight": 225,
+      "bottom": 254
+    }
+  ]
+}

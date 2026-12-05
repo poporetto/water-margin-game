@@ -27,7 +27,7 @@
     await s.warp('liangshan_in', 16, 9, 'up', { noFade: true });
     s.spawn('cg', 'chaogai', 15, 5, 'down'); s.spawn('dj', 'duanjingzhu', 16, 7, 'up');
     await s.fadeIn(0.6);
-    await s.narrate('On the way home from Mangdang, a thin man with a yellow beard and reddish hair had stopped Song Jiang on the road and bowed to the ground. His name was Duan Jingzhu; people called him the Golden-Haired Dog. He was a horse thief.');
+    await s.narrate('Not long after Mangdang, a thin man with a yellow beard and reddish hair came to Liangshan and bowed to the ground before Song Jiang. His name was Duan Jingzhu; people called him the Golden-Haired Dog. He was a horse thief.');
     await s.say('duanjingzhu', 'In the north I stole a horse from a prince of the Jin — a white horse, without a single hair of another colour, that can go a thousand li in a day. They call it the Night-Shining Jade Lion. I was bringing it to Liangshan, as my gift to you. But at Zengtou the Zeng family took it from me. When I said it was for Song Jiang of Liangshan, they cursed you to your face.');
     await s.say('duanjingzhu', 'They have five sons, the Five Tigers of the Zeng, and two instructors, Shi Wengong and Su Ding. And their children sing a song in the streets: "Shake the iron rings, the gods and ghosts all quake... Sweep Liangshan from the marsh, take Chao Gai to the capital, catch the Timely Rain alive, and the Star of Wisdom too..."');
     await s.say('chaogai:angry', 'They steal our horse, and sing songs about us? This time I will go myself.');

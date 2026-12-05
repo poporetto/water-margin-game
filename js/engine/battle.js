@@ -11,9 +11,9 @@
   var STAGE_H = 520, PX = 4, PXH = 5; // battle pixel scale: beasts x4, people x5
   var MENU_W = 170, MENU_X = 24;   // the round and command menus, at the left edge
   var POS = {
-    party: [[600, 300], [672, 372], [744, 444], [744, 256], [816, 328], [888, 400]],
+    party: [[600, 300], [672, 372], [744, 444], [744, 256], [816, 328], [878, 400]],
     enemy: [[364, 280], [292, 352], [220, 424], [226, 236], [154, 308], [82, 380]],
-    guest: [[900, 230]]
+    guest: [[878, 230]]
   };
 
   // ---------- backgrounds ----------
@@ -1095,7 +1095,7 @@
     var c = G.ctx;
     var x = Math.round(u.pos[0] + u.anim.ox + (u.anim.shake > 0 ? (Math.random() - 0.5) * 8 : 0));
     var y = Math.round(u.pos[1] + u.anim.oy);
-    var ko = u.hp <= 0;
+    var ko = u.hp <= 0, poseTop = 125;
     if (u.side === 'enemy' && ko && u.anim.alpha <= 0.01) return;
     c.save();
     c.globalAlpha = u.side === 'enemy' ? u.anim.alpha : 1;
@@ -1119,14 +1119,17 @@
         WM.util.drawArt(c, sh, 0, 1 * ch, cw, ch, -cw * PXH / 2, -(sh.isOverride ? ch : WM.sprites.FOOT) * PXH + 30, cw * PXH, ch * PXH);
         G.base();
       } else {
+        var isPose = sh.battleFoot != null;
         var bob2 = u.status.sleep ? 0 : Math.round(Math.sin(WM.time * 4 + u.idx * 1.3) * 1.5);
-        WM.util.drawArt(c, sh, frame * cw, row * ch, cw, ch, x - cw * PXH / 2, y - (sh.isOverride ? ch : WM.sprites.FOOT) * PXH + 5 + bob2, cw * PXH, ch * PXH);
-        if (u.anim.flash > 0) { c.globalCompositeOperation = 'lighter'; c.globalAlpha = 0.7; WM.util.drawArt(c, sh, frame * cw, row * ch, cw, ch, x - cw * PXH / 2, y - ch * PXH + 5, cw * PXH, ch * PXH); c.globalCompositeOperation = 'source-over'; }
+        var dy = y - (sh.isOverride ? ch : WM.sprites.FOOT) * PXH + 5 + bob2;
+        if (isPose) { frame = 0; poseTop = sh.battleFoot * PXH; dy = y - poseTop; }
+        WM.util.drawArt(c, sh, frame * cw, row * ch, cw, ch, x - cw * PXH / 2, dy, cw * PXH, ch * PXH);
+        if (u.anim.flash > 0) { c.globalCompositeOperation = 'lighter'; c.globalAlpha = 0.7; WM.util.drawArt(c, sh, frame * cw, row * ch, cw, ch, x - cw * PXH / 2, isPose ? dy : y - ch * PXH + 5, cw * PXH, ch * PXH); c.globalCompositeOperation = 'source-over'; }
         if (u.anim.glow > 0) { c.globalAlpha = 0.5; c.fillStyle = '#ffe8a0'; c.beginPath(); c.ellipse(x, y - 40, 40, 60, 0, 0, 7); c.fill(); }
       }
     }
     c.restore();
-    var top = u.img ? (u.img.isStatic ? u.img.height / u.img.artScale * PX : u.img.height * PX) : 125;
+    var top = u.img ? (u.img.isStatic ? u.img.height / u.img.artScale * PX : u.img.height * PX) : poseTop;
     if (bt.active === u) { G.cursor(x - 14, y - top - 14 + Math.sin(WM.time * 6) * 3); }
     if (u.defending && !ko) G.text('Guard', x, y - top - 20, { size: 16, align: 'center', color: '#a0d0ff' });
     if (u.status.sleep && !ko) G.text('z z', x + 20, y - top - (WM.time * 20 % 20), { size: 20, color: '#c0c0ff' });

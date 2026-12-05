@@ -25,13 +25,13 @@
   WM.defMap('jingyang', { name: 'Jingyang Ridge', theme: 'autumn', music: 'dungeon', rows: j.rows(), spawn: [14, 42], battleBg: 'forest', tint: 'dusk',
     exits: [WM.toWorld('jingyang', 13, 43, 3, 1), { x: 13, y: 0, w: 3, h: 1, to: 'yanggu', tx: 21, ty: 31, dir: 'up' }] });
   var ji = L.grid(12, 8, 'x');
-  var jR = ji.room(1, 1, 10, 7);
-  ji.stamp(2, 3, ['h.L..Lh.', '........', 't.....t.', '......cc']);
+  var jR = ji.room(1, 1, 10, 7, { wall: 'plank' });
+  ji.stamp(2, 3, ['h.L..Lh.', '.¤....¤.', 't.....t.', 'j.....cc']);
   WM.defMap('jingyang_in', { name: 'Ridge Tavern', interior: true, theme: 'autumn', music: 'field', rows: ji.rows(), spawn: [6, 6] });
   L.link({ map: 'jingyang', x: tav.x, y: tav.y }, { map: 'jingyang_in', x: jR.x, y: jR.y });
   // inside the shrine: the Mountain God in clay, his altar, a cushion for travellers to kneel and pray before the crossing
-  var js = L.grid(10, 9, 'x'); var jsR = js.room(1, 1, 8, 8, { floor: 'N' });
-  js.stamp(3, 3, ['L.1.L', '..2..', '.....', '..4..']);
+  var js = L.grid(10, 9, 'x'); var jsR = js.room(1, 1, 8, 8, { floor: 'N', wall: 'temple' });
+  js.stamp(3, 3, ['L.1.L', '..2..', 'j...j', '..4..', 'i...i']);
   WM.defMap('jingyang_shrine', { name: 'Shrine of the Mountain God', interior: true, theme: 'autumn', music: 'dungeon', rows: js.rows(), spawn: [5, 7] });
   L.link({ map: 'jingyang', x: tmp.x, y: tmp.y }, { map: 'jingyang_shrine', x: jsR.x, y: jsR.y });
 
@@ -52,23 +52,23 @@
   y.vline(inn.x, inn.y + 1, 31, ':'); y.hline(7, 19, 31, ':');
   y.vline(lion.x, lion.y + 1, 10, ':'); y.vline(33, 13, 14, ':'); y.vline(hejiu.x, hejiu.y + 1, 14, ':');
   y.scatter('T', 0.06, 251, '.', [1, 1, 40, 32]); y.scatter('f', 0.04, 252, '.', [1, 1, 40, 32]);
-  L.clearAround(y, ':', 'T', '.'); L.clearAround(y, '=', 'T', '.');
+  L.clearAround(y, ':', 'T', '.'); L.clearAround(y, '=', 'T', '.'); L.clearAround(y, '~', 'T', '.');   // (and none standing at the water's edge)
   y.set(16, 23, '茶');   // on the teashop frontage, clear of the door and the story's lookout spot
   WM.defMap('yanggu', { name: 'Yanggu County', theme: 'autumn', music: 'town_yanggu', rows: y.rows(), spawn: [21, 31], battleBg: 'town',
     exits: [WM.toWorld('yanggu', 20, 33, 3, 1)] });
   var yi = L.grid(70, 12, 'x');
-  var yR = { office: yi.room(1, 1, 12, 9, { floor: 'N' }), dalang: yi.room(14, 1, 10, 9), wang: yi.room(25, 1, 8, 8), ximen: yi.room(34, 1, 10, 8), lion: yi.room(45, 1, 14, 10), hejiu: yi.room(60, 1, 8, 8) };
-  yi.stamp(2, 3, ['.EEEEEE.h', '..q00q...', '..aaaa...']);   // the county hall
-  yi.stamp(15, 3, ['k...j...', '........', '..t.....', '........']);
-  yi.stamp(26, 3, ['k...j.', '......', '...t..', '......']);   // Granny Wang's house, behind the teashop
-  yi.stamp(35, 3, ['hhhhhh..', '........', 'cccc....']);
-  yi.stamp(46, 3, ['h..L....L.h.', '............', '..t..t..t...', '............', '..t..t..t...']);   // the Lion Bridge tavern: two even rows of tables, the shelves clear of them
-  yi.stamp(61, 3, ['k..j..', '......', '..t...']);
+  var yR = { office: yi.room(1, 1, 12, 9, { floor: 'N', wall: 'official' }), dalang: yi.room(14, 1, 10, 9, { wall: 'plank' }), wang: yi.room(25, 1, 8, 8, { wall: 'plank' }), ximen: yi.room(34, 1, 10, 8, { wall: 'plank' }), lion: yi.room(45, 1, 14, 10), hejiu: yi.room(60, 1, 8, 8, { wall: 'plank' }) };
+  yi.stamp(2, 3, ['.EEEEEE.h', '..q00q...', '..aaaa...', '.........', '.........', '⚔.......⚔']);   // the county hall
+  yi.stamp(15, 3, ['k.櫃.j.盆', '........', '..t.....', '........']);
+  yi.stamp(26, 3, ['k.櫃j.盆', '......', '...t..', '.....茶', '灶.....']);   // Granny Wang's house, behind the teashop
+  yi.stamp(35, 3, ['hhhhhh..', '........', 'cccc....', '........', '箱.....jj']);
+  yi.stamp(46, 3, ['h.jL....Ljh.', '............', '..t..t..t...', '..¤..¤..¤...', '..t..t..t...', '..¤..¤..¤...', 'j..........j']);   // the Lion Bridge tavern: two even rows of tables, the shelves clear of them
+  yi.stamp(61, 3, ['k..j.盆', '......', '..t...', '......', '灶...櫃.']);
   // once Wu Dalang is dead, an altar table with his spirit tablet stands against the back wall of his house
   var yRows = WM.growBeds(yi.rows()), yRowsMourning = null;   // (beds grown here, as defMap does for a plain list of rows)
   var mourning = function () { return !!(WM.state && WM.state.flags && WM.state.flags.ch7_return); };
   WM.defEvents('yanggu_in', [{ id: 'ygwaiter', x: 50, y: 4, npc: 'waiter', dir: 'down', cond: function (S2) { return !S2.has('ch7_tolion') || S2.has('ch7_exiled'); }, text: ['The Lion Bridge tavern, the best wine in Yanggu! Upstairs, sir? The window seats look out on the bridge.'] }]);
-  WM.defMap('yanggu_in', { name: '', interior: true, theme: 'autumn', music: 'town_yanggu', spawn: [6, 8],
+  WM.defMap('yanggu_in', { name: '', interior: true, theme: 'autumn', music: 'town_yanggu', spawn: [6, 8], walls: yi.walls,
     variants: { '17,5': 0 },   // Wu Dalang's table, with the wine jug and cups on it
     cacheKey: function () { return mourning() ? 'mourning' : 'plain'; },
     rows: function () {
@@ -78,8 +78,8 @@
     } });
   [[office, yR.office], [dalang, yR.dalang], [wang, yR.wang], [ximen, yR.ximen], [lion, yR.lion], [hejiu, yR.hejiu]].forEach(function (p) { L.link({ map: 'yanggu', x: p[0].x, y: p[0].y }, { map: 'yanggu_in', x: p[1].x, y: p[1].y }); });
   // the inn by the south gate: beds for travellers on one side, a counter of goods for the road on the other
-  var yn = L.grid(14, 10, 'x'); var ynR = yn.room(1, 1, 12, 9);
-  yn.stamp(2, 3, ['kk.kk..hhh', 'kk.kk.....', '..........', 'ccc....ccc']);
+  var yn = L.grid(14, 10, 'x'); var ynR = yn.room(1, 1, 12, 9, { wall: 'plank' });
+  yn.stamp(2, 3, ['kk.kk..hhh', 'kk.kk.....', '..........', 'ccc....ccc', '¤t.....t.¤', 'j........j']);
   WM.defMap('yanggu_inn', { name: 'Yanggu Inn', interior: true, theme: 'autumn', music: 'town_yanggu', rows: yn.rows(), spawn: [7, 8] });
   L.link({ map: 'yanggu', x: inn.x, y: inn.y }, { map: 'yanggu_inn', x: ynR.x, y: ynR.y });
   WM.defEvents('yanggu_inn', [
@@ -99,7 +99,7 @@
   c.scatter('T', 0.12, 261, '.', [1, 1, 26, 18]); L.clearAround(c, ':', 'T', '.');
   WM.defMap('crossslope', { name: 'Cross Slope', theme: 'autumn', music: 'tense', rows: c.rows(), spawn: [13, 18], battleBg: 'plains', exits: [WM.toWorld('crossslope', 12, 19, 3, 1)] });
   var ci = L.grid(16, 9, 'x');
-  var cR = ci.room(1, 1, 14, 8);
+  var cR = ci.room(1, 1, 14, 8, { wall: 'plank' });
   ci.stamp(2, 3, ['h..j....j.kk', '..........kk', 't..t......灶灶', '.........jjj', 't..t........']);   // (the middle kept clear: it is where the drugged escorts fall)
   WM.defMap('crossslope_in', { name: 'Cross Slope Inn', interior: true, theme: 'autumn', music: 'tense', rows: ci.rows(), spawn: [8, 7] });
   L.link({ map: 'crossslope', x: cs.x, y: cs.y }, { map: 'crossslope_in', x: cR.x, y: cR.y });
@@ -127,12 +127,12 @@
     exits: [WM.toWorld('mengzhou', 0, 13, 1, 3), WM.toWorld('mengzhou', 55, 13, 1, 3)] });
   WM.data.mengzhouTaverns = taverns;
   var mi = L.grid(62, 12, 'x');
-  var mR = { camp: mi.room(1, 1, 12, 8, { floor: 'N' }), zhang: mi.room(14, 1, 16, 10, { floor: 'N' }), tower: mi.room(31, 1, 12, 8, { floor: 'n' }), happy: mi.room(44, 1, 17, 10) };
-  mi.stamp(2, 3, ['kk....j.h.', 'kk........', '....t.....', '..........']);   // the room at the prison camp Shi En gave Wu Song: a proper bed, wine, a table for his meals
-  mi.stamp(15, 3, ['h...L....L...h', '..............', '...t..........', '..............', 'j............j']);
+  var mR = { camp: mi.room(1, 1, 12, 8, { floor: 'N', wall: 'plank' }), zhang: mi.room(14, 1, 16, 10, { floor: 'N', wall: 'official' }), tower: mi.room(31, 1, 12, 8, { floor: 'n' }), happy: mi.room(44, 1, 17, 10, { wall: 'plank' }) };
+  mi.stamp(2, 3, ['kk櫃....jh.', 'kk........', '...¤t.....', '....¤.....', '盆.......⚔.']);   // the room at the prison camp Shi En gave Wu Song: a proper bed, wine, a table for his meals
+  mi.stamp(15, 3, ['h...L....L...h', '..............', '⚔..t........⚔.', '...¤..........', 'j............j']);
   mi.stamp(32, 3, ['L..t...Lkk', '........kk', '..........']);   // (the lanterns inside the room, not in its wall)
   // the Happy Forest: the biggest tavern east of the city — shelves of wine, two even rows of tables either side of the aisle from the door, the counter and the vats
-  mi.stamp(45, 3, ['h...L.....L..h.', '...............', '..t..t..t..t...', '...............', '..t..t..t..t...', 'ccc.........jjj']);
+  mi.stamp(45, 3, ['h...L.....L..h.', '...............', '..t..t..t..t...', '..¤..¤..¤..¤...', '..t..t..t..t...', 'ccc.........jjj']);
   WM.defEvents('mengzhou_in', [{ id: 'mzwaiter', x: 46, y: 7, npc: 'waiter', dir: 'down', text: ['Welcome to the Happy Forest! The strongest wine east of the city, and the meat is fresh today.'] }]);
   mi.set(21, 3, 'S'); mi.set(22, 3, 'S');   // the stairs at the back of the Commander's hall, up to the Mandarin Duck Tower
   mi.set(36, 7, 'S'); mi.set(37, 7, 'S');   // ...and where they come up: the entrance of the tower room, in the middle
@@ -155,7 +155,7 @@
   var hut = w.house(11, 4, 9, 4, { roof: 'z', door: 4, windows: [1, 7] });
   w.scatter('P', 0.25, 291, '.'); L.clearAround(w, ':', 'P', '.');
   WM.defMap('centipede', { name: 'Centipede Ridge', theme: 'autumn', music: 'dungeon', rows: w.rows(), spawn: [15, 22], battleBg: 'mountain', tint: 'night', exits: [] });
-  var wi = L.grid(12, 8, 'x'); var wR = wi.room(1, 1, 10, 7, { floor: 'N' }); wi.stamp(2, 3, ['.kkA..h.', '.kk.....', '..t.....']);
+  var wi = L.grid(12, 8, 'x'); var wR = wi.room(1, 1, 10, 7, { floor: 'N', wall: 'temple' }); wi.stamp(2, 3, ['.kkA..h.', '.kk...4.', '..t.....', 'L......L']);
   WM.defMap('centipede_in', { name: 'Hermitage', interior: true, theme: 'autumn', music: 'dungeon', rows: wi.rows(), spawn: [6, 6] });
   L.link({ map: 'centipede', x: hut.x, y: hut.y }, { map: 'centipede_in', x: wR.x, y: wR.y });
 
@@ -168,7 +168,7 @@
   k.house(3, 13, 6, 4, { roof: 'z', door: false, windows: [2] }); k.set(9, 14, 'J');       // the village inn where Wu Song drank
   k.scatter('T', 0.08, 301, '.', [1, 1, 30, 22]); L.clearAround(k, ':', 'T', '.');
   WM.defMap('kongmanor', { name: 'Kong Family Manor', theme: 'snow', music: 'field', rows: k.rows(), spawn: [15, 22], battleBg: 'snow', exits: [WM.toWorld('kongmanor', 14, 23, 3, 1)] });
-  var ki = L.grid(18, 11, 'x'); var kR = ki.room(1, 1, 16, 9, { floor: 'N' }); ki.stamp(2, 3, ['h..A......A.h.', '..............', '..t...KKK.....', '..............', 'j............j']);
+  var ki = L.grid(18, 11, 'x'); var kR = ki.room(1, 1, 16, 9, { floor: 'N' }); ki.stamp(2, 3, ['h..A......A.h.', '櫃............櫃', '.¤t...KKK.....', '..¤...........', 'j............j']);
   WM.defMap('kongmanor_in', { name: 'Kong Family Hall', interior: true, theme: 'snow', music: 'field', rows: ki.rows(), spawn: [8, 8] });
   L.link({ map: 'kongmanor', x: km.x, y: km.y }, { map: 'kongmanor_in', x: kR.x, y: kR.y });
 })();

@@ -105,6 +105,7 @@ WM.data = WM.data || {
 
 WM.defMap = function (id, def) {
   def.id = id;
+  if (Array.isArray(def.rows) && def.rows.walls && !def.walls) def.walls = def.rows.walls;   // room wall styles (mapLib Grid.wallStyle)
   if (Array.isArray(def.rows)) def.rows = def.interior ? WM.growBeds(def.rows) : WM.clearDoorsteps(def.rows);
   WM.data.maps[id] = def; return def;
 };

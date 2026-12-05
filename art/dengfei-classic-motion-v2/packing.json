@@ -1,0 +1,226 @@
+{
+  "character": "dengfei",
+  "source": "art/dengfei-classic-motion-v1",
+  "baseline": "art/dengfei-classic-motion-v1/dengfei-walking.png",
+  "targetFrontHeight": 227,
+  "oldFrontHeight": 242,
+  "uniformScaleMultiplier": 0.9380165289256198,
+  "frames": [
+    {
+      "direction": "front",
+      "column": 0,
+      "source": "art/dengfei-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "83cfead1f84df59d0c41f69d02eadb95f780670507b864a31b75f5ee62bf21c7",
+      "sourceBounds": {
+        "left": 196,
+        "top": 34,
+        "width": 396,
+        "height": 767
+      },
+      "oldScale": 0.31421121251629724,
+      "newScale": 0.2947353109140474,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 254
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "source": "art/dengfei-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "83cfead1f84df59d0c41f69d02eadb95f780670507b864a31b75f5ee62bf21c7",
+      "sourceBounds": {
+        "left": 737,
+        "top": 39,
+        "width": 397,
+        "height": 762
+      },
+      "oldScale": 0.31421121251629724,
+      "newScale": 0.2947353109140474,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 240,
+      "newHeight": 225,
+      "bottom": 252
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "source": "art/dengfei-classic-motion-v1/front-b-corrected-raw.png",
+      "sourceSHA256": "ba0235c0e15e9f9394cc5df22385c02db74b0cc38d9cd1b2f184c96587836b78",
+      "sourceBounds": {
+        "left": 229,
+        "top": 68,
+        "width": 670,
+        "height": 1312
+      },
+      "oldScale": 0.1836890243902439,
+      "newScale": 0.1723033410602701,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "source": "art/dengfei-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "765f5d445f2e3581f5ffd0f1a41b9b6675d087192dcd400e23f875dc8869524d",
+      "sourceBounds": {
+        "left": 261,
+        "top": 86,
+        "width": 243,
+        "height": 712
+      },
+      "oldScale": 0.3398876404494382,
+      "newScale": 0.3188202247191011,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "source": "art/dengfei-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "765f5d445f2e3581f5ffd0f1a41b9b6675d087192dcd400e23f875dc8869524d",
+      "sourceBounds": {
+        "left": 686,
+        "top": 88,
+        "width": 423,
+        "height": 709
+      },
+      "oldScale": 0.3398876404494382,
+      "newScale": 0.3188202247191011,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 241,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "source": "art/dengfei-classic-motion-v1/left-revision-raw.png",
+      "sourceSHA256": "d70d9d1c880eb14cac7349fef9cdff6081d59612e0c95f5b4654b71e5773a547",
+      "sourceBounds": {
+        "left": 1295,
+        "top": 35,
+        "width": 442,
+        "height": 766
+      },
+      "oldScale": 0.3155149934810952,
+      "newScale": 0.29595827900912647,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 243,
+      "newHeight": 228,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "source": "art/dengfei-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "9e7f665285cbb9ad8a0f8004abfa78e27927cfaf1104faac038c7fad22e068d5",
+      "sourceBounds": {
+        "left": 182,
+        "top": 52,
+        "width": 287,
+        "height": 751
+      },
+      "oldScale": 0.322237017310253,
+      "newScale": 0.3022636484687084,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 243,
+      "newHeight": 228,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "source": "art/dengfei-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "9e7f665285cbb9ad8a0f8004abfa78e27927cfaf1104faac038c7fad22e068d5",
+      "sourceBounds": {
+        "left": 694,
+        "top": 52,
+        "width": 446,
+        "height": 751
+      },
+      "oldScale": 0.322237017310253,
+      "newScale": 0.3022636484687084,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 243,
+      "newHeight": 228,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "source": "art/dengfei-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "9e7f665285cbb9ad8a0f8004abfa78e27927cfaf1104faac038c7fad22e068d5",
+      "sourceBounds": {
+        "left": 1318,
+        "top": 59,
+        "width": 434,
+        "height": 739
+      },
+      "oldScale": 0.322237017310253,
+      "newScale": 0.3022636484687084,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 238,
+      "newHeight": 224,
+      "bottom": 252
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "source": "art/dengfei-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "b78f9aac7bdbbf2e3f81b4a5d556a5d5636c3cc217ba2bb08007933c4d095c53",
+      "sourceBounds": {
+        "left": 170,
+        "top": 63,
+        "width": 382,
+        "height": 716
+      },
+      "oldScale": 0.33519553072625696,
+      "newScale": 0.3144189482432245,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 240,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "source": "art/dengfei-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "b78f9aac7bdbbf2e3f81b4a5d556a5d5636c3cc217ba2bb08007933c4d095c53",
+      "sourceBounds": {
+        "left": 750,
+        "top": 63,
+        "width": 406,
+        "height": 716
+      },
+      "oldScale": 0.33519553072625696,
+      "newScale": 0.3144189482432245,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 241,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "source": "art/dengfei-classic-motion-v1/back-b-corrected-raw.png",
+      "sourceSHA256": "f6e81b725da95898ff9293f54a7d443395b3ba15cf64c414833c0f2e4b1a02c8",
+      "sourceBounds": {
+        "left": 188,
+        "top": 58,
+        "width": 741,
+        "height": 1335
+      },
+      "oldScale": 0.1797752808988764,
+      "newScale": 0.1686321849753923,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 241,
+      "newHeight": 226,
+      "bottom": 253
+    }
+  ]
+}

@@ -16,7 +16,6 @@ const {chromium}=require('playwright');
   await page.setViewportSize({width:1120,height:900});
   await page.goto('http://localhost:8765/index.html');await page.waitForFunction(()=>typeof WM.newGame==='function');
   await page.keyboard.press('Enter');
-  await page.waitForFunction(()=>WM.scenes.title.mode==='menu');await page.keyboard.press('Enter');
   await page.waitForFunction(()=>WM.field.map&&WM.tiles.artStatus().sheets.length===Object.keys(WM.TILE_ART.sheets).length);
   await page.screenshot({path:'output/tiles/game-start.png'});
   // A controlled field scene checks actual input, collision and the actor/tall-object rendering path.
@@ -37,7 +36,7 @@ const {chromium}=require('playwright');
   await page.screenshot({path:'output/tiles/game-field.png'});
   const collision=await page.evaluate(()=>({tree:WM.tiles.solid('T'),pine:WM.tiles.solid('P'),water:WM.tiles.solid('~'),path:WM.tiles.solid(':')}));
   assert.deepEqual(collision,{tree:true,pine:true,water:true,path:false});
-  await page.goto('http://localhost:8765/docs/index.html');await page.waitForFunction(()=>typeof WM.newGame==='function');await page.keyboard.press('Enter');await page.waitForFunction(()=>WM.scenes.title.mode==='menu');await page.keyboard.press('Enter');await page.waitForFunction(()=>WM.field.map&&WM.tiles.artStatus().sheets.length===Object.keys(WM.TILE_ART.sheets).length);
+  await page.goto('http://localhost:8765/docs/index.html');await page.waitForFunction(()=>typeof WM.newGame==='function');await page.keyboard.press('Enter');await page.waitForFunction(()=>WM.field.map&&WM.tiles.artStatus().sheets.length===Object.keys(WM.TILE_ART.sheets).length);
   assert.equal(await page.evaluate(()=>WM.lastError?WM.lastError.message:null),null,'game loop errors');
   assert.deepEqual(errors,[],'browser errors');assert.deepEqual(missing,[],'missing assets');
   fs.writeFileSync('output/tiles/browser-check.json',JSON.stringify({result:'pass',errors,missing,checks:['preview','five themes','mobile width','game boot','keyboard movement','collision flags','docs build']},null,2)+'\n');

@@ -85,7 +85,7 @@
     'x': { name: 'Cliff', def: 0, col: '#5f5243', col2: '#4f4233', block: true }
   };
 
-  var RULES = 'Cavalry and infantry beat archers, archers beat sorcery, sorcery beats cavalry. Every unit faces the way it last moved or struck (the small arrow on its square). Strike it from the flank for +25% and a weaker counter; from behind for +50%, with no counter, and its ranks are shaken. Ranged attacks are never countered.';
+  var RULES = 'Cavalry and infantry beat archers, archers beat sorcery, sorcery beats cavalry. Every unit faces the way it last moved or struck (the small arrow on its square). Strike it from the flank for +25% and a weaker counter; from behind for +50%, with no counter, and its ranks are shaken. Ranged attacks are never countered. The gold shields on a commander are his bodyguard: each takes one blow for him.';
   W.RULES = RULES;
 
   function charWar(id) {
@@ -96,7 +96,7 @@
   }
 
   function mkUnit(side, o) {
-    var u = { side: side, x: o.x, y: o.y, type: o.type || 'cav', losses: 0, done: false, commander: !!o.commander, supports: o.support || [], name: o.name, leader: o.leader, wounded: [], debuff: 0, usedAbil: {} };
+    var u = { side: side, x: o.x, y: o.y, type: o.type || 'cav', losses: 0, done: false, commander: !!o.commander, supports: o.support || [], name: o.name, leader: o.leader, wounded: [], debuff: 0, usedAbil: {}, guard: o.guard || 0 };
     if (side === 'player') {
       var lw = charWar(o.leader);
       u.atk = lw.atk; u.def = lw.def; u.abil = [];
@@ -114,13 +114,15 @@
     return u;
   }
 
+  W.charWar = charWar;
+
   W.start = function (id, opt) {
     var d = WM.data.wars[id];
     if (!d) throw new Error('Unknown war ' + id);
     return new Promise(function (resolve) {
       var prev = WM.scene, prevMusic = WM.audio.current;
       var wr = W.cur = {
-        id: id, d: d, opt: opt, turn: 1, phase: 'player', sel: null, cursor: { x: 0, y: 0 }, msg: null, fx: [],
+        id: id, d: d, opt: opt, turn: 1, phase: 'player', sel: null, cursor: { x: 0, y: 0 }, msg: null, fx: [], styles: [], pops: [],
         units: [], terrain: d.map, log: [], resolve: resolve, evDone: {}, phaseId: 0, phaseOpen: false
       };
       d.player.forEach(function (o) {
@@ -129,7 +131,9 @@
         var sup = (o.support || []).filter(function (sid) { return !o.optional || S.isRecruited(sid) || !o.supportOptional; });
         wr.units.push(mkUnit('player', Object.assign({}, o, { support: sup })));
       });
-      d.enemy.forEach(function (o) { wr.units.push(mkUnit('enemy', o)); });
+      var even = (WM.data.warBalance || {})[id] || {};   // (js/data/war-balance.js)
+      d.enemy.concat(even.more || []).forEach(function (o) { wr.units.push(mkUnit('enemy', Object.assign({}, o, { mult: (o.mult || 1) * (even.foe || 1), guard: o.commander ? even.guard : 0 }))); });
+      if (even.ours) wr.units.forEach(function (u) { if (u.side === 'player' && u.commander) u.guard = even.ours; });
       wr.units.forEach(faceNearestFoe);   // everyone starts facing the enemy
       var first = wr.units.filter(function (u) { return u.side === 'player'; })[0];
       wr.cursor = { x: first.x, y: first.y };
@@ -260,11 +264,11 @@
     var hurt = active('player').concat(active('enemy')).filter(function (u) { return byFire(u.x, u.y); });
     for (var i = 0; i < hurt.length; i++) {
       var u = hurt[i], inIt = burning(u.x, u.y);
-      wr.cursor = { x: u.x, y: u.y }; fxAt(wr, u, 'boom'); WM.audio.sfx('fire');
+      wr.cursor = { x: u.x, y: u.y }; styleAt(wr, u, 'fire', { scale: 0.8 }); WM.audio.sfx('fire');
       if (inIt || Math.random() < 0.5) {
-        u.losses++; animate(u, 'hit', null, 0.1); fallFx(wr, u, u.losses - 1); G.shake = 2;
+        var kept = !takeLoss(wr, u); animate(u, 'hit', null, 0.1); G.shake = 2;
         if (u.losses >= 2 && u.side === 'player') u.wounded = [u.leader].concat(u.supports);
-        await banner(wr, u.name + '\'s unit is caught by the flames' + (u.losses >= 2 ? ' and routed!' : ' and loses men!'), 1);
+        await banner(wr, u.name + '\'s unit is caught by the flames' + (u.losses >= 2 ? ' and routed!' : kept ? ', but the guard carries its general clear!' : ' and loses men!'), 1);
       } else await banner(wr, u.name + '\'s unit beats back the flames.', 0.8);
     }
   }
@@ -455,7 +459,12 @@
       if (v === 'wait') { wr.waitFace = u.face; wr.cursor = { x: u.x, y: u.y }; wr.mode = 'face'; return; }
       if (v === 'stratagem') {
         wr.stratUsed = true; wr.busy = true;
-        banner(wr, 'Stratagem! All units may act again.').then(function () { active('player').forEach(function (a) { a.done = false; }); u.done = true; wr.busy = false; wr.mode = 'cursor'; wr.sel = null; });
+        (async function () {
+          await cutIn(wr, heroWith(u, 'stratagem'), 'Stratagem', 'buff');
+          styleAt(wr, u, 'banner', { scale: 1.1 }); WM.bfx.sound('banner', 'hit');
+          active('player').forEach(function (o, n) { styleAt(wr, o, 'buff', { scale: 0.75, delay: 0.2 + n * 0.08, col: '255,210,110' }); fxAt(wr, o, 'rays'); popAt(wr, o, 'Again!', '#ffe080'); });
+          await WM.wait(0.5); await banner(wr, 'Stratagem! All units may act again.');
+        })().then(function () { active('player').forEach(function (a) { a.done = false; }); u.done = true; wr.busy = false; wr.mode = 'cursor'; wr.sel = null; });
         return;
       }
       if (v.indexOf('sig:') === 0) {
@@ -565,11 +574,11 @@
   async function doAction(wr, a, t, act) {
     if (act === 'heal') {
       t.losses = Math.max(0, t.losses - 1); a.usedAbil.heal = true;
-      WM.audio.sfx('heal'); fxAt(wr, t, 'heal'); await banner(wr, t.name + '\'s unit recovers.');
+      WM.audio.sfx('heal'); styleAt(wr, t, 'heal', { scale: 0.9 }); fxAt(wr, t, 'rays'); popAt(wr, t, 'Recovered', '#8fe08a'); await WM.wait(0.3); await banner(wr, t.name + '\'s unit recovers.');
       return;
     }
     if (act === 'infiltrate') {
-      confuseUnit(t); a.usedAbil.infiltrate = true; WM.audio.sfx('miss'); fxAt(wr, t, 'smoke'); await banner(wr, t.name + '\'s ranks are thrown into confusion! They cannot move or attack next turn.', 1.3);
+      confuseUnit(t); a.usedAbil.infiltrate = true; WM.audio.sfx('miss'); styleAt(wr, t, 'smoke', { scale: 0.9 }); styleAt(wr, t, 'dark', { scale: 0.7, delay: 0.2 }); popAt(wr, t, 'Confused', '#c8a0ff'); await WM.wait(0.3); await banner(wr, t.name + '\'s ranks are thrown into confusion! They cannot move or attack next turn.', 1.3);
       return;
     }
     if (typeof act === 'string' && act.indexOf('sig:') === 0) return sigDeed(wr, a, t, act.slice(4));
@@ -577,38 +586,80 @@
     if (act === 'cannon') a.cannonUsed = true;
     await clash(wr, a, t, ranged, act);
   }
-  // a sure loss on a unit, with its own sound and words
-  async function sureLoss(wr, t, kind, sfx, text) {
-    WM.audio.sfx(sfx); fxAt(wr, t, kind); animate(t, 'hit', null, 0.15); await WM.wait(0.4);
-    t.losses++; fallFx(wr, t, t.losses - 1); G.shake = 3;
-    await banner(wr, text + (t.losses >= 2 ? '  ' + t.name + '\'s unit is routed!' : ''), 1.3);
+  // A loss falls on the unit, unless a commander's bodyguard (u.guard, so many blows) takes it: true if men were lost.
+  function takeLoss(wr, u) {
+    if (u.guard > 0) { u.guard--; fxAt(wr, u, 'guard'); popAt(wr, u, 'Guarded', '#f2d060'); WM.audio.sfx('block'); return false; }
+    u.losses++; fallFx(wr, u, u.losses - 1); popAt(wr, u, u.losses >= 2 ? 'Routed!' : 'Loss', u.losses >= 2 ? '#ff7050' : '#ffc060');
+    return true;
   }
+  // a sure loss on a unit, with its own sound and words
+  async function sureLoss(wr, a, t, style, text, o) {
+    o = o || {};
+    await cast(wr, a, t, style, o);
+    animate(t, 'hit', null, 0); impact(wr, t, true, WM.bfx.tintFor(style));
+    await WM.wait(0.12);   // the blow hangs a moment
+    var kept = !takeLoss(wr, t);
+    await WM.wait(0.35);
+    await banner(wr, text + (kept ? '  The guard closes round its general.' : t.losses >= 2 ? '  ' + t.name + '\'s unit is routed!' : ''), 1.3);
+  }
+  // how each deed looks: the style that strikes, and how large
+  var DEED = {
+    willow: { style: 'arrow', scale: 1.5 }, panther: { style: 'thrust', scale: 1.5 }, bore: { style: 'water', scale: 1.5 }, lasso: { style: 'whip', scale: 1.4 },
+    stones: { style: 'stone', scale: 1.5 }, flea: { style: 'fire', scale: 1.4 }, tiger: { style: 'fist', scale: 1.5 }, goldenaxe: { style: 'chop', scale: 1.5 },
+    ruse: { style: 'drug', scale: 1.4 }, wrestler: { style: 'smash', scale: 1.4 }, uproot: { style: 'sweep', scale: 1.6 }, timelyrain: { style: 'rain', scale: 1.5 }, fivethunders: { style: 'thunder', scale: 1.6 }
+  };
+  function lookOf(id) { var g = SIG[id]; return DEED[id] || { style: { strike: 'blade', thunder: 'thunder', ruse: 'smoke' }[g.kind] || 'slash', scale: 1.1 }; }
   async function sigDeed(wr, a, t, id) {
     a.usedSig[id] = true;
     a.face = dirTo(a.x, a.y, t.x, t.y, a.face);
-    var who = WM.data.chars[SIG[id].hero].name;
-    if (id === 'willow') return sureLoss(wr, t, 'arrows', 'arrow', who + '\'s arrow finds ' + t.name + ' at a hundred paces!');
-    if (id === 'panther') { t.atkDebuff = 0.25; return sureLoss(wr, t, 'clash', 'crit', who + '\'s snake spear lifts ' + t.name + ' from the saddle!'); }
-    if (id === 'bore') return sureLoss(wr, t, 'smoke', 'splash', who + ' comes up under the boats — ' + t.name + '\'s hulls are holed!');
-    if (id === 'lasso') return sureLoss(wr, t, 'clash', 'hit', who + '\'s red lasso drags an officer of ' + t.name + '\'s from the saddle!');
-    if (id === 'stones') { confuseUnit(t, 'leaderless'); WM.audio.sfx('hit'); fxAt(wr, t, 'clash'); await banner(wr, who + '\'s stone knocks ' + t.name + ' from his horse — the unit stands leaderless!', 1.4); return; }
-    if (id === 'flea') { t.debuff = Math.max(t.debuff || 0, 0.3); WM.audio.sfx('fire'); fxAt(wr, t, 'boom'); await banner(wr, 'Fire behind the lines! ' + t.name + '\'s ranks are thrown into disorder.', 1.4); return; }
-    if (id === 'tiger') { await banner(wr, who + ' throws down his weapons and goes in with his fists!', 1); await clash(wr, a, t, false, 'attack'); if (t.losses < 2 && a.losses < 2) await clash(wr, a, t, false, 'attack'); return; }
-    var g = SIG[id], words = (g.words || '').replace('{who}', who).replace('{t}', t.name + '\'s unit');
-    if (g.kind === 'strike' || g.kind === 'thunder') { await sureLoss(wr, t, g.fx, g.sfx, words); if (g.kind === 'thunder' && t.losses < 2) confuseUnit(t); return; }
-    if (g.kind === 'ruse') { confuseUnit(t, g.leaderless ? 'leaderless' : true); WM.audio.sfx(g.sfx); fxAt(wr, t, g.fx); animate(t, 'hit', null, 0.1); await banner(wr, words, 1.4); return; }
+    var g = SIG[id], who = WM.data.chars[g.hero].name, L = lookOf(id), words = (g.words || '').replace('{who}', who).replace('{t}', t.name + '\'s unit');
+    wr.actor = a;
+    await cutIn(wr, g.hero, g.name, L.style);
+    animate(a, dist(a, t) > 1 ? 'shoot' : 'lunge', t);
+    if (id === 'willow') return sureLoss(wr, a, t, 'arrow', who + '\'s arrow finds ' + t.name + ' at a hundred paces!', { scale: L.scale, slow: 1.25 });
+    if (id === 'panther') { t.atkDebuff = 0.25; styleAt(wr, t, 'stars', { scale: 0.8, delay: 0.35 }); return sureLoss(wr, a, t, 'thrust', who + '\'s snake spear lifts ' + t.name + ' from the saddle!', L); }
+    if (id === 'bore') { styleAt(wr, t, 'water', { scale: 0.7, delay: 0.25, dx: -18 }); styleAt(wr, t, 'water', { scale: 0.7, delay: 0.4, dx: 18 }); return sureLoss(wr, a, t, 'water', who + ' comes up under the boats — ' + t.name + '\'s hulls are holed!', L); }
+    if (id === 'lasso') { styleAt(wr, t, 'net', { scale: 0.9, delay: 0.3 }); return sureLoss(wr, a, t, 'whip', who + '\'s red lasso drags an officer of ' + t.name + '\'s from the saddle!', { scale: L.scale, col: '230,60,60' }); }
+    if (id === 'stones') {
+      await cast(wr, a, t, 'stone', L); confuseUnit(t, 'leaderless'); animate(t, 'hit', null, 0); impact(wr, t, true, '220,210,190'); popAt(wr, t, 'Leaderless', '#e0a060');
+      await WM.wait(0.35); await banner(wr, who + '\'s stone knocks ' + t.name + ' from his horse — the unit stands leaderless!', 1.4); return;
+    }
+    if (id === 'flea') {   // one fire, and another, and the whole camp
+      for (var fi = 0; fi < 4; fi++) { styleAt(wr, t, 'fire', { scale: 0.65 + fi * 0.12, dx: [-18, 18, -4, 0][fi], dy: [12, 4, -10, 0][fi], delay: fi * 0.18 }); }
+      styleAt(wr, t, 'smoke', { scale: 0.9, delay: 0.8 });
+      WM.audio.sfx('fire'); await WM.wait(0.55); WM.bfx.sound('fire', 'hit'); animate(t, 'hit', null, 0); impact(wr, t, true, '255,140,50');
+      t.debuff = Math.max(t.debuff || 0, 0.3); popAt(wr, t, 'Disordered', '#ff9a50'); await WM.wait(0.35);
+      await banner(wr, 'Fire behind the lines! ' + t.name + '\'s ranks are thrown into disorder.', 1.4); return;
+    }
+    if (id === 'tiger') {
+      await banner(wr, who + ' throws down his weapons and goes in with his fists!', 0.8);
+      await clash(wr, a, t, false, { look: { style: 'fist', scale: 1.15 } }); if (t.losses < 2 && a.losses < 2) { styleAt(wr, t, 'claw', { by: a, scale: 0.9 }); await clash(wr, a, t, false, { look: { style: 'fist', scale: 1.3 } }); }
+      return;
+    }
+    if (g.kind === 'strike' || g.kind === 'thunder') { await sureLoss(wr, a, t, L.style, words, L); if (g.kind === 'thunder' && t.losses < 2) confuseUnit(t); return; }
+    if (g.kind === 'ruse') {
+      await cast(wr, a, t, L.style, L); if (id === 'ruse') { styleAt(wr, t, 'smoke', { scale: 1, delay: 0.1 }); styleAt(wr, t, 'dark', { scale: 0.8, delay: 0.3 }); }
+      confuseUnit(t, g.leaderless ? 'leaderless' : true); WM.audio.sfx(g.sfx); animate(t, 'hit', null, 0.1); impact(wr, t, id === 'wrestler', '190,150,255'); popAt(wr, t, g.leaderless ? 'Leaderless' : 'Confused', '#c8a0ff');
+      await WM.wait(0.4); await banner(wr, words, 1.4); return;
+    }
   }
   async function sigOrder(wr, a, id) {   // the deeds that need no single target
     a.usedSig[id] = true;
     var who = WM.data.chars[SIG[id].hero].name;
+    wr.actor = a;
+    await cutIn(wr, SIG[id].hero, SIG[id].name, lookOf(id).style);
     if (id === 'uproot') {
-      await banner(wr, who + ' plants his feet and swings the iron staff!', 1);
+      styleAt(wr, a, 'sweep', { scale: 1.5 }); styleAt(wr, a, 'earth', { scale: 1.1, delay: 0.15 }); WM.bfx.sound('sweep', 'hit'); await WM.wait(0.2);
+      WM.bfx.sound('earth', 'hit'); impact(wr, a, true, '210,180,130'); await WM.wait(0.45);
+      await banner(wr, who + ' plants his feet and swings the iron staff!', 0.9);
       var near = enemiesInRange(a, 1);
-      for (var i = 0; i < near.length; i++) if (near[i].losses < 2) await clash(wr, a, near[i], false, { noCounter: true });
+      for (var i = 0; i < near.length; i++) if (near[i].losses < 2) await clash(wr, a, near[i], false, { noCounter: true, look: { style: 'smash', scale: 1.1 } });
       return;
     }
     if (id === 'fivethunders') {
       // five bolts on five different units, at random: one in five on our own side (never his own unit)
+      wr.tint = { rgb: '60,80,170', t: 0, dur: 14, dark: 0.55 };
+      styleAt(wr, a, 'dragon', { scale: 0.9 }); WM.bfx.sound('dragon', 'hit');
       await banner(wr, who + ' raises his sword and calls down the Five Thunders!', 1.1);
       var struck = [];
       for (var b = 0; b < 5; b++) {
@@ -618,47 +669,97 @@
         if (!pool.length) break;
         var t = pool[Math.floor(Math.random() * pool.length)], ours = t.side === a.side;
         struck.push(t); wr.cursor = { x: t.x, y: t.y };
-        WM.audio.sfx('thunder'); fxAt(wr, t, 'thunder'); animate(t, 'hit', null, 0.1); G.shake = 3;
+        WM.audio.sfx('thunder'); styleAt(wr, t, 'thunder', { scale: 1.25 }); await WM.wait(0.1); animate(t, 'hit', null, 0); impact(wr, t, true, '190,210,255'); styleAt(wr, t, 'stars', { scale: 0.6, delay: 0.1 });
         await WM.wait(0.35);
         var lost = Math.random() < 0.65;
-        if (lost) { t.losses++; fallFx(wr, t, t.losses - 1); if (t.losses >= 2 && t.side === 'player') t.wounded = [t.leader].concat(t.supports); }
+        if (lost) { lost = takeLoss(wr, t); if (t.losses >= 2 && t.side === 'player') t.wounded = [t.leader].concat(t.supports); }
         if (t.losses < 2) confuseUnit(t);
         await banner(wr, (ours ? 'The thunder falls on our own — ' : 'Thunder strikes ') + t.name + '\'s unit' + (t.losses >= 2 ? ', and it is routed!' : lost ? ': it loses men, and is thrown into confusion!' : ': it is thrown into confusion!'), 1.1);
-        if (checkEnd(wr)) return;
+        if (checkEnd(wr)) { wr.tint = null; return; }
       }
+      wr.tint = null;
       return;
     }
     if (id === 'timelyrain') {
       var hurt = active(a.side).filter(function (o) { return o.losses > 0 && dist(o, a) <= 2; });
-      hurt.forEach(function (o) { o.losses--; fxAt(wr, o, 'heal'); });
+      wr.tint = { rgb: '90,140,220', t: 0, dur: 3, dark: 0.35 };
+      styleAt(wr, a, 'rain', { scale: 1.5 }); WM.bfx.sound('rain', 'hit'); await WM.wait(0.5);
+      hurt.forEach(function (o, n) { o.losses--; fxAt(wr, o, 'rays'); styleAt(wr, o, 'heal', { scale: 0.85, delay: n * 0.12 }); popAt(wr, o, 'Rallied', '#8fe08a'); });
       WM.audio.sfx('heal');
       await banner(wr, 'Timely Rain! The scattered men come back to ' + who + '\'s banner.', 1.4);
     }
   }
   async function clash(wr, a, t, ranged, act) {
-    var magic = a.abil.indexOf('thunder') >= 0 || a.abil.indexOf('sorcery') >= 0 || a.abil.indexOf('fire') >= 0 || a.abil.indexOf('water') >= 0;
     var sfx = act === 'cannon' ? 'cannon' : a.abil.indexOf('thunder') >= 0 ? 'thunder' : a.abil.indexOf('fire') >= 0 ? 'fire' : a.abil.indexOf('water') >= 0 ? 'water' : ranged ? 'arrow' : 'drum';
     WM.audio.sfx(sfx);
-    fxAt(wr, t, act === 'cannon' ? 'boom' : magic && ranged ? (a.abil.indexOf('thunder') >= 0 ? 'thunder' : 'magic') : ranged ? 'arrows' : 'clash');
+    var look = (act && act.look) || attackLook(a, t, ranged, act), scale = look.scale || (act === 'cannon' ? 1.1 : look.name ? 0.95 : 0.75);
+    if (look.name) popAt(wr, a, look.name, '#ffe080');
+    if (act === 'cannon') popAt(wr, a, 'Fire Trebuchet', '#ffe080');
     var o = odds(a, t, act);
     a.face = dirTo(a.x, a.y, t.x, t.y, a.face);   // the attacker turns to its blow
     animate(a, o.ranged ? 'shoot' : 'lunge', t);
     // the target may take a loss; the attacker may take one in the counter (never from behind, less from the flank)
     var tLoss = Math.random() < o.hit;
     var aLoss = Math.random() < o.counter;
-    if (tLoss) animate(t, 'hit', null, o.ranged ? 0.3 : 0.18);   // struck as the charge lands (or the volley)
-    await WM.wait(0.45);
+    if (!o.ranged) { var ac = centre(a); for (var du2 = 0; du2 < 3; du2++) wr.fx.push({ kind: 'dust', x: a.x, y: a.y, t: -du2 * 0.06, dur: 0.5, px: ac[0] - 10 + du2 * 10, py: ac[1] + 22 }); await WM.wait(0.12); }
+    await cast(wr, a, t, look.style, { scale: scale });
+    if (tLoss) { animate(t, 'hit', null, 0); impact(wr, t, o.ang === 'rear' || act === 'cannon' || !!look.name); if (act === 'cannon') styleAt(wr, t, 'fire', { scale: 0.8, delay: 0.1 }); }
+    else { fxAt(wr, t, 'clash'); popAt(wr, t, 'Holds', '#a0d0ff'); }
+    if (o.ang !== 'front' && tLoss) popAt(wr, t, o.ang === 'rear' ? 'From behind!' : 'Flank!', '#ffd040');
+    await WM.wait(0.3);
     var outcome = o.ang === 'rear' ? 'Struck from behind! ' : o.ang === 'flank' ? 'Caught on the flank! ' : '';
     if (o.ang === 'rear' && tLoss) WM.audio.sfx('crit');
-    if (tLoss) { t.losses++; fallFx(wr, t, t.losses - 1); outcome += t.losses >= 2 ? t.name + '\'s unit is routed!' : t.name + '\'s unit takes losses.'; }
+    if (tLoss) { var kept = !takeLoss(wr, t); outcome += kept ? t.name + '\'s guard takes the blow.' : t.losses >= 2 ? t.name + '\'s unit is routed!' : t.name + '\'s unit takes losses.'; }
     else outcome += t.name + '\'s unit holds firm.';
     if (t.losses < 2 && o.ang === 'rear' && !t.shaken) { t.shaken = true; outcome += '  Its ranks are shaken.'; }
     // a unit that survives hand-to-hand fighting wheels round to meet its attacker, so a back is open to one blow, not to all
     if (t.losses < 2 && !o.ranged) t.face = dirTo(t.x, t.y, a.x, a.y, t.face);
-    if (aLoss) { a.losses++; animate(a, 'hit'); fallFx(wr, a, a.losses - 1); outcome += a.losses >= 2 ? '  ' + a.name + '\'s unit falls back!' : '  ' + a.name + '\'s unit is hurt in the clash.'; }
-    G.shake = o.ang === 'rear' && tLoss ? 4 : 2;
+    if (aLoss) { var kept2 = !takeLoss(wr, a); animate(a, 'hit'); outcome += kept2 ? '  ' + a.name + '\'s guard turns the counter-blow.' : a.losses >= 2 ? '  ' + a.name + '\'s unit falls back!' : '  ' + a.name + '\'s unit is hurt in the clash.'; }
+    if (aLoss) impact(wr, a, false);
     await banner(wr, outcome, 1.1);
     [t, a].forEach(function (u) { if (u.losses >= 2 && u.side === 'player') u.wounded = [u.leader].concat(u.supports); });
+  }
+  // ---------- how the skills look ----------
+  // The battle effects (js/engine/battlefx.js) drawn on the board; a deed opens with a cut-in of the hero who does it, and
+  // what it strikes is struck hard: a ring of dust, flying earth, a flash.
+  function centre(u) { return [OX + u.x * CELL + 32, OY + u.y * CELL + 34]; }
+  function styleAt(wr, u, style, o) {
+    o = o || {}; var p = o.at || centre(u), from = o.by ? centre(o.by) : null;
+    wr.styles.push({ kind: style, x: p[0] + (o.dx || 0), y: p[1] + (o.dy || 0), t: -(o.delay || 0), dur: WM.bfx.dur(style) * (o.slow || 1),
+      opt: { seed: 1 + Math.floor(Math.random() * 997), scale: o.scale || 0.8, from: from && o.scale !== 1 ? [p[0] + (from[0] - p[0]) / (o.scale || 0.8), p[1] + (from[1] - p[1]) / (o.scale || 0.8)] : from, dir: o.by ? (o.by.x > u.x ? -1 : 1) : 1, col: o.col } });
+  }
+  function impact(wr, u, heavy, rgb) {
+    wr.fx.push({ kind: 'shock', x: u.x, y: u.y, t: 0, dur: heavy ? 0.7 : 0.5, heavy: heavy, rgb: rgb || '255,230,180', seed: Math.floor(Math.random() * 997) });
+    if (heavy) G.flash = Math.max(G.flash || 0, 0.35);
+    G.shake = Math.max(G.shake || 0, heavy ? 5 : 2.5);
+  }
+  function popAt(wr, u, text, col) { var n = wr.pops.filter(function (p) { return p.u === u; }).length; wr.pops.push({ u: u, x: OX + u.x * CELL + 32, y: OY + u.y * CELL + 2 - n * 22, text: text, col: col || '#fff', t: -n * 0.1 }); }
+  // the effect goes from a to t; what it does waits until it lands
+  async function cast(wr, a, t, style, o) {
+    o = Object.assign({ by: a, scale: 1 }, o || {});
+    styleAt(wr, t, style, o); WM.bfx.sound(style, 'launch');
+    var wait = (WM.bfx.travels(style) || (style === 'volley' || style === 'stars' ? 0.35 : style === 'dragon' ? 0.5 : 0.12)) * (o.slow || 1);
+    await WM.wait(wait); WM.bfx.sound(style, 'hit');
+  }
+  async function cutIn(wr, heroId, title, style) {
+    var rgb = WM.bfx.tintFor(style) || '255,200,120';
+    wr.cut = { o: { id: heroId, name: WM.data.chars[heroId].name, title: title, rgb: rgb }, t: 0, dur: 1.25 };
+    wr.tint = { rgb: rgb, t: 0, dur: 3.2 };
+    WM.audio.sfx('gong'); WM.bfx.sound('charge', 'hit');
+    await WM.wait(1.2);
+  }
+  // who in the unit brings an ability (its own leader first)
+  function heroWith(u, abil) { return [u.leader].concat(u.supports || []).filter(function (id) { return id && WM.data.chars[id] && WM.data.chars[id].war && WM.data.chars[id].war.ability === abil; })[0] || u.leader; }
+  // the look of a plain attack: by what the unit is, or the way its heroes always fight
+  var SIG_LOOK = { dragon: 'blade', qilin: 'thrust', thunderbolt: 'smash', doublespears: 'thrust', ninedragons: 'blade', sabre: 'slash', whirlwind: 'chop', chained: 'rush' };
+  function attackLook(a, t, ranged, act) {
+    if (act === 'cannon') return { style: 'bomb' };
+    if (ranged) { var el = ['thunder', 'fire', 'water'].filter(function (k) { return a.abil.indexOf(k) >= 0; })[0]; return { style: el || (a.type === 'mage' || a.abil.indexOf('sorcery') >= 0 ? 'wind' : 'volley') }; }
+    if (hasSig(a, 'hooks') && t.type === 'cav') return { style: 'hook', name: SIG.hooks.name };
+    var id = (a.sig || []).filter(function (k) { return SIG_LOOK[k] && (k !== 'thunderbolt' || a.moved); })[0];
+    if (id) return { style: SIG_LOOK[id], name: SIG[id].name };
+    if (a.moved && a.abil.indexOf('charge') >= 0) return { style: 'rush', name: 'Charge' };
+    return { style: a.type === 'cav' ? 'rush' : a.type === 'mage' ? 'magic' : a.type === 'naval' ? 'water' : 'slash' };
   }
   function fxAt(wr, u, kind) { wr.fx.push({ x: u.x, y: u.y, kind: kind, t: 0 }); }
 
@@ -815,7 +916,11 @@
   SCN.update = SCN.updateBackground = function (dt) {
     var wr = W.cur; if (!wr) return;
     wr.fx.forEach(function (f) { f.t += dt; });
-    wr.fx = wr.fx.filter(function (f) { return f.t < 0.8; });
+    wr.fx = wr.fx.filter(function (f) { return f.t < (f.dur || 0.8); });
+    wr.styles.forEach(function (f) { f.t += dt; }); wr.styles = wr.styles.filter(function (f) { return f.t < f.dur; });
+    wr.pops.forEach(function (p) { p.t += dt; }); wr.pops = wr.pops.filter(function (p) { return p.t < 1.2; });
+    if (wr.cut && (wr.cut.t += dt) >= wr.cut.dur) wr.cut = null;
+    if (wr.tint) { wr.tint.t += dt; if (wr.tint.t >= wr.tint.dur) wr.tint = null; }
     wr.units.forEach(function (u) {
       if (u.slide && (u.slide.t += dt) >= u.slide.dur) u.slide = null;
       if (u.anim && (u.anim.t += dt) >= u.anim.dur) u.anim = null;
@@ -868,7 +973,7 @@
     wr.units.forEach(function (u) { if (u.losses < 2) drawUnit(u, wr); });
     // fx
     wr.fx.forEach(function (f) {
-      var px2 = OX + f.x * CELL + 32, py2 = OY + f.y * CELL + 32, k2 = f.t / 0.8;
+      var px2 = OX + f.x * CELL + 32, py2 = OY + f.y * CELL + 32, k2 = f.t / (f.dur || 0.8);
       if (f.t < 0) return;
       c.save(); c.globalAlpha = 1 - k2;
       if (f.kind === 'fall') {   // a man topples over backwards and is gone
@@ -881,8 +986,30 @@
       if (f.kind === 'arrows') { c.strokeStyle = '#e8e0d0'; c.lineWidth = 2; for (i2 = 0; i2 < 6; i2++) { c.beginPath(); c.moveTo(px2 - 30 + i2 * 10, py2 - 40 + k2 * 40); c.lineTo(px2 - 24 + i2 * 10, py2 - 30 + k2 * 40); c.stroke(); } }
       if (f.kind === 'thunder') { c.strokeStyle = '#ffff90'; c.lineWidth = 4; c.beginPath(); c.moveTo(px2, py2 - 60); c.lineTo(px2 - 10, py2 - 20); c.lineTo(px2 + 8, py2 - 10); c.lineTo(px2, py2 + 20); c.stroke(); }
       if (f.kind === 'magic' || f.kind === 'heal' || f.kind === 'smoke') { c.fillStyle = f.kind === 'heal' ? '#a0ffa0' : f.kind === 'smoke' ? '#808080' : '#ffd0ff'; c.beginPath(); c.arc(px2, py2, 10 + k2 * 30, 0, 7); c.fill(); }
+      if (f.kind === 'shock') {   // a ring running out along the ground, and earth thrown up
+        var R0 = f.heavy ? 78 : 48, e2 = 1 - Math.pow(1 - k2, 3);
+        c.globalAlpha = 1; c.strokeStyle = 'rgba(' + f.rgb + ',' + (0.9 * (1 - k2)).toFixed(3) + ')'; c.lineWidth = (f.heavy ? 7 : 4) * (1 - k2) + 1;
+        c.beginPath(); c.ellipse(px2, py2 + 14, 8 + R0 * e2, (8 + R0 * e2) * 0.5, 0, 0, 7); c.stroke();
+        if (f.heavy) { c.lineWidth = 2; c.strokeStyle = 'rgba(255,255,255,' + (0.7 * (1 - k2)).toFixed(3) + ')'; c.beginPath(); c.ellipse(px2, py2 + 14, 6 + R0 * 0.66 * e2, (6 + R0 * 0.66 * e2) * 0.5, 0, 0, 7); c.stroke(); }
+        for (i2 = 0; i2 < (f.heavy ? 16 : 8); i2++) {
+          var da = U.hash2(i2, f.seed, 3) * 6.28, ds = (0.4 + U.hash2(i2, f.seed, 4)) * R0, bx = px2 + Math.cos(da) * ds * e2, by = py2 + 14 + Math.sin(da) * ds * 0.45 * e2 - Math.sin(k2 * Math.PI) * (18 + U.hash2(i2, f.seed, 5) * 34);
+          c.fillStyle = 'rgba(' + (i2 % 3 ? '120,90,60' : f.rgb) + ',' + (1 - k2 * k2).toFixed(3) + ')'; var bs = i2 % 4 ? 4 : 6; c.fillRect(Math.round(bx / 2) * 2, Math.round(by / 2) * 2, bs, bs);
+        }
+      }
+      if (f.kind === 'guard') {   // the guard's shields come together, and ring
+        c.globalAlpha = 1 - k2; c.strokeStyle = '#ffe890'; c.lineWidth = 4;
+        var gr2 = 20 + 18 * Math.min(1, k2 * 3); for (i2 = 0; i2 < 3; i2++) { c.beginPath(); c.arc(px2, py2, gr2, i2 * 2.09 + k2, i2 * 2.09 + k2 + 1.4); c.stroke(); }
+        c.fillStyle = 'rgba(255,232,144,' + (0.35 * (1 - k2)).toFixed(3) + ')'; c.beginPath(); c.arc(px2, py2, gr2, 0, 7); c.fill();
+      }
+      if (f.kind === 'rays') {   // a column of light
+        c.globalAlpha = 1; c.globalCompositeOperation = 'lighter';
+        var rw = 22 * Math.sin(Math.min(1, k2 * 1.4) * Math.PI), rg = c.createLinearGradient(0, py2 - 150, 0, py2 + 30); rg.addColorStop(0, 'rgba(255,240,190,0)'); rg.addColorStop(1, 'rgba(255,230,150,' + (0.55 * (1 - k2)).toFixed(3) + ')');
+        c.fillStyle = rg; c.fillRect(px2 - rw, py2 - 150, rw * 2, 180);
+      }
+      if (f.kind === 'dust') { c.globalAlpha = 0.5 * (1 - k2); c.fillStyle = '#c8b088'; var dr = 4 + k2 * 12; c.fillRect(f.px - dr / 2, f.py - k2 * 10 - dr / 2, dr, dr * 0.7); }
       c.restore();
     });
+    drawNewFx(c, wr);
     // cursor
     var cp = wr.cursor;
     c.strokeStyle = wr.phase === 'enemy' ? '#ff6050' : '#ffe080'; c.lineWidth = 3;
@@ -901,7 +1028,7 @@
       if (hu.side === 'player') (hu.supports || []).forEach(function (sid, i) { roundPortrait(sid, 150 - i * 48, 676, 24); });
       var x0 = hu.portrait || hu.side === 'player' ? 210 : 40;
       G.text(hu.name + (hu.commander ? '  (Commander)' : ''), x0, 548, { size: 24, bold: true, color: hu.side === 'player' ? G.COL.gold : '#f0a090' });
-      G.text(TYPE[hu.type].name + '   ATK ' + hu.atk + '   DEF ' + hu.def + '   Losses ' + hu.losses + '/2', x0, 582, { size: 20 });
+      G.text(TYPE[hu.type].name + '   ATK ' + hu.atk + '   DEF ' + hu.def + '   Losses ' + hu.losses + '/2' + (hu.guard ? '   Guard ' + hu.guard : ''), x0, 582, { size: 20 });
       if (hu.supports && hu.supports.length) G.text('Support: ' + hu.supports.map(function (s) { return WM.data.chars[s].name; }).join(', '), x0, 610, { size: 20, color: '#c0d0e0' });
       var tags = hu.abil.filter(function (a, i) { return hu.abil.indexOf(a) === i; }).map(function (a) { return (ABIL[a] || a).split(':')[0]; });   // (each skill once, however many of its heroes have it)
       if (tags.length) G.text(tags.join(' · '), x0, 638, { size: 18, color: '#a0e0a0' });
@@ -924,10 +1051,29 @@
     if (wr.msg) {
       var ms = 26; while (ms > 16 && G.measure(wr.msg.text, ms, true) + 80 > WM.W - 32) ms -= 2;   // long reports shrink to fit
       var mw = G.measure(wr.msg.text, ms, true) + 80;
-      G.window((WM.W - mw) / 2, 260, mw, 64, { top: '#4a2a10', bottom: '#20100a' });
-      G.text(wr.msg.text, WM.W / 2, 278 + (26 - ms) / 2, { size: ms, bold: true, align: 'center', color: '#ffe0a0' });
+      var my = wr.cursor.y >= 3 ? OY + 8 : OY + ROWS * CELL - 72;   // clear of where the fighting is
+      G.window((WM.W - mw) / 2, my, mw, 64, { top: '#4a2a10', bottom: '#20100a' });
+      G.text(wr.msg.text, WM.W / 2, my + 18 + (26 - ms) / 2, { size: ms, bold: true, align: 'center', color: '#ffe0a0' });
     }
+    if (wr.cut) WM.cutin.band(wr.cut.o, wr.cut.t / wr.cut.dur);
   };
+
+  function drawNewFx(c, wr) {
+    if (wr.tint) {   // the field darkens, washed with the skill's colour
+      var tk = wr.tint.t / wr.tint.dur, ta = Math.min(1, wr.tint.t / 0.25) * Math.min(1, (1 - tk) * 5), dk = wr.tint.dark || 0.3;
+      c.fillStyle = 'rgba(6,8,20,' + (dk * ta).toFixed(3) + ')'; c.fillRect(OX, OY, COLS * CELL, ROWS * CELL);
+      c.save(); c.globalCompositeOperation = 'lighter'; c.fillStyle = 'rgba(' + wr.tint.rgb + ',' + (0.1 * ta).toFixed(3) + ')'; c.fillRect(OX, OY, COLS * CELL, ROWS * CELL); c.restore();
+    }
+    var live = wr.styles.filter(function (f) { return f.t >= 0; });
+    WM.bfx.drawLayer(c, live);
+    wr.pops.forEach(function (p) {
+      if (p.t < 0) return;
+      var r = Math.min(1, p.t / 0.14), sc = 1 + (1 - r) * 0.7;
+      c.save(); c.globalAlpha = U.clamp((1.2 - p.t) * 2.5, 0, 1); c.translate(U.clamp(p.x, 70, WM.W - 70), p.y - 20 - Math.min(1, p.t * 2) * 14); c.scale(sc, sc);
+      c.lineWidth = 4; c.lineJoin = 'round'; G.font(19, 'bold'); c.textAlign = 'center'; c.textBaseline = 'top'; c.strokeStyle = 'rgba(16,8,4,0.9)'; c.strokeText(p.text, 0, 0); c.fillStyle = p.col; c.fillText(p.text, 0, 0);
+      c.restore();
+    });
+  }
 
   // The fire on burning squares, in hard 4-pixel blocks: tongues of flame flickering up from a red bed, sparks
   // rising off them, and a red glow on the squares beside (where a unit may still be burned).
@@ -1258,6 +1404,11 @@
     drawStatus(u, flip ? fx - 17 : fx + 17, py + 1);
     if (u.done && u.side === 'player') { c.fillStyle = 'rgba(0,0,0,0.35)'; c.fillRect(px + 2, py + 2, CELL - 4, CELL - 4); }
     if (u.losses) { c.fillStyle = '#ff6050'; for (var l = 0; l < u.losses; l++) c.fillRect((flip ? px + 6 + l * 8 : px + CELL - 12 - l * 8), py + 4, 6, 6); }
+    for (var gd = 0; gd < (u.guard || 0); gd++) {   // a commander's bodyguard: little gold shields
+      var gx = (flip ? px + 6 + gd * 10 : px + CELL - 13 - gd * 10), gy = py + 13;
+      c.fillStyle = '#2a1a10'; c.beginPath(); c.moveTo(gx - 1, gy - 1); c.lineTo(gx + 9, gy - 1); c.lineTo(gx + 9, gy + 5); c.lineTo(gx + 4, gy + 11); c.lineTo(gx - 1, gy + 5); c.fill();
+      c.fillStyle = '#f2d060'; c.beginPath(); c.moveTo(gx, gy); c.lineTo(gx + 8, gy); c.lineTo(gx + 8, gy + 4.5); c.lineTo(gx + 4, gy + 9); c.lineTo(gx, gy + 4.5); c.fill();
+    }
     drawFacing(u, px, py, wr);
   }
 

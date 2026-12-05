@@ -365,6 +365,22 @@
   }
 
   // ---------- update ----------
+  // heroes the story has raised during a scene: told when it is over, for those in the party (s.level)
+  F.growth = [];
+  F.noteGrowth = function (id, from, lv, skills) {
+    var g = F.growth.filter(function (x) { return x.id === id; })[0];
+    if (g) { g.lv = lv; g.skills = g.skills.concat(skills); } else F.growth.push({ id: id, from: from, lv: lv, skills: skills });
+  };
+  function tellGrowth() {
+    F.growth.forEach(function (g) {
+      if (WM.state.party.indexOf(g.id) < 0) return;
+      WM.ui.toast(S.def(g.id).name + '   LV ' + g.from + ' → ' + g.lv + (g.skills.length ? '   New skill: ' + g.skills.map(function (k) { return k.name; }).join(', ') : ''), '#ffe080');
+      WM.ui.toasts[WM.ui.toasts.length - 1].t = 5;
+    });
+    F.growth = []; F.newcomers = {};
+  }
+  F.newcomers = {};
+
   function facingBed() {
     if (!F.map.interior) return null;
     var p = F.player, t = p.tile();
@@ -379,6 +395,7 @@
   F.update = function (dt) {
     var st = WM.state;
     var scripting = WM.script.running;
+    if (F.growth.length && !scripting && !F.transitioning) tellGrowth();
     if (F.pendingAuto && !scripting) { F.pendingAuto = false; if (F.checkAuto()) return; }
     if (WM.chapterDark && !scripting && !F.transitioning) { WM.chapterDark = false; if (WM.gfx.fade > 0.5) WM.fadeIn(0.6); }   // a chapter that opens on the map itself
 
@@ -612,6 +629,9 @@
         }
       }
     }
+    // something lying on the very tile they stand on
+    var on = p.tile(), under = evs.filter(function (e) { return e.treasure && e.x === on.x && e.y === on.y && F.evActive(e); })[0];
+    if (under) { F.runEvent(under); return; }
     var bed = facingBed();
     if (bed) { p.bed = bed; return; }
     // a shut door: someone else's house
@@ -676,7 +696,7 @@
     // a hero travelling alone (or in a pair) meets as many foes as they have companions, not a full band
     var n = WM.state.party.length;
     if (n && n < 3 && troop.length > n) troop = troop.slice(0, n);
-    F.startBattle(troop, { bg: F.map.def.battleBg || F.map.theme, canRun: true });
+    F.startBattle(troop, { bg: F.map.def.battleBg || F.map.theme, canRun: true, foeLv: S.roadLv() });
     return true;
   };
 
@@ -733,6 +753,7 @@
     }
     list.sort(function (p, q) { return p.y - q.y; });
     drawDust(c, cx, cy);   // (under the people)
+    drawTreasures(c, cx, cy);   // (under the people too)
     for (i = 0; i < list.length; i++) {
       var it = list[i];
       if (it.kind === 't') T.drawTall(c, it.sx, it.sy, it.t.x, it.t.y, th, F.map, F.map.get(it.t.x, it.t.y));
@@ -804,6 +825,12 @@
       var width = G.measure(prompt, 20) + 36;
       G.window((WM.W - width) / 2, WM.H - 60, width, 40);
       G.text(prompt, WM.W / 2, WM.H - 51, { size: 20, align: 'center', color: G.COL.text });
+    }
+    if (WM.state.chapter === 0 && WM.state.flags.pro_climb && !WM.state.flags.pro_met && WM.state.steps < 4 &&
+        !WM.script.running && !WM.ui.busy() && I.lastDevice !== 'touch') {
+      G.window(166, 614, 628, 82);
+      G.text('Move: Arrows / WASD    Talk / examine: Z or Enter', 186, 630, { size: 19, color: G.COL.text });
+      G.text('Menu: C or Esc    Hold Shift to dash', 186, 660, { size: 19, color: G.COL.text });
     }
   };
 
@@ -898,6 +925,23 @@
   // ---------- where the story goes next ----------
   // A scene can mark the way on (s.mark): a doorway, an exit, a person. Twinkling motes show there until the flag
   // that ends that step of the story is set.
+  // something lying on the ground (js/data/treasures.js): a glint now and then, easy to pass by. Drawn on the ground,
+  // before the people, so whoever stands on it covers it.
+  function drawTreasures(c, cx, cy) {
+    var t = WM.time || 0;
+    (WM.data.treasures || []).forEach(function (tr, n) {
+      if (tr.map !== F.map.id || S.has('ev:' + tr.map + ':' + tr.id)) return;
+      var gx = tr.x * TS + 8 - cx, gy = tr.y * TS + 9 - cy;
+      if (gx < -8 || gy < -8 || gx > WM.LOW_W + 8 || gy > WM.LOW_H + 8) return;
+      c.globalAlpha = 0.8; c.fillStyle = '#6a4a28'; c.fillRect(gx - 3, gy, 6, 4); c.fillStyle = '#c8a050'; c.fillRect(gx - 2, gy - 1, 4, 2);
+      var k = Math.sin(Math.min(1, ((t * 0.6 + n * 0.37) % 1) * 2.2) * Math.PI);
+      if (k > 0.05) {
+        var r = Math.round(1 + k * 3); c.globalAlpha = k; c.fillStyle = '#e8f4ff';
+        c.fillRect(gx - r, gy - 2, r * 2 + 1, 1); c.fillRect(gx, gy - 2 - r, 1, r * 2 + 1);
+      }
+      c.globalAlpha = 1;
+    });
+  }
   function drawMarks(c, cx, cy) {
     var marks = (WM.state && WM.state.marks) || [];
     var t = WM.time || 0;
@@ -1038,9 +1082,10 @@
   function drawActor(c, a, cx, cy) {
     if (a.bed) { drawSleeper(c, a, cx, cy); return; }
     var x = Math.round(a.x - cx), y = Math.round(a.y - cy + a.offY);
+    y -= 5;   // everyone is drawn a few pixels up the tile, so the feet sit inside it and not on its lower border
     if (a.img) {
       var iw = a.img.width / (a.img.artScale || 1) * (a.scale || 1), ih = a.img.height / (a.img.artScale || 1) * (a.scale || 1);
-      c.fillStyle = 'rgba(0,0,0,0.28)'; c.beginPath(); c.ellipse(x, Math.round(a.y - cy) - 1, iw * 0.35, 3, 0, 0, Math.PI * 2); c.fill();
+      SP.shadow(c, x, Math.round(a.y - cy) - 5, iw * 0.4 / 2.1, 5);   // (soft and blurred, like everyone's)
       if (a.alpha != null) c.globalAlpha = a.alpha;
       c.save();
       if (a.dir === 'left') { c.translate(x + iw / 2, y - ih); c.scale(-1, 1); c.drawImage(a.img, 0, 0, iw, ih); }
@@ -1053,8 +1098,9 @@
       var at = a.tile && a.tile();   // on a prisoner's pallet, along the middle of the two-tile mat
       if (at && F.map.get(at.x, at.y) === '-' && F.map.get(at.x + 1, at.y) === '-' && F.map.get(at.x - 1, at.y) !== '-') x += 8;
       SP.shadow(c, x, y - a.offY, 8);
-      c.save(); c.translate(x, y - 4); c.rotate(-Math.PI / 2);
-      SP.draw(c, a.sheet(), 'down', 0, 0, 12);
+      var lyR = a.dir === 'right';   // the side view tipped 90 degrees: head to the facing side, face up
+      c.save(); c.translate(x, y - 4); c.rotate(lyR ? Math.PI / 2 : -Math.PI / 2);
+      SP.draw(c, a.sheet(), lyR ? 'left' : 'right', 0, 0, 12);   // (the opposite side view, so the face turns up to the sky)
       c.restore();
       return;
     }
@@ -1078,10 +1124,10 @@
       return;
     }
     if (a.boat) y += boatBob(a);
-    else SP.shadow(c, x, Math.round(a.y - cy), a.big ? 7 : 5);
+    else SP.shadow(c, x, Math.round(a.y - cy) - 5, a.big ? 7 : 5);
     if (a.alpha != null) c.globalAlpha = a.alpha;
     if (a.boat === 'ride') { c.save(); c.beginPath(); c.rect(x - 24, y - 80, 48, 74); c.clip(); }   // (riding in someone else's sampan: his hull hides the legs)
-    SP.draw(c, a.sheet(), a.dir, a.anim, x, y);
+    SP.draw(c, a.sheet(), a.dir, a.anim, x, y, a.moving);
     if (a.boat === 'ride') c.restore();
     c.globalAlpha = 1;
   }

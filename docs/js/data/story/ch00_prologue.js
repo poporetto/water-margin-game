@@ -21,14 +21,15 @@
   var demon = g.house(23, 8, 3, 5, { roof: '^', wall: 'R', door: 1 });   // the Hall of Subdued Demons: a red hall of its own, clear of the main hall and the temple wall
   g.house(6, 15, 6, 4, { roof: 'z', door: false, windows: [2] });   // (a step in from the temple wall)
   g.house(6, 20, 6, 4, { roof: 'z', door: false, windows: [3] });
-  g.rect(20, 16, 6, 3, '~'); g.set(19, 17, 'r');
-  g.set(13, 19, '3'); g.set(18, 19, '3');   // bronze censers in the courtyard
+  g.rect(20, 16, 6, 3, '~'); g.rect(19, 17, 1, 2, '='); g.set(19, 16, '.');   // (the paving runs right up to the pond: no reed or strip of grass between; the corner tile above stays grass, so the pond's top-left corner blends into grass)
+  g.rect(13, 17, 6, 4, '='); g.set(15, 19, '3');   // one great bronze censer in the middle of the courtyard, the paving widened round it so the way up to the hall goes either side
   g.set(14, 14, 'L'); g.set(17, 14, 'L'); g.set(14, 23, 'L'); g.set(17, 23, 'L');
   g.stamp(6, 9, ['P', 'P']); g.stamp(24, 21, ['PP', 'P.']);
   g.rect(15, 26, 2, 4, ':'); g.rect(2, 26, 15, 1, ':'); g.vline(2, 2, 26, ':'); g.vline(3, 2, 26, ':');
   g.scatter('P', 0.18, 5, '.', [2, 2, 28, 4]);
   g.scatter('T', 0.12, 6, '.', [17, 26, 13, 2]);
   g.set(14, 27, 'I');
+  g.set(19, 16, '.'); g.set(18, 15, ':'); g.set(18, 16, ':');   // (the dirt path from the demon hall turns down one tile earlier onto the paving, so grass runs up to the pond's top-left corner)
   g.set(14, 28, '.'); g.set(14, 29, '.');   // (no pine standing under the signboard)
   WM.defMap('longhu', {
     name: 'Shangqing Temple, Dragon-Tiger Mountain', theme: 'summer', music: 'palace', rows: g.rows(), spawn: [15, 27],
@@ -41,8 +42,8 @@
 
   // ---------------- the Hall of the Three Pure Ones (inside the main hall) ----------------
   var hi0 = L.grid(18, 12, 'x');
-  var hallIn = hi0.room(1, 1, 16, 10, { floor: 'N' });
-  hi0.stamp(2, 3, ['h.L..555..L..h', '....88888.....', '.i..4...4..i..', '......3.......', '.i.........i..', '..............']);
+  var hallIn = hi0.room(1, 1, 16, 10, { floor: 'N', wall: 'temple' });
+  hi0.stamp(2, 3, ['h.L..555..L..h', '....88888.....', '.i..4...4..i..', '......3.......', '.i.........i..', '..............', '鐘............鼓']);
   WM.defMap('longhu_in', { name: 'Hall of the Three Pure Ones', interior: true, theme: 'summer', music: 'palace', rows: hi0.rows(), spawn: [hallIn.x, hallIn.y - 1] });
   L.link({ map: 'longhu', x: hall.x - 1, y: hall.y, w: 2 }, { map: 'longhu_in', x: hallIn.x, y: hallIn.y });
   WM.npc('daoistElder', 'Elder Daoist', { skin: '#e8b48a', hairStyle: 'daoist', crown: '#c8a040', beard: 'long', beardColor: '#e8e8e0', hair: '#d8d8d0', body: '#3a4a6a', trim: '#e8e0d0' });
@@ -55,8 +56,8 @@
     { id: 'lh_elder2', x: 5, y: 4, npc: 'daoistElder', dir: 'right', cond: opened, text: [
       'A hundred and eight stars of Heaven and Earth. I watched them go up out of that pit like black smoke and scatter to the four quarters.',
       'They will be born as men. And then the world will know their names.'] },
-    { id: 'lh_dao1', x: 3, y: 7, npc: 'daoistA', dir: 'right', cond: unsealed, text: ['Every Celestial Master since the founder has added a seal to that door. Nobody alive has seen inside it, and nobody wants to.'] },
-    { id: 'lh_dao1b', x: 3, y: 7, npc: 'daoistA', dir: 'right', cond: opened, text: ['We have sealed the empty hall again. Like locking the stable after the horses are gone.'] },
+    { id: 'lh_dao1', x: 4, y: 7, npc: 'daoistA', dir: 'right', cond: unsealed, text: ['Every Celestial Master since the founder has added a seal to that door. Nobody alive has seen inside it, and nobody wants to.'] },
+    { id: 'lh_dao1b', x: 4, y: 7, npc: 'daoistA', dir: 'right', cond: opened, text: ['We have sealed the empty hall again. Like locking the stable after the horses are gone.'] },
     { id: 'lh_dao2', x: 12, y: 7, npc: 'daoistA', dir: 'left', cond: unsealed, text: ['The novices dare each other to put an ear to the sealed door at night. They say you can hear something breathing. I don\'t listen. I burn incense here and pray the seals hold.'] },
     { id: 'lh_dao2b', x: 12, y: 7, npc: 'daoistA', dir: 'left', cond: opened, text: ['The Marshal laughed at us, and rode away to the capital. The abbot has not slept since.'] }
   ]);
@@ -97,7 +98,7 @@
     'XNNNNNNNNNNNNNX',
     'XXXXXXXDXXXXXXX'
   ]);
-  WM.defMap('demonhall', { name: 'Hall of Subdued Demons', interior: true, theme: 'summer', music: 'dungeon', tint: 'dark', rows: d, spawn: [7, 9] });
+  WM.defMap('demonhall', { name: 'Hall of Subdued Demons', interior: true, theme: 'summer', music: 'dungeon', tint: 'dark', rows: d, walls: [{ x: 0, y: 0, w: 15, h: 11, style: 'temple' }], spawn: [7, 9] });
   L.link({ map: 'longhu', x: demon.x, y: demon.y }, { map: 'demonhall', x: 7, y: 10 }, {
     cond: function (S2) { return S2.has('pro_tour'); },
     blocked: { text: 'The doors are bolted and pasted over with layer upon layer of seals.' }
@@ -203,11 +204,11 @@
       await s.say('abbot', 'Do not trouble yourself, Excellency. Rest tonight. Tomorrow I will show you the temple grounds.');
       await s.fadeOut(1);
       s.costume('hongxin', null);   // in his robes of office again for the tour
-      s.place('player', 16, 20, 'up'); s.place('abbotT', 17, 20, 'up');
+      s.place('player', 17, 20, 'up'); s.place('abbotT', 18, 20, 'up');   // (a step clear of the censer, whose footprint reaches that far depending on the way in)
       await s.fadeIn(1);
       // the two of them walk round the pond to the sealed hall while the tour is told
-      s.move('abbotT', 'D1 R3 U1 R6 U6 L3', { wait: false });   // round the censer
-      var walk = s.move('player', 'D1 R4 U1 R6 U6 L2');
+      s.move('abbotT', 'D1 R2 U1 R6 U6 L3', { wait: false });   // round the censer
+      var walk = s.move('player', 'D1 R3 U1 R6 U6 L2');
       await s.narrate('The next day the abbot led the Marshal through the Hall of the Three Pure Ones and the halls of the Nine Heavens, and he was greatly impressed. At last they came to the north-east corner of the grounds, where a small hall stood apart, its red walls stained, its doors sealed with a great iron lock and layer upon layer of paper charms.');
       await walk;
       s.face('player', 'up'); s.face('abbotT', 'up');
@@ -222,7 +223,7 @@
       s.despawn('abbotT');
       s.flag('pro_tour');
     } },
-    { id: 'abbot2', x: 25, y: 14, npc: 'abbot', cond: function (S2) { return S2.has('pro_tour') && !S2.has('pro_opened'); }, text: ['Your Excellency... I beg you once more. Let it be.'] }
+    { id: 'abbot2', x: 23, y: 14, dir: 'up', npc: 'abbot', cond: function (S2) { return S2.has('pro_tour') && !S2.has('pro_opened'); }, text: ['Your Excellency... I beg you once more. Let it be.'] }
   ]);
 
   WM.defEvents('longhu_path', [
@@ -259,14 +260,14 @@
       s.music('field');
       s.spawnBeast('oxboy', 'oxboy', 11, 0, 'right');
       await s.say(null, '(From around the bend comes the sound of a flute, sweet and clear.)');
-      await s.move('oxboy', 'D2', { speed: 30 });
+      await s.move('oxboy', 'D4', { speed: 30 });   // (far enough down the path that the boy's face is in view)
       await s.say('oxboy_boy:smile', 'Are you the man who has come to see the Celestial Master?');
       await s.say('hongxin', 'You are only a herd-boy. How would you know who I am?');
       await s.say('oxboy_boy', 'This morning the Master said to me, "The emperor has sent Marshal Hong with a decree for me to go to the capital and pray away the plague. I shall ride a crane there at once." He has gone already. There is no one up the mountain to see, and there are many tigers and serpents on these paths. You had better go back down before you lose your life.');
       await s.say('hongxin:angry', 'Wretched boy! Don\'t lie to me!');
       await s.say('oxboy_boy:smile', '...');
       s.sfx('wind');
-      await s.move('oxboy', 'U2', { speed: 40 });
+      await s.move('oxboy', 'U4', { speed: 40 });
       s.despawn('oxboy');
       await s.say('hongxin', 'How could a child know of the decree? Unless... Bah. The summit is still far and my legs are finished. I shall go down and ask the abbot.');
       s.flag('pro_met');

@@ -32,10 +32,11 @@
   y2.scatter('r', 0.2, 542, '~', [0, 6, 40, 2]); y2.scatter('r', 0.2, 543, '~', [0, 18, 40, 2]);
   y2.rect(18, 3, 3, 3, ':'); y2.rect(18, 6, 3, 2, 'B'); y2.set(19, 8, 'o');   // the landing, and the jetty out over the shallows
   var wtav = y2.house(4, 20, 8, 4, { roof: 'z', door: 4, windows: [1, 6] }); y2.set(12, 21, 'Y'); y2.hline(0, 39, 25, ':'); y2.vline(wtav.x, 24, 25, ':');
+  y2.vline(13, 20, 25, ':');   // a path up from the south bank to the tavern lane
   y2.rect(0, 1, 40, 2, ':'); y2.vline(19, 3, 3, ':');
   y2.scatter('T', 0.08, 544, '.', [0, 0, 40, 6]); y2.scatter('T', 0.05, 545, '.', [14, 20, 26, 5]); L.clearAround(y2, ':', 'T', '.');
   WM.defMap('yangtze', { name: 'The Yangtze, below Jiankang', theme: 'snow', music: 'snow', rows: y2.rows(), spawn: [1, 1], battleBg: 'river', weather: 'snow' });
-  var yi = L.grid(12, 8, 'x'); var yR = yi.room(1, 1, 10, 7);
+  var yi = L.grid(12, 8, 'x'); var yR = yi.room(1, 1, 10, 7, { wall: 'plank' });
   yi.stamp(2, 3, ['h..j..屏k', '.......k', 'cc......', '......t.']);   // serving counter to the left, family's bed screened off at the back
   WM.defMap('yangtze_in', { name: 'Wang Dingliu\'s Tavern', interior: true, theme: 'snow', music: 'inn', rows: yi.rows(), spawn: [6, 6] });
   L.link({ map: 'yangtze', x: wtav.x, y: wtav.y }, { map: 'yangtze_in', x: yR.x, y: yR.y });
@@ -50,9 +51,9 @@
   j.rect(an.x, an.y + 1, 2, 5, ':'); j.vline(li.x, li.y + 1, 13, ':');   // (An's path as wide as his double door)
   j.scatter('T', 0.05, 546, '.', [1, 1, 38, 27]); L.clearAround(j, ':', 'T', '.'); L.clearAround(j, '=', 'T', '.');
   WM.defMap('jiankang', { name: 'Jiankang', theme: 'snow', music: 'town_jiankang', rows: j.rows(), spawn: [19, 1], battleBg: 'town', weather: 'snow' });
-  var ji = L.grid(30, 10, 'x'); var jR = { an: ji.room(1, 1, 12, 8), li: ji.room(14, 1, 14, 9, { floor: 'n' }) };
-  ji.stamp(2, 3, ['hhhh..k...', '..........', '..t.......']);
-  ji.stamp(15, 3, ['k..h....L...', '............', '..t.........', '............']);
+  var ji = L.grid(30, 10, 'x'); var jR = { an: ji.room(1, 1, 12, 8, { wall: 'plank' }), li: ji.room(14, 1, 14, 9, { floor: 'n' }) };
+  ji.stamp(2, 3, ['hhhh..k.盆.', '..........', '.¤t.......', '..........', '櫃.......箱.']);   // An Daoquan's surgery: shelves of remedies, the bed he treats on
+  ji.stamp(15, 3, ['k.屏h....L..琴', '..屏.........', '.¤t.........', '..¤......櫃..', '............', '盆...........']);
   WM.defMap('jiankang_in', { name: '', interior: true, theme: 'snow', music: 'town_jiankang', rows: ji.rows(), spawn: [6, 6] });
   L.link({ map: 'jiankang', x: an.x, y: an.y }, { map: 'jiankang_in', x: jR.an.x, y: jR.an.y });
   L.link({ map: 'jiankang', x: li.x, y: li.y }, { map: 'jiankang_in', x: jR.li.x, y: jR.li.y });
@@ -69,6 +70,7 @@
   g.frame(26, 2, 20, 24, '#'); g.rect(26, 13, 1, 3, 'G'); g.rect(27, 13, 16, 3, '=');
   g.house(29, 4, 14, 6, { roof: 'Z', wall: 'R', door: false }); g.house(29, 18, 6, 4, { roof: 'z', door: false }); g.house(37, 18, 6, 4, { roof: 'z', door: false }); g.rect(35, 16, 2, 7, ':'); g.hline(32, 40, 22, ':');   // (a lane down between the two houses and along their doors)
   g.rect(0, 13, 26, 3, ':');
+  g.frame(24, 0, 24, 28, '~'); g.rect(24, 13, 1, 3, 'B');   // Lingzhou of the Water and Fire generals keeps a moat all round its walls, bridged at the west gate
   g.scatter('T', 0.07, 548, '.', [0, 0, 24, 30]); L.clearAround(g, ':', 'T', '.');
   g.rect(5, 8, 9, 3, '.'); g.set(5, 10, 'V'); g.set(10, 10, 'V'); g.set(9, 9, 'Y');   // the camp: each tent on its own 3x2 of ground, the banner between
   WM.defMap('lingzhou', { name: 'Lingzhou', theme: 'autumn', music: 'tense', rows: g.rows(), spawn: [1, 14], battleBg: 'field',

@@ -11,8 +11,8 @@
   var inn = j.house(10, 3, 8, 4, { roof: 'z', door: 4, windows: [1, 6] }); j.set(18, 4, 'J'); j.vline(14, 7, 8, ':');
   j.scatter('m', 0.04, 331, '.'); L.clearAround(j, ':', 'Pm', '.');
   WM.defMap('jieling', { name: 'Jieling Ridge', theme: 'south', music: 'tense', rows: j.rows(), spawn: [1, 9], battleBg: 'forest', exits: [WM.toWorld('jieling', 0, 8, 1, 4), WM.toWorld('jieling', 27, 8, 1, 4)] });
-  var ji = L.grid(12, 8, 'x'); var jR = ji.room(1, 1, 10, 7);
-  ji.stamp(2, 3, ['j..j..kk', 't..t..kk', 'cc......']);
+  var ji = L.grid(12, 8, 'x'); var jR = ji.room(1, 1, 10, 7, { wall: 'plank' });
+  ji.stamp(2, 3, ['j..j..kk', 't..t..kk', 'cc......', '.¤......']);
   WM.defMap('jieling_in', { name: 'Li Li\'s Inn', interior: true, theme: 'south', music: 'tense', rows: ji.rows(), spawn: [6, 6] });
   L.link({ map: 'jieling', x: inn.x, y: inn.y }, { map: 'jieling_in', x: jR.x, y: jR.y });
 
@@ -37,9 +37,9 @@
   y.rect(18, 15, 6, 7, ':'); y.rect(19, 22, 4, 2, 'B'); y.set(17, 23, 'o'); y.set(24, 23, 'o'); y.set(26, 22, 'o');
   y.scatter('b', 0.06, 342, '.', [0, 0, 44, 21]); y.scatter('T', 0.05, 343, '.', [0, 0, 44, 21]);
   L.clearAround(y, ':', 'Tb', '.'); L.clearAround(y, '=', 'Tb', '.');
-  WM.defMap('jieyang', { name: 'Jieyang Town', theme: 'south', music: 'town_jieyang', rows: y.rows(), spawn: [1, 8], battleBg: 'river', exits: [WM.toWorld('jieyang', 0, 8, 1, 2)] });
-  var yi = L.grid(30, 10, 'x'); var yR = { mu: yi.room(1, 1, 14, 9, { floor: 'N' }), inn: yi.room(16, 1, 12, 8) };
-  yi.stamp(2, 3, ['h..A.....Akk', '..........kk', '..t..KKK....', '............']); yi.stamp(17, 3, ['.....kk.kk', '.....kk.kk', 'ccc.......']);
+  WM.defMap('jieyang', { name: 'Jieyang Town', theme: 'south', music: 'town_jieyang', rows: y.rows(), spawn: [1, 8], battleBg: 'river', exits: [WM.toWorld('jieyang', 0, 8, 1, 2), WM.toWorld('jieyang', 43, 8, 1, 2), WM.toWorld('jieyang', 20, 0, 3, 1)] });   // (the river road runs on east, and the north road climbs out of town)
+  var yi = L.grid(30, 10, 'x'); var yR = { mu: yi.room(1, 1, 14, 9, { floor: 'N' }), inn: yi.room(16, 1, 12, 8, { wall: 'plank' }) };
+  yi.stamp(2, 3, ['h..A.....Akk', '..........kk', '.¤t..KKK....', '..¤.........', '⚔.........⚔.']); yi.stamp(17, 3, ['j....kk.kk', '.....kk.kk', 'ccc.......', '.¤t.......', 'j.........']);
   WM.defMap('jieyang_in', { name: '', interior: true, theme: 'south', music: 'town_jieyang', rows: yi.rows(), spawn: [8, 8] });
   L.link({ map: 'jieyang', x: mu.x, y: mu.y }, { map: 'jieyang_in', x: yR.mu.x, y: yR.mu.y });
   L.link({ map: 'jieyang', x: yinn.x, y: yinn.y }, { map: 'jieyang_in', x: yR.inn.x, y: yR.inn.y });
@@ -72,14 +72,14 @@
   WM.defMap('jiangzhou', { name: 'Jiangzhou', theme: 'south', music: 'town_jiangzhou', rows: g.rows(), spawn: [27, 3], battleBg: 'town',
     exits: [WM.toWorld('jiangzhou', 26, 0, 4, 1)] });
   var gi = L.grid(92, 12, 'x');
-  var gR = { prefect: gi.room(1, 1, 16, 10, { floor: 'N' }), prison: gi.room(18, 1, 14, 9, { floor: 'N' }), daizong: gi.room(33, 1, 9, 7), tower: gi.room(43, 1, 14, 10), shop: gi.room(58, 1, 8, 7), pipa: gi.room(67, 1, 12, 8), inn: gi.room(80, 1, 10, 8) };
-  gi.stamp(2, 3, ['h...EEEEEE..h.', '.....q00q.....', '.t...aaaa..t..', '.t...KKKK..t..', '.....KKKK']);   // the prefect's hall: the dais, desk and carpet in line with the door, side tables either hand
-  gi.stamp(19, 3, ['--.F--.F--.F', '--.F--.F--.F', 'F+FFF+FFF+FF']);
-  gi.stamp(34, 3, ['k...h..', '.......', '..t....']);
-  gi.stamp(44, 3, ['h..L....L.h.', '..t.....t...', '............', '..t.....t...', '............', 'cccc........']);   // the Xunyang Tower: tables in two even rows either side of the window aisle, the long counter by the stairs
-  gi.stamp(59, 3, ['hhhh..', '......', 'ccc...']);
-  gi.stamp(68, 3, ['h..L..L.h.', '..........', '.t..t..t..', '..........', 'ccc.....jj']);   // the Pipa Pavilion: wine by the river, where Song Jiang first drank with Dai Zong and Li Kui
-  gi.stamp(81, 3, ['kk.kk.kk', 'kk.kk.kk', '........', 'cc......']);   // the Jiangzhou inn by the south lane
+  var gR = { prefect: gi.room(1, 1, 16, 10, { floor: 'N', wall: 'official' }), prison: gi.room(18, 1, 14, 9, { floor: 'N', wall: 'stone' }), daizong: gi.room(33, 1, 9, 7, { wall: 'plank' }), tower: gi.room(43, 1, 14, 10), shop: gi.room(58, 1, 8, 7, { wall: 'plank' }), pipa: gi.room(67, 1, 12, 8), inn: gi.room(80, 1, 10, 8, { wall: 'plank' }) };
+  gi.stamp(2, 3, ['h...EEEEEE..h.', '...牌.q00q.牌...', '.書...aaaa..書..', '.書...KKKK..書..', '.....KKKK', '⚔...........⚔.']);   // the prefect's hall: the dais, desk and carpet in line with the door, side tables either hand
+  gi.stamp(19, 3, ['--.F--.F--.F', '--.F--.F--.F', 'F+FFF+FFF+FF', '............', '..........⚔.', '枷..........j']);
+  gi.stamp(34, 3, ['k.櫃.h.', '.......', '..t....', '盆.....j']);
+  gi.stamp(44, 3, ['h.jL....Ljh.', '..t.....t...', '..¤.....¤...', '..t.....t...', '........¤...', 'cccc........', '...........j']);   // the Xunyang Tower: tables in two even rows either side of the window aisle, the long counter by the stairs
+  gi.stamp(59, 3, ['hhhh..', '......', 'ccc...', '糧....j']);
+  gi.stamp(68, 3, ['h..L..L.h.', '.¤..¤...¤.', '.t..t..t..', '....¤...¤.', 'ccc.....jj']);   // the Pipa Pavilion: wine by the river, where Song Jiang first drank with Dai Zong and Li Kui
+  gi.stamp(81, 3, ['kk.kk.kk', 'kk.kk.kk', '........', 'cc......', 'j.......']);   // the Jiangzhou inn by the south lane
   WM.defMap('jiangzhou_in', { name: '', interior: true, theme: 'south', music: 'town_jiangzhou', rows: gi.rows(), spawn: [8, 9] });
   [[prefect, gR.prefect], [prison, gR.prison], [daizong, gR.daizong], [tower, gR.tower], [shop, gR.shop], [pipa, gR.pipa], [jinn, gR.inn]].forEach(function (p) { L.link({ map: 'jiangzhou', x: p[0].x, y: p[0].y }, { map: 'jiangzhou_in', x: p[1].x, y: p[1].y }); });
   WM.data.jiangzhou = { rooms: gR, doors: { prefect: prefect, prison: prison, daizong: daizong, tower: tower, pipa: pipa, shop: shop, inn: jinn } };
@@ -97,8 +97,8 @@
   w.set(8, 6, 'L'); w.set(21, 6, 'L');
   w.scatter('T', 0.12, 362, '.', [0, 0, 30, 14]); L.clearAround(w, ':', 'T', '.');
   WM.defMap('whitedragon', { name: 'White Dragon Temple', theme: 'south', music: 'tense', rows: w.rows(), spawn: [15, 12], battleBg: 'river', exits: [WM.toWorld('whitedragon', 0, 0, 1, 14)] });
-  var wi = L.grid(16, 10, 'x'); var wR = wi.room(1, 1, 14, 9, { floor: 'N' });
-  wi.stamp(2, 3, ['L...777...L.', '....888.....', '............', 'j..........j']);
+  var wi = L.grid(16, 10, 'x'); var wR = wi.room(1, 1, 14, 9, { floor: 'N', wall: 'temple' });
+  wi.stamp(2, 3, ['L...777...L.', '....888.....', '.....3......', 'j..........j', '.i..4..4..i.', '鐘..........鼓']);
   WM.defMap('whitedragon_in', { name: 'White Dragon Temple', interior: true, theme: 'south', music: 'tense', rows: wi.rows(), spawn: [8, 8] });
   L.link({ map: 'whitedragon', x: wt.x, y: wt.y }, { map: 'whitedragon_in', x: wR.x, y: wR.y });
 
@@ -110,5 +110,5 @@
   var huang = v.house(16, 2, 14, 5, { roof: '^', door: 6, windows: [2, 11] });
   v.house(3, 15, 6, 4, { roof: 'z', door: false, windows: [2] }); v.house(12, 15, 6, 4, { roof: 'z', door: false, windows: [2] }); v.house(22, 15, 6, 4, { roof: 'z', door: false, windows: [3] });
   v.scatter('T', 0.08, 371, '.', [1, 1, 32, 22]); L.clearAround(v, ':', 'T', '.');
-  WM.defMap('wuweijun', { name: 'Wuweijun', theme: 'south', music: 'tense', rows: v.rows(), spawn: [1, 11], battleBg: 'town', tint: 'night', exits: [WM.toWorld('wuweijun', 0, 10, 1, 3)] });
+  WM.defMap('wuweijun', { name: 'Wuweijun', theme: 'south', music: 'tense', rows: v.rows(), spawn: [1, 11], battleBg: 'town', tint: 'night', exits: [WM.toWorld('wuweijun', 0, 10, 1, 3), WM.toWorld('wuweijun', 33, 10, 1, 3)] });
 })();

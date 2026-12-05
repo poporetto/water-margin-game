@@ -8,7 +8,7 @@
   // ---------------- Huazhou ----------------
   var h = L.grid(46, 38, '.');
   h.border('#', 1, [{ side: 's', from: 21, to: 24 }]); h.rect(21, 37, 4, 1, 'G');
-  h.rect(21, 1, 4, 36, '='); h.rect(1, 18, 44, 2, '=');
+  h.rect(21, 12, 4, 25, '='); h.rect(5, 18, 35, 2, '=');   // (the avenue runs from the gate up to the hall's and jail's paved ways; the cross street spans the houses, short of the walls)
   for (var x = 1; x < 45; x++) h.set(x, 13, '~'); h.rect(21, 13, 4, 1, 'B');      // the canal, and the bridge where Lu Zhishen waited
   var hall = h.house(5, 3, 14, 6, { roof: 'Z', wall: 'R', door: 7 }); h.set(4, 8, 'L'); h.set(19, 8, 'L'); h.rect(hall.x - 1, 9, 2, 4, '='); h.hline(hall.x, 20, 12, '=');   // (paved the width of the hall's double door)
   var jail = h.house(29, 3, 11, 6, { roof: 'v', wall: '▤', door: 5 }); h.vline(jail.x, 9, 12, '='); h.hline(25, jail.x, 12, '=');
@@ -18,10 +18,10 @@
   WM.defMap('huazhou', { name: 'Huazhou', theme: 'summer', music: 'tense', rows: h.rows(), spawn: [22, 35], battleBg: 'town',
     exits: [WM.toWorld('huazhou', 21, 37, 4, 1)] });
   var hi = L.grid(42, 11, 'x');
-  var hR = { hall: hi.room(1, 1, 16, 10, { floor: 'N' }), jail: hi.room(18, 1, 12, 9, { floor: 'N' }), inn: hi.room(31, 1, 10, 8) };
-  hi.stamp(2, 3, ['h...EEEEEE...h', '.....q00q.....', '..t..aaaa..t..', '.....KKKK.....', '.....KKKK']);   // the prefect's hall
-  hi.stamp(19, 3, ['--.F--.F..', '--.F--.F..', 'F+FFF+FF..']);   // two cells, each with room to stand beside the pallet
-  hi.stamp(32, 3, ['...kk.kk', '...kk.kk', 'ccc.....']);
+  var hR = { hall: hi.room(1, 1, 16, 10, { floor: 'N', wall: 'official' }), jail: hi.room(18, 1, 12, 9, { floor: 'N', wall: 'stone' }), inn: hi.room(31, 1, 10, 8, { wall: 'plank' }) };
+  hi.stamp(2, 3, ['h...EEEEEE...h', '...牌.q00q.牌...', '...書.aaaa.書...', '...椅.KKKK.椅...', '.....KKKK', '............⚔.']);   // the prefect's hall
+  hi.stamp(19, 3, ['--.F--.F..', '--.F--.F..', 'F+FFF+FF..', '..........', '..........', '......枷..j']);   // two cells, each with room to stand beside the pallet
+  hi.stamp(32, 3, ['j..kk.kk', '...kk.kk', 'ccc.....', '¤t......', 'j.......']);
   WM.defMap('huazhou_in', { name: '', interior: true, theme: 'summer', music: 'tense', rows: hi.rows(), spawn: [8, 8] });
   [[hall, hR.hall], [jail, hR.jail], [inn, hR.inn]].forEach(function (p) { L.link({ map: 'huazhou', x: p[0].x, y: p[0].y }, { map: 'huazhou_in', x: p[1].x, y: p[1].y }); });
   WM.defEvents('huazhou_in', [L.inn('hzinn', 34, 4, 26), L.save('hzrec', 38, 6)]);
@@ -47,8 +47,8 @@
   t.scatter('T', 0.05, 534, '.', [4, 24, 28, 8]); L.clearAround(t, ':', 'T', '.');
   WM.defMap('xiyue', { name: 'Temple of the Western Peak', theme: 'summer', music: 'palace', rows: t.rows(), spawn: [17, 30], battleBg: 'palace',
     exits: [WM.toWorld('xiyue', 16, 31, 4, 1)] });
-  var ti = L.grid(20, 11, 'x'); var tR = ti.room(1, 1, 18, 10, { floor: 'N' });
-  ti.stamp(2, 3, ['L...777777...L..', '....888888......', '................', 'j..............j']);
+  var ti = L.grid(20, 11, 'x'); var tR = ti.room(1, 1, 18, 10, { floor: 'N', wall: 'temple' });
+  ti.stamp(2, 3, ['L...777777...L..', '....888888......', '....4......4....', 'j..............j', '.i............i.', '................', '鐘..............鼓']);
   WM.defMap('xiyue_in', { name: 'Hall of the Golden Heaven King', interior: true, theme: 'summer', music: 'palace', rows: ti.rows(), spawn: [10, 9] });
   L.link({ map: 'xiyue', x: shrine.x, y: shrine.y }, { map: 'xiyue_in', x: tR.x, y: tR.y });
 
@@ -78,15 +78,15 @@
   z.rect(26, 20, 2, 14, ':');
   // the Fahua Temple in the woods to the west, and the dark road behind it
   z.rect(2, 8, 10, 10, '.'); var fahua = z.house(3, 8, 8, 5, { roof: 'v', wall: 'R', door: 4 }); z.vline(7, 13, 33, ':');
-  walk([[7, 22], [12, 21], [13, 24], [14, 27]], function (x0, y0) { z.rect(x0, y0, 2, 2, ':'); });
+  walk([[7, 22], [12, 21], [13, 24], [14, 27], [14, 30]], function (x0, y0) { z.rect(x0, y0, 2, 2, ':'); });
   z.scatter('T', 0.4, 536, '.', [0, 20, 26, 10]); z.scatter('T', 0.25, 537, '.', [0, 0, 14, 8]); z.scatter('T', 0.06, 538, '.', [40, 0, 12, 30]);
   L.clearAround(z, ':', 'T', '.');
   WM.defMap('zengtou', { name: 'Zengtou', theme: 'spring', music: 'tense', rows: z.rows(), spawn: [26, 35], battleBg: 'field',
     buildingArt: [{ x: 3, y: fahua.y - 3, w: 8, h: 4, sheet: 'fahuaHall' }],
-    exits: [WM.toWorld('zengtou', 0, 34, 1, 2)] });
-  var zi = L.grid(30, 10, 'x'); var zR = { hall: zi.room(1, 1, 16, 9, { floor: 'N' }), fahua: zi.room(18, 1, 10, 8, { floor: 'N' }) };
-  zi.stamp(2, 3, ['h...&&....&&..', '....AA....AA..', '..t...........']);
-  zi.stamp(19, 3, ['L.999.L.', '..AA....', '........']);   // Fahua Temple's Buddhas
+    exits: [WM.toWorld('zengtou', 0, 34, 1, 2), WM.toWorld('zengtou', 51, 34, 1, 2)] });
+  var zi = L.grid(30, 10, 'x'); var zR = { hall: zi.room(1, 1, 16, 9, { floor: 'N' }), fahua: zi.room(18, 1, 10, 8, { floor: 'N', wall: 'temple' }) };
+  zi.stamp(2, 3, ['h...&&....&&..', '....AA....AA..', '..t...........', '..............', '..............', '⚔...........⚔.']);
+  zi.stamp(19, 3, ['L.999.L.', '..AA....', '..4..4..', '........', 'i......i']);   // Fahua Temple's Buddhas
   WM.defMap('zengtou_in', { name: '', interior: true, theme: 'spring', music: 'tense', rows: zi.rows(), spawn: [8, 8] });
   L.link({ map: 'zengtou', x: zhall.x, y: zhall.y }, { map: 'zengtou_in', x: zR.hall.x, y: zR.hall.y });
   L.link({ map: 'zengtou', x: fahua.x, y: fahua.y }, { map: 'zengtou_in', x: zR.fahua.x, y: zR.fahua.y });

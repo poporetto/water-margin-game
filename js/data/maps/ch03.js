@@ -35,7 +35,7 @@
   WM.defMap('chaimanor', { name: 'Chai Jin\'s Manor', theme: 'snow', music: 'palace', rows: m.rows(), spawn: [17, 26], battleBg: 'snow', exits: [WM.toWorld('chaimanor', 16, 27, 3, 1)] });
   var mi = L.grid(20, 12, 'x');
   var mR = mi.room(1, 1, 18, 10, { floor: 'N' });
-  mi.stamp(2, 3, ['h..L..q00q..L..h', '................', '..t...KKKK...t..', '......KKKK......', 'j.t..........t.j']);   // Lord Chai's hall: his seat at the head, a carpet before it, guests' tables either side
+  mi.stamp(2, 3, ['h..L..q00q..L..h', '櫃..............櫃', '..t...KKKK...t..', '..¤...KKKK...¤..', 'j.t..........t.j', '..¤..........¤..', '琴..............鼓']);   // Lord Chai's hall: his seat at the head, a carpet before it, guests' tables either side
   WM.defMap('chaimanor_in', { name: 'Chai Jin\'s Hall', interior: true, theme: 'snow', music: 'palace', rows: mi.rows(), spawn: [10, 9] });
   L.link({ map: 'chaimanor', x: hall.x, y: hall.y }, { map: 'chaimanor_in', x: mR.x, y: mR.y });
 
@@ -46,9 +46,9 @@
   g.rect(20, 14, 4, 17, ':'); g.rect(10, 14, 33, 3, ':');   // (the high street runs from the gate to the cross street; the cross street from the camp gate to the east gate)
   // prison camp (north-west), walled
   // (two rows deeper than the buildings need, so the tents have ground of their own below them)
-  g.frame(2, 2, 16, 12, 'F'); g.vline(10, 8, 13, ':');
+  g.frame(2, 2, 18, 12, 'F'); g.vline(10, 8, 13, ':');
   var camp = g.house(4, 3, 8, 5, { roof: 'v', wall: 'R', door: 4 });   // a step clear of the guardhouse, so their walls don't run together
-  g.house(13, 3, 4, 4, { roof: 'z', door: false });
+  g.house(13, 3, 6, 4, { roof: 'z', door: false });   // the guardhouse (the compound runs two tiles further east to hold it)
   // Celestial King Hall (north-east)
   var tw = g.house(28, 3, 9, 6, { roof: 'v', wall: 'R', door: 4 });
   g.set(27, 7, 'L'); g.set(37, 7, 'L');
@@ -67,12 +67,12 @@
   WM.defMap('cangzhou', { name: 'Cangzhou', get theme() { return summer() ? 'summer' : 'snow'; }, get music() { return summer() ? 'town_cangzhou' : 'snow'; }, rows: g.rows(), spawn: [21, 29], get battleBg() { return summer() ? 'town' : 'snow'; },
     exits: [WM.toWorld('cangzhou', 20, 31, 4, 1), { x: 43, y: 14, w: 1, h: 3, to: 'fodder', tx: 1, ty: 12, dir: 'right' }] });
   var gi = L.grid(56, 12, 'x');
-  var gR = { camp: gi.room(1, 1, 12, 8, { floor: 'N' }), tw: gi.room(14, 1, 10, 8, { floor: 'N' }), lix: gi.room(25, 1, 10, 8), shop: gi.room(36, 1, 8, 8), inn: gi.room(45, 1, 10, 8) };
-  gi.stamp(2, 3, ['h...A....h', '..........', '..t..t....']);
-  gi.stamp(15, 3, ['7.7..7.7', '...AA...', '........']);   // the Heavenly King Hall: the four kings, two to a side, the altar between
-  gi.stamp(26, 3, ['h..LL.h.', '........', 't..t..t.', '........', 'cc......']);
-  gi.stamp(37, 3, ['hhhh..', '......', 'ccc...']);
-  gi.stamp(46, 3, ['...kk.kk', '...kk.kk', 'ccc.....']);
+  var gR = { camp: gi.room(1, 1, 12, 8, { floor: 'N', wall: 'official' }), tw: gi.room(14, 1, 10, 8, { floor: 'N', wall: 'temple' }), lix: gi.room(25, 1, 10, 8, { wall: 'plank' }), shop: gi.room(36, 1, 8, 8, { wall: 'plank' }), inn: gi.room(45, 1, 10, 8, { wall: 'plank' }) };
+  gi.stamp(2, 3, ['h.牌.A..牌h.', '..........', '..書..書....', '..椅..椅....', '枷.......⚔.']);   // the camp warden's office: his clerks' desks, the stocks and the guards' rack
+  gi.stamp(15, 3, ['7.7..7.7', '...AA...', '...3....', '..4..4..', 'L......L']);   // the Heavenly King Hall: the four kings, two to a side, the altar between
+  gi.stamp(26, 3, ['h..LL.h.', '.¤..¤..¤', 't..t..t.', '¤......¤', 'cc....jj']);
+  gi.stamp(37, 3, ['hhhh..', '......', 'ccc...', '......', '糧....j']);
+  gi.stamp(46, 3, ['j..kk.kk', '...kk.kk', 'ccc.....', '¤t......', 'j.......']);
   WM.defMap('cangzhou_in', { name: '', interior: true, get theme() { return summer() ? 'summer' : 'snow'; }, get music() { return summer() ? 'town_cangzhou' : 'snow'; }, rows: gi.rows(), spawn: [6, 7] });
   [[camp, gR.camp], [tw, gR.tw], [lix, gR.lix], [shop, gR.shop], [inn, gR.inn]].forEach(function (p) { L.link({ map: 'cangzhou', x: p[0].x, y: p[0].y }, { map: 'cangzhou_in', x: p[1].x, y: p[1].y }); });
   WM.data.cangzhou = { rooms: gR };
@@ -89,7 +89,7 @@
   f.set(14, 12, ':'); f.hline(10, 14, 12, ':');
   // snow-capped hay ricks and the old hut
   [[17, 6], [22, 6], [27, 6], [17, 14], [22, 14]].forEach(function (q) { f.rect(q[0], q[1], 2, 2, 'g'); });
-  var hut = f.house(26, 13, 5, 4, { roof: 'z', door: 2 });
+  var hut = f.house(25, 13, 6, 4, { roof: 'z', door: 3 });
   // the Mountain God's temple, half a li east of the depot... here, in the trees to the north-west
   var temple = f.house(4, 3, 6, 4, { roof: 'v', wall: 'R', door: 3 });
   f.vline(7, 7, 10, ':');
@@ -98,9 +98,9 @@
   WM.defMap('fodder', { name: 'Fodder Depot', theme: 'snow', music: 'snow', weather: 'snow', rows: f.rows(), spawn: [1, 12], battleBg: 'snow',
     exits: [{ x: 0, y: 11, w: 1, h: 3, to: 'cangzhou', tx: 42, ty: 15, dir: 'left' }] });
   var fi = L.grid(22, 10, 'x');
-  var fR = { temple: fi.room(1, 1, 9, 7, { floor: 'N' }), hut: fi.room(11, 1, 9, 7) };
-  fi.stamp(2, 3, ['...7...', '..888..']);   // the Mountain God, in the middle of the shrine
-  fi.stamp(12, 3, ['k..j..', '......']);   // Lin Chong's hut: his bed and a jar
+  var fR = { temple: fi.room(1, 1, 9, 7, { floor: 'N', wall: 'temple' }), hut: fi.room(11, 1, 9, 7, { wall: 'plank' }) };
+  fi.stamp(2, 3, ['...7...', '..888..', '..4.4..', 'L.....L']);   // the Mountain God, in the middle of the shrine
+  fi.stamp(12, 3, ['k..j.糧.', '.......', '.......', '灶.....j']);   // (and the sacks of fodder he keeps)   // Lin Chong's hut: his bed and a jar
   WM.defMap('fodder_in', { name: '', interior: true, theme: 'snow', music: 'snow', rows: fi.rows(), spawn: [5, 6] });
   L.link({ map: 'fodder', x: temple.x, y: temple.y }, { map: 'fodder_in', x: fR.temple.x, y: fR.temple.y });
   L.link({ map: 'fodder', x: hut.x, y: hut.y }, { map: 'fodder_in', x: fR.hut.x, y: fR.hut.y });

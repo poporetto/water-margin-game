@@ -1,0 +1,226 @@
+{
+  "character": "yangzhi",
+  "source": "art/yangzhi-classic-motion-v2",
+  "baseline": "art/yangzhi-classic-motion-v2/yangzhi-walking.png",
+  "targetFrontHeight": 227,
+  "oldFrontHeight": 250,
+  "uniformScaleMultiplier": 0.908,
+  "frames": [
+    {
+      "direction": "front",
+      "column": 0,
+      "source": "art/yangzhi-classic-motion-v2/front-raw.png",
+      "sourceSHA256": "2d9e60fc4c4bc7c77547b3c270e297aa071527bd65c6b1eeb0b72943ca86493b",
+      "sourceBounds": {
+        "left": 166,
+        "top": 147,
+        "width": 296,
+        "height": 630
+      },
+      "oldScale": 0.3968253968253968,
+      "newScale": 0.3603174603174603,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 250,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "source": "art/yangzhi-classic-motion-v2/front-raw.png",
+      "sourceSHA256": "2d9e60fc4c4bc7c77547b3c270e297aa071527bd65c6b1eeb0b72943ca86493b",
+      "sourceBounds": {
+        "left": 782,
+        "top": 147,
+        "width": 307,
+        "height": 637
+      },
+      "oldScale": 0.38888888888888884,
+      "newScale": 0.3531111111111111,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 248,
+      "newHeight": 224,
+      "bottom": 254
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "source": "art/yangzhi-classic-motion-v2/front-raw.png",
+      "sourceSHA256": "2d9e60fc4c4bc7c77547b3c270e297aa071527bd65c6b1eeb0b72943ca86493b",
+      "sourceBounds": {
+        "left": 1414,
+        "top": 147,
+        "width": 305,
+        "height": 637
+      },
+      "oldScale": 0.38888888888888884,
+      "newScale": 0.3531111111111111,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 248,
+      "newHeight": 224,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "source": "art/yangzhi-classic-motion-v2/left-raw.png",
+      "sourceSHA256": "76905970386a31c8bf7c7c98d61c7b81c610595dd3c20feb2c21a5f7d16bda55",
+      "sourceBounds": {
+        "left": 198,
+        "top": 145,
+        "width": 235,
+        "height": 623
+      },
+      "oldScale": 0.39807383627608345,
+      "newScale": 0.3614510433386838,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 249,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "source": "art/yangzhi-classic-motion-v2/left-raw.png",
+      "sourceSHA256": "76905970386a31c8bf7c7c98d61c7b81c610595dd3c20feb2c21a5f7d16bda55",
+      "sourceBounds": {
+        "left": 762,
+        "top": 145,
+        "width": 316,
+        "height": 624
+      },
+      "oldScale": 0.39807383627608345,
+      "newScale": 0.3614510433386838,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 249,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "source": "art/yangzhi-classic-motion-v2/left-raw.png",
+      "sourceSHA256": "76905970386a31c8bf7c7c98d61c7b81c610595dd3c20feb2c21a5f7d16bda55",
+      "sourceBounds": {
+        "left": 1396,
+        "top": 145,
+        "width": 371,
+        "height": 624
+      },
+      "oldScale": 0.39807383627608345,
+      "newScale": 0.3614510433386838,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 249,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "source": "art/yangzhi-classic-motion-v2/right-raw.png",
+      "sourceSHA256": "80604b457f773abb40ccad442f1b1b7e9ce4adc098de86e147db95d008f3ba63",
+      "sourceBounds": {
+        "left": 222,
+        "top": 135,
+        "width": 243,
+        "height": 634
+      },
+      "oldScale": 0.3911671924290221,
+      "newScale": 0.35517981072555205,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 249,
+      "newHeight": 227,
+      "bottom": 254
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "source": "art/yangzhi-classic-motion-v2/right-raw.png",
+      "sourceSHA256": "80604b457f773abb40ccad442f1b1b7e9ce4adc098de86e147db95d008f3ba63",
+      "sourceBounds": {
+        "left": 754,
+        "top": 138,
+        "width": 331,
+        "height": 633
+      },
+      "oldScale": 0.3911671924290221,
+      "newScale": 0.35517981072555205,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 248,
+      "newHeight": 225,
+      "bottom": 254
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "source": "art/yangzhi-classic-motion-v2/right-raw.png",
+      "sourceSHA256": "80604b457f773abb40ccad442f1b1b7e9ce4adc098de86e147db95d008f3ba63",
+      "sourceBounds": {
+        "left": 1338,
+        "top": 138,
+        "width": 367,
+        "height": 632
+      },
+      "oldScale": 0.3911671924290221,
+      "newScale": 0.35517981072555205,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 248,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "source": "art/yangzhi-classic-motion-v2/back-raw.png",
+      "sourceSHA256": "e8eb988ce27e8034a38f2397733702448da1dfcb12b6c5cb359462d72b90fadf",
+      "sourceBounds": {
+        "left": 152,
+        "top": 80,
+        "width": 345,
+        "height": 701
+      },
+      "oldScale": 0.35235378031383735,
+      "newScale": 0.3199372325249643,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 249,
+      "newHeight": 225,
+      "bottom": 254
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "source": "art/yangzhi-classic-motion-v2/back-raw.png",
+      "sourceSHA256": "e8eb988ce27e8034a38f2397733702448da1dfcb12b6c5cb359462d72b90fadf",
+      "sourceBounds": {
+        "left": 777,
+        "top": 80,
+        "width": 346,
+        "height": 702
+      },
+      "oldScale": 0.3453067047075606,
+      "newScale": 0.31353848787446503,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 243,
+      "newHeight": 219,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "source": "art/yangzhi-classic-motion-v2/back-raw.png",
+      "sourceSHA256": "e8eb988ce27e8034a38f2397733702448da1dfcb12b6c5cb359462d72b90fadf",
+      "sourceBounds": {
+        "left": 1410,
+        "top": 80,
+        "width": 346,
+        "height": 701
+      },
+      "oldScale": 0.3453067047075606,
+      "newScale": 0.31353848787446503,
+      "scaleMultiplier": 0.908,
+      "oldHeight": 243,
+      "newHeight": 220,
+      "bottom": 253
+    }
+  ]
+}

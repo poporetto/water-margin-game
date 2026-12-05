@@ -78,9 +78,18 @@
     this.rect(x + 1, y + 2, w - 2, h - 3, o.floor || 'n');
     var ex = x + (o.door != null ? o.door : Math.floor(w / 2));
     this.set(ex, y + h - 1, 'D');
+    if (o.wall) this.wallStyle(x, y, w, h, o.wall);
     return { x: ex, y: y + h - 1, fx: x + 1, fy: y + 2 };
   };
-  Grid.prototype.rows = function () { this.bannersToFront(); this.clearFronts(); return this.c.map(function (r) { return r.join(''); }); };
+  // What a room's walls are made of: 'plank' (a commoner's house, tavern, workshop), 'stone' (a jail or guardhouse),
+  // 'temple', or 'official' (a yamen hall). A room left without one keeps the paper-panel wall of a well-kept house.
+  Grid.prototype.wallStyle = function (x, y, w, h, style) { (this.walls = this.walls || []).push({ x: x, y: y, w: w, h: h, style: style }); return this; };
+  Grid.prototype.rows = function () {
+    this.bannersToFront(); this.clearFronts();
+    var rows = this.c.map(function (r) { return r.join(''); });
+    if (this.walls) rows.walls = this.walls;   // (WM.defMap keeps them on the map as def.walls)
+    return rows;
+  };
   // No tree grows hard against a house front or crowds a doorway: a scattered tree that lands on the strip of ground
   // along a front wall, or beside the doorstep, is taken out (open ground like its neighbours takes its place).
   Grid.prototype.clearFronts = function () {

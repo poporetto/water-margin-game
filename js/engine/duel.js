@@ -376,16 +376,19 @@
     var c = G.ctx, P = 5;
     var fr = Math.abs(f.ox) > 4 ? 1 : 0;
     if (sheet.battle) { sheet = sheet.battle; row = row === 1 ? 0 : 1; }   // the weapon in hand; row 0 faces west, row 1 east
-    var cw = sheet.isOverride ? sheet.cw : WM.sprites.CW, ch = sheet.isOverride ? sheet.ch : WM.sprites.CH, top = (sheet.isOverride ? ch : WM.sprites.FOOT) * P;
+    var cw = sheet.isOverride ? sheet.cw : WM.sprites.CW, ch = sheet.isOverride ? sheet.ch : WM.sprites.CH;
+    var isPose = sheet.battleFoot != null;
+    var top = (isPose ? sheet.battleFoot : sheet.isOverride ? ch : WM.sprites.FOOT) * P;
+    if (isPose) fr = 0;
     c.fillStyle = 'rgba(0,0,0,0.3)'; c.beginPath(); c.ellipse(x + f.ox, y, 40, 10, 0, 0, 7); c.fill();
     function body(ox, oy, lean) {
       c.save(); c.translate(x + ox, y + oy); c.rotate(lean);   // leaning from the feet
-      WM.util.drawArt(c, sheet, fr * cw, row * ch, cw, ch, -cw * P / 2, -top + 5, cw * P, ch * P);
+      WM.util.drawArt(c, sheet, fr * cw, row * ch, cw, ch, -cw * P / 2, isPose ? -top : -top + 5, cw * P, ch * P);
       c.restore();
     }
     f.trail.forEach(function (g) { c.save(); c.globalAlpha = 0.34 * (1 - g.t / 0.22); if (g.hot) c.globalCompositeOperation = 'lighter'; body(g.ox, g.oy, g.lean); c.restore(); });
     var jit = du.stop > 0 && f.flash > 0 ? (Math.floor((WM.time || 0) * 60) % 2 ? 5 : -5) : 0;   // it shudders while the blow is held
-    var breathe = f.pose === 'idle' && f.hp > 0 && !f.ox ? Math.sin((WM.time || 0) * 2.6 + x) * 1.5 : 0;
+    var breathe = !isPose && f.pose === 'idle' && f.hp > 0 && !f.ox ? Math.sin((WM.time || 0) * 2.6 + x) * 1.5 : 0;
     body(f.ox + jit, f.oy + breathe, f.lean);
     if (f.flash > 0) { c.save(); c.globalCompositeOperation = 'lighter'; c.globalAlpha = Math.min(1, f.flash * 4); body(f.ox + jit, f.oy, f.lean); body(f.ox + jit, f.oy, f.lean); c.restore(); }
     if (f.pose !== 'idle' && !du.finish) G.text(MOVE_NAME[f.pose], x + f.ox - (Math.abs(f.ox) > 50 ? f.dir * 56 : 0), y - top - 6, { size: 18, bold: true, align: 'center', color: f.pose === 'wild' ? '#ffb070' : f.pose === 'defend' ? '#a0d0ff' : '#ffffff' });

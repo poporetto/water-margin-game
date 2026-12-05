@@ -1,0 +1,226 @@
+{
+  "character": "yanshun",
+  "source": "art/yanshun-classic-motion-v1",
+  "baseline": "art/yanshun-classic-motion-v1/yanshun-walking.png",
+  "targetFrontHeight": 227,
+  "oldFrontHeight": 243,
+  "uniformScaleMultiplier": 0.934156378600823,
+  "frames": [
+    {
+      "direction": "front",
+      "column": 0,
+      "source": "art/yanshun-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "80141f77f83e425ffcb4fa72b034789d3033733805b202a09d100ada78bc8059",
+      "sourceBounds": {
+        "left": 217,
+        "top": 60,
+        "width": 386,
+        "height": 720
+      },
+      "oldScale": 0.33611111111111114,
+      "newScale": 0.31398033836305445,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 243,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "source": "art/yanshun-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "80141f77f83e425ffcb4fa72b034789d3033733805b202a09d100ada78bc8059",
+      "sourceBounds": {
+        "left": 737,
+        "top": 63,
+        "width": 391,
+        "height": 727
+      },
+      "oldScale": 0.33611111111111114,
+      "newScale": 0.31398033836305445,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 245,
+      "newHeight": 229,
+      "bottom": 252
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "source": "art/yanshun-classic-motion-v1/front-revision-raw.png",
+      "sourceSHA256": "0e6fabf107adb20406c2b1d59a0eea94c3c074c61f12bd10ec7df72497b2b792",
+      "sourceBounds": {
+        "left": 1240,
+        "top": 37,
+        "width": 423,
+        "height": 761
+      },
+      "oldScale": 0.3230974632843792,
+      "newScale": 0.3018235562368481,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 247,
+      "newHeight": 231,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "source": "art/yanshun-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "386617d36cfefa7ee8f0c185a470424b58a98ac3295d77978257ad2153311531",
+      "sourceBounds": {
+        "left": 224,
+        "top": 43,
+        "width": 296,
+        "height": 762
+      },
+      "oldScale": 0.3136482939632546,
+      "newScale": 0.2929965544430403,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 239,
+      "newHeight": 222,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "source": "art/yanshun-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "386617d36cfefa7ee8f0c185a470424b58a98ac3295d77978257ad2153311531",
+      "sourceBounds": {
+        "left": 644,
+        "top": 43,
+        "width": 507,
+        "height": 762
+      },
+      "oldScale": 0.3136482939632546,
+      "newScale": 0.2929965544430403,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 238,
+      "newHeight": 222,
+      "bottom": 252
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "source": "art/yanshun-classic-motion-v1/left-revision-raw.png",
+      "sourceSHA256": "03201891dc10935c380ceb2ae5a50a35369acc76dad7147ba506f1f0f0852871",
+      "sourceBounds": {
+        "left": 1298,
+        "top": 41,
+        "width": 502,
+        "height": 754
+      },
+      "oldScale": 0.31739707835325365,
+      "newScale": 0.2964985052929571,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 239,
+      "newHeight": 223,
+      "bottom": 252
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "source": "art/yanshun-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "b2f3197b2a7974866e0fb6562489791ebe7f6baecf149908dde51fa1854c04dc",
+      "sourceBounds": {
+        "left": 190,
+        "top": 63,
+        "width": 303,
+        "height": 730
+      },
+      "oldScale": 0.3273972602739726,
+      "newScale": 0.3058402390213653,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 238,
+      "newHeight": 222,
+      "bottom": 252
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "source": "art/yanshun-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "b2f3197b2a7974866e0fb6562489791ebe7f6baecf149908dde51fa1854c04dc",
+      "sourceBounds": {
+        "left": 708,
+        "top": 67,
+        "width": 471,
+        "height": 725
+      },
+      "oldScale": 0.3273972602739726,
+      "newScale": 0.3058402390213653,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 239,
+      "newHeight": 223,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "source": "art/yanshun-classic-motion-v1/right-b-corrected-raw.png",
+      "sourceSHA256": "463cc942e486225304a0de1c01b9d40a95749bf72760a3d42bafc8ac5312fa04",
+      "sourceBounds": {
+        "left": 157,
+        "top": 87,
+        "width": 870,
+        "height": 1322
+      },
+      "oldScale": 0.18078668683812404,
+      "newScale": 0.16888303667594304,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 240,
+      "newHeight": 224,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "source": "art/yanshun-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "21cf5924888f939ea6ff1267c52151e20b335ca1ffb9a1e775d3d878af4356f4",
+      "sourceBounds": {
+        "left": 171,
+        "top": 47,
+        "width": 403,
+        "height": 743
+      },
+      "oldScale": 0.32570659488559894,
+      "newScale": 0.3042608931647364,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 244,
+      "newHeight": 225,
+      "bottom": 254
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "source": "art/yanshun-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "21cf5924888f939ea6ff1267c52151e20b335ca1ffb9a1e775d3d878af4356f4",
+      "sourceBounds": {
+        "left": 717,
+        "top": 65,
+        "width": 411,
+        "height": 729
+      },
+      "oldScale": 0.32570659488559894,
+      "newScale": 0.3042608931647364,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 239,
+      "newHeight": 223,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "source": "art/yanshun-classic-motion-v1/back-b-corrected-raw.png",
+      "sourceSHA256": "971885e21ed1ec658c84041dd2007866146f4392538022ddcb42974aa7c2431d",
+      "sourceBounds": {
+        "left": 206,
+        "top": 66,
+        "width": 712,
+        "height": 1287
+      },
+      "oldScale": 0.18803418803418803,
+      "newScale": 0.1756533361471633,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 243,
+      "newHeight": 227,
+      "bottom": 253
+    }
+  ]
+}

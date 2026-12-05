@@ -8,8 +8,8 @@
   g.rect(27, 44, 4, 2, 'G');
   // avenues
   g.rect(27, 2, 4, 42, '=');
-  g.rect(2, 22, 54, 3, '=');
-  g.rect(2, 36, 54, 2, ':');
+  g.rect(9, 22, 42, 3, '=');   // (from Lu Junyi's gate to the drill ground's: the city's only gate is the south one)
+  g.rect(3, 36, 49, 2, ':');
   // Liang Zhongshu's yamen (north centre)
   g.frame(17, 2, 24, 12, 'R');
   g.rect(18, 3, 22, 10, '=');
@@ -37,7 +37,7 @@
   [inn, shop, smith, tal, tower].forEach(function (d) { g.vline(d.x, d.y + 1, 35, ':'); });
   // the prison (south-west)
   var prison = g.house(4, 38, 11, 5, { roof: 'v', wall: '▤', door: 5 });
-  g.hline(3, 15, 43, ':'); g.vline(3, 38, 43, ':');
+  g.hline(3, 9, 43, ':'); g.vline(3, 38, 43, ':');
   // execution ground (cross street)
   g.rect(20, 39, 6, 4, '=');
   g.set(20, 39, 'Y');
@@ -63,16 +63,16 @@
 
   var I = L.grid(74, 24, 'x');
   var R = {};
-  R.yamen = I.room(1, 1, 22, 12, { floor: 'N' });
-  I.stamp(2, 3, ['h...L..EEEEEE..L...h', '........q00q........', '........aaaa........', '..t.....KKKK.....t..', '........KKKK........', '....................', '....................', 'j..................j']);
+  R.yamen = I.room(1, 1, 22, 12, { floor: 'N', wall: 'official' });   // placards of office and racks of arms flank the bench; the clerks' desks below
+  I.stamp(2, 3, ['h...L..EEEEEE..L...h', '..牌.....q00q.....牌..', '........aaaa........', '..書..⚔..KKKK..⚔..書..', '..椅.....KKKK.....椅..', '......i......i......', '....................', 'j..................j']);
   R.lu = I.room(24, 1, 16, 10, { floor: 'N' });
-  I.stamp(25, 3, ['h..A......A.kk', '............kk', '..t..KKKK.....', '.....KKKK.....', '..............']);
-  R.inn = I.room(41, 1, 12, 8); I.stamp(42, 3, ['.....kk.kk', '.....kk.kk', 'cccc......']);
-  R.shop = I.room(54, 1, 9, 8); I.stamp(55, 3, ['hhhhh..', '.......', 'ccc....']);
-  R.smith = I.room(64, 1, 9, 8); I.stamp(65, 3, ['j...鍛鍛.', '....鍛鍛.', '.cccc..']);
-  R.tal = I.room(41, 10, 9, 8, { floor: 'N' }); I.stamp(42, 12, ['h.A.h..', '.......', '.ccc...']);
-  R.tower = I.room(51, 10, 14, 10); I.stamp(52, 12, ['h..L....L.h.', '............', '............', '..t..t..t...', '............', '..t..t..t...']);
-  R.prison = I.room(1, 14, 18, 9, { floor: 'N' }); I.stamp(2, 16, ['--..F--..F--..F.', '--..F--..F--..F.', 'F+FFFF+FFFF+FFF.']);
+  I.stamp(25, 3, ['h.LA.....A.Lkk', '..........櫃.kk', '.¤t..KKKK.琴...', '..¤..KKKK.....', '盆...........箱.']);
+  R.inn = I.room(41, 1, 12, 8, { wall: 'plank' }); I.stamp(42, 3, ['h..j屏kk.kk', '....屏kk.kk', 'cccc......', '.¤t.......', 'j.........']);
+  R.shop = I.room(54, 1, 9, 8, { wall: 'plank' }); I.stamp(55, 3, ['hhhhh..', '.......', 'ccc....', '......櫃', '糧....jj']);
+  R.smith = I.room(64, 1, 9, 8, { wall: 'plank' }); I.stamp(65, 3, ['j...鍛鍛.', '....鍛鍛.', '.cccc..', '.......', '盆....jj']);
+  R.tal = I.room(41, 10, 9, 8, { floor: 'N', wall: 'plank' }); I.stamp(42, 12, ['h.A.h.L', '.......', '.ccc...', '.......', 'j.....j']);
+  R.tower = I.room(51, 10, 14, 10); I.stamp(52, 12, ['h.jL....Ljh.', '..........琴.', '..¤.....¤...', '..t..t..t...', '..¤.....¤...', '..t..t..t...', 'cccc.......j']);   // the singers' zither by the wall, the wine counter by the door
+  R.prison = I.room(1, 14, 18, 9, { floor: 'N', wall: 'stone' }); I.stamp(2, 16, ['--..F--..F--..F.', '--..F--..F--..F.', 'F+FFFF+FFFF+FFF.', '.........枷......', '............⚔...', 'j..............j']);   // the stocks and the turnkeys' rack (the scenes play out on the left)
   WM.defEvents('daming_in', [{ id: 'dmwaiter', x: 57, y: 13, npc: 'waiter', dir: 'down', text: ['The Cuiyun Tower, the finest wine house in Daming! The singing girls come on after dark, sir.'] }]);
   WM.defMap('daming_in', { name: '', interior: true, theme: 'autumn', music: 'town_daming', rows: I.rows(), spawn: [12, 11] });
   var D = WM.data.damingDoors;
@@ -96,7 +96,7 @@
     await s.say('shiqian', '(Too close. Keep to the shadows, and give the watch a wide berth.)');
   }
   WM.defEvents('daming', [
-    L.sign('dmsign', 25, 42, 'Daming Prefecture, the Northern Capital. Governor: the Honourable Liang Zhongshu.'),
+    L.sign('dmsign', 25, 42, 'Daming Prefecture, the Northern Capital. Follow the main avenue north to the governor’s hall. The drill ground is northeast and Lu Junyi’s manor is northwest. The prison is west of the gate. Follow the market lane east to Cuiyun Tower.'),
     // what Daming talks about: the birthday gifts, Yang Zhi, and the Lantern Festival when Liangshan came in
     { id: 'dm1', x: 33, y: 20, npc: 'merchant', wander: true, cond: function (S2) { return !S2.has('ch5_gifts'); }, text: ['The Governor is the Prime Minister Cai Jing\'s son-in-law. Every year he sends his father-in-law a birthday present worth a hundred thousand strings. Every year!'] },
     { id: 'dm1b', x: 33, y: 20, npc: 'merchant', wander: true, cond: function (S2) { return S2.has('ch5_gifts'); }, text: ['The Governor\'s birthday gifts were robbed on Yellow Earth Ridge — a hundred thousand strings, taken with a bucket of drugged wine. Twice now! The Prime Minister is said to be beside himself.'] },

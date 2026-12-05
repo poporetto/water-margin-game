@@ -1,0 +1,305 @@
+{
+  "frame": [
+    192,
+    256
+  ],
+  "sheet": [
+    576,
+    1024
+  ],
+  "artScale": 8,
+  "logicalFrame": [
+    24,
+    32
+  ],
+  "rows": [
+    "front",
+    "left",
+    "right",
+    "back"
+  ],
+  "columns": [
+    "neutral",
+    "strideA",
+    "strideB"
+  ],
+  "sequence": [
+    0,
+    1,
+    0,
+    2
+  ],
+  "fps": 5,
+  "sources": [
+    {
+      "direction": "front",
+      "native": "front-raw.png",
+      "nativeDimensions": [
+        1774,
+        887
+      ],
+      "sha256": "2ed007cc052cd028fc94918e058c1d31349f889f55ce6da22663e9d768d69111",
+      "nativeBoxes": [
+        [
+          159,
+          175,
+          431,
+          838
+        ],
+        [
+          747,
+          175,
+          1029,
+          838
+        ],
+        [
+          1341,
+          175,
+          1616,
+          838
+        ]
+      ],
+      "sharedScale": 0.3257918552036199,
+      "headAnchorX": 94.5
+    },
+    {
+      "direction": "left",
+      "native": "left-raw.png",
+      "nativeDimensions": [
+        1774,
+        887
+      ],
+      "sha256": "0734399eb5606b31accbac587b0098df0cd1e0c3893e2cf18ecf3c97d45809a1",
+      "nativeBoxes": [
+        [
+          205,
+          189,
+          386,
+          838
+        ],
+        [
+          715,
+          189,
+          1037,
+          838
+        ],
+        [
+          1338,
+          189,
+          1622,
+          833
+        ]
+      ],
+      "sharedScale": 0.3266563944530046,
+      "headAnchorX": 95.0
+    },
+    {
+      "direction": "right",
+      "native": "right-raw.png",
+      "nativeDimensions": [
+        1774,
+        887
+      ],
+      "sha256": "c427008e7bd5f08064aa3fb70f3afae6434767b663fabcbd0ff58c3cf66f67b7",
+      "nativeBoxes": [
+        [
+          197,
+          186,
+          385,
+          828
+        ],
+        [
+          709,
+          185,
+          1024,
+          827
+        ],
+        [
+          1336,
+          186,
+          1618,
+          828
+        ]
+      ],
+      "sharedScale": 0.3302180685358255,
+      "headAnchorX": 97.0
+    },
+    {
+      "direction": "back",
+      "native": "back-raw.png",
+      "nativeDimensions": [
+        1774,
+        887
+      ],
+      "sha256": "c585079e13ebd52c2032173925dd4fe6780a9b159d226b48b2d2840184371b30",
+      "nativeBoxes": [
+        [
+          158,
+          188,
+          431,
+          835
+        ],
+        [
+          749,
+          188,
+          1036,
+          835
+        ],
+        [
+          1322,
+          188,
+          1617,
+          835
+        ]
+      ],
+      "sharedScale": 0.3276661514683153,
+      "headAnchorX": 97.5
+    }
+  ],
+  "frames": [
+    {
+      "direction": "front",
+      "column": 0,
+      "bounds": [
+        52,
+        40,
+        140,
+        256
+      ],
+      "sha256RGBA": "0b1438a0e378eaa107b4337bd2ea42d763b6ead8cb225554723334d0b209137c",
+      "source": "art/songjiang-classic-standing-v3/songjiang-front.png"
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "bounds": [
+        52,
+        40,
+        144,
+        256
+      ],
+      "sha256RGBA": "d05b271a294f2028f60784d5cd883deb2dcc7836872ad0b13a246ae0592bcfde",
+      "source": "front-raw.png"
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "bounds": [
+        52,
+        40,
+        142,
+        256
+      ],
+      "sha256RGBA": "81f53044b7c737e22ce6894c9972c2303632fad91c17fb267055555582cde30c",
+      "source": "front-raw.png"
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "bounds": [
+        67,
+        44,
+        125,
+        256
+      ],
+      "sha256RGBA": "480e2f048850bb068df97bfba393a97af99cad4f7f066dba80d033cfaefb81cd",
+      "source": "art/songjiang-classic-standing-v3/songjiang-left.png"
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "bounds": [
+        40,
+        44,
+        145,
+        256
+      ],
+      "sha256RGBA": "cd9f8020e80241655ac3b960f4679b8ee7c61c676bbadade9aaf35b87772a596",
+      "source": "left-raw.png"
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "bounds": [
+        50,
+        46,
+        143,
+        256
+      ],
+      "sha256RGBA": "f55943435588de72586430ae3e3dacd95be901b1742184fbdae65da45dece7f9",
+      "source": "left-raw.png"
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "bounds": [
+        65,
+        44,
+        127,
+        256
+      ],
+      "sha256RGBA": "f331a34cab9b31d255a7fca3998bb16bd024a28fe893eb1dddc311e609bb50d9",
+      "source": "right-raw.png"
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "bounds": [
+        38,
+        44,
+        142,
+        256
+      ],
+      "sha256RGBA": "0dd93ffd739cd4308db255dfceec6d1c10b2acd1e2e9e21fdbbb2a42c14770c4",
+      "source": "right-raw.png"
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "bounds": [
+        50,
+        44,
+        143,
+        256
+      ],
+      "sha256RGBA": "0f9083ef64f277b0d078705577c9529a71f898eb5dd6e70a7795219f0d9b0689",
+      "source": "right-raw.png"
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "bounds": [
+        52,
+        44,
+        140,
+        256
+      ],
+      "sha256RGBA": "ac1912095bd889e0ae4cafc4a358ddec8010009fc8b6958a369d3e022df8557d",
+      "source": "art/songjiang-classic-standing-v3/songjiang-back.png"
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "bounds": [
+        52,
+        44,
+        146,
+        256
+      ],
+      "sha256RGBA": "f0a8c4fc02516c0351d83c81d5c7e6215a9ead402b680eb5e4e6b4f5e6d9d22b",
+      "source": "back-raw.png"
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "bounds": [
+        46,
+        44,
+        143,
+        256
+      ],
+      "sha256RGBA": "9cbc0d31bec88cdee2c1ade4b1cd43fb4f5cd4b25a19d863c5e24682bc5ecd08",
+      "source": "back-raw.png"
+    }
+  ]
+}

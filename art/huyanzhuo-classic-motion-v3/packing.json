@@ -1,0 +1,226 @@
+{
+  "character": "huyanzhuo",
+  "source": "art/huyanzhuo-classic-motion-v1",
+  "baseline": "art/huyanzhuo-classic-motion-v2/huyanzhuo-walking.png",
+  "targetFrontHeight": 227,
+  "oldFrontHeight": 242,
+  "uniformScaleMultiplier": 0.9380165289256198,
+  "frames": [
+    {
+      "direction": "front",
+      "column": 0,
+      "source": "art/huyanzhuo-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "514dd94a7a924582da226095af4e4259b79554745ae6bb1283f21e0d37a74174",
+      "sourceBounds": {
+        "left": 217,
+        "top": 49,
+        "width": 365,
+        "height": 737
+      },
+      "oldScale": 0.3283582089552239,
+      "newScale": 0.30800542740841247,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "source": "art/huyanzhuo-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "514dd94a7a924582da226095af4e4259b79554745ae6bb1283f21e0d37a74174",
+      "sourceBounds": {
+        "left": 745,
+        "top": 49,
+        "width": 381,
+        "height": 741
+      },
+      "oldScale": 0.3283582089552239,
+      "newScale": 0.30800542740841247,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 243,
+      "newHeight": 227,
+      "bottom": 252
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "source": "art/huyanzhuo-classic-motion-v1/front-poseb-cape-raw.png",
+      "sourceSHA256": "51784cb8814bd7da771a04d8a5cb413fccc0d7c808c0714b97da6f3d361bf9f0",
+      "sourceBounds": {
+        "left": 221,
+        "top": 102,
+        "width": 722,
+        "height": 1291
+      },
+      "oldScale": 0.18745158791634392,
+      "newScale": 0.1758326878388846,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 243,
+      "newHeight": 228,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "source": "art/huyanzhuo-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "c423052c61087610417a17a96c9e76c6f9c7ad771d944ae9366ba98af77dcb68",
+      "sourceBounds": {
+        "left": 171,
+        "top": 61,
+        "width": 315,
+        "height": 728
+      },
+      "oldScale": 0.3324175824175824,
+      "newScale": 0.3118131868131868,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 228,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "source": "art/huyanzhuo-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "c423052c61087610417a17a96c9e76c6f9c7ad771d944ae9366ba98af77dcb68",
+      "sourceBounds": {
+        "left": 647,
+        "top": 62,
+        "width": 500,
+        "height": 727
+      },
+      "oldScale": 0.3324175824175824,
+      "newScale": 0.3118131868131868,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 243,
+      "newHeight": 228,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "source": "art/huyanzhuo-classic-motion-v1/left-phase-raw.png",
+      "sourceSHA256": "0882b63fc5fa030d51aef132c27cf6a7926f0265901a8180986bc9deda9bfe33",
+      "sourceBounds": {
+        "left": 1214,
+        "top": 58,
+        "width": 531,
+        "height": 718
+      },
+      "oldScale": 0.3379888268156424,
+      "newScale": 0.3170391061452513,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 244,
+      "newHeight": 229,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "source": "art/huyanzhuo-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "52f161499737e3b2974b6353e677fc32afbfb9de57a4c2e0aa463d12fbd07f8f",
+      "sourceBounds": {
+        "left": 129,
+        "top": 65,
+        "width": 351,
+        "height": 722
+      },
+      "oldScale": 0.33518005540166207,
+      "newScale": 0.314404432132964,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 252
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "source": "art/huyanzhuo-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "52f161499737e3b2974b6353e677fc32afbfb9de57a4c2e0aa463d12fbd07f8f",
+      "sourceBounds": {
+        "left": 694,
+        "top": 70,
+        "width": 467,
+        "height": 717
+      },
+      "oldScale": 0.33518005540166207,
+      "newScale": 0.314404432132964,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 241,
+      "newHeight": 226,
+      "bottom": 252
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "source": "art/huyanzhuo-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "52f161499737e3b2974b6353e677fc32afbfb9de57a4c2e0aa463d12fbd07f8f",
+      "sourceBounds": {
+        "left": 1311,
+        "top": 70,
+        "width": 465,
+        "height": 717
+      },
+      "oldScale": 0.33518005540166207,
+      "newScale": 0.314404432132964,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 241,
+      "newHeight": 226,
+      "bottom": 252
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "source": "art/huyanzhuo-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "3c1780fd7294016b58dcbefd3fb5478288bbb0cb2d7624791a5a4448ba0bcec4",
+      "sourceBounds": {
+        "left": 148,
+        "top": 74,
+        "width": 356,
+        "height": 695
+      },
+      "oldScale": 0.34820143884892085,
+      "newScale": 0.3266187050359712,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "source": "art/huyanzhuo-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "3c1780fd7294016b58dcbefd3fb5478288bbb0cb2d7624791a5a4448ba0bcec4",
+      "sourceBounds": {
+        "left": 735,
+        "top": 74,
+        "width": 396,
+        "height": 700
+      },
+      "oldScale": 0.34820143884892085,
+      "newScale": 0.3266187050359712,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 244,
+      "newHeight": 229,
+      "bottom": 252
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "source": "art/huyanzhuo-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "3c1780fd7294016b58dcbefd3fb5478288bbb0cb2d7624791a5a4448ba0bcec4",
+      "sourceBounds": {
+        "left": 1348,
+        "top": 74,
+        "width": 399,
+        "height": 700
+      },
+      "oldScale": 0.34820143884892085,
+      "newScale": 0.3266187050359712,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 244,
+      "newHeight": 229,
+      "bottom": 252
+    }
+  ]
+}

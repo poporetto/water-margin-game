@@ -1,0 +1,26 @@
+{
+  "character": "npc-gaoyanei",
+  "method": "mirror",
+  "sourceSheet": "art/npc-gaoyanei-classic-motion-v1/npc-gaoyanei-walking.png",
+  "changedRow": "right",
+  "frames": [
+    {
+      "column": 0,
+      "oldSHA256": "afcffc6435aabc2cfd0ff15f6d0c96a7878277f0a189225cc1da7c3e4eb9930a",
+      "newSHA256": "3f6a9c31760b7092e5ce538945bb4dfcafd50635a93669291a9dca85e3d5c782",
+      "method": "approved left frame mirrored cell by cell"
+    },
+    {
+      "column": 1,
+      "oldSHA256": "398f834c1538e7d343ce9a02c8bf64967d66cf2a52fb6f1965f36a6c3643368a",
+      "newSHA256": "8f964e09ba2d331cd6f067c9fd29a836bae423e2c2d396a2054a2b8802a6a458",
+      "method": "approved left frame mirrored cell by cell"
+    },
+    {
+      "column": 2,
+      "oldSHA256": "7df49072b62fdb0e4df74471f91fe28d9adb71506ce4f0d94915cb4512b70820",
+      "newSHA256": "0bfea5b8b342bc961378b8cf72698109abbd7a9e96188978a64d8fecc48e93f2",
+      "method": "approved left frame mirrored cell by cell"
+    }
+  ]
+}

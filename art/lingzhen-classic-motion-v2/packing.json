@@ -1,0 +1,226 @@
+{
+  "character": "lingzhen",
+  "source": "art/lingzhen-classic-motion-v1",
+  "baseline": "art/lingzhen-classic-motion-v1/lingzhen-walking.png",
+  "targetFrontHeight": 227,
+  "oldFrontHeight": 242,
+  "uniformScaleMultiplier": 0.9380165289256198,
+  "frames": [
+    {
+      "direction": "front",
+      "column": 0,
+      "source": "art/lingzhen-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "e65838ca455f8e13271653072a5937f88f5ad3fe5fac20f1bd7078c37a6c3e23",
+      "sourceBounds": {
+        "left": 220,
+        "top": 36,
+        "width": 401,
+        "height": 761
+      },
+      "oldScale": 0.3180026281208936,
+      "newScale": 0.2982917214191853,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "source": "art/lingzhen-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "e65838ca455f8e13271653072a5937f88f5ad3fe5fac20f1bd7078c37a6c3e23",
+      "sourceBounds": {
+        "left": 738,
+        "top": 36,
+        "width": 395,
+        "height": 760
+      },
+      "oldScale": 0.3180026281208936,
+      "newScale": 0.2982917214191853,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 243,
+      "newHeight": 228,
+      "bottom": 253
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "source": "art/lingzhen-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "e65838ca455f8e13271653072a5937f88f5ad3fe5fac20f1bd7078c37a6c3e23",
+      "sourceBounds": {
+        "left": 1271,
+        "top": 36,
+        "width": 391,
+        "height": 761
+      },
+      "oldScale": 0.3180026281208936,
+      "newScale": 0.2982917214191853,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 252
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "source": "art/lingzhen-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "2397b4fbe6d4205074b419a5e8d47f30cb97db4c39b6303a04b2c6131dff5c68",
+      "sourceBounds": {
+        "left": 175,
+        "top": 32,
+        "width": 285,
+        "height": 771
+      },
+      "oldScale": 0.3138780804150454,
+      "newScale": 0.29442282749675747,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "source": "art/lingzhen-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "2397b4fbe6d4205074b419a5e8d47f30cb97db4c39b6303a04b2c6131dff5c68",
+      "sourceBounds": {
+        "left": 639,
+        "top": 35,
+        "width": 434,
+        "height": 763
+      },
+      "oldScale": 0.3138780804150454,
+      "newScale": 0.29442282749675747,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 240,
+      "newHeight": 225,
+      "bottom": 252
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "source": "art/lingzhen-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "2397b4fbe6d4205074b419a5e8d47f30cb97db4c39b6303a04b2c6131dff5c68",
+      "sourceBounds": {
+        "left": 1302,
+        "top": 35,
+        "width": 430,
+        "height": 763
+      },
+      "oldScale": 0.3138780804150454,
+      "newScale": 0.29442282749675747,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 240,
+      "newHeight": 225,
+      "bottom": 252
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "source": "art/lingzhen-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "76ea80112277eadead153906e9bcecc5684b6cbbdfa01e745eb1a059238e670e",
+      "sourceBounds": {
+        "left": 156,
+        "top": 73,
+        "width": 248,
+        "height": 714
+      },
+      "oldScale": 0.3389355742296919,
+      "newScale": 0.3179271708683474,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "source": "art/lingzhen-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "76ea80112277eadead153906e9bcecc5684b6cbbdfa01e745eb1a059238e670e",
+      "sourceBounds": {
+        "left": 728,
+        "top": 79,
+        "width": 418,
+        "height": 706
+      },
+      "oldScale": 0.3389355742296919,
+      "newScale": 0.3179271708683474,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 241,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "source": "art/lingzhen-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "76ea80112277eadead153906e9bcecc5684b6cbbdfa01e745eb1a059238e670e",
+      "sourceBounds": {
+        "left": 1387,
+        "top": 86,
+        "width": 400,
+        "height": 700
+      },
+      "oldScale": 0.3389355742296919,
+      "newScale": 0.3179271708683474,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 238,
+      "newHeight": 223,
+      "bottom": 252
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "source": "art/lingzhen-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "965ddfae46f4c9867df85c1ea6a146efc3d215e3b47a6f99d6a70ad2ea90f292",
+      "sourceBounds": {
+        "left": 261,
+        "top": 69,
+        "width": 364,
+        "height": 697
+      },
+      "oldScale": 0.3472022955523673,
+      "newScale": 0.32568149210903874,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 254
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "source": "art/lingzhen-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "965ddfae46f4c9867df85c1ea6a146efc3d215e3b47a6f99d6a70ad2ea90f292",
+      "sourceBounds": {
+        "left": 752,
+        "top": 69,
+        "width": 362,
+        "height": 697
+      },
+      "oldScale": 0.3472022955523673,
+      "newScale": 0.32568149210903874,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 241,
+      "newHeight": 226,
+      "bottom": 252
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "source": "art/lingzhen-classic-motion-v1/back-revision-raw.png",
+      "sourceSHA256": "7449e9d75639e390a1f8e34e97fc4346f48004102bd6432756b3ae0ae0fed027",
+      "sourceBounds": {
+        "left": 1261,
+        "top": 64,
+        "width": 372,
+        "height": 706
+      },
+      "oldScale": 0.3432624113475177,
+      "newScale": 0.32198581560283684,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 243,
+      "newHeight": 228,
+      "bottom": 252
+    }
+  ]
+}

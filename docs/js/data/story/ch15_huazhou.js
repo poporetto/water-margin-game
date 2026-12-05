@@ -251,9 +251,10 @@
       await s.narrate('They burned the Mangdang stockade and brought their men and stores to Liangshan.');
       ['fr', 'xc', 'lg', 'gs'].forEach(function (k) { s.hide(k); s.despawn(k); });
       await s.joinMany(['fanrui', 'xiangchong', 'ligun']);
-      s.flag('ch15_done');
-      await s.endChapter();
-      if (WM.data.chapters[16].begin) await WM.data.chapters[16].begin(s);
+      // home to Liangshan: a quiet spell before the next march (js/data/story/expeditions.js)
+      s.party(['songjiang']); s.setLeader('songjiang'); s.flag('protagonist', 'songjiang'); s.level('songjiang', 28);
+      s.flag('ch15_rest');
+      await s.warp('liangshan_in', 16, 12, 'up');
     } }
   ]);
 })();

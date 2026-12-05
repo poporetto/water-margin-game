@@ -9,12 +9,12 @@
   g.rect(28, 44, 4, 2, 'G');
   // avenues
   g.rect(28, 2, 4, 42, '=');
-  g.rect(2, 12, 56, 2, '=');
-  g.rect(2, 33, 56, 2, '=');
+  g.rect(10, 12, 45, 2, '=');   // (the cross avenues run between the outermost gateways and stop there: the only gate in the wall is the south one)
+  g.rect(8, 33, 41, 2, '=');
   // Bian River and its bridges
   g.rect(2, 23, 56, 3, '~');
   g.rect(28, 23, 4, 3, 'B'); g.rect(10, 23, 2, 3, 'B'); g.rect(37, 23, 2, 3, 'B');
-  g.hline(2, 57, 21, ':'); g.hline(2, 57, 27, ':');
+  g.hline(6, 53, 21, ':'); g.hline(10, 38, 27, ':');
   g.vline(10, 21, 27, ':'); g.vline(11, 21, 27, ':'); g.vline(37, 21, 27, ':'); g.vline(38, 21, 27, ':');
   g.rect(10, 23, 2, 3, 'B'); g.rect(37, 23, 2, 3, 'B');
   // the imperial palace (north)
@@ -60,7 +60,8 @@
   var linDoor = g.house(34, 36, 7, 5, { door: 3, windows: [1, 5] });
   g.house(43, 36, 6, 5, { door: false, windows: [1, 4] });
   g.house(51, 36, 6, 5, { roof: 'z', door: false, windows: [3] });
-  g.hline(2, 57, 41, ':');
+  g.hline(7, 54, 41, ':');   // the residential lane continues east of the avenue
+  g.rect(28, 41, 4, 1, '=');
   [wangDoor, linDoor, xuDoor].forEach(function (d) { g.vline(d.x, d.y + 1, 41, ':'); });
   g.stamp(12, 42, ['T..f..T']); g.stamp(36, 42, ['f..T']);
   // lanterns along the main avenue
@@ -68,7 +69,7 @@
   g.scatter('T', 0.12, 7, '.', [2, 2, 56, 42]);
   g.scatter('f', 0.05, 8, '.', [2, 2, 56, 42]);
   // keep the riverside walk clear
-  g.hline(2, 57, 21, ':'); g.hline(2, 40, 27, ':'); g.hline(56, 57, 27, '.');   // the south walk stops at the monastery wall
+  g.hline(6, 53, 21, ':'); g.hline(10, 38, 27, ':');   // (the riverside walks run between the shop doors and the bridges)
   g.set(26, 40, 'I'); g.set(26, 20, 'I');
 
   WM.defMap('kaifeng', { shutGates: [10],   // the palace gate stays shut: no one passes without a summons
@@ -88,17 +89,17 @@
   var I = L.grid(64, 30, 'x');
   var R = {};
   // Private homes place bedding at the back and leave a clear route from the door to the living area.
-  R.wang = I.room(1, 1, 10, 8); I.stamp(2, 3, ['kk....hj', 'kk......', '........', '.¤t.....']);
-  R.lin = I.room(12, 1, 10, 8); I.stamp(13, 3, ['h...屏kkj', '....屏kk.', 't.......', '..¤.....']);
-  R.luqian = I.room(23, 1, 10, 8); I.stamp(24, 3, ['h..kk', '...kk', '.tt..']);
-  R.inn = I.room(34, 1, 12, 9); I.stamp(35, 3, ['.....kk.kk', '.....kk.kk', 'cccc......', '......t..t']);
-  R.shop = I.room(47, 1, 8, 7); I.stamp(48, 3, ['hhhhhh', '......', 'cccc..']);
-  R.smith = I.room(56, 1, 8, 7); I.stamp(57, 3, ['j...鍛鍛', '....鍛鍛', '.cccc.']);
-  R.tal = I.room(1, 11, 9, 7, { floor: 'N' }); I.stamp(2, 13, ['h.A.h', '.....', '.ccc.']);
-  R.fan = I.room(11, 11, 15, 10); I.stamp(12, 13, ['h..L.....L.h.', '.............', 't..t...t..t..', '.............', 't..t...t..t..', '.............', 'cccc.........']);   // the aisle up the middle
-  R.li = I.room(27, 11, 10, 8, { floor: 'n' }); I.stamp(28, 13, ['kk..h.', 'kk....', '..t...']);
-  R.yue = I.room(38, 11, 12, 9, { floor: 'N' }); I.stamp(39, 13, ['L...77...L', '...8888...', '..........', 'j........j']);
-  R.xu = I.room(51, 11, 12, 9); I.stamp(52, 13, ['kk.h..j...', 'kk........', '...t......', 'h.........']);
+  R.wang = I.room(1, 1, 10, 8, { wall: 'plank' }); I.stamp(2, 3, ['kk櫃.h.j盆', 'kk......', '灶.......', '¤t.¤.箱..']);   // a commoner's one room: bed, clothes press, stove, the table where they eat
+  R.lin = I.room(12, 1, 10, 8); I.stamp(13, 3, ['h.L.屏kkj', '....屏kk.', 't.....箱.', '¤.¤..琴.']);
+  R.luqian = I.room(23, 1, 10, 8); I.stamp(24, 3, ['h..kk.櫃j', '...kk..盆', '¤tt¤....']);
+  R.inn = I.room(34, 1, 12, 9, { wall: 'plank' }); I.stamp(35, 3, ['j.h.屏kk.kk', '....屏kk.kk', 'cccc......', '.¤t...t...', '......¤...', 'j.........']);   // the guests' beds behind a screen
+  R.shop = I.room(47, 1, 8, 7, { wall: 'plank' }); I.stamp(48, 3, ['hhhhhh', '......', 'cccc..', '糧....j']);
+  R.smith = I.room(56, 1, 8, 7, { wall: 'plank' }); I.stamp(57, 3, ['j...鍛鍛', '....鍛鍛', '.cccc.', '盆...jj']);
+  R.tal = I.room(1, 11, 9, 7, { floor: 'N', wall: 'plank' }); I.stamp(2, 13, ['h.A.h.L', '.......', '.ccc...', 'j.....j']);
+  R.fan = I.room(11, 11, 15, 10); I.stamp(12, 13, ['h.jL.....Ljh.', '.¤..¤......¤.', 't..t...t..t..', '.¤..¤...¤..¤.', 't..t...t..t..', '.............', 'cccc.......jj']);   // the aisle up the middle
+  R.li = I.room(27, 11, 10, 8, { floor: 'n' }); I.stamp(28, 13, ['kk屏.h.L.', 'kk屏.....', '.¤t..琴..', '........', '盆.....箱.']);
+  R.yue = I.room(38, 11, 12, 9, { floor: 'N', wall: 'temple' }); I.stamp(39, 13, ['L.i.77.i.L', '...8888...', '..........', '鐘..4..4..鼓', 'j........j']);
+  R.xu = I.room(51, 11, 12, 9); I.stamp(52, 13, ['kk.h..j.h.', 'kk......櫃.', '.¤t.......', '..¤.......', '盆........']);   // (both shelves against the back wall)
   WM.defMap('kaifeng_in', { name: '', interior: true, theme: 'spring', music: 'town_kaifeng', rows: I.rows(), battleBg: 'interior', spawn: [6, 6] });
   WM.data.kaifengRooms = R;
 
@@ -113,17 +114,17 @@
     'XXXXXXXXXXXXXXXXXXXXXXXXXXXX',
     'XNNNNNNNNNNXXXNNNNNNNNNNNNNX',
     'XNhEEEEEEhNXXXNNNEEEEEENNNNX',   // the Marshal's hall and the White Tiger Hall: screens behind the seats
-    'XNNNq00qNNNXXXNNNNq00qNNNNNX',
+    'XN牌Nq00qN牌NXXXN⚔NNq00qNNN⚔NX',   // placards of office flank the Marshal's seat; racks of arms in the White Tiger Hall
     'XNNNaaaaNNNXXXNNNKaaaaKNNNNX',
     'XNLNNKKNNLNXXXNLNKKKKKKNNLNX',
     'XNNNNKKNNNNXXXNNNKKKKKKNNNNX',
     'XNNNNKKNNNNNNNNNNNNNNNNNNNNX',
-    'XNNNNKKNNNNXXXNNNNNNNNNNNNNX',
+    'X書NNNKKN書NNXXXNNNNNNNNNNNNNX',
     'XNNNNKKNNNNXXXXXXXXXXXXXXXXX',
     'XNNNNKKNNNNXxxxxxxxxxxxxxxxx',
     'XXXXXDXXXXXXxxxxxxxxxxxxxxxx'
   ], 'x');
-  WM.defMap('kaifeng_gao', { name: 'Residence of Marshal Gao', interior: true, theme: 'spring', music: 'palace', rows: gg, battleBg: 'palace', spawn: [5, 11] });
+  WM.defMap('kaifeng_gao', { name: 'Residence of Marshal Gao', interior: true, theme: 'spring', music: 'palace', rows: gg, walls: [{ x: 0, y: 0, w: 28, h: 13, style: 'official' }], battleBg: 'palace', spawn: [5, 11] });
   L.link({ map: 'kaifeng', x: d.gao.x, y: d.gao.y }, { map: 'kaifeng_gao', x: 5, y: 12 });
   WM.data.whiteTigerDoor = { x: 22, y: 10 };
 

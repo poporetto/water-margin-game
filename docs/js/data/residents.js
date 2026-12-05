@@ -4,7 +4,7 @@
 (function () {
   var S = WM.S;
   var LINES = {
-    songjiang: 'Brothers, we are here because the court is full of traitors. One day, when the Emperor sees our loyalty, we will serve the state again.',
+    songjiang: function (S2) { return S2.has('ch20_done') ? 'The Emperor has pardoned us. Now we must prove, every one of us, that the pardon was no mistake.' : 'Brothers, we are here because the court is full of traitors. One day, when the Emperor sees our loyalty, we will serve the state again.'; },
     lujunyi: 'I was a rich man in Daming, and blind to the man who betrayed me. Here I have learned what brotherhood is.',
     wuyong: 'Every battle is won before it is fought. Sit down — let me show you the map.',
     gongsunsheng: 'The wind and the thunder answer the rite, not the man. My master taught me that.',
@@ -25,12 +25,12 @@
     suochao: 'Why wait? Let\'s charge!',
     daizong: 'Two charms on the legs, eight hundred li a day. Four charms, and I can outrun the news.',
     liutang: 'I brought Chao Gai the news of the birthday gifts. Best day\'s work I ever did.',
-    likui: 'When are we going to fight our way into the Eastern Capital and put Big Brother Song on the throne?!',
+    likui: function (S2) { return S2.has('ch20_done') ? 'Amnesty! Pardon! Bah. I\'d sooner have put Big Brother Song on the throne. ...Don\'t tell him I said so.' : 'When are we going to fight our way into the Eastern Capital and put Big Brother Song on the throne?!'; },
     shijin: 'Master Wang taught me the eighteen arms. I wonder where he is now... I hope he found peace at Yan\'an.',
     muhong: 'At Jieyang I chased Brother Song with half the town. Now I would chase anyone who harmed him.',
     leiheng: 'I let Chao Gai go once. I\'m glad I did.',
     lijun: 'The rivers know me, and I know the rivers. Some day, when the fighting\'s done, I\'d like to sail beyond them.',
-    ruanxiaoer: 'The fishing\'s good now. No bandits — well, we\'re the bandits.',
+    ruanxiaoer: function (S2) { return S2.has('ch20_done') ? 'Officers of the court now, they tell me. The fish don\'t know the difference.' : 'The fishing\'s good now. No bandits — well, we\'re the bandits.'; },
     zhangheng: 'Dumplings or knife-noodles? Ha! Old ferryman\'s joke.',
     ruanxiaowu: 'Want to roll some dice? No? Your loss.',
     zhangshun: 'Seven days and nights under the water. Li Kui still won\'t go near the lake with me.',
@@ -131,7 +131,7 @@
     if (!rows) return [];
     if (outdoorSpots.key === WM.data.maps.liangshan._rowsKey) return outdoorSpots.cache;
     var out = [];
-    for (var y = 13; y < 39; y++) for (var xx = 5; xx < 45; xx++) {
+    for (var y = 13; y < 39; y++) for (var xx = 5; xx < 74; xx++) {   // (the island's terraces, and the East Hill once it is built)
       var c = rows[y][xx];
       if (c !== '.' && c !== '=' && c !== ',') continue;
       var near = false;
@@ -162,7 +162,8 @@
 
   async function talk(s, id) {
     var d = WM.data.chars[id];
-    await s.say(id, LINES[id] || '...');
+    var ln = LINES[id]; if (typeof ln === 'function') ln = ln(S);   // (a line can change as the story goes on)
+    await s.say(id, ln || '...');
     if (d.combat === false || id === WM.state.flags.protagonist) return;
     var inParty = WM.state.party.indexOf(id) >= 0;
     if (inParty) {   // (one already riding with you can be asked to stay behind)

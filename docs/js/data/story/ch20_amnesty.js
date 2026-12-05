@@ -215,7 +215,7 @@
     } }
   ]);
   WM.defEvents('taishan', [
-    { id: 'ch20_renyuan', x: 12, y: 12, w: 12, h: 7, trigger: 'touch', once: true, cond: function (S2) { return S2.has('ch20_wrestle'); }, run: async function (s) {
+    { id: 'ch20_renyuan', x: 12, y: 12, w: 12, h: 11, trigger: 'touch', once: true, cond: function (S2) { return S2.has('ch20_wrestle'); }, run: async function (s) {
       s.spawn('ry', 'renyuan', 18, 13, 'down');
       s.spawn('a1', 'villager', 10, 15, 'right'); s.spawn('a2', 'merchant', 25, 15, 'left'); s.spawn('a3', 'villager2', 11, 16, 'right'); s.spawn('a4', 'monk', 24, 16, 'left');
       await s.narrate('The whole country seemed to have come to the Temple of the Eastern Peak.');

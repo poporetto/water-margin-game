@@ -28,6 +28,10 @@
   use('tigerwine', 'Tiger-Bone Wine', 90, { buff: 'atkUp' }, 'ally1', null, 'Fiery wine steeped with tiger bone. Raises attack for a few rounds.');
   use('incense', 'Calming Incense', 300, { mp: true }, 'ally1', 'ally1', 'Restores all skill uses for one person.');
   use('templeincense', 'Temple Incense', 1200, { mp: true }, 'allyAll', 'allyAll', 'Incense from a great temple. Restores all skill uses for the whole party.');
+  // the East Hill's kitchen and artillery yard at Liangshan
+  use('fishsoup', 'Spicy Fish Soup', 70, { heal: 120 }, 'allyAll', 'allyAll', 'Zhang Shun\'s fresh carp in a pepper broth, as Song Jiang drank it at the Pipa Pavilion. Restores 120 HP to everyone.');
+  use('dumplings', 'Cross Slope Dumplings', 190, { heal: 220, buff: 'defUp' }, 'allyAll', 'allyAll', 'Sun Erniang\'s famous steamed dumplings (only pork, these days). Restores 220 HP to everyone and steadies them for a few rounds.');
+  use('thunderbomb', 'Thunderclap Bomb', 280, { damage: 320 }, 'enemyAll', null, 'One of Ling Zhen\'s iron-cased bombs. A roar and a flash that hits every enemy hard.', { sfx: 'fire', fx: 'fire' });
 
   // ---- equipment ----
   eq('cap', 'head', 'Cloth Kerchief', 30, 2, 'The plain headcloth every commoner ties over his topknot.');
@@ -136,6 +140,8 @@
   SH.liangshan = { name: 'Liangshan Stores', items: ['beef', 'medicine', 'ginseng', 'needle', 'wine', 'goodwine', 'soulcharm', 'menghan', 'lime', 'firepot', 'tigerwine', 'incense'] };
   SH.liangshan_armor = { name: 'Hou Jian\'s Tailor', items: ['ironhelm', 'phoenixhelm', 'hairpin', 'daoistcrown', 'lamellar', 'brigandine', 'daoistrobe', 'silkrobe', 'ironshield', 'rattan', 'jadering', 'legcharm', 'gauntlet', 'beltjade', 'amulet'] };
   SH.liangshan_t = { name: 'Jin Dajian\'s Workshop', items: ['incense', 'templeincense', 'soulcharm'] };
+  SH.liangshan_kitchen = { name: 'Sun Erniang\'s Kitchen', items: ['bun', 'beef', 'fishsoup', 'dumplings', 'wine', 'goodwine', 'tigerwine'] };
+  SH.liangshan_fire = { name: 'Ling Zhen\'s Artillery Yard', items: ['firepot', 'thunderbomb', 'lime'] };
   SH.jiangzhou = { name: 'Jiangzhou Market', items: ['beef', 'medicine', 'needle', 'goodwine', 'soulcharm', 'firepot', 'ironhelm', 'leather', 'lamellar', 'rattan', 'jadering', 'legcharm'] };
   SH.south = { name: 'Jiangnan Market', items: ['medicine', 'ginseng', 'needle', 'goodwine', 'soulcharm', 'firepot', 'incense', 'phoenixhelm', 'brigandine', 'silkrobe', 'ironshield', 'beltjade'] };
 })();

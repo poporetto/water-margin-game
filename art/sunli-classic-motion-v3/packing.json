@@ -1,0 +1,226 @@
+{
+  "character": "sunli",
+  "source": "art/sunli-classic-motion-v1",
+  "baseline": "art/sunli-classic-motion-v2/sunli-walking.png",
+  "targetFrontHeight": 227,
+  "oldFrontHeight": 244,
+  "uniformScaleMultiplier": 0.930327868852459,
+  "frames": [
+    {
+      "direction": "front",
+      "column": 0,
+      "source": "art/sunli-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "a31602044e7e449a435195ae7248b40989b27012db4df5b3346aaf176686e7a9",
+      "sourceBounds": {
+        "left": 132,
+        "top": 0,
+        "width": 381,
+        "height": 777
+      },
+      "oldScale": 0.3127413127413127,
+      "newScale": 0.29095195898474585,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 244,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "source": "art/sunli-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "a31602044e7e449a435195ae7248b40989b27012db4df5b3346aaf176686e7a9",
+      "sourceBounds": {
+        "left": 743,
+        "top": 6,
+        "width": 394,
+        "height": 786
+      },
+      "oldScale": 0.3127413127413127,
+      "newScale": 0.29095195898474585,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 246,
+      "newHeight": 229,
+      "bottom": 254
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "source": "art/sunli-classic-motion-v1/front-B-minimal-single-raw.png",
+      "sourceSHA256": "8377092a8e90d3d90439a0a6826471be1422be693bd682c977b312bc890cfffd",
+      "sourceBounds": {
+        "left": 193,
+        "top": 0,
+        "width": 689,
+        "height": 1420
+      },
+      "oldScale": 0.17323091741696395,
+      "newScale": 0.16116155021988038,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 246,
+      "newHeight": 229,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "source": "art/sunli-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "dc5f5bf68e13d6c07296ecd2977e19e2aa7a992ad858d98ee2d6390ede652845",
+      "sourceBounds": {
+        "left": 170,
+        "top": 91,
+        "width": 375,
+        "height": 670
+      },
+      "oldScale": 0.3611940298507463,
+      "newScale": 0.33602887203327625,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 243,
+      "newHeight": 224,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "source": "art/sunli-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "dc5f5bf68e13d6c07296ecd2977e19e2aa7a992ad858d98ee2d6390ede652845",
+      "sourceBounds": {
+        "left": 740,
+        "top": 91,
+        "width": 370,
+        "height": 670
+      },
+      "oldScale": 0.3611940298507463,
+      "newScale": 0.33602887203327625,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 243,
+      "newHeight": 225,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "source": "art/sunli-classic-motion-v1/left-B-minimal-single-raw.png",
+      "sourceSHA256": "6843f4efc685beb664f4385430d48d1036e3dd133cc7579ae794cd6d97ccb730",
+      "sourceBounds": {
+        "left": 170,
+        "top": 154,
+        "width": 631,
+        "height": 1163
+      },
+      "oldScale": 0.2080825451418745,
+      "newScale": 0.1935849907672357,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 242,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "source": "art/sunli-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "190da798c80ddb59e747ab7e76d9eb9d0c7d308045146bda53ab445b9739233e",
+      "sourceBounds": {
+        "left": 241,
+        "top": 78,
+        "width": 274,
+        "height": 702
+      },
+      "oldScale": 0.34472934472934474,
+      "newScale": 0.320711316612956,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 243,
+      "newHeight": 225,
+      "bottom": 254
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "source": "art/sunli-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "190da798c80ddb59e747ab7e76d9eb9d0c7d308045146bda53ab445b9739233e",
+      "sourceBounds": {
+        "left": 732,
+        "top": 78,
+        "width": 399,
+        "height": 699
+      },
+      "oldScale": 0.34472934472934474,
+      "newScale": 0.320711316612956,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 242,
+      "newHeight": 225,
+      "bottom": 254
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "source": "art/sunli-classic-motion-v1/right-B-minimal-single-raw.png",
+      "sourceSHA256": "71caa1429328d5c66a2b9c25115f9b8251c2e5bca0bb2b0a60c7ea79e25e54d6",
+      "sourceBounds": {
+        "left": 96,
+        "top": 129,
+        "width": 647,
+        "height": 1184
+      },
+      "oldScale": 0.2038627850810592,
+      "newScale": 0.18965923038278867,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 241,
+      "newHeight": 224,
+      "bottom": 254
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "source": "art/sunli-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "bfbd3c8cf9412c00f9df7b91d7c678742c06b7f0a656da59c7317dc023c60de4",
+      "sourceBounds": {
+        "left": 152,
+        "top": 75,
+        "width": 344,
+        "height": 698
+      },
+      "oldScale": 0.3467048710601719,
+      "newScale": 0.3225492038141763,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 244,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "source": "art/sunli-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "bfbd3c8cf9412c00f9df7b91d7c678742c06b7f0a656da59c7317dc023c60de4",
+      "sourceBounds": {
+        "left": 756,
+        "top": 66,
+        "width": 355,
+        "height": 695
+      },
+      "oldScale": 0.3467048710601719,
+      "newScale": 0.3225492038141763,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 242,
+      "newHeight": 225,
+      "bottom": 254
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "source": "art/sunli-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "bfbd3c8cf9412c00f9df7b91d7c678742c06b7f0a656da59c7317dc023c60de4",
+      "sourceBounds": {
+        "left": 1353,
+        "top": 69,
+        "width": 357,
+        "height": 704
+      },
+      "oldScale": 0.3467048710601719,
+      "newScale": 0.3225492038141763,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 245,
+      "newHeight": 228,
+      "bottom": 254
+    }
+  ]
+}

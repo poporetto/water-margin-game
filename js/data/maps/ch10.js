@@ -15,8 +15,8 @@
   h.scatter('T', 0.14, 381, '.', [1, 1, 30, 24]); L.clearAround(h, ':', 'T', '.');
   WM.defMap('huandao', { name: 'Huandao Village', theme: 'dusk', music: 'tense', rows: h.rows(), spawn: [15, 24], battleBg: 'forest', tint: 'night',
     exits: [WM.toWorld('huandao', 14, 25, 3, 1), WM.toWorld('huandao', 0, 12, 1, 3)] });
-  var hi = L.grid(14, 10, 'x'); var hR = hi.room(1, 1, 12, 9, { floor: 'N' });
-  hi.stamp(2, 3, ['L....6...L', '..........', '....888...', 'j........j']);   // one goddess in her shrine, the altar table set out before her with room behind it
+  var hi = L.grid(14, 10, 'x'); var hR = hi.room(1, 1, 12, 9, { floor: 'N', wall: 'temple' });
+  hi.stamp(2, 3, ['L....6...L', '..........', '....888...', 'j........j', '.i.4..4.i.']);   // one goddess in her shrine, the altar table set out before her with room behind it
   WM.defMap('huandao_in', { name: 'Temple of the Mysterious Lady', interior: true, theme: 'dusk', music: 'tense', rows: hi.rows(), spawn: [7, 8] });
   L.link({ map: 'huandao', x: temple.x, y: temple.y }, { map: 'huandao_in', x: hR.x, y: hR.y });
 
@@ -49,10 +49,10 @@
   walk(function (x, yy) { [x, x + 1].forEach(function (xx) { var rock = xx >= 29 && xx <= 30 && yy >= 9 && yy <= 10; if (!rock && '.:mP'.indexOf(y.get(xx, yy)) >= 0) y.set(xx, yy, ':'); }); });   // the ridge path, two tiles wide so it stays joined on the slant
   y.hline(0, 39, 26, ':'); y.hline(0, 39, 27, ':');                        // and the village road unbroken where the path leaves it
   WM.defMap('yishui', { name: 'Yishui — the Yi Ridge', theme: 'summer', music: 'field', rows: y.rows(), spawn: [1, 26], battleBg: 'forest',
-    exits: [Object.assign(WM.toWorld('yishui', 0, 26, 1, 2), { cond: function (S2) { return !S2.has('ch10_carry') || S2.has('ch10_tigers'); }, blocked: '(Li Kui will not turn back now.)' })] });
+    exits: [0, 39].map(function (ex) { return Object.assign(WM.toWorld('yishui', ex, 26, 1, 2), { cond: function (S2) { return !S2.has('ch10_carry') || S2.has('ch10_tigers'); }, blocked: '(Li Kui will not turn back now.)' }); }) });   // (the village road runs out both ways)
   WM.defEvents('yishui', [L.save('yisave', 19, 28)]);
-  var yi = L.grid(22, 9, 'x'); var yR = { home: yi.room(1, 1, 8, 7), cao: yi.room(10, 1, 11, 8, { floor: 'n' }) };
-  yi.stamp(2, 3, ['k..j..', '......', '..t...']); yi.stamp(11, 3, ['h..A..h..', '.........', '..t......']);
+  var yi = L.grid(22, 9, 'x'); var yR = { home: yi.room(1, 1, 8, 7, { wall: 'plank' }), cao: yi.room(10, 1, 11, 8, { floor: 'n' }) };
+  yi.stamp(2, 3, ['k.櫃j.盆', '......', '..t...']); yi.stamp(11, 3, ['h..A..h..', '櫃........', '.¤t......', '..¤...箱..']);
   WM.defMap('yishui_in', { name: '', interior: true, theme: 'summer', music: 'field', rows: yi.rows(), spawn: [5, 6] });
   L.link({ map: 'yishui', x: home.x, y: home.y }, { map: 'yishui_in', x: yR.home.x, y: yR.home.y });
   L.link({ map: 'yishui', x: cao.x, y: cao.y }, { map: 'yishui_in', x: yR.cao.x, y: yR.cao.y });

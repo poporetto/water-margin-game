@@ -1,0 +1,807 @@
+{
+  "songjiang": {
+    "weapon": "Straight jian sword",
+    "chapter": 52,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC052%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A simple, short, straight double-edged jian. He rides out wearing a sword against Gao Lian. The text gives no decorative details."
+  },
+  "lujunyi": {
+    "weapon": "Steel-tipped spear (點鋼鎗)",
+    "chapter": 109,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC109%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One leaf-headed steel spear on a long wooden shaft."
+  },
+  "wuyong": {
+    "weapon": "White feather fan (羽扇)",
+    "chapter": 76,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC076%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A pale feather fan held at the chest in a calm upright stance. The novel shows Wu Yong holding a feather fan while directing the troops."
+  },
+  "gongsunsheng": {
+    "weapon": "Pine-pattern sword (松紋古錠劍)",
+    "chapter": 54,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC054%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A straight antique double-edged sword with faint pine decoration."
+  },
+  "guansheng": {
+    "weapon": "Green Dragon Crescent Blade (青龍偃月刀)",
+    "chapter": 84,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC084%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One broad curved glaive on a long shaft, with restrained green and bronze at the collar."
+  },
+  "linchong-official": {
+    "weapon": "Practice staff (棒)",
+    "chapter": 9,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC009%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A single plain wooden staff. The bout with Instructor Hong shows Lin Chong using one, before he becomes a Liangshan outlaw."
+  },
+  "linchong-exile": {
+    "weapon": "Serpent spear (丈八蛇矛)",
+    "chapter": 48,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC048%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One long lance with a slender wavy serpentine spearhead, held diagonally."
+  },
+  "qinming": {
+    "weapon": "Wolf-tooth club (狼牙棒)",
+    "chapter": 34,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC034%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One large long-handled club with a metal-spiked head."
+  },
+  "huyanzhuo": {
+    "weapon": "Two eight-sided steel whip batons (八稜鋼鞭)",
+    "chapter": 55,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC055%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "Two separate rigid octagonal steel whip batons, one per hand. Each graduated baton has a blunt tip."
+  },
+  "huarong": {
+    "weapon": "Composite bow (弓)",
+    "chapter": 83,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC083%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A small reflex bow fully visible, one nocked arrow aimed left, taut string."
+  },
+  "chaijin": {
+    "weapon": "Spear (鎗)",
+    "chapter": 119,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC119%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One steel-tipped wooden spear. Chai Jin thrusts with a spear under his cover identity. Preserve his mustache."
+  },
+  "liying": {
+    "weapon": "Five throwing knives and steel spear (飛刀、點鋼鎗)",
+    "chapter": 47,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC047%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One throwing knife in his lead hand and the other four in individual loops at the back hip. Hold one steel spear upright diagonally in the other hand, all equipment attached and readable."
+  },
+  "zhutong": {
+    "weapon": "Long-handled sabre (朴刀)",
+    "chapter": 52,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC052%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A single pole-mounted broad dao blade, with one curved edge and moderate shaft length."
+  },
+  "luzhishen": {
+    "weapon": "Heavy iron Chan staff (鐵禪杖)",
+    "chapter": 113,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC113%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "Heavy iron monk staff with restrained simple ends. Preserve his silhouette, scarf-free bald head, beads and ochre costume."
+  },
+  "wusong-traveler": {
+    "weapon": "Traveling staff (哨棒)",
+    "chapter": 23,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC023%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One plain wooden walking staff gripped in both hands in a grounded guard, no metal blade."
+  },
+  "wusong": {
+    "weapon": "Paired snowflake-steel pilgrim sabres (雪花鑌鐵戒刀)",
+    "chapter": 27,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC027%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "Two single-edged ring-pommel Buddhist sabres, one in each hand, with faint patterned steel. Ch. 117 shows Wu Song fighting with both."
+  },
+  "dongping": {
+    "weapon": "Twin spears (雙槍)",
+    "chapter": 69,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC069%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "Two slender matched spears, one per hand, both complete, with one low and one high guard pointing left."
+  },
+  "zhangqing": {
+    "weapon": "Flying stones and spear (石子、槍)",
+    "chapter": 70,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC070%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One small irregular gray stone in the drawn-back lead hand and a plain spear in the other, with a brocade stone pouch at his belt."
+  },
+  "yangzhi": {
+    "weapon": "Heirloom sabre (寶刀)",
+    "chapter": 12,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC012%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A single restrained steel dao with a modest curve and darker spine. Preserve his facial birthmark."
+  },
+  "xuning": {
+    "weapon": "Hooked sickle spear (鉤鐮槍)",
+    "chapter": 57,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC057%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A long polearm head with a central spearpoint and one offset sickle hook that curves back."
+  },
+  "suochao": {
+    "weapon": "Gilt battle-axe (金蘸斧)",
+    "chapter": 13,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC013%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One two-handed long-shafted heavy axe, gilt cheeks and steel cutting edge."
+  },
+  "daizong": {
+    "weapon": "Long-handled sabre (朴刀)",
+    "chapter": 99,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC099%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One pole-mounted broad curved single-edge dao, forward guard, with paper talismans strapped at the shins where visible."
+  },
+  "liutang": {
+    "weapon": "Long-handled sabre (朴刀)",
+    "chapter": 14,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC014%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A single long-handled pudao, one broad curved cutting edge on a two-handed shaft."
+  },
+  "likui": {
+    "weapon": "Paired board axes (板斧)",
+    "chapter": 48,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC048%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "Two single-edged rectangular broad-blade axes with short wooden handles, one per hand."
+  },
+  "shijin": {
+    "weapon": "Three-point double-edged blade (三尖兩刃刀)",
+    "chapter": 59,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC059%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A long shaft with a central double-edged point and two short outward points on the blade."
+  },
+  "muhong": {
+    "weapon": "Spear (鎗)",
+    "chapter": 72,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC072%E5%9B%9E",
+    "evidence": "shared",
+    "artDirection": "One long wooden spear with a thin leaf point. The novel describes Mu Hong among fighters carrying spears and staffs, without assigning each individually."
+  },
+  "leiheng": {
+    "weapon": "Long-handled sabre (朴刀)",
+    "chapter": 14,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC014%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A long wooden handle with a curved, one-edged broad blade."
+  },
+  "lijun": {
+    "weapon": "Spear (槍)",
+    "chapter": 64,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC064%E5%9B%9E",
+    "evidence": "shared",
+    "artDirection": "One steel-tipped wooden spear, practical and lightly decorated. The novel describes Li Jun and Zhang Shun presenting spears together."
+  },
+  "ruanxiaoer": {
+    "weapon": "Belt sabre (腰刀)",
+    "chapter": 116,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC116%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A single utilitarian, gently curved waist sabre with a plain guard, drawn in a close guard."
+  },
+  "zhangheng": {
+    "weapon": "Long spear (長槍)",
+    "chapter": 64,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC064%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One lean, long spear suited to a cramped boat, both ends visible."
+  },
+  "ruanxiaowu": {
+    "weapon": "Boat pole",
+    "chapter": 19,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC019%E5%9B%9E",
+    "evidence": "role",
+    "artDirection": "A plain sturdy wooden punting pole from his boat ambush, held diagonally. The chapter does not specify his personal weapon."
+  },
+  "zhangshun": {
+    "weapon": "Belt sabre (腰刀)",
+    "chapter": 77,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC077%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A compact drawn waist sabre, one curved cutting edge, practical water fighter guard."
+  },
+  "ruanxiaoqi": {
+    "weapon": "Pointed knife (尖刀)",
+    "chapter": 19,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC019%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A stout plain pointed belt knife, poised low in one hand while the free hand helps balance."
+  },
+  "yangxiong": {
+    "weapon": "Heavy sabre (刀)",
+    "chapter": 109,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC109%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One wide, strong single-edged sabre, simple guard and wooden grip. Ch. 46 also gives him a belt sabre and pudao."
+  },
+  "shixiu": {
+    "weapon": "Side sabre (佩刀)",
+    "chapter": 92,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC092%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A modest full-sized belt dao with one cutting edge, held in a close left-facing guard."
+  },
+  "xiezhen": {
+    "weapon": "Three-pronged lotus hunting fork (三股蓮花叉)",
+    "chapter": 109,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC109%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A hunting trident with curved outer tines and longer center tine, whole shaft visible."
+  },
+  "xiebao": {
+    "weapon": "Three-pronged lotus hunting fork (三股蓮花叉)",
+    "chapter": 109,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC109%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A three-pronged steel hunting fork with turned outer tines, two-handed high guard."
+  },
+  "yanqing": {
+    "weapon": "Small crossbow (弩弓)",
+    "chapter": 62,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC062%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A compact wood-stocked Song crossbow, one bolt and visible string, braced with both hands and aimed left."
+  },
+  "zhuwu": {
+    "weapon": "Twin sabres (雙刀)",
+    "chapter": 2,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC002%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "Two matched single-edged sabres, one per hand, separated in the silhouette."
+  },
+  "huangxin": {
+    "weapon": "Mourning Sword (喪門劍)",
+    "chapter": 109,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC109%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A broad straight double-edged sword with a dark worn hilt."
+  },
+  "sunli": {
+    "weapon": "Spear and bamboo-joint steel whip (槍、竹節鋼鞭)",
+    "chapter": 55,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC055%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One spear in the rear hand and one short rigid steel whip with bamboo-like joints in the lead hand."
+  },
+  "xuanzan": {
+    "weapon": "Sabre (刀)",
+    "chapter": 64,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC064%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One solid steel single-edged dao, lightly curved, drawn and directed left."
+  },
+  "haosiwen": {
+    "weapon": "Spear (槍)",
+    "chapter": 67,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC067%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One long straight steel-tipped spear in a two-handed guard."
+  },
+  "hantao": {
+    "weapon": "Jujube-wood lance (棗木槊)",
+    "chapter": 55,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC055%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A long lance with deep reddish-brown shaft and a narrow steel head."
+  },
+  "pengqi": {
+    "weapon": "Three-point ringed blade (三尖兩刃刀)",
+    "chapter": 55,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC055%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A polearm with a three-point double-edged head and small metal rings beneath it."
+  },
+  "shantinggui": {
+    "weapon": "Spear (槍)",
+    "chapter": 67,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC067%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A conventional spear with a dark shaft to match the approved armor. The novel describes the spear but does not specify shaft color."
+  },
+  "weidingguo": {
+    "weapon": "Fire-attack equipment (火器)",
+    "chapter": 67,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC067%E5%9B%9E",
+    "evidence": "role",
+    "artDirection": "One small closed iron flask with a short unlit fuse, representing his fire troops' equipment. No fantasy flame blade or visible flames."
+  },
+  "xiaorang": {
+    "weapon": "Calligraphic brush and paper",
+    "chapter": 71,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC071%E5%9B%9E",
+    "evidence": "role",
+    "artDirection": "An ink brush and folded paper in an alert support stance. The writing implements depict his duty as Liangshan's scribe."
+  },
+  "peixuan": {
+    "weapon": "Jian sword (劍)",
+    "chapter": 44,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC044%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A single modest straight double-edged sword. He performs the sword dance and is described as trained with several arms."
+  },
+  "oupeng": {
+    "weapon": "Iron spear (鐵槍)",
+    "chapter": 48,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC048%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One straight iron spear with a shaped steel point and dark shaft."
+  },
+  "dengfei": {
+    "weapon": "Iron chain (鐵鏈)",
+    "chapter": 97,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC097%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One long thick linked iron chain in a low guarded coil, with each hand holding a grip on the chain and no attached weights."
+  },
+  "yanshun": {
+    "weapon": "Belt sabre (腰刀)",
+    "chapter": 35,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC035%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A single slightly curved waist sabre in an outward guard."
+  },
+  "yanglin": {
+    "weapon": "Brush-shaft spear (筆管槍)",
+    "chapter": 44,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC044%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A long slender cylindrical-shaft spear with a compact narrow point, no writing brush."
+  },
+  "lingzhen": {
+    "weapon": "Spear and gunner's kit (槍、火炮)",
+    "chapter": 55,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC055%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One plain spear ready in hand, with a strapped period gunnery satchel. He carries a spear while leading his artillery."
+  },
+  "jiangjing": {
+    "weapon": "Counting rods and ledger",
+    "chapter": 44,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC044%E5%9B%9E",
+    "evidence": "role",
+    "artDirection": "Short bundled counting rods and a cloth-bound account book, held in an alert support stance. These props interpret his accounting duty."
+  },
+  "lufang": {
+    "weapon": "Red-bannered halberd (方天畫戟)",
+    "chapter": 68,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC068%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A tall crescent-sided halberd, a narrow central point and short red silk ties near the head."
+  },
+  "guosheng": {
+    "weapon": "White-bannered halberd (畫戟)",
+    "chapter": 76,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC076%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A tall crescent-sided halberd with a center point and short ivory silk ties near the head."
+  },
+  "andaoquan": {
+    "weapon": "Physician's kit",
+    "chapter": 65,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC065%E5%9B%9E",
+    "evidence": "role",
+    "artDirection": "One compact old cloth medicine kit, hands ready to assist. The kit represents his medical role rather than a personal weapon."
+  },
+  "huangfuduan": {
+    "weapon": "Horse doctor's kit",
+    "chapter": 70,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC070%E5%9B%9E",
+    "evidence": "role",
+    "artDirection": "A cloth roll of small horse-care implements, carried closed, alert support stance. His veterinary expertise is attested, the particular instruments are a design choice."
+  },
+  "wangying": {
+    "weapon": "Spear (鎗)",
+    "chapter": 98,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC098%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A spear held at a low angle by the character's notably short and stocky frame."
+  },
+  "husanniang": {
+    "weapon": "Sun-and-moon twin sabres (日月雙刀)",
+    "chapter": 47,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC047%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "Two matched but identifiable broad single-edged dao, one per hand, held at different heights. A coiled red rope at the belt may reflect ch. 55."
+  },
+  "baoxu": {
+    "weapon": "Large broad board sabre (大闊板刀)",
+    "chapter": 112,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC112%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One very broad heavy straight-backed single-edged broadsabre in a two-handed forward guard."
+  },
+  "fanrui": {
+    "weapon": "Bronze meteor hammer and straight sword (流星銅錘、寶劍)",
+    "chapter": 60,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC060%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A restrained bronze weight on a short, partly coiled tether in one hand, a straight sword in the other. The tether remains contained and the sword points left."
+  },
+  "kongming": {
+    "weapon": "Spear (槍)",
+    "chapter": 57,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC057%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A long plain spear in a broad two-handed forward guard."
+  },
+  "kongliang": {
+    "weapon": "Steel spear (鋼鎗)",
+    "chapter": 109,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC109%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A steel-tipped spear in a one-hand high ready guard, free hand supporting low."
+  },
+  "xiangchong": {
+    "weapon": "Round rolling shield and flying knives (滾牌、飛刀)",
+    "chapter": 59,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC059%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A small round rattan shield held forward and one compact throwing knife in the other hand, spare knives sheathed at belt."
+  },
+  "ligun": {
+    "weapon": "Round rolling shield and javelins (滾牌、標槍)",
+    "chapter": 59,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC059%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One round rattan shield, a short slim throwing spear with a plain steel point in his other hand, one spare secured behind."
+  },
+  "jindajian": {
+    "weapon": "Seal engraver's tools",
+    "chapter": 71,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC071%E5%9B%9E",
+    "evidence": "role",
+    "artDirection": "A small bronze seal and a short handheld engraver. His seal-making role is attested. Present a compact support stance."
+  },
+  "malin": {
+    "weapon": "Twin sabres (雙刀)",
+    "chapter": 48,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC048%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "Two single-edged blades held in separate guard angles. A short flute at the belt refers to his nickname."
+  },
+  "tongwei": {
+    "weapon": "Staff (棒)",
+    "chapter": 40,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC040%E5%9B%9E",
+    "evidence": "shared",
+    "artDirection": "One stout long hardwood staff. The salt traders carry spears and staffs together; the pose chooses one of those weapons."
+  },
+  "tongmeng": {
+    "weapon": "Spear (槍)",
+    "chapter": 40,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC040%E5%9B%9E",
+    "evidence": "shared",
+    "artDirection": "A plain spear with short steel point. The salt traders carry spears and staffs together; the pose chooses one of those weapons."
+  },
+  "mengkang": {
+    "weapon": "Spear (鎗)",
+    "chapter": 115,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC115%E5%9B%9E",
+    "evidence": "shared",
+    "artDirection": "A plain spear for the ambush led with the Ruan brothers, where the troop spears are described collectively."
+  },
+  "houjian": {
+    "weapon": "Wooden practice staff (棒)",
+    "chapter": 41,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC041%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One plain wooden staff. He says he trained in the spear and staff under Xue Yong."
+  },
+  "chenda": {
+    "weapon": "Steel spear (槍)",
+    "chapter": 2,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC002%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A leaf-point spear in a low braced guard."
+  },
+  "yangchun": {
+    "weapon": "Long sabre (刀)",
+    "chapter": 59,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC059%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One single-edged long sabre, gently curved, with a simple dark grip."
+  },
+  "zhengtianshou": {
+    "weapon": "Long-handled sabre (朴刀)",
+    "chapter": 66,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC066%E5%9B%9E",
+    "evidence": "shared",
+    "artDirection": "A rustic long-handled sabre. The charge groups Zheng with other sabre-wielding heads."
+  },
+  "taozongwang": {
+    "weapon": "Excavator's spade",
+    "chapter": 44,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC044%E5%9B%9E",
+    "evidence": "role",
+    "artDirection": "An iron-headed long-shafted worker's spade. This interprets his earthworks and fortification duties."
+  },
+  "songqing": {
+    "weapon": "Banquet steward's ledger",
+    "chapter": 71,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC071%E5%9B%9E",
+    "evidence": "role",
+    "artDirection": "A cloth-bound provisions ledger in an alert stance. His assigned duty is to organize banquets; his Iron Fan nickname does not specify a weapon."
+  },
+  "yuehe": {
+    "weapon": "Spear (槍)",
+    "chapter": 50,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC050%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A straight Song-style spear with a compact leaf point, held ready in both hands."
+  },
+  "gongwang": {
+    "weapon": "Flying spear (飛槍)",
+    "chapter": 70,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC070%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A slim javelin over the lead shoulder with two spare javelins secured at the back."
+  },
+  "dingdesun": {
+    "weapon": "Flying fork (飛叉)",
+    "chapter": 70,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC070%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A stout three-pronged throwing fork ready in one hand with one spare tied at the back."
+  },
+  "muchun": {
+    "weapon": "Long-handled sabre (朴刀)",
+    "chapter": 57,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC057%E5%9B%9E",
+    "evidence": "shared",
+    "artDirection": "One long-handled sabre. Mu Hong and Mu Chun confront Huyan Zhuo with two pudao collectively."
+  },
+  "caozheng": {
+    "weapon": "Cudgel (桿棒)",
+    "chapter": 17,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC017%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A plain wooden fighting pole. Cao Zheng swings a cudgel during the capture of Deng Long."
+  },
+  "songwan": {
+    "weapon": "Spear (鎗)",
+    "chapter": 86,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC086%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A spear with a practical straight point, held low in a grounded stance."
+  },
+  "duqian": {
+    "weapon": "Pointed short blade (短刀)",
+    "chapter": 41,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC041%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One compact, pointed short dao in the lead hand, free hand braced."
+  },
+  "xueyong": {
+    "weapon": "Spear (鎗)",
+    "chapter": 80,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC080%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One bare wooden spear with a lightly leaf-shaped steel point. He spears Mei Zhan in the naval encounter."
+  },
+  "shien": {
+    "weapon": "Staff (棒)",
+    "chapter": 29,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC029%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A plain training staff, reflecting Shi En's statement that he trained in spear and staff."
+  },
+  "lizhong": {
+    "weapon": "Staff (棒)",
+    "chapter": 57,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC057%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A straight hardwood fighting staff, tied cloth at one grip, reflecting his family's spear-and-staff practice."
+  },
+  "zhoutong": {
+    "weapon": "Spear (槍)",
+    "chapter": 57,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC057%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A single long spear, held diagonally in a grounded stance."
+  },
+  "tanglong": {
+    "weapon": "Iron melon-head hammer (鐵瓜鎚)",
+    "chapter": 96,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC096%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A sturdy iron mace-like hammer with a compact fluted melon-shaped head, plain short shaft and no spikes."
+  },
+  "duxing": {
+    "weapon": "Spear (槍)",
+    "chapter": 47,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC047%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A slim, modest leaf-point spear held across the body."
+  },
+  "zouyuan": {
+    "weapon": "Short blade (短刀)",
+    "chapter": 49,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC049%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "An unadorned short dao in a forward low guard."
+  },
+  "zourun": {
+    "weapon": "Short blade (短刀)",
+    "chapter": 49,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC049%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A short straight-backed single-edged knife, forearm leading."
+  },
+  "zhugui": {
+    "weapon": "Long-handled sabre (朴刀)",
+    "chapter": 43,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC043%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One seized pudao, broad curved one-edged steel blade and practical wood shaft."
+  },
+  "zhufu": {
+    "weapon": "Long-handled sabre (朴刀)",
+    "chapter": 43,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC043%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One seized pudao, broad one-edged steel blade and plain shaft, held in high guard."
+  },
+  "caifu": {
+    "weapon": "Execution blade (法刀)",
+    "chapter": 62,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC062%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One broad executioner's dao, with a short plain guard and dark long grip."
+  },
+  "caiqing": {
+    "weapon": "Executioner's assistant",
+    "chapter": 62,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC062%E5%9B%9E",
+    "evidence": "role",
+    "artDirection": "Hands empty in a ready stance, with coiled restraint cord at his belt as interpretation of his execution-assistant's duty. Cai Fu carries the blade in the scene."
+  },
+  "lili": {
+    "weapon": "Innkeeper's knife",
+    "chapter": 36,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC036%E5%9B%9E",
+    "evidence": "role",
+    "artDirection": "A plain small utility knife based on his innkeeping role and game equipment. His attack on travelers in this chapter does not name a personal blade."
+  },
+  "liyun": {
+    "weapon": "Long-handled sabre (朴刀)",
+    "chapter": 43,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC043%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One long-handled sabre with a modest curved dao blade."
+  },
+  "jiaoting": {
+    "weapon": "Unarmed wrestling",
+    "chapter": 67,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC067%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "Hands open or loosely closed at different heights in a grounded wrestler's guard, with no gear held. He is a trained wrestler."
+  },
+  "shiyong": {
+    "weapon": "Short staff (短棒)",
+    "chapter": 35,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC035%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A plain short staff, no blade. Song Jiang borrows his short staff."
+  },
+  "sunxin": {
+    "weapon": "Two steel whip batons (雙鞭)",
+    "chapter": 98,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC098%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "Two separate short rigid steel whip batons, one per hand, with graduated sections."
+  },
+  "gudasao": {
+    "weapon": "Paired sabres (雙刀)",
+    "chapter": 50,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC050%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "Two sturdy single-edged short dao, held at different heights."
+  },
+  "zhangqing2": {
+    "weapon": "Gardener's pole",
+    "chapter": 109,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC109%E5%9B%9E",
+    "evidence": "role",
+    "artDirection": "A practical plain hardwood pole in a defensive guard. His participation is described, but the passage does not specify his own weapon."
+  },
+  "sunerniang": {
+    "weapon": "Short knives (短刀)",
+    "chapter": 109,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC109%E5%9B%9E",
+    "evidence": "shared",
+    "artDirection": "Two short plain knives reflecting the weapons listed for the four fighting couples. The passage gives the equipment collectively."
+  },
+  "wangdingliu": {
+    "weapon": "Staff (棒)",
+    "chapter": 65,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC065%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One lightweight wooden fighting staff. He identifies swimming and staff fighting as his preferred skills."
+  },
+  "yubaosi": {
+    "weapon": "Command banner and staff (帥字旗)",
+    "chapter": 109,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC109%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A pole carrying a compact folded Liangshan command pennant, in a braced standard-bearer's stance, no legible lettering necessary."
+  },
+  "baisheng": {
+    "weapon": "Crossbow (弩)",
+    "chapter": 52,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC052%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A small wooden crossbow with a nocked bolt, aiming left while braced on foot."
+  },
+  "shiqian": {
+    "weapon": "Compact waist sabre (腰刀)",
+    "chapter": 118,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC118%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A single compact waist sabre angled forward at hip height, soft stealthy crouch. Preserve his slim proportions."
+  },
+  "duanjingzhu": {
+    "weapon": "Long-handled sabre (朴刀)",
+    "chapter": 100,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC100%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "A curved pudao on a long straight wooden shaft, held in a left-facing combat guard."
+  },
+  "hongxin": {
+    "weapon": "Imperial dispatch",
+    "chapter": 1,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC001%E5%9B%9E",
+    "evidence": "role",
+    "artDirection": "A closed rolled imperial dispatch in his near hand and the other open at his side, official brace. Chapter 1 depicts the envoy's commission and gives him no signature weapon."
+  },
+  "wangjin": {
+    "weapon": "Practice staff (棒)",
+    "chapter": 2,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC002%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One plain long wooden training staff, a textile grip wrap and no blade."
+  },
+  "luda": {
+    "weapon": "Unarmed fists (拳頭)",
+    "chapter": 3,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC003%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "Both fists ready, one forward and one near his waist. Keep the pre-monk outfit and original facial hair."
+  },
+  "chaogai": {
+    "weapon": "Long-handled sabre (朴刀)",
+    "chapter": 41,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC041%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One long-handled sabre, broad single-edged steel head on a dark wood shaft."
+  },
+  "qiongying": {
+    "weapon": "Flying stones and halberd (飛石、方天畫戟)",
+    "chapter": 98,
+    "source": "https://zh.wikisource.org/wiki/%E6%B0%B4%E6%BB%B8%E5%82%B3_%28120%E5%9B%9E%E6%9C%AC%29/%E7%AC%AC098%E5%9B%9E",
+    "evidence": "direct",
+    "artDirection": "One small stone in the cocked throwing hand and a single crescent-sided halberd held in the other; Ch. 109 names the halberd type."
+  }
+}

@@ -7,7 +7,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),{chromium}=requ
  const out='output/songjiang-integration';fs.mkdirSync(out,{recursive:true});const reports=[];
  try{for(const prefix of ['','docs/']){
   const page=await browser.newPage({viewport:{width:1200,height:900}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
-  await page.goto('http://localhost:8765/'+prefix+'index.html');await page.waitForFunction(()=>WM.sprites.overrides.songjiang);
+  await page.goto('http://localhost:8765/'+prefix+'index.html');await page.waitForFunction(()=>WM.sprites.overrides.songjiang&&WM.sprites.battles.songjiang);
   const report=await page.evaluate(()=>{
    const sheet=WM.sprites.getWalk('songjiang');
    if(sheet.width!==576||sheet.height!==1024||sheet.artScale!==8||sheet.cw!==24||sheet.ch!==32)throw Error('Incorrect sprite density or world size');
@@ -24,7 +24,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),{chromium}=requ
    WM.setScene(WM.field,{map:'zhugui_in',x:7,y:6,dir:'down'});WM.field.pendingAuto=false;WM.field.nameBanner=null;
    if(WM.field.player.sheet()!==sheet)throw Error('Player did not use registered sprite');
    if(WM.field.map.baked.artScale!==2)throw Error('Map cache density changed');
-   const battle=WM.sprites.battleOf('songjiang');if(battle.artScale!==8||battle.cw!==24||battle.ch!==32)throw Error('Battle fallback scale');
+   const battle=WM.sprites.battleOf('songjiang');if(battle.artScale!==8||battle.cw!==battle.width/8||battle.ch!==battle.height/16||battle.battleFoot!==WM.ASSETS.battlePoses.songjiang/8)throw Error('Static battle pose scale or anchor');
    return {sheet:[sheet.width,sheet.height],density:sheet.artScale,logicalSize:[sheet.cw,sheet.ch],sourceSampling:'all 16 direction/phase combinations exact',mapDensity:WM.field.map.baked.artScale};
   });
   const directions=[];

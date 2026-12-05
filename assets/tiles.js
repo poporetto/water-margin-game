@@ -452,7 +452,12 @@ Object.keys(WM.TILE_ART.tiles).forEach(function (k) { var t = WM.TILE_ART.tiles[
     ['槽', 'horse-trough', 64, 34, 2, 1], ['馬', 'tethered-horse', 64, 64, 2, 1],
     ['網', 'fishing-net-rack', 64, 54, 2, 1], ['簍', 'fish-baskets', 64, 35, 2, 1],
     ['架', 'scaffolding', 64, 72, 2, 2], ['書', 'scholar-desk', 32, 39, 1, 1],
-    ['屏', 'folding-screen', 32, 65, 1, 2], ['茶', 'tea-stove', 32, 44, 1, 1]
+    ['屏', 'folding-screen', 32, 65, 1, 2], ['茶', 'tea-stove', 32, 44, 1, 1],
+    // household, office, jail and temple furniture (art/generated-interiors-v1)
+    ['箱', 'clothes-chest', 64, 40, 2, 1], ['櫃', 'wardrobe', 32, 68, 1, 1],
+    ['盆', 'washbasin', 32, 44, 1, 1], ['糧', 'grain-sacks', 64, 38, 2, 1],
+    ['椅', 'plain-chair', 32, 44, 1, 1], ['牌', 'official-placard', 32, 76, 1, 1],
+    ['枷', 'stocks', 64, 48, 2, 1], ['鐘', 'temple-bell', 64, 80, 2, 1]
   ];
   props.forEach(function (prop) {
     var ch = prop[0], name = prop[1];
@@ -463,4 +468,6 @@ Object.keys(WM.TILE_ART.tiles).forEach(function (k) { var t = WM.TILE_ART.tiles[
     def[ch] = { draw: def['⚔'].draw, solid: true };
   });
   art.sheets.theatreCurtain = 'assets/tiles/32/objects/theatre-curtain.png';
+  // room walls of plank, stone, temple plaster and yamen timber: rows 0-3, five 16x32 pieces each (js/core/tiles.js interiorWall)
+  art.sheets.interiorWalls = 'assets/tiles/32/interior-walls.png';
 })();

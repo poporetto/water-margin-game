@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dai Zong walking comparison</title>
+<style>
+  body { max-width: 720px; margin: 24px auto; padding: 0 16px; background: #212b25; color: #f2e4c9; font: 16px system-ui; }
+  a { color: #e9bf77; }
+  button, select { color: inherit; background: #37443a; border: 1px solid #a2957c; border-radius: 5px; padding: 6px 12px; }
+  .pair { display: flex; flex-wrap: wrap; gap: 16px; }
+  figure { margin: 0; }
+  canvas { max-width: 100%; background: #344838; image-rendering: pixelated; }
+  figcaption { margin: 8px 0; }
+</style>
+<h1>Dai Zong walking comparison</h1>
+<p><a href="../luda-classic-motion-v1/in-game.html?character=daizong">View in the game</a></p>
+<label>Direction <select id="direction">
+  <option value="0">Front</option><option value="1" selected>Left</option>
+  <option value="2">Right</option><option value="3">Back</option>
+</select></label>
+<button id="toggle" type="button">Pause</button>
+<button id="step" type="button">Next frame</button>
+<div class="pair">
+  <figure><figcaption>Previous walk</figcaption><canvas width="192" height="256" aria-label="Previous walk"></canvas></figure>
+  <figure><figcaption>Updated walk</figcaption><canvas width="192" height="256" aria-label="Updated walk"></canvas></figure>
+</div>
+<script>
+  const direction = document.querySelector('#direction');
+  const toggle = document.querySelector('#toggle');
+  const contexts = [...document.querySelectorAll('canvas')].map(canvas => canvas.getContext('2d'));
+  const files = ['../daizong-classic-motion-v3/daizong-walking.png', 'daizong-walking.png'];
+  const sequence = [3, 1, 3, 2];
+  const sheets = files.map(file => Object.assign(new Image(), {src: file}));
+  let phase = 0;
+  let playing = true;
+  function draw() {
+    contexts.forEach((ctx, i) => {
+      ctx.clearRect(0, 0, 192, 256);
+      if (sheets[i].naturalWidth) {
+        ctx.drawImage(sheets[i], sequence[phase] * 192, Number(direction.value) * 256, 192, 256, 0, 0, 192, 256);
+      }
+    });
+  }
+  function setPlaying(value) {
+    playing = value;
+    toggle.textContent = playing ? 'Pause' : 'Play';
+  }
+  function nextFrame() {
+    phase = (phase + 1) % 4;
+    draw();
+  }
+  sheets.forEach(sheet => sheet.addEventListener('load', draw));
+  direction.onchange = draw;
+  toggle.onclick = () => setPlaying(!playing);
+  document.querySelector('#step').onclick = () => { setPlaying(false); nextFrame(); };
+  setInterval(() => { if (playing) nextFrame(); }, 155);
+  draw();
+</script>
+</html>

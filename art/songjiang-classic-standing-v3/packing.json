@@ -1,0 +1,66 @@
+{
+  "sourceSize": [
+    1881,
+    836
+  ],
+  "frameSize": [
+    192,
+    256
+  ],
+  "logicalSize": [
+    24,
+    32
+  ],
+  "artScale": 8,
+  "footBaseline": 255,
+  "sharedScale": 0.314410480349345,
+  "frames": [
+    {
+      "direction": "front",
+      "nativeBounds": [
+        174,
+        133,
+        456,
+        820
+      ],
+      "packedBounds": [
+        52,
+        40,
+        140,
+        256
+      ]
+    },
+    {
+      "direction": "left",
+      "nativeBounds": [
+        847,
+        145,
+        1034,
+        820
+      ],
+      "packedBounds": [
+        67,
+        44,
+        125,
+        256
+      ]
+    },
+    {
+      "direction": "back",
+      "nativeBounds": [
+        1430,
+        147,
+        1709,
+        820
+      ],
+      "packedBounds": [
+        52,
+        44,
+        140,
+        256
+      ]
+    }
+  ],
+  "colourValidation": "Every visible packed RGBA tuple exists in its native view.",
+  "alphaValidation": "Background alpha outside the three silhouettes is below 16, with no opaque background."
+}

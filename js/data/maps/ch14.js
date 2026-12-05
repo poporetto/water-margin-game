@@ -28,9 +28,9 @@
   var pitOpen = function () { return !!(WM.state && WM.state.flags && WM.state.flags.ch14_pitopen); };
   WM.defMap('qingzhou', { name: 'Qingzhou', theme: 'autumn', music: 'tense', cacheKey: function () { return pitOpen() ? 'pit' : 'shut'; }, rows: function () { return pitOpen() ? qOpen : qRows; }, spawn: [1, 19], battleBg: 'field',
     exits: [WM.toWorld('qingzhou', 0, 19, 1, 2)] });
-  var qi = L.grid(30, 10, 'x'); var qR = { yamen: qi.room(1, 1, 14, 9, { floor: 'N' }), jail: qi.room(16, 1, 12, 9, { floor: 'N' }) };
-  qi.stamp(2, 3, ['h.EEEEEE..h.', '...q00q.....', '..taaaa..t..', '...KKKK', '...KKKK']);   // the prefect's hall
-  qi.stamp(17, 3, ['--.F--.F..', '--.F--.F..', 'F+FFF+FF..']);   // two cells, each with room to stand beside the pallet
+  var qi = L.grid(30, 10, 'x'); var qR = { yamen: qi.room(1, 1, 14, 9, { floor: 'N', wall: 'official' }), jail: qi.room(16, 1, 12, 9, { floor: 'N', wall: 'stone' }) };
+  qi.stamp(2, 3, ['h.EEEEEE..h.', '..牌q00q牌....', '..書aaaa..書..', '...KKKK', '...KKKK', '⚔.........⚔.']);   // the prefect's hall
+  qi.stamp(17, 3, ['--.F--.F..', '--.F--.F..', 'F+FFF+FF..', '..........', '..⚔.......', '......枷..j']);   // two cells, each with room to stand beside the pallet
   WM.defMap('qingzhou_in', { name: '', interior: true, theme: 'autumn', music: 'tense', rows: qi.rows(), spawn: [8, 8] });
   L.link({ map: 'qingzhou', x: yamen.x, y: yamen.y }, { map: 'qingzhou_in', x: qR.yamen.x, y: qR.yamen.y });
   L.link({ map: 'qingzhou', x: jail.x, y: jail.y }, { map: 'qingzhou_in', x: qR.jail.x, y: qR.jail.y });

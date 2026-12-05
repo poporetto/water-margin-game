@@ -1,0 +1,238 @@
+{
+  "character": "caifu",
+  "source": "art/classic-final-field-sprites-v1/candidates/caifu",
+  "baseline": "art/classic-final-field-sprites-v1/candidates/caifu/caifu-walking.png",
+  "targetFrontHeight": 227,
+  "oldFrontHeight": 244,
+  "uniformScaleMultiplier": 0.930327868852459,
+  "frames": [
+    {
+      "direction": "front",
+      "column": 0,
+      "source": "art/classic-final-field-sprites-v1/candidates/caifu/front-raw.png",
+      "sourceSHA256": "72136701034137d111885e7632485db8b042f075c42e5af5ff63ec8171f5c733",
+      "sourceBounds": {
+        "pixels": 123580,
+        "left": 217,
+        "top": 30,
+        "width": 290,
+        "height": 675
+      },
+      "oldScale": 0.36148148148148146,
+      "newScale": 0.33629629629629626,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 244,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "source": "art/classic-final-field-sprites-v1/candidates/caifu/front-raw.png",
+      "sourceSHA256": "72136701034137d111885e7632485db8b042f075c42e5af5ff63ec8171f5c733",
+      "sourceBounds": {
+        "pixels": 119034,
+        "left": 943,
+        "top": 30,
+        "width": 293,
+        "height": 678
+      },
+      "oldScale": 0.36148148148148146,
+      "newScale": 0.33629629629629626,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 244,
+      "newHeight": 227,
+      "bottom": 254
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "source": "art/classic-final-field-sprites-v1/candidates/caifu/front-raw.png",
+      "sourceSHA256": "72136701034137d111885e7632485db8b042f075c42e5af5ff63ec8171f5c733",
+      "sourceBounds": {
+        "pixels": 118461,
+        "left": 1667,
+        "top": 30,
+        "width": 287,
+        "height": 678
+      },
+      "oldScale": 0.36148148148148146,
+      "newScale": 0.33629629629629626,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 244,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "source": "art/classic-final-field-sprites-v1/candidates/caifu/left-raw.png",
+      "sourceSHA256": "89793fbafeb7d637b955a59a0d0ec624f1199a14cd36a0100e3076050f5b8135",
+      "sourceBounds": {
+        "pixels": 95702,
+        "left": 286,
+        "top": 34,
+        "width": 213,
+        "height": 655
+      },
+      "oldScale": 0.37251908396946565,
+      "newScale": 0.3465648854961832,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 244,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "source": "art/classic-final-field-sprites-v1/candidates/caifu/left-raw.png",
+      "sourceSHA256": "89793fbafeb7d637b955a59a0d0ec624f1199a14cd36a0100e3076050f5b8135",
+      "sourceBounds": {
+        "pixels": 112474,
+        "left": 886,
+        "top": 34,
+        "width": 352,
+        "height": 648
+      },
+      "oldScale": 0.37251908396946565,
+      "newScale": 0.3465648854961832,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 240,
+      "newHeight": 224,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "source": "art/classic-final-field-sprites-v1/candidates/caifu/left-raw.png",
+      "sourceSHA256": "89793fbafeb7d637b955a59a0d0ec624f1199a14cd36a0100e3076050f5b8135",
+      "sourceBounds": {
+        "pixels": 113556,
+        "left": 1616,
+        "top": 34,
+        "width": 341,
+        "height": 655
+      },
+      "oldScale": 0.37251908396946565,
+      "newScale": 0.3465648854961832,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 243,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "source": "art/classic-final-field-sprites-v1/candidates/caifu/right-raw.png",
+      "sourceSHA256": "6df58f5f40f9f33a6b710737751e765ec3bf78446730291b0182f0a8970f990e",
+      "sourceBounds": {
+        "pixels": 95069,
+        "left": 296,
+        "top": 24,
+        "width": 212,
+        "height": 665
+      },
+      "oldScale": 0.3669172932330827,
+      "newScale": 0.3413533834586466,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 243,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "source": "art/classic-final-field-sprites-v1/candidates/caifu/right-raw.png",
+      "sourceSHA256": "6df58f5f40f9f33a6b710737751e765ec3bf78446730291b0182f0a8970f990e",
+      "sourceBounds": {
+        "pixels": 110410,
+        "left": 920,
+        "top": 26,
+        "width": 323,
+        "height": 663
+      },
+      "oldScale": 0.3669172932330827,
+      "newScale": 0.3413533834586466,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 242,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "source": "art/classic-final-field-sprites-v1/candidates/caifu/right-raw.png",
+      "sourceSHA256": "6df58f5f40f9f33a6b710737751e765ec3bf78446730291b0182f0a8970f990e",
+      "sourceBounds": {
+        "pixels": 115753,
+        "left": 1590,
+        "top": 26,
+        "width": 356,
+        "height": 662
+      },
+      "oldScale": 0.3669172932330827,
+      "newScale": 0.3413533834586466,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 242,
+      "newHeight": 225,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "source": "art/classic-final-field-sprites-v1/candidates/caifu/back-raw.png",
+      "sourceSHA256": "aed0fc2e9ac758c30c83b8477662cadc6567e4dceb579360488043c864bc7106",
+      "sourceBounds": {
+        "pixels": 37067,
+        "left": 81,
+        "top": 30,
+        "width": 163,
+        "height": 363
+      },
+      "oldScale": 0.6721763085399449,
+      "newScale": 0.6253443526170799,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 244,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "source": "art/classic-final-field-sprites-v1/candidates/caifu/back-raw.png",
+      "sourceSHA256": "aed0fc2e9ac758c30c83b8477662cadc6567e4dceb579360488043c864bc7106",
+      "sourceBounds": {
+        "pixels": 35353,
+        "left": 380,
+        "top": 30,
+        "width": 168,
+        "height": 360
+      },
+      "oldScale": 0.6721763085399449,
+      "newScale": 0.6253443526170799,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 240,
+      "newHeight": 224,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "source": "art/classic-final-field-sprites-v1/candidates/caifu/back-raw.png",
+      "sourceSHA256": "aed0fc2e9ac758c30c83b8477662cadc6567e4dceb579360488043c864bc7106",
+      "sourceBounds": {
+        "pixels": 35614,
+        "left": 686,
+        "top": 30,
+        "width": 167,
+        "height": 363
+      },
+      "oldScale": 0.6721763085399449,
+      "newScale": 0.6253443526170799,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 242,
+      "newHeight": 225,
+      "bottom": 253
+    }
+  ]
+}

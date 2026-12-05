@@ -47,8 +47,8 @@ for (const [id,d] of Object.entries(W.data.maps)) {
  }
 }
 assert(courtyardCensers>0);
-assert.equal(censers-courtyardCensers,4);
-assert.deepEqual([triads,soloBuddhas,fahuaGroups,daoistGroups,pillars],[6,1,1,2,10]);
+assert.equal(censers-courtyardCensers,8);   // (interior censers after the interior refurnish)
+assert.deepEqual([triads,soloBuddhas,fahuaGroups,daoistGroups,pillars],[6,1,1,3,38]);
 assert(indoorLights>0);
 assert.equal(W.TILE_ART.tiles['1@spring'].sheet,'buddhistStatues');assert.equal(W.TILE_ART.tiles['5@spring'].sheet,'taoistStatues');assert.equal(W.TILE_ART.tiles['6@spring'].sheet,'objects');assert.equal(W.TILE_ART.tiles['7@spring'].sheet,'objects');assert(W.TILE_ART.tiles['6@spring'].object.pedestal);assert.equal(W.TILE_ART.tiles['2@spring'].object.at[0],4);assert.equal(W.TILE_ART.tiles['8@spring'].object.at[0],24);
 console.log('PASS: joined counters, censer boundaries, original altar identities and native temple statues, pillars and indoor lanterns.');

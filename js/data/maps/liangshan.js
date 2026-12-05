@@ -27,8 +27,8 @@
   WM.defMap('zhugui', { name: 'Zhu Gui\'s Tavern, Liangshan Marsh', theme: 'marsh', music: 'field', rows: z.rows(), spawn: [9, 20], battleBg: 'marsh',
     exits: [WM.toWorld('zhugui', 8, 21, 3, 1)] });
   var zi = L.grid(14, 9, 'x');
-  var zR = zi.room(1, 1, 12, 7);
-  zi.stamp(2, 3, ['h..L..L.h.', '..........', 't...t...t.', '..cc......']);   // tables in an even row clear of the shelves
+  var zR = zi.room(1, 1, 12, 7, { wall: 'plank' });
+  zi.stamp(2, 3, ['h..L..L.h.', '.¤........', 't...t...t.', '..cc.....j']);   // tables in an even row clear of the shelves
   WM.defEvents('zhugui_in', [{ id: 'zgwaiter', x: 9, y: 4, npc: 'waiter', dir: 'down', text: ['Wine and meat, sir? ...Or is it the other kind of business, across the water? Then you\'ll want the master.'] }]);
   WM.defMap('zhugui_in', { name: 'Zhu Gui\'s Tavern', interior: true, theme: 'marsh', music: 'field', rows: zi.rows(), spawn: [7, 6] });
   L.link({ map: 'zhugui', x: tav.x, y: tav.y }, { map: 'zhugui_in', x: zR.x, y: zR.y });
@@ -239,32 +239,32 @@
   // interiors
   var I = L.grid(86, 46, 'x');
   var ROOMS = {};
-  ROOMS.hall = I.room(1, 1, 30, 16, { floor: 'N' });
-  I.stamp(2, 3, ['h....L.AA.00..00.AA.L.....h.', '...........KKKK.............', '...........KKKK.............', '............................', '..t......................t..', '............................', '............................', '..t......................t..', '............................', '............................', 'j..........................j']);   // two great chairs side by side at the head of the hall, an incense altar either side; the side tables set well apart
-  ROOMS.store = I.room(32, 1, 9, 7); I.stamp(33, 3, ['hhhhh..', '.......', 'ccc....']);
-  ROOMS.smithy = I.room(42, 1, 9, 7); I.stamp(43, 3, ['j...鍛鍛.', '....鍛鍛.', '.cccc..']);
-  ROOMS.tailor = I.room(52, 1, 9, 7); I.stamp(53, 3, ['hhhhhh.', '.......', '.cccc..']);
+  ROOMS.hall = I.room(1, 1, 30, 16, { floor: 'N', wall: 'official' });
+  I.stamp(2, 3, ['h....L.AA.00..00.AA.L.....h.', '鼓..........KKKK............鼓', '...........KKKK.............', '............................', '..t......................t..', '............................', '............................', '..t......................t..', '............................', '............................', 'j..........................j']);   // two great chairs side by side at the head of the hall, an incense altar either side; the side tables set well apart
+  ROOMS.store = I.room(32, 1, 9, 7, { wall: 'plank' }); I.stamp(33, 3, ['hhhhh..', '.......', 'ccc....', '糧....j.']);
+  ROOMS.smithy = I.room(42, 1, 9, 7, { wall: 'plank' }); I.stamp(43, 3, ['j...鍛鍛.', '....鍛鍛.', '.cccc..', '......j']);
+  ROOMS.tailor = I.room(52, 1, 9, 7, { wall: 'plank' }); I.stamp(53, 3, ['hhhhhh.', '.......', '.cccc..', '箱.....櫃']);
   // the hostel (its own room, apart from the others): four beds evenly along the back wall, corner to corner; the
   // innkeeper behind his long counter, and the recorder at his desk
-  ROOMS.barracks = I.room(72, 1, 13, 10); I.stamp(73, 3, ['kk.kk.kk.kk', 'kk.kk.kk.kk', '...........', '...........', '.cccc....t.']);
-  ROOMS.clinic = I.room(32, 10, 9, 7); I.stamp(33, 12, ['k.h.k..', '.......', '..t....']);
-  ROOMS.engrave = I.room(42, 10, 9, 7, { floor: 'N' }); I.stamp(43, 12, ['h.A.h..', '.......', '.ccc...']);
-  ROOMS.records = I.room(52, 10, 9, 7); I.stamp(53, 12, ['hhhhhh.', '.......', '..書....']);
-  ROOMS.banquet = I.room(1, 18, 20, 10, { floor: 'N' }); I.stamp(2, 20, ['h...L......L...h.', '..................', '.t..t..t..t..t..t.', '..................', '.t..t..t..t..t..t.', '..................']);
+  ROOMS.barracks = I.room(72, 1, 13, 10, { wall: 'plank' }); I.stamp(73, 3, ['kk.kk.kk.kk', 'kk.kk.kk.kk', '...........', '...........', '.cccc....t.', '...........', 'j.........j']);
+  ROOMS.clinic = I.room(32, 10, 9, 7, { wall: 'plank' }); I.stamp(33, 12, ['k.h.k..', '.......', '..t....', '.....櫃.']);
+  ROOMS.engrave = I.room(42, 10, 9, 7, { floor: 'N', wall: 'plank' }); I.stamp(43, 12, ['h.A.h..', '.......', '.ccc...', 'j.....j']);
+  ROOMS.records = I.room(52, 10, 9, 7, { wall: 'official' }); I.stamp(53, 12, ['hhhhhh.', '.......', '..書....', '櫃.....j']);
+  ROOMS.banquet = I.room(1, 18, 20, 10, { floor: 'N' }); I.stamp(2, 20, ['h...L......L...h.', '..................', '.t..t..t..t..t..t.', '..................', '.t..t..t..t..t..t.', 'j................j']);
   // Song Jiang's own chamber, behind the hall: a bed in the corner, his desk and his books (only scenes come here)
-  ROOMS.chamber = I.room(22, 18, 10, 8, { floor: 'N' }); I.stamp(23, 20, ['kk...L.h', 'kk......', '........', '....t...']);
+  ROOMS.chamber = I.room(22, 18, 10, 8, { floor: 'N' }); I.stamp(23, 20, ['kk...L.h', 'kk.....櫃', '.......書', '...¤t...']);
   // the East Hill's rooms
-  ROOMS.shrine = I.room(1, 30, 13, 9, { floor: 'N' }); I.stamp(2, 32, ['L...555...L', '....888....', '.....3.....', '....4.4....']);   // the Three Pure Ones, their altar, the censer, cushions to kneel on
+  ROOMS.shrine = I.room(1, 30, 13, 9, { floor: 'N', wall: 'temple' }); I.stamp(2, 32, ['L...555...L', '....888....', '.....3.....', '...........', '.i..4.4..i.', '鐘.........鼓']);   // the Three Pure Ones, their altar, the censer (two tiles square), cushions to kneel on
   ROOMS.pavilion = I.room(15, 30, 11, 8); I.stamp(16, 32, ['h..L...L.', '.........', '.琴4.4.4鼓.', '.........']);
-  ROOMS.kitchen = I.room(27, 30, 13, 9); I.stamp(28, 32, ['jj.hh.hh.jj', '...........', '灶灶.........', '.......t.t.', '.......t.t.']);
-  ROOMS.dice = I.room(41, 30, 11, 8); I.stamp(42, 32, ['h...L...h', '.........', '..骰骰..t..', '.........']);
-  ROOMS.artillery = I.room(68, 30, 10, 7, { floor: 'N' }); I.stamp(69, 32, ['jj.hh.jj', '........', '.t....t.']);   // Ling Zhen's powder store: kegs, shelves of fuses, the benches where the bombs are packed
-  ROOMS.shipyard = I.room(53, 30, 14, 9, { floor: 'N' }); I.stamp(54, 32, ['jj.hhhh.jj..', '............', '.材材.t..t..t.', '............']);
+  ROOMS.kitchen = I.room(27, 30, 13, 9, { wall: 'plank' }); I.stamp(28, 32, ['jj.hh.hh.jj', '...........', '灶灶.........', '.......t.t.', '糧......t.t.']);
+  ROOMS.dice = I.room(41, 30, 11, 8, { wall: 'plank' }); I.stamp(42, 32, ['h...L...h', '.........', '..骰骰..t..', '.........']);
+  ROOMS.artillery = I.room(68, 30, 10, 7, { floor: 'N', wall: 'stone' }); I.stamp(69, 32, ['jj.hh.jj', '........', '.t....t.']);   // Ling Zhen's powder store: kegs, shelves of fuses, the benches where the bombs are packed
+  ROOMS.shipyard = I.room(53, 30, 14, 9, { floor: 'N', wall: 'plank' }); I.stamp(54, 32, ['jj.hhhh.jj..', '............', '.材材.t..t..t.', '............']);
   // the feast of the Double Ninth: a table of wine and dishes set before the chiefs (flag stage:feast) until Li Kui
   // kicks it over
   var hallRows = WM.growBeds(I.rows()), feastRows = hallRows.map(function (r, y) { return y === 9 ? r.slice(0, 17) + 't' + r.slice(18) : r; });
   var feast = function () { return !!(WM.state && WM.state.flags && WM.state.flags['stage:feast']); };
-  WM.defMap('liangshan_in', { name: '', interior: true, theme: 'marsh', music: function (S2) { return S2.has('lsWangLun') ? 'tense' : 'castle'; }, rows: function () { return feast() ? feastRows : hallRows; }, cacheKey: function () { return feast() ? 'feast' : 'hall'; }, spawn: [16, 15] });
+  WM.defMap('liangshan_in', { name: '', interior: true, theme: 'marsh', music: function (S2) { return S2.has('lsWangLun') ? 'tense' : 'castle'; }, rows: function () { return feast() ? feastRows : hallRows; }, walls: I.walls, cacheKey: function () { return feast() ? 'feast' : 'hall'; }, spawn: [16, 15] });
   // exits from rooms back to the fortress (door positions are known only after the fortress is built)
   Object.defineProperty(WM.data.maps.liangshan_in, 'exits', { get: function () {
     var doors = WM.data.lsDoors; if (!doors) { build(); doors = WM.data.lsDoors; }

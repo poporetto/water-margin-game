@@ -42,7 +42,7 @@
     var d = WM.data;
     if (d.charOrder.length !== 108) errs.push('Expected 108 stars, have ' + d.charOrder.length);
     (WM.dupEnemies || []).forEach(function (id) { errs.push('Enemy id defined twice: ' + id); });
-    Object.keys(d.chars).forEach(function (id) { if (d.chars[id].combat !== false && (d.skills[id] || []).length !== 3) errs.push('Hero needs three skills: ' + id); });
+    Object.keys(d.chars).forEach(function (id) { if (d.chars[id].combat !== false && (d.skills[id] || []).length < 3) errs.push('Hero needs three skills: ' + id); });
     for (var mid in d.maps) {
       var m = d.maps[mid];
       (m.exits || []).forEach(function (e) { if (!d.maps[e.to]) errs.push('Map ' + mid + ' exit to missing map ' + e.to); });
@@ -121,7 +121,7 @@
       (c.r || []).forEach(function (id) { if (st.recruited.indexOf(id) < 0) st.recruited.push(id); });
       if (c.iv) for (var it in c.iv) { if (c.iv[it]) st.inv[it] = c.iv[it]; else delete st.inv[it]; }
     }
-    st.chapter = cp.ch; st.gold = Math.max(cp.g || 0, 3000);
+    st.chapter = cp.ch; st.gold = cp.gx ? (cp.g || 0) : Math.max(cp.g || 0, 3000);   // (gx: the purse exactly as the story leaves it, for a scene where the silver itself is at stake)
     Object.keys(chars).forEach(function (id) {
       if (!S.def(id)) return;
       var d = chars[id], lv = Math.max(d.lv || 1, cp.p.indexOf(id) >= 0 ? (cp.fl || 0) : 0);

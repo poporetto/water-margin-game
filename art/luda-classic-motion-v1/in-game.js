@@ -18,9 +18,9 @@
    {id:'gongsunsheng',name:'Gongsun Sheng · Walking review',detail:'gongsunsheng-classic-motion-v1',file:'art/gongsunsheng-classic-motion-v1/gongsunsheng-walking.png'},
    {id:'huarong',name:'Hua Rong · Walking review',detail:'huarong-classic-motion-v1',file:'art/huarong-classic-motion-v1/huarong-walking.png'},
    {id:'shijin',name:'Shi Jin · Walking review',detail:'shijin-classic-motion-v1',file:'art/shijin-classic-motion-v1/shijin-walking.png'},
-   {id:'daizong',name:'Dai Zong',detail:'daizong-classic-motion-v2'},
+   {id:'daizong',name:'Dai Zong',detail:'daizong-classic-motion-v4',passing:true},
    {id:'yanqing',name:'Yan Qing · Walking review',detail:'yanqing-classic-motion-v2',file:'art/yanqing-classic-motion-v2/yanqing-walking.png'},
-   {id:'wangjin',name:'Wang Jin',detail:'wangjin-classic-motion-v2'},
+   {id:'wangjin',name:'Wang Jin',detail:'wangjin-classic-motion-v3',passing:true},
    {id:'hongxin',name:'Hong Xin · Walking review',detail:'hongxin-classic-motion-v1',file:'art/hongxin-classic-motion-v1/hongxin-walking.png'},
    {id:'liutang',name:'Liu Tang · Walking review',detail:'liutang-classic-motion-v2',file:'art/liutang-classic-motion-v2/liutang-walking.png'},
    {id:'ruanxiaoer',name:'Ruan Xiao’er',detail:'ruanxiaoer-classic-motion-v2'},
@@ -604,6 +604,7 @@
     const card=document.createElement('button');
     card.type='button';card.className='preview-roster-card';
     card.dataset.characterId=entry.id;card.toggleAttribute('data-standing',!!entry.standing);
+    card.toggleAttribute('data-passing',!!entry.passing);
     card.setAttribute('aria-label',name);
     card.onclick=()=>selectCharacter(entry.id,true);
     const frame=document.createElement('span');
@@ -640,7 +641,7 @@
     if(sheets.has(entry.id))return [entry.id,sheets.get(entry.id)];
     const img=new Image();img.src=spritePath(entry);await img.decode();
     const cv=WM.util.makeCanvas(img.width,img.height);cv.getContext('2d').drawImage(img,0,0);
-    Object.assign(cv,{artScale:8,isOverride:true,cw:24,ch:32,spriteId:entry.id});return [entry.id,cv];
+    Object.assign(cv,{artScale:8,isOverride:true,cw:24,ch:32,spriteId:entry.id,hasPassingFrame:img.width===768&&img.height===1024});return [entry.id,cv];
    })));
   }
   WM.boot();WM.S.newGame();WM.S.initChar('luda',20);WM.state.party=['luda'];WM.state.leader='luda';WM.state.opts.music=0;WM.state.opts.sfx=0;
@@ -658,8 +659,8 @@
      const nextFacing=dx?(dx>0?'right':'left'):(dy>0?'down':'up');if(!(lacksRight()&&nextFacing==='right'))facing=nextFacing;
     }
    }
-   walkers.forEach(({actor,x,y,standing})=>{actor.x=x+offset.x;actor.y=y+offset.y;actor.dir=facing;actor.anim=standing?0:phase;});
-   if(reference){reference.dir=facing;reference.anim=0;}
+   walkers.forEach(({actor,x,y,standing})=>{actor.x=x+offset.x;actor.y=y+offset.y;actor.dir=facing;actor.anim=standing?0:phase;actor.moving=!standing;});
+   if(reference){reference.dir=facing;reference.anim=0;reference.moving=false;}
    const column=walkColumns[phase];
    if(selection==='all'){
     const row=directionRows[facing];
@@ -667,7 +668,8 @@
     if(roster.dataset.row!==String(row))roster.dataset.row=row;
    }
    const name=selection==='all'?'All '+characterIds.length+' characters':groups[selection]?characterIds.length+' characters':selectedEntries()[0].name;
-   const message=name+' · '+facing+(isStanding()?' · standing views':(' · '+(paused?'paused':'walking')+' · frame '+(column+1)));
+   const shownColumn=column===0&&sheets.get(selection)?.hasPassingFrame?3:column;
+   const message=name+' · '+facing+(isStanding()?' · standing views':(' · '+(paused?'paused':'walking')+' · frame '+(shownColumn+1)));
    if(status.textContent!==message)status.textContent=message;
    window.spritePreviewState={selection,characters:characterIds,facing,paused,phase,column};
   }

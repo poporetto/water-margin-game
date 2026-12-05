@@ -49,7 +49,7 @@
       await s.narrate('It was a bright moonlit night. As Song Jiang walked home, a voice called out to him from behind: "Clerk Song! I\'ve been looking for you everywhere!"');
       s.spawn('yanpo', 'yanpo', 22, 22, 'up');
       await s.move('yanpo', 'U3');
-      await s.narrate('Months before, Song Jiang had given Old Mother Yan the money to bury her husband, and in gratitude she had made her daughter, Yan Poxi, his concubine. He had set them up in a house in the town. But he cared little for women, and seldom went there — and the young woman had taken up with his clerk, Zhang Wenyuan.');
+      await s.narrate('Months before, Song Jiang had given Old Mother Yan the money to bury her husband, and in gratitude she had made her daughter, Yan Poxi, his concubine. He had set them up in a house in the town. But he cared little for women, and seldom went there — and the young woman had taken up with his fellow clerk, Zhang Wenyuan.');
       await s.say('yanpo', 'You haven\'t come to see my daughter in ten days! She\'s pining away! Come, come — tonight you\'re coming home with me, and I won\'t hear a word against it.');
       await s.say('songjiang', '...Very well. Just for a little while.');
       s.despawn('yanpo');

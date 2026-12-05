@@ -1,0 +1,238 @@
+{
+  "character": "jiaoting",
+  "source": "art/classic-final-field-sprites-v1/candidates/jiaoting",
+  "baseline": "art/classic-final-field-sprites-v1/candidates/jiaoting/jiaoting-walking.png",
+  "targetFrontHeight": 227,
+  "oldFrontHeight": 243,
+  "uniformScaleMultiplier": 0.934156378600823,
+  "frames": [
+    {
+      "direction": "front",
+      "column": 0,
+      "source": "art/classic-final-field-sprites-v1/candidates/jiaoting/front-raw.png",
+      "sourceSHA256": "95d22e24e78d43a15448bb70b4d17dad08c63121b147bcb1c1be710f67f72e02",
+      "sourceBounds": {
+        "pixels": 119405,
+        "left": 216,
+        "top": 33,
+        "width": 293,
+        "height": 657
+      },
+      "oldScale": 0.3713850837138508,
+      "newScale": 0.3469317448684944,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 243,
+      "newHeight": 227,
+      "bottom": 254
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "source": "art/classic-final-field-sprites-v1/candidates/jiaoting/front-raw.png",
+      "sourceSHA256": "95d22e24e78d43a15448bb70b4d17dad08c63121b147bcb1c1be710f67f72e02",
+      "sourceBounds": {
+        "pixels": 113675,
+        "left": 939,
+        "top": 32,
+        "width": 293,
+        "height": 658
+      },
+      "oldScale": 0.3713850837138508,
+      "newScale": 0.3469317448684944,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 244,
+      "newHeight": 228,
+      "bottom": 254
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "source": "art/classic-final-field-sprites-v1/candidates/jiaoting/front-raw.png",
+      "sourceSHA256": "95d22e24e78d43a15448bb70b4d17dad08c63121b147bcb1c1be710f67f72e02",
+      "sourceBounds": {
+        "pixels": 114278,
+        "left": 1663,
+        "top": 32,
+        "width": 295,
+        "height": 662
+      },
+      "oldScale": 0.3713850837138508,
+      "newScale": 0.3469317448684944,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 245,
+      "newHeight": 229,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "source": "art/classic-final-field-sprites-v1/candidates/jiaoting/left-raw.png",
+      "sourceSHA256": "4232d81016bf4ea240b4ac3f64bafbe45d2b5fc91979d1222de15df8bd5684ad",
+      "sourceBounds": {
+        "pixels": 27662,
+        "left": 112,
+        "top": 18,
+        "width": 114,
+        "height": 370
+      },
+      "oldScale": 0.6594594594594595,
+      "newScale": 0.6160382604827049,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 244,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "source": "art/classic-final-field-sprites-v1/candidates/jiaoting/left-raw.png",
+      "sourceSHA256": "4232d81016bf4ea240b4ac3f64bafbe45d2b5fc91979d1222de15df8bd5684ad",
+      "sourceBounds": {
+        "pixels": 35152,
+        "left": 365,
+        "top": 18,
+        "width": 184,
+        "height": 370
+      },
+      "oldScale": 0.6594594594594595,
+      "newScale": 0.6160382604827049,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 242,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "source": "art/classic-final-field-sprites-v1/candidates/jiaoting/left-raw.png",
+      "sourceSHA256": "4232d81016bf4ea240b4ac3f64bafbe45d2b5fc91979d1222de15df8bd5684ad",
+      "sourceBounds": {
+        "pixels": 32685,
+        "left": 668,
+        "top": 17,
+        "width": 183,
+        "height": 371
+      },
+      "oldScale": 0.6594594594594595,
+      "newScale": 0.6160382604827049,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 243,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "source": "art/classic-final-field-sprites-v1/candidates/jiaoting/right-raw.png",
+      "sourceSHA256": "4651580f6062c16b9f5ecd940693aa9ac77aa0890c255a2175a342258ce42ef7",
+      "sourceBounds": {
+        "pixels": 27707,
+        "left": 107,
+        "top": 22,
+        "width": 115,
+        "height": 369
+      },
+      "oldScale": 0.6612466124661247,
+      "newScale": 0.6177077408634168,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 242,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "source": "art/classic-final-field-sprites-v1/candidates/jiaoting/right-raw.png",
+      "sourceSHA256": "4651580f6062c16b9f5ecd940693aa9ac77aa0890c255a2175a342258ce42ef7",
+      "sourceBounds": {
+        "pixels": 34483,
+        "left": 376,
+        "top": 22,
+        "width": 183,
+        "height": 371
+      },
+      "oldScale": 0.6612466124661247,
+      "newScale": 0.6177077408634168,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 243,
+      "newHeight": 228,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "source": "art/classic-final-field-sprites-v1/candidates/jiaoting/right-raw.png",
+      "sourceSHA256": "4651580f6062c16b9f5ecd940693aa9ac77aa0890c255a2175a342258ce42ef7",
+      "sourceBounds": {
+        "pixels": 32923,
+        "left": 686,
+        "top": 23,
+        "width": 181,
+        "height": 368
+      },
+      "oldScale": 0.6612466124661247,
+      "newScale": 0.6177077408634168,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 242,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "source": "art/classic-final-field-sprites-v1/candidates/jiaoting/back-raw.png",
+      "sourceSHA256": "670025a62fc3898f942045777c2328e0bc3cec235b0cd8312680f3f045cc11f6",
+      "sourceBounds": {
+        "pixels": 40213,
+        "left": 80,
+        "top": 23,
+        "width": 176,
+        "height": 381
+      },
+      "oldScale": 0.6404199475065617,
+      "newScale": 0.5982523789464589,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 243,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "source": "art/classic-final-field-sprites-v1/candidates/jiaoting/back-raw.png",
+      "sourceSHA256": "670025a62fc3898f942045777c2328e0bc3cec235b0cd8312680f3f045cc11f6",
+      "sourceBounds": {
+        "pixels": 38821,
+        "left": 377,
+        "top": 23,
+        "width": 182,
+        "height": 381
+      },
+      "oldScale": 0.6404199475065617,
+      "newScale": 0.5982523789464589,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 243,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "source": "art/classic-final-field-sprites-v1/candidates/jiaoting/back-raw.png",
+      "sourceSHA256": "670025a62fc3898f942045777c2328e0bc3cec235b0cd8312680f3f045cc11f6",
+      "sourceBounds": {
+        "pixels": 38120,
+        "left": 681,
+        "top": 23,
+        "width": 181,
+        "height": 381
+      },
+      "oldScale": 0.6404199475065617,
+      "newScale": 0.5982523789464589,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 242,
+      "newHeight": 226,
+      "bottom": 253
+    }
+  ]
+}

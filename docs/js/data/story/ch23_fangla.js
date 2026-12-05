@@ -250,7 +250,7 @@
       await s.emote('sj', '...', 1.4);
       await fall(s, ['luzhishen'], 'When Song Jiang came with the others to see him, Lu Zhishen was sitting cross-legged on the cushion, and did not move. He had passed away.');
       s.night(false);
-      await s.narrate('Wu Song, who had lost an arm, would not go to the capital. "I am a cripple now. Let me stay here as a monk, and watch over Brother Lin Chong." He lived at the Liuhe Temple until he was eighty.');
+      await s.narrate('Lin Chong had been struck down by a palsy at the temple, and could not travel. Wu Song, who had lost an arm, would not go to the capital. "I am a cripple now. Let me stay here as a monk, and watch over Brother Lin Chong." He lived at the Liuhe Temple until he was eighty.');
       s.flag('away:wusong');
       await fall(s, ['linchong'], 'Lin Chong, the Panther Head, had been struck down by a paralysing wind, and could not rise from his bed. Wu Song nursed him at the temple; half a year later he died.');
       await fall(s, ['yangzhi', 'zhangheng', 'muhong', 'kongming', 'zhugui', 'baisheng', 'zhufu'], 'Word came from Dantu: Yang Zhi had died of his sickness and been buried there. In Hangzhou the plague had taken Zhang Heng, Mu Hong, Kong Ming, Zhu Gui and Bai Sheng — and Zhu Fu, who had stayed to nurse them. Only Yang Lin and Mu Chun recovered.');

@@ -1,0 +1,238 @@
+{
+  "character": "tanglong",
+  "source": "art/classic-final-field-sprites-v1/candidates/tanglong",
+  "baseline": "art/classic-final-field-sprites-v1/candidates/tanglong/tanglong-walking.png",
+  "targetFrontHeight": 227,
+  "oldFrontHeight": 244,
+  "uniformScaleMultiplier": 0.930327868852459,
+  "frames": [
+    {
+      "direction": "front",
+      "column": 0,
+      "source": "art/classic-final-field-sprites-v1/candidates/tanglong/front-raw.png",
+      "sourceSHA256": "33f1a9f4f3ed11baa7628b45467a7d15c071f0696e4eb78aa41a737e901b3e9a",
+      "sourceBounds": {
+        "pixels": 113534,
+        "left": 216,
+        "top": 26,
+        "width": 290,
+        "height": 645
+      },
+      "oldScale": 0.37829457364341085,
+      "newScale": 0.351937984496124,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 244,
+      "newHeight": 226,
+      "bottom": 254
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "source": "art/classic-final-field-sprites-v1/candidates/tanglong/front-raw.png",
+      "sourceSHA256": "33f1a9f4f3ed11baa7628b45467a7d15c071f0696e4eb78aa41a737e901b3e9a",
+      "sourceBounds": {
+        "pixels": 108756,
+        "left": 933,
+        "top": 26,
+        "width": 296,
+        "height": 647
+      },
+      "oldScale": 0.37829457364341085,
+      "newScale": 0.351937984496124,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 245,
+      "newHeight": 227,
+      "bottom": 254
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "source": "art/classic-final-field-sprites-v1/candidates/tanglong/front-raw.png",
+      "sourceSHA256": "33f1a9f4f3ed11baa7628b45467a7d15c071f0696e4eb78aa41a737e901b3e9a",
+      "sourceBounds": {
+        "pixels": 108155,
+        "left": 1664,
+        "top": 26,
+        "width": 291,
+        "height": 650
+      },
+      "oldScale": 0.37829457364341085,
+      "newScale": 0.351937984496124,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 246,
+      "newHeight": 228,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "source": "art/classic-final-field-sprites-v1/candidates/tanglong/left-raw.png",
+      "sourceSHA256": "69863d051b508b3253f81ab8bd5480e495404cb5de70af37872db06e2f05994e",
+      "sourceBounds": {
+        "pixels": 25932,
+        "left": 111,
+        "top": 24,
+        "width": 113,
+        "height": 369
+      },
+      "oldScale": 0.6612466124661247,
+      "newScale": 0.6151761517615176,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 244,
+      "newHeight": 225,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "source": "art/classic-final-field-sprites-v1/candidates/tanglong/left-raw.png",
+      "sourceSHA256": "69863d051b508b3253f81ab8bd5480e495404cb5de70af37872db06e2f05994e",
+      "sourceBounds": {
+        "pixels": 31795,
+        "left": 369,
+        "top": 24,
+        "width": 180,
+        "height": 367
+      },
+      "oldScale": 0.6612466124661247,
+      "newScale": 0.6151761517615176,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 241,
+      "newHeight": 224,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "source": "art/classic-final-field-sprites-v1/candidates/tanglong/left-raw.png",
+      "sourceSHA256": "69863d051b508b3253f81ab8bd5480e495404cb5de70af37872db06e2f05994e",
+      "sourceBounds": {
+        "pixels": 30567,
+        "left": 677,
+        "top": 24,
+        "width": 175,
+        "height": 367
+      },
+      "oldScale": 0.6612466124661247,
+      "newScale": 0.6151761517615176,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 241,
+      "newHeight": 224,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "source": "art/classic-final-field-sprites-v1/candidates/tanglong/right-raw.png",
+      "sourceSHA256": "a08d4c6a403febf1ae2b7f0085ce393d6213c87c6e234732b39f4679788cbaa9",
+      "sourceBounds": {
+        "pixels": 25617,
+        "left": 100,
+        "top": 27,
+        "width": 115,
+        "height": 366
+      },
+      "oldScale": 0.6666666666666666,
+      "newScale": 0.6202185792349726,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 243,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "source": "art/classic-final-field-sprites-v1/candidates/tanglong/right-raw.png",
+      "sourceSHA256": "a08d4c6a403febf1ae2b7f0085ce393d6213c87c6e234732b39f4679788cbaa9",
+      "sourceBounds": {
+        "pixels": 32171,
+        "left": 372,
+        "top": 26,
+        "width": 185,
+        "height": 366
+      },
+      "oldScale": 0.6666666666666666,
+      "newScale": 0.6202185792349726,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 242,
+      "newHeight": 225,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "source": "art/classic-final-field-sprites-v1/candidates/tanglong/right-raw.png",
+      "sourceSHA256": "a08d4c6a403febf1ae2b7f0085ce393d6213c87c6e234732b39f4679788cbaa9",
+      "sourceBounds": {
+        "pixels": 31260,
+        "left": 676,
+        "top": 26,
+        "width": 181,
+        "height": 367
+      },
+      "oldScale": 0.6666666666666666,
+      "newScale": 0.6202185792349726,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 244,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "source": "art/classic-final-field-sprites-v1/candidates/tanglong/back-raw.png",
+      "sourceSHA256": "82ea0fbf2e1b8712083418fc61c4c9c8b98b74472dcf048b0cc3df550a43358c",
+      "sourceBounds": {
+        "pixels": 36369,
+        "left": 78,
+        "top": 26,
+        "width": 168,
+        "height": 368
+      },
+      "oldScale": 0.6630434782608695,
+      "newScale": 0.6168478260869564,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 243,
+      "newHeight": 225,
+      "bottom": 254
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "source": "art/classic-final-field-sprites-v1/candidates/tanglong/back-raw.png",
+      "sourceSHA256": "82ea0fbf2e1b8712083418fc61c4c9c8b98b74472dcf048b0cc3df550a43358c",
+      "sourceBounds": {
+        "pixels": 34284,
+        "left": 384,
+        "top": 26,
+        "width": 165,
+        "height": 368
+      },
+      "oldScale": 0.6630434782608695,
+      "newScale": 0.6168478260869564,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 242,
+      "newHeight": 225,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "source": "art/classic-final-field-sprites-v1/candidates/tanglong/back-raw.png",
+      "sourceSHA256": "82ea0fbf2e1b8712083418fc61c4c9c8b98b74472dcf048b0cc3df550a43358c",
+      "sourceBounds": {
+        "pixels": 34721,
+        "left": 686,
+        "top": 25,
+        "width": 171,
+        "height": 370
+      },
+      "oldScale": 0.6630434782608695,
+      "newScale": 0.6168478260869564,
+      "scaleMultiplier": 0.930327868852459,
+      "oldHeight": 243,
+      "newHeight": 227,
+      "bottom": 253
+    }
+  ]
+}

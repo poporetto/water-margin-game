@@ -50,6 +50,7 @@ body.preview-roster-active.touch.portrait {
 
 #preview-roster[data-column="1"] { --frame-x: -100%; }
 #preview-roster[data-column="2"] { --frame-x: -200%; }
+#preview-roster[data-column="0"] .preview-roster-card[data-passing] { --frame-x: -300%; }
 #preview-roster[data-row="1"] { --frame-y: -100%; }
 #preview-roster[data-row="2"] { --frame-y: -200%; }
 #preview-roster[data-row="3"] { --frame-y: -300%; }
@@ -106,6 +107,10 @@ body.preview-roster-active.touch.portrait {
   height: 400%;
   image-rendering: pixelated;
   pointer-events: none;
+}
+
+.preview-roster-card[data-passing] .preview-roster-frame img {
+  width: 400%;
 }
 
 .preview-roster-name {

@@ -207,6 +207,64 @@
   ]);
 
   // ---------------- Shijie: the Ruan brothers ----------------
+  // Ruan Xiaowu stakes his life on the dice; Wu Yong stakes every tael he carries. A push is thrown again. If Wu Yong
+  // loses, Xiaowu keeps the silver and sends him away to find more (battles on the road), and he can come back to the
+  // tavern and try again: the brothers only join once he wins.
+  var RUAN_MIN = 100;   // (Xiaowu will not lift the bowl for less)
+  async function ruanDice(s, first) {
+    var C = WM.data.ceelo, purse = WM.state.gold, stakeTxt = 'Ruan Xiaowu: his life   ·   Wu Yong: ' + purse + ' taels';
+    var closeTable = C.open({ left: 'Ruan Xiaowu', right: 'Wu Yong', stake: function () { return stakeTxt; } });
+    try {
+      if (first) {
+        await s.say('ruanxiaowu', 'Cee-lo. Beat me, and my life is yours. Whatever you\'re scheming, I\'ll stake my life on it, and gamble it away for you if that\'s what it takes.');
+        await s.say('ruanxiaowu:smile', 'But a life is a big stake, Professor. What do you put up against it?');
+        await s.narrate('Wu Yong untied the purse at his belt — every tael he had, ' + purse + ' in all — and emptied it on the table beside the bowl.');
+        await s.say('wuyong:smile', 'Everything I carry. A scholar knows that Heaven throws the dice for every man under it. Bring the bowl.');
+        await s.say('ruanxiaoer', 'Fifth Brother! The Professor is a scholar —');
+        await s.say('ruanxiaowu', 'Then he can count. All his silver against my life. Done!');
+      } else {
+        await s.say('ruanxiaowu:smile', 'Back again, Professor? And with a heavier purse, by the look of it.');
+        await s.narrate('Wu Yong emptied his purse on the table once more — every tael he had, ' + purse + ' in all.');
+        await s.say('ruanxiaowu', 'The same wager. All your silver against my life.');
+      }
+      var k0 = await s.ask('ruanxiaowu', 'You know the game, Professor?', ['Throw the dice', 'Remind me of the rules']);
+      if (k0 === 1) {
+        await s.say('ruanxiaowu', 'We throw till the dice say something. Four-five-six wins on the spot, and so does three alike — a leopard, like the one on my chest. One-two-three loses on the spot.');
+        await s.say('ruanxiaowu', 'A pair and an odd one is a point: the odd die. Six is the best point, one the worst. I throw first; if I make a point, you throw to beat it. The same point, and we throw again.');
+      }
+      var r;
+      for (;;) {
+        r = await C.round(s, { house: 'Ruan Xiaowu throws', houseWho: 'ruanxiaowu', you: 'Wu Yong throws',
+          stand: function (h) { return 'I stand on ' + h.label + '. Your throw, Professor!'; } });
+        if (r.won !== null) break;
+        await s.say('ruanxiaowu', 'The same point. Nobody\'s life changes hands on a push. Again!');
+      }
+      if (!r.won) {
+        await s.say('ruanxiaowu:smile', r.house.kind === 'leopard' ? 'A leopard! See? It knows me.' : 'Ha! The bowl knows a fisherman from a schoolmaster.');
+        await s.narrate('Ruan Xiaowu swept the whole pile of silver into his lap.');
+        stakeTxt = 'Wu Yong: 0 taels';
+        await s.gold(-WM.state.gold);
+        await s.say('ruanxiaowu', 'That pays my debts at the den. My life stays my own, Professor. Come back when you have silver to lose — a hundred taels at least, or I won\'t lift the bowl.');
+        await s.say('ruanxiaoqi', first ? 'Don\'t take it hard, Professor. He\'s been throwing those dice since he could crawl.' : 'Twice! Fifth Brother, you\'ll have nothing left to win off him.');
+        await s.say('wuyong', 'Then I shall find some. There are bandits enough on the roads round the marsh, and they carry silver they never earned.');
+        await s.narrate('(Your purse is empty. Win battles on the road to earn at least ' + RUAN_MIN + ' taels, then come back to the tavern and challenge Ruan Xiaowu again.)');
+        s.flag('ch5_ruanlost');
+        return false;
+      }
+      await s.say('ruanxiaowu:angry', 'Aiya! ...Beaten, by a schoolmaster with a feather fan!');
+      await s.say('ruanxiaowu:smile', 'Ha! Then Heaven is on your side, Professor, and a man Heaven favours is a man worth following. My life is yours. I said it and I meant it. Now: what\'s the scheme?');
+      await s.say('ruanxiaoqi', 'Where Fifth Brother goes, the rest of us go. You know that.');
+      return true;
+    } finally { closeTable(); }
+  }
+  async function ruansJoin(s) {
+    s.addParty('ruanxiaoer'); s.addParty('ruanxiaowu'); s.addParty('ruanxiaoqi');
+    s.level('ruanxiaoer', 12); s.level('ruanxiaowu', 12); s.level('ruanxiaoqi', 12);
+    s.flag('ch5_ruansjoin');
+    await s.notice('The Ruan brothers joined the party.', { auto: 1.6 });
+    await s.narrate('Next morning the four set off together for East Creek village.');
+  }
+
   WM.defEvents('shijie', [
     { id: 'ch5_ruans', x: 2, y: 6, w: 4, h: 3, trigger: 'touch', once: true, cond: function (S2) { return S2.has('ch5_toshijie'); }, run: async function (s) {
       s.spawn('r2', 'ruanxiaoer', 3, 7, 'up');
@@ -226,14 +284,31 @@
       await s.say('ruanxiaoqi', 'Those bandits on the mountain, though... they don\'t fear Heaven or the government. They divide gold and silver by the measure, wear silk and satin, and eat meat by the joint. We\'re as good fighters as any of them. If anyone would lead us, we\'d go.');
       await s.say('wuyong', '...If someone did ask you, would you really go?');
       await s.say('ruanxiaoer', 'If a man would treat us as brothers, we\'d follow him through fire and water.');
+      // Ruan Xiaowu will not stake his life on words: Wu Yong must win it from him at the dice bowl (Cee-lo, 三六豹子)
+      await s.say('ruanxiaowu', 'Fire and water! Fine words, Second Brother. I lost my last string of cash at the den this morning on fine words.');
+      await s.say('ruanxiaowu:smile', 'Professor, you didn\'t walk all night for carp. There\'s a scheme behind those eyes. Here —');
+      await s.narrate('He slapped a bowl down on the table and dropped three dice into it. They rang like little bells.');
+      if (!(await ruanDice(s, true))) { ['r2', 'r5', 'r7'].forEach(function (k) { s.hide(k); s.despawn(k); }); return; }   // beaten: he must win back some silver on the road, and come back (the brothers wait on at the tavern)
       await s.narrate('Then Wu Yong told them the truth: of Liu Tang\'s news, of Chao Gai\'s dream, of the birthday gifts. The three brothers leapt up, and Ruan Xiaoqi slapped his neck. "This blood of mine will sell itself to anyone who knows its worth!" They swore to follow Chao Gai to the end.');
       s.despawn('r2'); s.despawn('r5'); s.despawn('r7');
-      s.addParty('ruanxiaoer'); s.addParty('ruanxiaowu'); s.addParty('ruanxiaoqi');
-      s.level('ruanxiaoer', 12); s.level('ruanxiaowu', 12); s.level('ruanxiaoqi', 12);
-      s.flag('ch5_ruansjoin');
-      await s.notice('The Ruan brothers joined the party.', { auto: 1.6 });
-      await s.narrate('Next morning the four set off together for East Creek village.');
+      await ruansJoin(s);
     } }
+  ]);
+  // after a lost throw: the brothers wait in the stilt tavern for Wu Yong to come back with silver
+  var waiting = function (S2) { return S2.has('ch5_ruanlost') && !S2.has('ch5_ruansjoin'); };
+  WM.defEvents('shijie_in', [
+    { id: 'ch5_rematch', x: 29, y: 5, char: 'ruanxiaowu', dir: 'left', cond: waiting, run: async function (s) {
+      if (WM.state.gold < RUAN_MIN) {
+        await s.say('ruanxiaowu', WM.state.gold > 0 ? 'Only ' + WM.state.gold + ' taels? A hundred at least, Professor, or I won\'t lift the bowl.' : 'An empty purse throws no dice, Professor. Bring me a hundred taels at least.');
+        return;
+      }
+      if (!(await ruanDice(s, false))) return;
+      await s.narrate('Then Wu Yong told them the truth: of Liu Tang\'s news, of Chao Gai\'s dream, of the birthday gifts. The three brothers leapt up, and Ruan Xiaoqi slapped his neck. "This blood of mine will sell itself to anyone who knows its worth!" They swore to follow Chao Gai to the end.');
+      WM.data.walkOff(s, function (a) { return /^ch5_rematch/.test(a.ev.id); });   // (they fall in with Wu Yong)
+      await ruansJoin(s);
+    } },
+    { id: 'ch5_rematch_r2', x: 27, y: 6, char: 'ruanxiaoer', dir: 'right', cond: waiting, text: ['Fifth Brother won\'t give your silver back, Professor — he never does. But he\'ll throw again for more.'] },
+    { id: 'ch5_rematch_r7', x: 28, y: 3, char: 'ruanxiaoqi', dir: 'down', cond: waiting, text: ['The roads round the marsh are thick with highwaymen. Beat a few and you\'ll have silver enough to try again.'] }
   ]);
 
   // ---------------- back at East Creek: Gongsun Sheng and the oath ----------------

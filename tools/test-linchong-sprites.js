@@ -10,7 +10,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
  try{for(const prefix of ['','docs/']){
   const page=await browser.newPage({viewport:{width:1200,height:900}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto(base+prefix+'index.html');
-  await page.waitForFunction(()=>WM.sprites.overrides['linchong-official']&&WM.sprites.overrides['linchong-exile']);
+  await page.waitForFunction(()=>['linchong-official','linchong-exile'].every(id=>WM.sprites.overrides[id]&&WM.sprites.battles[id]));
   const report=await page.evaluate(()=>{
    const SP=WM.sprites;WM.S.newGame();WM.S.initChar('linchong',20);WM.S.setParty(['linchong']);WM.state.leader='linchong';WM.state.chapter=3;WM.state.opts.music=0;WM.state.opts.sfx=0;WM.script.running=0;
    WM.setScene(WM.field,{map:'zhugui_in',x:7,y:6,dir:'down'});WM.field.pendingAuto=false;WM.field.nameBanner=null;
@@ -18,7 +18,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
    const states=[{chapter:3,exiled:false,outfit:'official'},{chapter:3,exiled:true,outfit:'exile'},{chapter:4,exiled:false,outfit:'exile'},{chapter:2,exiled:false,outfit:'official'}];
    for(const s of states){WM.state.chapter=s.chapter;WM.state.flags.ch3_exiled=s.exiled;const id='linchong-'+s.outfit,sheet=SP.getWalk('linchong');if(SP.resolveId('linchong')!==id||sheet!==SP.overrides[id]||actor.sheet()!==sheet)throw Error('Story outfit does not update on existing actor');if(WM.portraits.resolveId('linchong')!=='linchong_'+s.outfit)throw Error('Portrait and sprite disagree');
     if(sheet.width!==576||sheet.height!==1024||sheet.artScale!==8||sheet.cw!==24||sheet.ch!==32)throw Error('Incorrect density or world size');
-    const battle=SP.battleOf('linchong');if(battle!==sheet.battle||battle.artScale!==8||battle.cw!==24||battle.ch!==32)throw Error('Battle fallback outfit/density');if(battles[s.outfit]&&battle!==battles[s.outfit])throw Error('Variant cache not reused');battles[s.outfit]=battle;
+    const battle=SP.battleOf('linchong');if(battle!==sheet.battle||battle.artScale!==8||battle.cw!==battle.width/8||battle.ch!==battle.height/16||battle.battleFoot!==WM.ASSETS.battlePoses[id]/8)throw Error('Static battle outfit, density, or foot anchor');if(battles[s.outfit]&&battle!==battles[s.outfit])throw Error('Variant cache not reused');battles[s.outfit]=battle;
    }
    if(battles.official===battles.exile)throw Error('Battle cache leaks across outfits');
    for(const outfit of ['official','exile']){const sheet=SP.overrides['linchong-'+outfit];for(const [row,dir]of ['down','left','right','up'].entries())for(let phase=0;phase<4;phase++){
@@ -39,6 +39,6 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
   }
   assert.equal(await page.evaluate(()=>WM.lastError?.message||null),null);assert.deepEqual(errors,[]);reports.push({entry:prefix+'index.html',...report,keyboardDirections:4,outfits:2,idleResets:true,errors});await page.close();
  }
- fs.writeFileSync(out+'/checks.json',JSON.stringify(reports,null,2));console.log('PASS: both approved sheets, story transition and reset, matching portraits, separate battle fallback caches, all 32 source frames, keyboard movement and idle, root and docs.');
+ fs.writeFileSync(out+'/checks.json',JSON.stringify(reports,null,2));console.log('PASS: both approved sheets, story transition and reset, matching portraits, separate battle pose caches, all 32 source frames, keyboard movement and idle, root and docs.');
  }finally{await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});

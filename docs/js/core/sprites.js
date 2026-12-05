@@ -325,9 +325,8 @@
     return cv;
   };
 
-  // Every sheet carries its battle sheet (sh.battle), made when first wanted: 3 columns (stand, step, step) x 2 rows
-  // (facing west, facing east), the weapon drawn. From <id>-battle.png (one west-facing row, mirrored for east) when
-  // there is one, else the code's figure with its weapon.
+  // The battle sheet has two facing rows. Painted single poses use one column and an exact foot anchor.
+  // Legacy sheets and procedural art retain three columns for stand and step frames.
   SP.get = function (id, lk) {
     var sh = SP.getWalk(id, lk);
     if (!Object.prototype.hasOwnProperty.call(sh, 'battle')) Object.defineProperty(sh, 'battle', { configurable: true, get: function () { return SP.battleOf(id, lk); } });
@@ -352,8 +351,14 @@
     if (art) {
       cv = U.makeCanvas(art.width, art.height * 2);
       var g = cv.getContext('2d'); g.drawImage(art, 0, 0);
-      for (var f = 0; f < 3; f++) { var w = art.width / 3; g.save(); g.translate(f * w + w, art.height); g.scale(-1, 1); g.drawImage(art, f * w, 0, w, art.height, 0, 0, w, art.height); g.restore(); }
+      // Flip the frame in place so both directions share the same body and foot anchors.
+      var frames = art.battleFoot == null ? 3 : 1, w = art.width / frames;
+      for (var f = 0; f < frames; f++) {
+        g.save(); g.translate((f + 1) * w, art.height); g.scale(-1, 1);
+        g.drawImage(art, f * w, 0, w, art.height, 0, 0, w, art.height); g.restore();
+      }
       cv.artScale = art.artScale; cv.isOverride = true; cv.cw = art.cw; cv.ch = art.ch;
+      cv.battleFoot = art.battleFoot;
     } else {
       var walk = SP.overrides[variant] || SP.overrides[id], src = walk || SP.build(id, lk || (WM.data.chars[id] && WM.data.chars[id].look) || {}, true);
       var cw = walk ? walk.cw * (walk.artScale || 1) : SP.CW, ch = walk ? walk.ch * (walk.artScale || 1) : SP.CH;
@@ -382,9 +387,10 @@
   // Draw a sprite on the low-res context. x,y = feet position (bottom-centre of the tile).
   var DIR_ROW = { down: 0, left: 1, right: 2, up: 3 };
   var WALK = [0, 1, 0, 2];
-  SP.draw = function (c, sheet, dir, animStep, x, y, opt) {
+  SP.draw = function (c, sheet, dir, animStep, x, y, moving) {
     var row = DIR_ROW[dir] || 0;
     var col = WALK[animStep & 3];
+    if (sheet.hasPassingFrame && moving && col === 0) col = 3;
     var cw = SP.CW, ch = SP.CH;
     if (sheet.isOverride) { cw = sheet.cw; ch = sheet.ch; }
     var dx = Math.round(x - cw / 2), dy = Math.round(sheet.isOverride ? y - ch + 2 : y - SP.FOOT + 1);   // (the painted sheets have a little air below the feet: set them down level with the drawn figures)
@@ -403,8 +409,8 @@
     g.fillStyle = rg; g.fillRect(0, 0, 64, 64);
     return (shadowImg = cv);
   }
-  SP.shadow = function (c, x, y, w) {
-    var rx = (w || 5) * 2.1, ry = 4, sm = c.imageSmoothingEnabled;
+  SP.shadow = function (c, x, y, w, h) {
+    var rx = (w || 5) * 2.1, ry = h || 4, sm = c.imageSmoothingEnabled;
     c.imageSmoothingEnabled = true;   // (the fade is meant to be smooth on the pixel-art canvas)
     c.drawImage(softShadow(), x - rx + 1, y + 1 - ry, rx * 2, ry * 2);
     c.imageSmoothingEnabled = sm;
@@ -458,19 +464,24 @@
       // 32px art is twice the 24-wide sheet the code draws (144 wide for three columns): known by its width
       var density = (WM.ASSETS.spriteScales && WM.ASSETS.spriteScales[id]) || Math.max(1, Math.round(img.width / 72));
       cv.artScale = density;
-      cv.isOverride = true; cv.cw = img.width / (3 * density); cv.ch = img.height / (4 * density);
+      // Wide Classic sheets append a passing frame after idle and the two contact poses.
+      cv.hasPassingFrame = img.width === SP.CW * 4 * density && img.height === SP.CH * 4 * density;
+      cv.isOverride = true; cv.cw = img.width / ((cv.hasPassingFrame ? 4 : 3) * density); cv.ch = img.height / (4 * density);
       SP.overrides[id] = cv; if (!SP.battles[id]) delete SP.cache[id + '|battle'];
     };
     img.onerror = function () {};
     img.src = 'assets/sprites/' + id.replace(':', '-') + '.png';   // ('en:bandit' is en-bandit.png, 'npc:villager' npc-villager.png)
-    // and the battle sheet, if there is one: <id>-battle.png, one row of 3 frames (stand, step, step) facing west with
-    // the weapon in hand
+    // The pose manifest supplies the foot anchor in native 8x pixels. Other battle files use the legacy three-frame layout.
+    var footY = WM.ASSETS.battlePoses && WM.ASSETS.battlePoses[id];
     var bimg = new Image();
     bimg.onload = function () {
       var cv = U.makeCanvas(bimg.width, bimg.height);
       cv.getContext('2d').drawImage(bimg, 0, 0);
-      var density = Math.max(1, Math.round(bimg.width / 72));
-      cv.artScale = density; cv.isOverride = true; cv.cw = bimg.width / (3 * density); cv.ch = bimg.height / density;
+      var isPose = footY != null;
+      var density = isPose ? 8 : Math.max(1, Math.round(bimg.width / 72));
+      cv.artScale = density; cv.isOverride = true;
+      cv.cw = bimg.width / (density * (isPose ? 1 : 3)); cv.ch = bimg.height / density;
+      if (isPose) cv.battleFoot = footY / density;
       SP.battles[id] = cv; delete SP.cache[id + '|battle'];
     };
     bimg.onerror = function () {};

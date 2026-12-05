@@ -1,0 +1,238 @@
+{
+  "character": "duxing",
+  "source": "art/classic-final-field-sprites-v1/candidates/duxing",
+  "baseline": "art/classic-final-field-sprites-v1/candidates/duxing/duxing-walking.png",
+  "targetFrontHeight": 227,
+  "oldFrontHeight": 242,
+  "uniformScaleMultiplier": 0.9380165289256198,
+  "frames": [
+    {
+      "direction": "front",
+      "column": 0,
+      "source": "art/classic-final-field-sprites-v1/candidates/duxing/front-raw.png",
+      "sourceSHA256": "b9d5dc5773c99161d418f2bb66a69c82898ec6d19810ecfce6973e8231761f1a",
+      "sourceBounds": {
+        "pixels": 34468,
+        "left": 96,
+        "top": 41,
+        "width": 162,
+        "height": 362
+      },
+      "oldScale": 0.6740331491712708,
+      "newScale": 0.63225423496644,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "source": "art/classic-final-field-sprites-v1/candidates/duxing/front-raw.png",
+      "sourceSHA256": "b9d5dc5773c99161d418f2bb66a69c82898ec6d19810ecfce6973e8231761f1a",
+      "sourceBounds": {
+        "pixels": 32486,
+        "left": 390,
+        "top": 41,
+        "width": 160,
+        "height": 363
+      },
+      "oldScale": 0.6740331491712708,
+      "newScale": 0.63225423496644,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 243,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "source": "art/classic-final-field-sprites-v1/candidates/duxing/front-raw.png",
+      "sourceSHA256": "b9d5dc5773c99161d418f2bb66a69c82898ec6d19810ecfce6973e8231761f1a",
+      "sourceBounds": {
+        "pixels": 33064,
+        "left": 681,
+        "top": 42,
+        "width": 161,
+        "height": 361
+      },
+      "oldScale": 0.6740331491712708,
+      "newScale": 0.63225423496644,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 225,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "source": "art/classic-final-field-sprites-v1/candidates/duxing/left-raw.png",
+      "sourceSHA256": "9d72057298f3d01cae113f9b73257b7a1a08e91c883e5569d903f57b7239e7c6",
+      "sourceBounds": {
+        "pixels": 24773,
+        "left": 124,
+        "top": 25,
+        "width": 106,
+        "height": 359
+      },
+      "oldScale": 0.6768802228412256,
+      "newScale": 0.6349248371279265,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 243,
+      "newHeight": 224,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "source": "art/classic-final-field-sprites-v1/candidates/duxing/left-raw.png",
+      "sourceSHA256": "9d72057298f3d01cae113f9b73257b7a1a08e91c883e5569d903f57b7239e7c6",
+      "sourceBounds": {
+        "pixels": 30441,
+        "left": 371,
+        "top": 26,
+        "width": 174,
+        "height": 355
+      },
+      "oldScale": 0.6768802228412256,
+      "newScale": 0.6349248371279265,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 239,
+      "newHeight": 224,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "source": "art/classic-final-field-sprites-v1/candidates/duxing/left-raw.png",
+      "sourceSHA256": "9d72057298f3d01cae113f9b73257b7a1a08e91c883e5569d903f57b7239e7c6",
+      "sourceBounds": {
+        "pixels": 29016,
+        "left": 674,
+        "top": 26,
+        "width": 164,
+        "height": 355
+      },
+      "oldScale": 0.6768802228412256,
+      "newScale": 0.6349248371279265,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 238,
+      "newHeight": 224,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "source": "art/classic-final-field-sprites-v1/candidates/duxing/right-raw.png",
+      "sourceSHA256": "65af1bbec672b1017f09c6083210410037f9bdce37b06feff4e705653c32f4fd",
+      "sourceBounds": {
+        "pixels": 24155,
+        "left": 117,
+        "top": 27,
+        "width": 105,
+        "height": 355
+      },
+      "oldScale": 0.6845070422535211,
+      "newScale": 0.6420789197997905,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "source": "art/classic-final-field-sprites-v1/candidates/duxing/right-raw.png",
+      "sourceSHA256": "65af1bbec672b1017f09c6083210410037f9bdce37b06feff4e705653c32f4fd",
+      "sourceBounds": {
+        "pixels": 29917,
+        "left": 379,
+        "top": 26,
+        "width": 173,
+        "height": 355
+      },
+      "oldScale": 0.6845070422535211,
+      "newScale": 0.6420789197997905,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 241,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "source": "art/classic-final-field-sprites-v1/candidates/duxing/right-raw.png",
+      "sourceSHA256": "65af1bbec672b1017f09c6083210410037f9bdce37b06feff4e705653c32f4fd",
+      "sourceBounds": {
+        "pixels": 28588,
+        "left": 678,
+        "top": 26,
+        "width": 163,
+        "height": 354
+      },
+      "oldScale": 0.6845070422535211,
+      "newScale": 0.6420789197997905,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 241,
+      "newHeight": 224,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "source": "art/classic-final-field-sprites-v1/candidates/duxing/back-raw.png",
+      "sourceSHA256": "e9210786a6313e91313fb8fa890dbdea9557459b6f67a4fd6bedf173635433c5",
+      "sourceBounds": {
+        "pixels": 35728,
+        "left": 92,
+        "top": 26,
+        "width": 163,
+        "height": 369
+      },
+      "oldScale": 0.6612466124661247,
+      "newScale": 0.6202602521892988,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 242,
+      "newHeight": 227,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "source": "art/classic-final-field-sprites-v1/candidates/duxing/back-raw.png",
+      "sourceSHA256": "e9210786a6313e91313fb8fa890dbdea9557459b6f67a4fd6bedf173635433c5",
+      "sourceBounds": {
+        "pixels": 33712,
+        "left": 380,
+        "top": 28,
+        "width": 165,
+        "height": 363
+      },
+      "oldScale": 0.6612466124661247,
+      "newScale": 0.6202602521892988,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 238,
+      "newHeight": 224,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "source": "art/classic-final-field-sprites-v1/candidates/duxing/back-raw.png",
+      "sourceSHA256": "e9210786a6313e91313fb8fa890dbdea9557459b6f67a4fd6bedf173635433c5",
+      "sourceBounds": {
+        "pixels": 34553,
+        "left": 675,
+        "top": 27,
+        "width": 167,
+        "height": 367
+      },
+      "oldScale": 0.6612466124661247,
+      "newScale": 0.6202602521892988,
+      "scaleMultiplier": 0.9380165289256198,
+      "oldHeight": 241,
+      "newHeight": 226,
+      "bottom": 253
+    }
+  ]
+}

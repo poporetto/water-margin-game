@@ -27,8 +27,8 @@
   WM.defMap('zhugui', { name: 'Zhu Gui\'s Tavern, Liangshan Marsh', theme: 'marsh', music: 'field', rows: z.rows(), spawn: [9, 20], battleBg: 'marsh',
     exits: [WM.toWorld('zhugui', 8, 21, 3, 1)] });
   var zi = L.grid(14, 9, 'x');
-  var zR = zi.room(1, 1, 12, 7);
-  zi.stamp(2, 3, ['h..L..L.h.', '..........', 't...t...t.', '..cc......']);   // tables in an even row clear of the shelves
+  var zR = zi.room(1, 1, 12, 7, { wall: 'plank' });
+  zi.stamp(2, 3, ['h..L..L.h.', '.¤........', 't...t...t.', '..cc.....j']);   // tables in an even row clear of the shelves
   WM.defEvents('zhugui_in', [{ id: 'zgwaiter', x: 9, y: 4, npc: 'waiter', dir: 'down', text: ['Wine and meat, sir? ...Or is it the other kind of business, across the water? Then you\'ll want the master.'] }]);
   WM.defMap('zhugui_in', { name: 'Zhu Gui\'s Tavern', interior: true, theme: 'marsh', music: 'field', rows: zi.rows(), spawn: [7, 6] });
   L.link({ map: 'zhugui', x: tav.x, y: tav.y }, { map: 'zhugui_in', x: zR.x, y: zR.y });
@@ -59,7 +59,7 @@
   ]);
 
   // ---------------- the fortress ----------------
-  var W = 50, H = 48;
+  var W = 78, H = 48;   // (the island, and east of it across a channel the East Hill, where the fortress grows as its keepers join)
   // building slots on the terraces: id -> rect and the facility keeper who opens it
   var SLOTS = {
     store:   { x: 6, y: 27, w: 7, h: 5, door: 3, roof: 'z', always: true },
@@ -69,7 +69,13 @@
     clinic:  { x: 6, y: 16, w: 7, h: 5, door: 3, roof: '^', keeper: 'andaoquan' },
     engrave: { x: 14, y: 16, w: 6, h: 5, door: 2, roof: 'v', wall: 'R', keeper: 'jindajian' },
     records: { x: 30, y: 16, w: 6, h: 5, door: 3, roof: '^', always: true },
-    banquet: { x: 37, y: 16, w: 8, h: 5, door: 4, roof: 'v', keeper: 'songqing' }
+    banquet: { x: 37, y: 16, w: 8, h: 5, door: 4, roof: 'v', keeper: 'songqing' },
+    // the East Hill quarter, over the bridge from the upper terrace: staked out as plots until their keepers come
+    shrine:  { x: 59, y: 12, w: 7, h: 5, door: 3, roof: 'v', wall: 'R', keeper: 'gongsunsheng', east: true, plot: 'Ground staked out for a Daoist shrine. A master of the rites is wanted to consecrate it.' },
+    pavilion:{ x: 54, y: 17, w: 5, h: 4, door: 2, roof: '^', keeper: 'yuehe', east: true, plot: 'Ground staked out for a music pavilion. "Wanted: a singer, a flute, and a quiet evening."' },
+    kitchen: { x: 66, y: 16, w: 5, h: 5, door: 2, roof: 'z', keeper: 'sunerniang', east: true, plot: 'Ground staked out for a great kitchen. Someone who knows her way round a cleaver is wanted.' },
+    dice:    { x: 54, y: 23, w: 6, h: 4, door: 3, roof: 'z', keeper: 'ruanxiaowu', east: true, plot: 'Ground staked out for a gaming house. (Somebody has already scratched a dice board on the post.)' },
+    shipyard:{ x: 59, y: 29, w: 7, h: 4, door: 3, roof: 'z', keeper: 'mengkang', east: true, plot: 'Ground staked out for a shipyard. It needs a master shipwright from the south.' }
   };
   WM.data.lsSlots = SLOTS;
 
@@ -80,6 +86,44 @@
   var hallSite = { x: 15, y: 6, w: 20, h: 6 };
   var hallArt = { '^': 'liangshanLodge', v: 'liangshanFortifiedHall', Z: 'liangshanLoyaltyHall' };
 
+  // The East Hill: wild pine wood until the fortress grows (the castle's second stage, or the first keeper of its
+  // quarter joining); then a bridge from the upper terrace, a lane up the hill, and a building for each keeper who has
+  // come, or a plot staked out with a notice for one who has not.
+  var EAST = ['shrine', 'pavilion', 'kitchen', 'dice', 'shipyard'];
+  function eastOpen(lv) { return lv >= 2 || EAST.some(open) || (WM.castle && WM.castle.has('lingzhen')); }
+  function onHill(x, y) { var ex = (x - 62) / 11, ey = (y - 23) / 13; return ex * ex + ey * ey < 0.8; }
+  function eastHill(g, lv, doors) {
+    var built = eastOpen(lv);
+    for (var y = 9; y < 38; y++) for (var x = 50; x < 75; x++) {
+      if (g.get(x, y) !== '.' || !onHill(x, y)) continue;
+      var r = U.hash2(x, y, 31);
+      if (r < (built ? 0.08 : 0.2)) g.set(x, y, built ? 'T' : 'P'); else if (r < (built ? 0.12 : 0.24)) g.set(x, y, 'f');
+    }
+    if (!built) return;
+    g.rect(45, 21, 7, 2, 'B'); g.set(44, 22, ':');                                       // the bridge over the channel
+    g.hline(52, 68, 21, ':'); g.vline(62, 17, 28, ':');                                 // the lane along the hill and up to the shrine
+    g.hline(57, 62, 27, ':'); g.vline(57, 27, 33, ':'); g.hline(57, 62, 33, ':');       // round to the gaming house and down to the yard
+    EAST.forEach(function (k) {
+      var sl = SLOTS[k];
+      if (open(k)) {
+        doors[k] = g.house(sl.x, sl.y, sl.w, sl.h, { roof: sl.roof, wall: sl.wall, door: sl.door, windows: sl.w > 6 ? [1, sl.w - 2] : [] });
+      } else {   // the plot: bare ground the size of the building, and a notice where its door will be
+        g.rect(sl.x, sl.y + 1, sl.w, sl.h - 1, ':');
+        g.rect(sl.x, sl.y + 1, 2, 2, '架');
+        g.set(sl.x + sl.door, sl.y + sl.h - 1, 'I');
+      }
+    });
+    if (open('kitchen')) g.set(65, 19, 'J');                                            // the kitchen's wine flag, beside its front
+    if (open('shipyard')) { g.vline(62, 34, 38, 'B'); g.rect(63, 34, 2, 1, '舟'); g.set(61, 38, 'o'); }
+    // Ling Zhen's artillery yard: a fenced yard, a fire-cart and the powder shed
+    if (WM.castle && WM.castle.has('lingzhen')) {
+      g.frame(64, 23, 8, 6, 'F'); g.rect(65, 24, 6, 4, ':'); g.rect(64, 25, 1, 2, ':'); g.set(63, 25, ':'); g.set(63, 26, ':');
+      doors.artillery = g.house(66, 24, 4, 3, { roof: 'z', door: 2, wallRows: 1 });
+      g.rect(69, 27, 2, 1, '砲'); g.set(70, 24, 'j');
+    }
+    L.clearAround(g, ':', 'TP', '.');
+  }
+
   function build() {
     var lv = level();
     var g = L.grid(W, H, 'w');
@@ -89,6 +133,14 @@
       if (d < 0.88) g.set(xx, yy, '.');
       else if (d < 1.0) g.set(xx, yy, '~');
       else if (d < 1.12 && U.hash2(Math.floor(xx / 3), Math.floor(yy / 3), 8) > 0.6 && U.hash2(xx, yy, 18) > 0.25) g.set(xx, yy, 'r');   // reeds in clumps
+    }
+    // the East Hill rising out of the marsh across a narrow channel
+    for (yy = 0; yy < H; yy++) for (xx = 44; xx < W; xx++) {
+      var hx = (xx - 62) / 11, hy = (yy - 23) / 13, he = hx * hx + hy * hy + (U.hash2(xx, yy, 27) - 0.5) * 0.02;
+      var here = g.get(xx, yy); if (here !== 'w' && here !== 'r' && here !== '~') continue;
+      if (he < 0.88) g.set(xx, yy, '.');
+      else if (he < 1.0) g.set(xx, yy, '~');
+      else if (he < 1.12 && here === 'w' && U.hash2(Math.floor(xx / 3), Math.floor(yy / 3), 28) > 0.6 && U.hash2(xx, yy, 29) > 0.25) g.set(xx, yy, 'r');
     }
     // mountains and pines to the north
     for (xx = 0; xx < W; xx++) for (yy = 0; yy < 8; yy++) if (g.get(xx, yy) === '.' && (yy < 4 || U.hash2(xx, yy, 9) > 0.55)) g.set(xx, yy, yy < 3 ? 'M' : 'P');
@@ -103,9 +155,10 @@
     // main path
     g.rect(24, 9, 2, 31, ':');   // (down to the shore: the beach itself is sand, no path across it)
     // Duanjin Pavilion near the landing
-    g.house(14, 36, 3, 3, { roof: 'v', wall: 'R', door: false, wallRows: 1 }); g.set(15, 38, '.');
-    g.hline(17, 23, 37, ':');
-    g.hline(13, 23, 39, ':');   // shore path to the drill ground, below the pavilion
+    // (a proper rest pavilion, entered from the shore path below it; the same path runs west along the drill ground
+    // so the practice ground is reachable and the pavilion is not a dead end)
+    g.rect(14, 35, 3, 4, '.'); g.stamp(14, 35, ['.=.', '.=.', 'R=R', 'R=R']);   // (only its pillars stand in the way; the roof is overhead, so it can be walked through)
+    g.hline(13, 23, 39, ':');
     // first pass (lower wall)
     var wallCh = lv >= 3 ? '#' : 'F';
     g.hline(5, 44, 34, wallCh); g.rect(24, 34, 2, 1, lv >= 3 ? 'G' : ':');
@@ -118,6 +171,7 @@
     var doors = {};
     Object.keys(SLOTS).forEach(function (k) {
       var sl = SLOTS[k];
+      if (sl.east) return;   // (built with the East Hill, below)
       if (!open(k)) { g.stamp(sl.x, sl.y + sl.h - 2, ['  ']); return; }
       var d = g.house(sl.x, sl.y, sl.w, sl.h, { roof: sl.roof, wall: sl.wall, door: sl.door, windows: sl.w > 6 ? [1, sl.w - 2] : [] });
       doors[k] = d;
@@ -147,6 +201,7 @@
     g.scatter('f', 0.03 + lv * 0.01, 162, '.', [4, 8, 42, 32]);
     L.clearAround(g, ':', 'T', '.');
     Object.keys(doors).forEach(function (k) { var d = doors[k]; g.set(d.x, d.y + 1, ':'); });
+    eastHill(g, lv, doors);
     WM.data.lsDoors = doors;
     // the Luotian rite: the hole the fire from heaven made, and the stone tablet dug out of it, set up beside it
     if (S.has('stage:digpit')) { g.set(31, 13, '_'); g.set(32, 13, '_'); }
@@ -154,13 +209,19 @@
     return g.rows();
   }
 
+  WM.data.lsOpen = function (k) { return open(k); };
+  WM.data.lsEastBuilt = function () { return eastOpen(level()); };
+
   WM.defMap('liangshan', {
     name: 'Liangshan', theme: 'marsh', rows: build, spawn: [24, 40], entry: [24, 40], battleBg: 'marsh',
     buildingArt: Object.keys(hallArt).map(function (roof) {
       return Object.assign({}, hallSite, { sheet: hallArt[roof], roofOverhang: 1,
         when: function (map) { return map.get(hallSite.x, hallSite.y) === roof; } });
-    }).concat([{ x: 31, y: 13, w: 2, h: 1, ground: '.', sheet: 'luotianDugEarth',
-      when: function (map) { return map.get(31, 13) === '_' && map.get(32, 13) === '_'; } }]),
+    }).concat([
+      { x: 14, y: 35, w: 3, h: 4, sortAtBase: true, sheet: 'wutaiRestPavilion' },
+      { x: 31, y: 13, w: 2, h: 1, ground: '.', sheet: 'luotianDugEarth',
+        when: function (map) { return map.get(31, 13) === '_' && map.get(32, 13) === '_'; } }
+    ]),
     cacheKey: function () { return (S.has('stage:digpit') ? 'pit|' : '') + (S.has('stage:tablet') ? 'tab|' : '') + level() + '|' + Object.keys(SLOTS).filter(open).join(',') + '|' + S.has('loyaltyhall') + S.has('grand_assembly') + (WM.castle && WM.castle.has('huangfuduan')) + (WM.castle && WM.castle.has('lingzhen')); },
     music: function (S2) { return S2.has('lsWangLun') ? 'tense' : S2.has('castle') ? 'stronghold' : 'castle'; },   // once it is the brothers' own, the bustling stronghold tune
     get exits() {
@@ -169,33 +230,41 @@
       out.push({ x: 23, y: 46, w: 4, h: 1, to: 'zhugui', tx: 13, ty: 8, dir: 'down', sfx: 'splash' });
       var doors = WM.data.lsDoors || {};
       if (doors.hall) out.push({ x: doors.hall.x - 1, y: doors.hall.y, w: 2, h: 1, to: 'liangshan_in', tx: ROOMS.hall.x, ty: ROOMS.hall.y - 1, dir: 'up' });
+      if (doors.artillery && ROOMS.artillery) out.push({ x: doors.artillery.x, y: doors.artillery.y, to: 'liangshan_in', tx: ROOMS.artillery.x, ty: ROOMS.artillery.y - 1, dir: 'up' });
       Object.keys(SLOTS).forEach(function (k) { if (doors[k] && ROOMS[k]) out.push({ x: doors[k].x, y: doors[k].y, to: 'liangshan_in', tx: ROOMS[k].x, ty: ROOMS[k].y - 1, dir: 'up' }); });
       return out;
     }
   });
 
   // interiors
-  var I = L.grid(86, 36, 'x');
+  var I = L.grid(86, 46, 'x');
   var ROOMS = {};
-  ROOMS.hall = I.room(1, 1, 30, 16, { floor: 'N' });
-  I.stamp(2, 3, ['h....L.AA.00..00.AA.L.....h.', '...........KKKK.............', '...........KKKK.............', '............................', '..t......................t..', '............................', '............................', '..t......................t..', '............................', '............................', 'j..........................j']);   // two great chairs side by side at the head of the hall, an incense altar either side; the side tables set well apart
-  ROOMS.store = I.room(32, 1, 9, 7); I.stamp(33, 3, ['hhhhh..', '.......', 'ccc....']);
-  ROOMS.smithy = I.room(42, 1, 9, 7); I.stamp(43, 3, ['j...鍛鍛.', '....鍛鍛.', '.cccc..']);
-  ROOMS.tailor = I.room(52, 1, 9, 7); I.stamp(53, 3, ['hhhhhh.', '.......', '.cccc..']);
+  ROOMS.hall = I.room(1, 1, 30, 16, { floor: 'N', wall: 'official' });
+  I.stamp(2, 3, ['h....L.AA.00..00.AA.L.....h.', '鼓..........KKKK............鼓', '...........KKKK.............', '............................', '..t......................t..', '............................', '............................', '..t......................t..', '............................', '............................', 'j..........................j']);   // two great chairs side by side at the head of the hall, an incense altar either side; the side tables set well apart
+  ROOMS.store = I.room(32, 1, 9, 7, { wall: 'plank' }); I.stamp(33, 3, ['hhhhh..', '.......', 'ccc....', '糧....j.']);
+  ROOMS.smithy = I.room(42, 1, 9, 7, { wall: 'plank' }); I.stamp(43, 3, ['j...鍛鍛.', '....鍛鍛.', '.cccc..', '......j']);
+  ROOMS.tailor = I.room(52, 1, 9, 7, { wall: 'plank' }); I.stamp(53, 3, ['hhhhhh.', '.......', '.cccc..', '箱.....櫃']);
   // the hostel (its own room, apart from the others): four beds evenly along the back wall, corner to corner; the
   // innkeeper behind his long counter, and the recorder at his desk
-  ROOMS.barracks = I.room(72, 1, 13, 10); I.stamp(73, 3, ['kk.kk.kk.kk', 'kk.kk.kk.kk', '...........', '...........', '.cccc....t.']);
-  ROOMS.clinic = I.room(32, 10, 9, 7); I.stamp(33, 12, ['k.h.k..', '.......', '..t....']);
-  ROOMS.engrave = I.room(42, 10, 9, 7, { floor: 'N' }); I.stamp(43, 12, ['h.A.h..', '.......', '.ccc...']);
-  ROOMS.records = I.room(52, 10, 9, 7); I.stamp(53, 12, ['hhhhhh.', '.......', '..書....']);
-  ROOMS.banquet = I.room(1, 18, 20, 10, { floor: 'N' }); I.stamp(2, 20, ['h...L......L...h.', '..................', '.t..t..t..t..t..t.', '..................', '.t..t..t..t..t..t.', '..................']);
+  ROOMS.barracks = I.room(72, 1, 13, 10, { wall: 'plank' }); I.stamp(73, 3, ['kk.kk.kk.kk', 'kk.kk.kk.kk', '...........', '...........', '.cccc....t.', '...........', 'j.........j']);
+  ROOMS.clinic = I.room(32, 10, 9, 7, { wall: 'plank' }); I.stamp(33, 12, ['k.h.k..', '.......', '..t....', '.....櫃.']);
+  ROOMS.engrave = I.room(42, 10, 9, 7, { floor: 'N', wall: 'plank' }); I.stamp(43, 12, ['h.A.h..', '.......', '.ccc...', 'j.....j']);
+  ROOMS.records = I.room(52, 10, 9, 7, { wall: 'official' }); I.stamp(53, 12, ['hhhhhh.', '.......', '..書....', '櫃.....j']);
+  ROOMS.banquet = I.room(1, 18, 20, 10, { floor: 'N' }); I.stamp(2, 20, ['h...L......L...h.', '..................', '.t..t..t..t..t..t.', '..................', '.t..t..t..t..t..t.', 'j................j']);
   // Song Jiang's own chamber, behind the hall: a bed in the corner, his desk and his books (only scenes come here)
-  ROOMS.chamber = I.room(22, 18, 10, 8, { floor: 'N' }); I.stamp(23, 20, ['kk...L.h', 'kk......', '........', '....t...']);
+  ROOMS.chamber = I.room(22, 18, 10, 8, { floor: 'N' }); I.stamp(23, 20, ['kk...L.h', 'kk.....櫃', '.......書', '...¤t...']);
+  // the East Hill's rooms
+  ROOMS.shrine = I.room(1, 30, 13, 9, { floor: 'N', wall: 'temple' }); I.stamp(2, 32, ['L...555...L', '....888....', '.....3.....', '...........', '.i..4.4..i.', '鐘.........鼓']);   // the Three Pure Ones, their altar, the censer (two tiles square), cushions to kneel on
+  ROOMS.pavilion = I.room(15, 30, 11, 8); I.stamp(16, 32, ['h..L...L.', '.........', '.琴4.4.4鼓.', '.........']);
+  ROOMS.kitchen = I.room(27, 30, 13, 9, { wall: 'plank' }); I.stamp(28, 32, ['jj.hh.hh.jj', '...........', '灶灶.........', '.......t.t.', '糧......t.t.']);
+  ROOMS.dice = I.room(41, 30, 11, 8, { wall: 'plank' }); I.stamp(42, 32, ['h...L...h', '.........', '..骰骰..t..', '.........']);
+  ROOMS.artillery = I.room(68, 30, 10, 7, { floor: 'N', wall: 'stone' }); I.stamp(69, 32, ['jj.hh.jj', '........', '.t....t.']);   // Ling Zhen's powder store: kegs, shelves of fuses, the benches where the bombs are packed
+  ROOMS.shipyard = I.room(53, 30, 14, 9, { floor: 'N', wall: 'plank' }); I.stamp(54, 32, ['jj.hhhh.jj..', '............', '.材材.t..t..t.', '............']);
   // the feast of the Double Ninth: a table of wine and dishes set before the chiefs (flag stage:feast) until Li Kui
   // kicks it over
   var hallRows = WM.growBeds(I.rows()), feastRows = hallRows.map(function (r, y) { return y === 9 ? r.slice(0, 17) + 't' + r.slice(18) : r; });
   var feast = function () { return !!(WM.state && WM.state.flags && WM.state.flags['stage:feast']); };
-  WM.defMap('liangshan_in', { name: '', interior: true, theme: 'marsh', music: function (S2) { return S2.has('lsWangLun') ? 'tense' : 'castle'; }, rows: function () { return feast() ? feastRows : hallRows; }, cacheKey: function () { return feast() ? 'feast' : 'hall'; }, spawn: [16, 15] });
+  WM.defMap('liangshan_in', { name: '', interior: true, theme: 'marsh', music: function (S2) { return S2.has('lsWangLun') ? 'tense' : 'castle'; }, rows: function () { return feast() ? feastRows : hallRows; }, walls: I.walls, cacheKey: function () { return feast() ? 'feast' : 'hall'; }, spawn: [16, 15] });
   // exits from rooms back to the fortress (door positions are known only after the fortress is built)
   Object.defineProperty(WM.data.maps.liangshan_in, 'exits', { get: function () {
     var doors = WM.data.lsDoors; if (!doors) { build(); doors = WM.data.lsDoors; }
@@ -210,7 +279,7 @@
   var notWL = function (S2) { return !S2.has('lsWangLun'); };
   WM.defEvents('liangshan_in', [
     { id: 'ls_store', x: 34, y: 4, npc: 'outlaw', cond: notWL, run: async function (s) { await s.say('outlaw', 'Supplies for the brothers. Take what you need — the silver goes to the common store.'); await s.shop('liangshan'); } },
-    { id: 'ls_smith', x: 45, y: 4, char: 'tanglong', cond: function (S2) { return C().has('tanglong') && WM.state.party.indexOf('tanglong') < 0; }, run: async function (s) { await s.say('tanglong', 'Bring me any blade, brother. The forge of Liangshan can take it as far as level ' + C().smithMax() + '.'); await s.smith(C().smithMax(), 'tanglong'); } },
+    { id: 'ls_smith', x: 45, y: 4, char: 'tanglong', cond: function (S2) { return C().has('tanglong') && WM.state.party.indexOf('tanglong') < 0; }, run: async function (s) { await s.say('tanglong', 'Bring me any blade, brother. The forge of Liangshan will put on as good an edge as your arm can use.'); await s.smith(C().smithMax(), 'tanglong'); } },
     { id: 'ls_tailor', x: 55, y: 4, char: 'houjian', cond: function (S2) { return C().has('houjian') && WM.state.party.indexOf('houjian') < 0; }, run: async function (s) { await s.say('houjian', 'Banners, coats, armour — I sew them all. Have a look.'); await s.shop('liangshan_armor'); } },
     { id: 'ls_rest', x: 75, y: 6, npc: 'innkeep', dir: 'down', cond: notWL, run: async function (s) { await s.inn(0, 'innkeep'); } },
     Object.assign(L.save('ls_innrec', 82, 6), { cond: notWL }),

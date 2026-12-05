@@ -1,0 +1,226 @@
+{
+  "character": "suochao",
+  "source": "art/suochao-classic-motion-v1",
+  "baseline": "art/suochao-classic-motion-v2/suochao-walking.png",
+  "targetFrontHeight": 227,
+  "oldFrontHeight": 243,
+  "uniformScaleMultiplier": 0.934156378600823,
+  "frames": [
+    {
+      "direction": "front",
+      "column": 0,
+      "source": "art/suochao-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "0cd2ee271026fb8c0ed123ee6521e4d21bb46fb91741b96e4bcce207a84b5a98",
+      "sourceBounds": {
+        "left": 218,
+        "top": 30,
+        "width": 360,
+        "height": 766
+      },
+      "oldScale": 0.31592689295039167,
+      "newScale": 0.2951251222211478,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 243,
+      "newHeight": 226,
+      "bottom": 253
+    },
+    {
+      "direction": "front",
+      "column": 1,
+      "source": "art/suochao-classic-motion-v1/front-raw.png",
+      "sourceSHA256": "0cd2ee271026fb8c0ed123ee6521e4d21bb46fb91741b96e4bcce207a84b5a98",
+      "sourceBounds": {
+        "left": 757,
+        "top": 30,
+        "width": 352,
+        "height": 774
+      },
+      "oldScale": 0.31592689295039167,
+      "newScale": 0.2951251222211478,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 244,
+      "newHeight": 228,
+      "bottom": 252
+    },
+    {
+      "direction": "front",
+      "column": 2,
+      "source": "art/suochao-classic-motion-v1/front-B-detail-strip-raw.png",
+      "sourceSHA256": "3f951e8dd47461ad0b8d5ca0207b254eddfc122749fcc5503831b22ec325eb67",
+      "sourceBounds": {
+        "left": 1383,
+        "top": 28,
+        "width": 364,
+        "height": 795
+      },
+      "oldScale": 0.3071065989847716,
+      "newScale": 0.28688558835202943,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 244,
+      "newHeight": 228,
+      "bottom": 253
+    },
+    {
+      "direction": "left",
+      "column": 0,
+      "source": "art/suochao-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "b563abe3cbc67dc8a12ca45aacd473dbdfc6d673a7b83382546c92ccda0b0fac",
+      "sourceBounds": {
+        "left": 322,
+        "top": 17,
+        "width": 234,
+        "height": 690
+      },
+      "oldScale": 0.3536231884057971,
+      "newScale": 0.33033935707043593,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 244,
+      "newHeight": 227,
+      "bottom": 254
+    },
+    {
+      "direction": "left",
+      "column": 1,
+      "source": "art/suochao-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "b563abe3cbc67dc8a12ca45aacd473dbdfc6d673a7b83382546c92ccda0b0fac",
+      "sourceBounds": {
+        "left": 852,
+        "top": 17,
+        "width": 403,
+        "height": 684
+      },
+      "oldScale": 0.3536231884057971,
+      "newScale": 0.33033935707043593,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 241,
+      "newHeight": 225,
+      "bottom": 252
+    },
+    {
+      "direction": "left",
+      "column": 2,
+      "source": "art/suochao-classic-motion-v1/left-raw.png",
+      "sourceSHA256": "b563abe3cbc67dc8a12ca45aacd473dbdfc6d673a7b83382546c92ccda0b0fac",
+      "sourceBounds": {
+        "left": 1543,
+        "top": 17,
+        "width": 392,
+        "height": 690
+      },
+      "oldScale": 0.3536231884057971,
+      "newScale": 0.33033935707043593,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 243,
+      "newHeight": 227,
+      "bottom": 252
+    },
+    {
+      "direction": "right",
+      "column": 0,
+      "source": "art/suochao-classic-motion-v1/right-neutral-raw.png",
+      "sourceSHA256": "9f4374eb95d382ea992ded6988b7a22400a8827ca322d85f3af89168a1d03cc1",
+      "sourceBounds": {
+        "left": 215,
+        "top": 47,
+        "width": 307,
+        "height": 731
+      },
+      "oldScale": 0.3337893296853625,
+      "newScale": 0.31181143143447443,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 245,
+      "newHeight": 229,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 1,
+      "source": "art/suochao-classic-motion-v1/right-raw.png",
+      "sourceSHA256": "61bcabc47778530ee68c4002963527f838d41ca357e65c3f5dd0780dd6340914",
+      "sourceBounds": {
+        "left": 748,
+        "top": 50,
+        "width": 431,
+        "height": 733
+      },
+      "oldScale": 0.33242506811989103,
+      "newScale": 0.3105369977910093,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 245,
+      "newHeight": 229,
+      "bottom": 253
+    },
+    {
+      "direction": "right",
+      "column": 2,
+      "source": "art/suochao-classic-motion-v1/right-B-arm-single-raw.png",
+      "sourceSHA256": "d62062429a5c18cad6b9a947f246227f00084a2733368a6541bf9ac0ab03dd98",
+      "sourceBounds": {
+        "left": 353,
+        "top": 108,
+        "width": 572,
+        "height": 1060
+      },
+      "oldScale": 0.23018867924528302,
+      "newScale": 0.21503222299868002,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 245,
+      "newHeight": 229,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 0,
+      "source": "art/suochao-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "d3fc2138edc4171522391824264b98c896fca6b757643a2cc0401f5bce9cc470",
+      "sourceBounds": {
+        "left": 177,
+        "top": 83,
+        "width": 327,
+        "height": 683
+      },
+      "oldScale": 0.35431918008784774,
+      "newScale": 0.3309895221396767,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 243,
+      "newHeight": 225,
+      "bottom": 253
+    },
+    {
+      "direction": "back",
+      "column": 1,
+      "source": "art/suochao-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "d3fc2138edc4171522391824264b98c896fca6b757643a2cc0401f5bce9cc470",
+      "sourceBounds": {
+        "left": 746,
+        "top": 83,
+        "width": 352,
+        "height": 683
+      },
+      "oldScale": 0.35431918008784774,
+      "newScale": 0.3309895221396767,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 241,
+      "newHeight": 225,
+      "bottom": 252
+    },
+    {
+      "direction": "back",
+      "column": 2,
+      "source": "art/suochao-classic-motion-v1/back-raw.png",
+      "sourceSHA256": "d3fc2138edc4171522391824264b98c896fca6b757643a2cc0401f5bce9cc470",
+      "sourceBounds": {
+        "left": 1351,
+        "top": 83,
+        "width": 350,
+        "height": 683
+      },
+      "oldScale": 0.35431918008784774,
+      "newScale": 0.3309895221396767,
+      "scaleMultiplier": 0.934156378600823,
+      "oldHeight": 241,
+      "newHeight": 225,
+      "bottom": 252
+    }
+  ]
+}

@@ -27,17 +27,18 @@
     var isRoad = function (x, y) { var k = comp[x + ',' + y]; return k != null && size[k] > 6 && is(ROAD, get(x, y)); };
     var changed = false;
     // a cheapest path (each step 1, a turn 0.5, a tree 1 more) from (sx, sy) to the road network
-    function route(sx, sy) {
+    function route(sx, sy, joins) {   // (joins: tiles that count as reaching the road, e.g. a path already laid from the same door)
+      var reached = function (x, y) { return isRoad(x, y) || (joins && joins[x + ',' + y]); };
       var best = {}, open = [[0, sx, sy, -1, null]];
       best[sx + ',' + sy + ',-1'] = 0;
       while (open.length) {
         open.sort(function (a, b) { return a[0] - b[0]; });
         var cur = open.shift(), cost = cur[0], x = cur[1], y = cur[2], dir = cur[3];
-        if (isRoad(x, y)) { var out = []; for (var s = cur; s; s = s[4]) out.push([s[1], s[2]]); return out; }
+        if (reached(x, y)) { var out = []; for (var s = cur; s; s = s[4]) out.push([s[1], s[2]]); return out; }
         if (cost > MAX) return null;
         [[0, 1], [1, 0], [-1, 0], [0, -1]].forEach(function (d, i) {
           var nx = x + d[0], ny = y + d[1], ch = get(nx, ny);
-          if (ch == null || (!isRoad(nx, ny) && (!is(CARVE, ch) || events[nx + ',' + ny]))) return;
+          if (ch == null || (!reached(nx, ny) && (!is(CARVE, ch) || events[nx + ',' + ny]))) return;
           var nc = cost + 1 + (dir >= 0 && dir !== i ? 0.5 : 0) + (is(CLEAR, ch) ? 1 : 0), k = nx + ',' + ny + ',' + i;
           if (best[k] != null && best[k] <= nc) return;
           best[k] = nc; open.push([nc, nx, ny, i, cur]);
@@ -52,11 +53,20 @@
       // clear the trees and rocks just before the door
       for (var yy = y + 1; yy <= y + 2; yy++) for (var xx = x - 1; xx <= x + w; xx++) if (is(CLEAR, get(xx, yy))) { rows[yy][xx] = '.'; changed = true; }
       // a path from each door tile, so a double door has a path two wide, even on both sides
+      // (the door's further tiles follow the first tile's path side by side where the ground allows, or else join it by
+      // the shortest way, so a door that faces away from the road gets one path round one side of the house, not a ring)
+      var first = null, laid = null;
       for (var i = 0; i < w; i++) {
         var sx = x + i, sy = y + 1, st = get(sx, sy);
         if (!is(CARVE, st) && !isRoad(sx, sy)) continue;
-        var path = route(sx, sy);
+        var path = null;
+        if (first) {
+          var shifted = first.map(function (p) { return [p[0] + i, p[1]]; });
+          if (shifted.every(function (p) { return isRoad(p[0], p[1]) || (is(CARVE, get(p[0], p[1])) && !events[p[0] + ',' + p[1]]); })) path = shifted;
+          else path = route(sx, sy, laid);
+        } else path = route(sx, sy);
         if (!path) continue;
+        if (!first) { first = path; laid = {}; path.forEach(function (p) { laid[p[0] + ',' + p[1]] = true; }); }
         path.forEach(function (p) { if (!isRoad(p[0], p[1])) { rows[p[1]][p[0]] = ':'; changed = true; } });
       }
     }

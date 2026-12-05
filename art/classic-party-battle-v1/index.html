@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Water Margin battle poses</title>
+<style>
+  * { box-sizing:border-box }
+  body { margin:0 auto; max-width:1080px; padding:24px; color:#f2e5ce; background:#171510; font:16px/1.45 system-ui,sans-serif }
+  h1 { margin:0; font:700 clamp(2rem,5vw,3rem)/1.1 Georgia,serif }
+  a { color:#f4cb83 }
+  .controls { display:flex; flex-wrap:wrap; gap:12px 24px; margin:20px 0 12px }
+  label { display:grid; gap:4px }
+  select,button { color:inherit; background:#2b2318; border:1px solid #826c4c; border-radius:3px; font:inherit; padding:7px 10px }
+  button { cursor:pointer; text-align:left }
+  :focus-visible { outline:2px solid #f4cb83; outline-offset:3px }
+  canvas { display:block; width:100%; image-rendering:pixelated; border:1px solid #5e4d36; background:#2b2318 }
+  .details { display:flex; flex-wrap:wrap; gap:8px 14px; min-height:1.5em; margin:10px 0 20px }
+  #lineup { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,182px),1fr)); gap:8px }
+  .thumbnail { display:grid; place-items:end center; height:96px; margin-bottom:6px; background:#221b13 }
+  .thumbnail img { display:block; width:auto; height:auto; max-width:100%; max-height:92px; image-rendering:pixelated }
+  .name { display:block }
+  .weapon { display:block; color:#d6c4a7; font-size:.88rem }
+  [aria-current="true"] { border-color:#f4cb83 }
+</style>
+</head>
+<body>
+<main>
+  <h1>Party battle poses</h1>
+  <p id="progress"></p>
+  <div class="controls">
+    <label>Character <select id="character"></select></label>
+    <label>Battlefield
+      <select id="background">
+        <option value="field">Open field</option><option value="forest">Forest</option>
+        <option value="marsh">Marsh</option><option value="town">Town</option>
+        <option value="temple">Temple</option><option value="night">Night</option>
+        <option value="snow">Snow</option>
+      </select>
+    </label>
+    <label>Comparison
+      <select id="compare">
+        <option value="opponent">Enemy</option><option value="neutral">Standing sprite</option>
+        <option value="solo">Single pose</option>
+      </select>
+    </label>
+  </div>
+  <canvas id="battlefield" width="960" height="520" role="img" aria-label="Static battle pose in the game battlefield"></canvas>
+  <div class="details" aria-live="polite"><strong id="subject"></strong><span id="weapon"></span><a id="chapter">Read the novel passage</a></div>
+  <div id="lineup" aria-label="Reviewed characters"></div>
+  <p><a href="../classic-static-combat-v1/index.html">Enemy and creature preview</a></p>
+</main>
+<script src="catalog.js"></script>
+<script src="preview.js"></script>
+</body>
+</html>
