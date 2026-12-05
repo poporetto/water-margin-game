@@ -1,0 +1,1373 @@
+{
+  "candidateOnly": true,
+  "created": "2026-12-05",
+  "sheetFormat": {
+    "width": 576,
+    "height": 1024,
+    "cellWidth": 192,
+    "cellHeight": 256,
+    "rows": [
+      "down",
+      "left",
+      "right",
+      "up"
+    ],
+    "columns": [
+      "neutral",
+      "strideA",
+      "strideB"
+    ]
+  },
+  "counts": {
+    "uniqueIds": 42,
+    "taskA": 17,
+    "taskB": 3,
+    "taskC": 9,
+    "taskD": 15,
+    "done": 42,
+    "needsAttention": 0
+  },
+  "results": [
+    {
+      "id": "npc-villager2",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 216,
+        "frontHeight": 216,
+        "medianStrideHeadRatio": 1.0048,
+        "minStrideHeadRatio": 1.0047,
+        "maxStrideHeadRatio": 1.0052,
+        "baselines": [
+          252,
+          253,
+          254
+        ],
+        "originalFrontSaturation": 0.29,
+        "candidateFrontSaturation": 0.29,
+        "originalMedianStrideHeadRatio": 1.1603,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "npc-villager2/npc-villager2.png",
+        "readme": "npc-villager2/README.md",
+        "validation": "npc-villager2/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "npc-linren",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 216,
+        "frontHeight": 216,
+        "medianStrideHeadRatio": 1.0048,
+        "minStrideHeadRatio": 1.0047,
+        "maxStrideHeadRatio": 1.0051,
+        "baselines": [
+          252,
+          253,
+          254
+        ],
+        "originalFrontSaturation": 0.386,
+        "candidateFrontSaturation": 0.386,
+        "originalMedianStrideHeadRatio": 1.1575,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "npc-linren/npc-linren.png",
+        "readme": "npc-linren/README.md",
+        "validation": "npc-linren/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "likui",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 236,
+        "frontHeight": 236,
+        "medianStrideHeadRatio": 1.005,
+        "minStrideHeadRatio": 1.0046,
+        "maxStrideHeadRatio": 1.0052,
+        "baselines": [
+          251,
+          253,
+          254,
+          255
+        ],
+        "originalFrontSaturation": 0.516,
+        "candidateFrontSaturation": 0.516,
+        "originalMedianStrideHeadRatio": 1.152,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "likui/likui.png",
+        "readme": "likui/README.md",
+        "validation": "likui/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "npc-gambler",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 216,
+        "frontHeight": 216,
+        "medianStrideHeadRatio": 1.0053,
+        "minStrideHeadRatio": 1.0047,
+        "maxStrideHeadRatio": 1.0053,
+        "baselines": [
+          253,
+          254
+        ],
+        "originalFrontSaturation": 0.468,
+        "candidateFrontSaturation": 0.468,
+        "originalMedianStrideHeadRatio": 1.1459,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "npc-gambler/npc-gambler.png",
+        "readme": "npc-gambler/README.md",
+        "validation": "npc-gambler/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "qinming",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 227,
+        "frontHeight": 227,
+        "medianStrideHeadRatio": 1.0048,
+        "minStrideHeadRatio": 1.0048,
+        "maxStrideHeadRatio": 1.0053,
+        "baselines": [
+          252,
+          253,
+          254,
+          255
+        ],
+        "originalFrontSaturation": 0.692,
+        "candidateFrontSaturation": 0.692,
+        "originalMedianStrideHeadRatio": 1.1433,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "qinming/qinming.png",
+        "readme": "qinming/README.md",
+        "validation": "qinming/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "npc-executioner",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 226,
+        "frontHeight": 226,
+        "medianStrideHeadRatio": 1.0051,
+        "minStrideHeadRatio": 1.0049,
+        "maxStrideHeadRatio": 1.0052,
+        "baselines": [
+          253,
+          254
+        ],
+        "originalFrontSaturation": 0.562,
+        "candidateFrontSaturation": 0.562,
+        "originalMedianStrideHeadRatio": 1.132,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "npc-executioner/npc-executioner.png",
+        "readme": "npc-executioner/README.md",
+        "validation": "npc-executioner/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "npc-hudao",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 215,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0053,
+        "minStrideHeadRatio": 1.0048,
+        "maxStrideHeadRatio": 1.0053,
+        "baselines": [
+          253,
+          254
+        ],
+        "originalFrontSaturation": 0.504,
+        "candidateFrontSaturation": 0.504,
+        "originalMedianStrideHeadRatio": 1.1297,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "npc-hudao/npc-hudao.png",
+        "readme": "npc-hudao/README.md",
+        "validation": "npc-hudao/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "npc-cangzhouboy",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 170,
+        "frontHeight": 170,
+        "medianStrideHeadRatio": 1.005,
+        "minStrideHeadRatio": 1.0046,
+        "maxStrideHeadRatio": 1.0052,
+        "baselines": [
+          253,
+          254
+        ],
+        "originalFrontSaturation": 0.605,
+        "candidateFrontSaturation": 0.605,
+        "originalMedianStrideHeadRatio": 1.1248,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "npc-cangzhouboy/npc-cangzhouboy.png",
+        "readme": "npc-cangzhouboy/README.md",
+        "validation": "npc-cangzhouboy/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "baisheng",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 227,
+        "frontHeight": 227,
+        "medianStrideHeadRatio": 1.005,
+        "minStrideHeadRatio": 1.0045,
+        "maxStrideHeadRatio": 1.0052,
+        "baselines": [
+          252,
+          253,
+          254,
+          255
+        ],
+        "originalFrontSaturation": 0.487,
+        "candidateFrontSaturation": 0.487,
+        "originalMedianStrideHeadRatio": 1.1221,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "baisheng/baisheng.png",
+        "readme": "baisheng/README.md",
+        "validation": "baisheng/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "lufang",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 228,
+        "frontHeight": 228,
+        "medianStrideHeadRatio": 1.005,
+        "minStrideHeadRatio": 1.0048,
+        "maxStrideHeadRatio": 1.0056,
+        "baselines": [
+          252,
+          253,
+          254
+        ],
+        "originalFrontSaturation": 0.667,
+        "candidateFrontSaturation": 0.667,
+        "originalMedianStrideHeadRatio": 1.1187,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "lufang/lufang.png",
+        "readme": "lufang/README.md",
+        "validation": "lufang/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "npc-peiruhai",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 215,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0051,
+        "minStrideHeadRatio": 1.0045,
+        "maxStrideHeadRatio": 1.0052,
+        "baselines": [
+          252,
+          253,
+          254
+        ],
+        "originalFrontSaturation": 0.572,
+        "candidateFrontSaturation": 0.572,
+        "originalMedianStrideHeadRatio": 1.1176,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "npc-peiruhai/npc-peiruhai.png",
+        "readme": "npc-peiruhai/README.md",
+        "validation": "npc-peiruhai/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "npc-hetao",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 216,
+        "frontHeight": 216,
+        "medianStrideHeadRatio": 1.0051,
+        "minStrideHeadRatio": 1.0047,
+        "maxStrideHeadRatio": 1.0052,
+        "baselines": [
+          253,
+          254
+        ],
+        "originalFrontSaturation": 0.266,
+        "candidateFrontSaturation": 0.266,
+        "originalMedianStrideHeadRatio": 1.1164,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "npc-hetao/npc-hetao.png",
+        "readme": "npc-hetao/README.md",
+        "validation": "npc-hetao/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "npc-laoduguan",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 216,
+        "frontHeight": 216,
+        "medianStrideHeadRatio": 1.005,
+        "minStrideHeadRatio": 1.0046,
+        "maxStrideHeadRatio": 1.0052,
+        "baselines": [
+          253,
+          254
+        ],
+        "originalFrontSaturation": 0.505,
+        "candidateFrontSaturation": 0.505,
+        "originalMedianStrideHeadRatio": 1.1164,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "npc-laoduguan/npc-laoduguan.png",
+        "readme": "npc-laoduguan/README.md",
+        "validation": "npc-laoduguan/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "npc-innkeep",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 225,
+        "frontHeight": 225,
+        "medianStrideHeadRatio": 1.005,
+        "minStrideHeadRatio": 1.0047,
+        "maxStrideHeadRatio": 1.0051,
+        "baselines": [
+          252,
+          253
+        ],
+        "originalFrontSaturation": 0.555,
+        "candidateFrontSaturation": 0.555,
+        "originalMedianStrideHeadRatio": 1.11,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "npc-innkeep/npc-innkeep.png",
+        "readme": "npc-innkeep/README.md",
+        "validation": "npc-innkeep/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "gudasao",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 223,
+        "frontHeight": 223,
+        "medianStrideHeadRatio": 1.0051,
+        "minStrideHeadRatio": 1.0047,
+        "maxStrideHeadRatio": 1.0052,
+        "baselines": [
+          253,
+          254
+        ],
+        "originalFrontSaturation": 0.535,
+        "candidateFrontSaturation": 0.535,
+        "originalMedianStrideHeadRatio": 1.1068,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "gudasao/gudasao.png",
+        "readme": "gudasao/README.md",
+        "validation": "gudasao/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "zhugui",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 226,
+        "frontHeight": 226,
+        "medianStrideHeadRatio": 1.0049,
+        "minStrideHeadRatio": 1.0048,
+        "maxStrideHeadRatio": 1.0053,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.4,
+        "candidateFrontSaturation": 0.4,
+        "originalMedianStrideHeadRatio": 1.1042,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "zhugui/zhugui.png",
+        "readme": "zhugui/README.md",
+        "validation": "zhugui/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "npc-guard",
+      "task": [
+        "A"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 227,
+        "frontHeight": 227,
+        "medianStrideHeadRatio": 1.005,
+        "minStrideHeadRatio": 1.0049,
+        "maxStrideHeadRatio": 1.0053,
+        "baselines": [
+          253,
+          254
+        ],
+        "originalFrontSaturation": 0.382,
+        "candidateFrontSaturation": 0.382,
+        "originalMedianStrideHeadRatio": 1.1006,
+        "neutralPixelExact": true,
+        "lowerBodyPixelExact": true,
+        "baselinesPreserved": true
+      },
+      "output": {
+        "sheet": "npc-guard/npc-guard.png",
+        "readme": "npc-guard/README.md",
+        "validation": "npc-guard/validation.json"
+      },
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "npc-exp_rockagent",
+      "task": [
+        "B",
+        "D"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 228,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0046,
+        "minStrideHeadRatio": 1,
+        "maxStrideHeadRatio": 1.0125,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.303,
+        "candidateFrontSaturation": 0.57,
+        "beforeHeadRatio": 0.3814,
+        "afterHeadRatio": 0.307,
+        "beforeBodyRatio": 0.4651,
+        "afterBodyRatio": 0.4837,
+        "headLimit": 0.32,
+        "bodyLimit": 0.5,
+        "minStrideHeadAreaRatio": 1,
+        "maxStrideHeadAreaRatio": 1.0125,
+        "baseline": 253
+      },
+      "output": {
+        "sheet": "npc-exp_rockagent/npc-exp_rockagent.png",
+        "readme": "npc-exp_rockagent/README.md",
+        "validation": "npc-exp_rockagent/validation.json",
+        "generatedTurnaround": "npc-exp_rockagent/generated-turnaround.png",
+        "priorCandidate": "npc-exp_rockagent/prior-v2.png"
+      },
+      "battlePose": "follow-up after candidate review"
+    },
+    {
+      "id": "npc-exp_falsechief",
+      "task": [
+        "B",
+        "D"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 228,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0051,
+        "minStrideHeadRatio": 0.9975,
+        "maxStrideHeadRatio": 1.0091,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.413,
+        "candidateFrontSaturation": 0.546,
+        "beforeHeadRatio": 0.3767,
+        "afterHeadRatio": 0.2791,
+        "beforeBodyRatio": 0.5116,
+        "afterBodyRatio": 0.4512,
+        "headLimit": 0.29,
+        "bodyLimit": 0.46,
+        "minStrideHeadAreaRatio": 0.9975,
+        "maxStrideHeadAreaRatio": 1.0091,
+        "baseline": 253
+      },
+      "output": {
+        "sheet": "npc-exp_falsechief/npc-exp_falsechief.png",
+        "readme": "npc-exp_falsechief/README.md",
+        "validation": "npc-exp_falsechief/validation.json",
+        "generatedTurnaround": "npc-exp_falsechief/generated-turnaround.png",
+        "priorCandidate": "npc-exp_falsechief/prior-v2.png"
+      },
+      "battlePose": "follow-up after candidate review"
+    },
+    {
+      "id": "npc-hanbolong",
+      "task": [
+        "B"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 238,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0094,
+        "minStrideHeadRatio": 0.9989,
+        "maxStrideHeadRatio": 1.0123,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.611,
+        "candidateFrontSaturation": 0.61,
+        "beforeHeadRatio": 0.1814,
+        "afterHeadRatio": 0.2651,
+        "beforeBodyRatio": 0.4465,
+        "afterBodyRatio": 0.493,
+        "headLimit": 0.29,
+        "bodyLimit": 0.5,
+        "minStrideHeadAreaRatio": 0.9989,
+        "maxStrideHeadAreaRatio": 1.0123,
+        "baseline": 253
+      },
+      "output": {
+        "sheet": "npc-hanbolong/npc-hanbolong.png",
+        "readme": "npc-hanbolong/README.md",
+        "validation": "npc-hanbolong/validation.json",
+        "generatedTurnaround": "npc-hanbolong/generated-turnaround.png",
+        "priorCandidate": "npc-hanbolong/prior-v2.png"
+      },
+      "battlePose": "follow-up after candidate review"
+    },
+    {
+      "id": "sunxin",
+      "task": [
+        "C"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 227,
+        "frontHeight": 227,
+        "medianStrideHeadRatio": 1.0025,
+        "minStrideHeadRatio": 0.9785,
+        "maxStrideHeadRatio": 1.0329,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.455,
+        "candidateFrontSaturation": 0.64
+      },
+      "output": {
+        "sheet": "sunxin/sunxin.png",
+        "readme": "sunxin/README.md",
+        "validation": "sunxin/validation.json",
+        "generatedTurnaround": "sunxin/generated-turnaround.png"
+      },
+      "battlePose": "follow-up after candidate review",
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "houjian",
+      "task": [
+        "C"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 228,
+        "frontHeight": 227,
+        "medianStrideHeadRatio": 1.0083,
+        "minStrideHeadRatio": 0.9752,
+        "maxStrideHeadRatio": 1.0381,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.462,
+        "candidateFrontSaturation": 0.568
+      },
+      "output": {
+        "sheet": "houjian/houjian.png",
+        "readme": "houjian/README.md",
+        "validation": "houjian/validation.json",
+        "generatedTurnaround": "houjian/generated-turnaround.png"
+      },
+      "battlePose": "follow-up after candidate review",
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "duxing",
+      "task": [
+        "C"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 226,
+        "frontHeight": 227,
+        "medianStrideHeadRatio": 1.0112,
+        "minStrideHeadRatio": 0.9936,
+        "maxStrideHeadRatio": 1.0351,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.352,
+        "candidateFrontSaturation": 0.488
+      },
+      "output": {
+        "sheet": "duxing/duxing.png",
+        "readme": "duxing/README.md",
+        "validation": "duxing/validation.json",
+        "generatedTurnaround": "duxing/generated-turnaround.png"
+      },
+      "battlePose": "follow-up after candidate review",
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "mengkang",
+      "task": [
+        "C"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 226,
+        "frontHeight": 227,
+        "medianStrideHeadRatio": 1.005,
+        "minStrideHeadRatio": 0.9777,
+        "maxStrideHeadRatio": 1.0158,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.32,
+        "candidateFrontSaturation": 0.418
+      },
+      "output": {
+        "sheet": "mengkang/mengkang.png",
+        "readme": "mengkang/README.md",
+        "validation": "mengkang/validation.json",
+        "generatedTurnaround": "mengkang/generated-turnaround.png"
+      },
+      "battlePose": "follow-up after candidate review",
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "xueyong",
+      "task": [
+        "C"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 227,
+        "frontHeight": 227,
+        "medianStrideHeadRatio": 1.005,
+        "minStrideHeadRatio": 0.9937,
+        "maxStrideHeadRatio": 1.0208,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.478,
+        "candidateFrontSaturation": 0.539
+      },
+      "output": {
+        "sheet": "xueyong/xueyong.png",
+        "readme": "xueyong/README.md",
+        "validation": "xueyong/validation.json",
+        "generatedTurnaround": "xueyong/generated-turnaround.png"
+      },
+      "battlePose": "follow-up after candidate review",
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "zhengtianshou",
+      "task": [
+        "C"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 228,
+        "frontHeight": 227,
+        "medianStrideHeadRatio": 1.005,
+        "minStrideHeadRatio": 0.9991,
+        "maxStrideHeadRatio": 1.0332,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.26,
+        "candidateFrontSaturation": 0.325
+      },
+      "output": {
+        "sheet": "zhengtianshou/zhengtianshou.png",
+        "readme": "zhengtianshou/README.md",
+        "validation": "zhengtianshou/validation.json",
+        "generatedTurnaround": "zhengtianshou/generated-turnaround.png"
+      },
+      "battlePose": "follow-up after candidate review",
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "yangchun",
+      "task": [
+        "C"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 228,
+        "frontHeight": 227,
+        "medianStrideHeadRatio": 1.0042,
+        "minStrideHeadRatio": 0.9749,
+        "maxStrideHeadRatio": 1.0262,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.208,
+        "candidateFrontSaturation": 0.286
+      },
+      "output": {
+        "sheet": "yangchun/yangchun.png",
+        "readme": "yangchun/README.md",
+        "validation": "yangchun/validation.json",
+        "generatedTurnaround": "yangchun/generated-turnaround.png"
+      },
+      "battlePose": "follow-up after candidate review",
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "zourun",
+      "task": [
+        "C"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 227,
+        "frontHeight": 227,
+        "medianStrideHeadRatio": 1.0063,
+        "minStrideHeadRatio": 0.9954,
+        "maxStrideHeadRatio": 1.0189,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.451,
+        "candidateFrontSaturation": 0.59
+      },
+      "output": {
+        "sheet": "zourun/zourun.png",
+        "readme": "zourun/README.md",
+        "validation": "zourun/validation.json",
+        "generatedTurnaround": "zourun/generated-turnaround.png"
+      },
+      "battlePose": "follow-up after candidate review",
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "andaoquan",
+      "task": [
+        "C"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 228,
+        "frontHeight": 227,
+        "medianStrideHeadRatio": 1.005,
+        "minStrideHeadRatio": 1.0032,
+        "maxStrideHeadRatio": 1.0387,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.335,
+        "candidateFrontSaturation": 0.384
+      },
+      "output": {
+        "sheet": "andaoquan/andaoquan.png",
+        "readme": "andaoquan/README.md",
+        "validation": "andaoquan/validation.json",
+        "generatedTurnaround": "andaoquan/generated-turnaround.png"
+      },
+      "battlePose": "follow-up after candidate review",
+      "parentReview": "passed; candidate folder unchanged"
+    },
+    {
+      "id": "npc-exp_convoy",
+      "task": [
+        "D"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 230,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0037,
+        "minStrideHeadRatio": 0.9957,
+        "maxStrideHeadRatio": 1.0106,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.402,
+        "candidateFrontSaturation": 0.639,
+        "beforeHeadRatio": 0.2977,
+        "afterHeadRatio": 0.293,
+        "beforeBodyRatio": 0.4558,
+        "afterBodyRatio": 0.4372,
+        "headLimit": 0.32,
+        "bodyLimit": 0.46,
+        "minStrideHeadAreaRatio": 0.9957,
+        "maxStrideHeadAreaRatio": 1.0106,
+        "baseline": 253
+      },
+      "output": {
+        "sheet": "npc-exp_convoy/npc-exp_convoy.png",
+        "readme": "npc-exp_convoy/README.md",
+        "validation": "npc-exp_convoy/validation.json",
+        "generatedTurnaround": "npc-exp_convoy/generated-turnaround.png",
+        "priorCandidate": "npc-exp_convoy/prior-v2.png"
+      },
+      "battlePose": "follow-up after candidate review"
+    },
+    {
+      "id": "npc-exp_divine",
+      "task": [
+        "D"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 228,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0028,
+        "minStrideHeadRatio": 0.998,
+        "maxStrideHeadRatio": 1.0097,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.322,
+        "candidateFrontSaturation": 0.495,
+        "beforeHeadRatio": 0.3581,
+        "afterHeadRatio": 0.2791,
+        "beforeBodyRatio": 0.4651,
+        "afterBodyRatio": 0.4279,
+        "headLimit": 0.29,
+        "bodyLimit": 0.46,
+        "minStrideHeadAreaRatio": 0.998,
+        "maxStrideHeadAreaRatio": 1.0097,
+        "baseline": 253
+      },
+      "output": {
+        "sheet": "npc-exp_divine/npc-exp_divine.png",
+        "readme": "npc-exp_divine/README.md",
+        "validation": "npc-exp_divine/validation.json",
+        "generatedTurnaround": "npc-exp_divine/generated-turnaround.png",
+        "priorCandidate": "npc-exp_divine/prior-v2.png"
+      },
+      "battlePose": "follow-up after candidate review"
+    },
+    {
+      "id": "npc-exp_hancunbao",
+      "task": [
+        "D"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 226,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0019,
+        "minStrideHeadRatio": 0.9973,
+        "maxStrideHeadRatio": 1.0094,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.521,
+        "candidateFrontSaturation": 0.652,
+        "beforeHeadRatio": 0.3302,
+        "afterHeadRatio": 0.2977,
+        "beforeBodyRatio": 0.4744,
+        "afterBodyRatio": 0.4465,
+        "headLimit": 0.32,
+        "bodyLimit": 0.46,
+        "minStrideHeadAreaRatio": 0.9973,
+        "maxStrideHeadAreaRatio": 1.0094,
+        "baseline": 253
+      },
+      "output": {
+        "sheet": "npc-exp_hancunbao/npc-exp_hancunbao.png",
+        "readme": "npc-exp_hancunbao/README.md",
+        "validation": "npc-exp_hancunbao/validation.json",
+        "generatedTurnaround": "npc-exp_hancunbao/generated-turnaround.png",
+        "priorCandidate": "npc-exp_hancunbao/prior-v2.png"
+      },
+      "battlePose": "follow-up after candidate review"
+    },
+    {
+      "id": "npc-exp_liaocaptain",
+      "task": [
+        "D"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 228,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0041,
+        "minStrideHeadRatio": 0.9962,
+        "maxStrideHeadRatio": 1.0112,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.319,
+        "candidateFrontSaturation": 0.6,
+        "beforeHeadRatio": 0.3674,
+        "afterHeadRatio": 0.3023,
+        "beforeBodyRatio": 0.4651,
+        "afterBodyRatio": 0.4372,
+        "headLimit": 0.32,
+        "bodyLimit": 0.46,
+        "minStrideHeadAreaRatio": 0.9962,
+        "maxStrideHeadAreaRatio": 1.0112,
+        "baseline": 253
+      },
+      "output": {
+        "sheet": "npc-exp_liaocaptain/npc-exp_liaocaptain.png",
+        "readme": "npc-exp_liaocaptain/README.md",
+        "validation": "npc-exp_liaocaptain/validation.json",
+        "generatedTurnaround": "npc-exp_liaocaptain/generated-turnaround.png",
+        "priorCandidate": "npc-exp_liaocaptain/prior-v2.png"
+      },
+      "battlePose": "follow-up after candidate review"
+    },
+    {
+      "id": "npc-exp_liumin",
+      "task": [
+        "D"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 227,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0073,
+        "minStrideHeadRatio": 0.9982,
+        "maxStrideHeadRatio": 1.011,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.554,
+        "candidateFrontSaturation": 0.655,
+        "beforeHeadRatio": 0.3767,
+        "afterHeadRatio": 0.2977,
+        "beforeBodyRatio": 0.4558,
+        "afterBodyRatio": 0.4372,
+        "headLimit": 0.32,
+        "bodyLimit": 0.46,
+        "minStrideHeadAreaRatio": 0.9982,
+        "maxStrideHeadAreaRatio": 1.011,
+        "baseline": 253
+      },
+      "output": {
+        "sheet": "npc-exp_liumin/npc-exp_liumin.png",
+        "readme": "npc-exp_liumin/README.md",
+        "validation": "npc-exp_liumin/validation.json",
+        "generatedTurnaround": "npc-exp_liumin/generated-turnaround.png",
+        "priorCandidate": "npc-exp_liumin/prior-v2.png"
+      },
+      "battlePose": "follow-up after candidate review"
+    },
+    {
+      "id": "npc-exp_murongaide",
+      "task": [
+        "D"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 228,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0053,
+        "minStrideHeadRatio": 0.9954,
+        "maxStrideHeadRatio": 1.0109,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.501,
+        "candidateFrontSaturation": 0.656,
+        "beforeHeadRatio": 0.3256,
+        "afterHeadRatio": 0.2977,
+        "beforeBodyRatio": 0.493,
+        "afterBodyRatio": 0.4465,
+        "headLimit": 0.32,
+        "bodyLimit": 0.46,
+        "minStrideHeadAreaRatio": 0.9954,
+        "maxStrideHeadAreaRatio": 1.0109,
+        "baseline": 253
+      },
+      "output": {
+        "sheet": "npc-exp_murongaide/npc-exp_murongaide.png",
+        "readme": "npc-exp_murongaide/README.md",
+        "validation": "npc-exp_murongaide/validation.json",
+        "generatedTurnaround": "npc-exp_murongaide/generated-turnaround.png",
+        "priorCandidate": "npc-exp_murongaide/prior-v2.png"
+      },
+      "battlePose": "follow-up after candidate review"
+    },
+    {
+      "id": "npc-exp_pirate",
+      "task": [
+        "D"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 227,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.003,
+        "minStrideHeadRatio": 0.9983,
+        "maxStrideHeadRatio": 1.0117,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.288,
+        "candidateFrontSaturation": 0.487,
+        "beforeHeadRatio": 0.2791,
+        "afterHeadRatio": 0.2791,
+        "beforeBodyRatio": 0.5023,
+        "afterBodyRatio": 0.4372,
+        "headLimit": 0.29,
+        "bodyLimit": 0.46,
+        "minStrideHeadAreaRatio": 0.9983,
+        "maxStrideHeadAreaRatio": 1.0117,
+        "baseline": 253
+      },
+      "output": {
+        "sheet": "npc-exp_pirate/npc-exp_pirate.png",
+        "readme": "npc-exp_pirate/README.md",
+        "validation": "npc-exp_pirate/validation.json",
+        "generatedTurnaround": "npc-exp_pirate/generated-turnaround.png",
+        "priorCandidate": "npc-exp_pirate/prior-v2.png"
+      },
+      "battlePose": "follow-up after candidate review"
+    },
+    {
+      "id": "npc-exp_shanshiqi",
+      "task": [
+        "D"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 227,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0025,
+        "minStrideHeadRatio": 0.9966,
+        "maxStrideHeadRatio": 1.0085,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.532,
+        "candidateFrontSaturation": 0.656,
+        "beforeHeadRatio": 0.3256,
+        "afterHeadRatio": 0.2977,
+        "beforeBodyRatio": 0.4884,
+        "afterBodyRatio": 0.4512,
+        "headLimit": 0.32,
+        "bodyLimit": 0.46,
+        "minStrideHeadAreaRatio": 0.9966,
+        "maxStrideHeadAreaRatio": 1.0085,
+        "baseline": 253
+      },
+      "output": {
+        "sheet": "npc-exp_shanshiqi/npc-exp_shanshiqi.png",
+        "readme": "npc-exp_shanshiqi/README.md",
+        "validation": "npc-exp_shanshiqi/validation.json",
+        "generatedTurnaround": "npc-exp_shanshiqi/generated-turnaround.png",
+        "priorCandidate": "npc-exp_shanshiqi/prior-v2.png"
+      },
+      "battlePose": "follow-up after candidate review"
+    },
+    {
+      "id": "npc-exp_slaver",
+      "task": [
+        "D"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 226,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0038,
+        "minStrideHeadRatio": 1,
+        "maxStrideHeadRatio": 1.0092,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.278,
+        "candidateFrontSaturation": 0.491,
+        "beforeHeadRatio": 0.4372,
+        "afterHeadRatio": 0.2837,
+        "beforeBodyRatio": 0.5163,
+        "afterBodyRatio": 0.4884,
+        "headLimit": 0.29,
+        "bodyLimit": 0.5,
+        "minStrideHeadAreaRatio": 1,
+        "maxStrideHeadAreaRatio": 1.0092,
+        "baseline": 253
+      },
+      "output": {
+        "sheet": "npc-exp_slaver/npc-exp_slaver.png",
+        "readme": "npc-exp_slaver/README.md",
+        "validation": "npc-exp_slaver/validation.json",
+        "generatedTurnaround": "npc-exp_slaver/generated-turnaround.png",
+        "priorCandidate": "npc-exp_slaver/prior-v2.png"
+      },
+      "battlePose": "follow-up after candidate review"
+    },
+    {
+      "id": "npc-exp_steward",
+      "task": [
+        "D"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 225,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0057,
+        "minStrideHeadRatio": 1.0006,
+        "maxStrideHeadRatio": 1.0128,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.416,
+        "candidateFrontSaturation": 0.666,
+        "beforeHeadRatio": 0.307,
+        "afterHeadRatio": 0.2791,
+        "beforeBodyRatio": 0.4512,
+        "afterBodyRatio": 0.4419,
+        "headLimit": 0.29,
+        "bodyLimit": 0.46,
+        "minStrideHeadAreaRatio": 1.0006,
+        "maxStrideHeadAreaRatio": 1.0128,
+        "baseline": 253
+      },
+      "output": {
+        "sheet": "npc-exp_steward/npc-exp_steward.png",
+        "readme": "npc-exp_steward/README.md",
+        "validation": "npc-exp_steward/validation.json",
+        "generatedTurnaround": "npc-exp_steward/generated-turnaround.png",
+        "priorCandidate": "npc-exp_steward/prior-v2.png"
+      },
+      "battlePose": "follow-up after candidate review"
+    },
+    {
+      "id": "npc-exp_suding",
+      "task": [
+        "D"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 226,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0046,
+        "minStrideHeadRatio": 0.9982,
+        "maxStrideHeadRatio": 1.0111,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.282,
+        "candidateFrontSaturation": 0.618,
+        "beforeHeadRatio": 0.3209,
+        "afterHeadRatio": 0.2977,
+        "beforeBodyRatio": 0.4884,
+        "afterBodyRatio": 0.4419,
+        "headLimit": 0.32,
+        "bodyLimit": 0.46,
+        "minStrideHeadAreaRatio": 0.9982,
+        "maxStrideHeadAreaRatio": 1.0111,
+        "baseline": 253
+      },
+      "output": {
+        "sheet": "npc-exp_suding/npc-exp_suding.png",
+        "readme": "npc-exp_suding/README.md",
+        "validation": "npc-exp_suding/validation.json",
+        "generatedTurnaround": "npc-exp_suding/generated-turnaround.png",
+        "priorCandidate": "npc-exp_suding/prior-v2.png"
+      },
+      "battlePose": "follow-up after candidate review"
+    },
+    {
+      "id": "npc-exp_taxofficer",
+      "task": [
+        "D"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 224,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0048,
+        "minStrideHeadRatio": 1.0007,
+        "maxStrideHeadRatio": 1.0098,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.316,
+        "candidateFrontSaturation": 0.611,
+        "beforeHeadRatio": 0.4372,
+        "afterHeadRatio": 0.307,
+        "beforeBodyRatio": 0.4512,
+        "afterBodyRatio": 0.4326,
+        "headLimit": 0.32,
+        "bodyLimit": 0.46,
+        "minStrideHeadAreaRatio": 1.0007,
+        "maxStrideHeadAreaRatio": 1.0098,
+        "baseline": 253
+      },
+      "output": {
+        "sheet": "npc-exp_taxofficer/npc-exp_taxofficer.png",
+        "readme": "npc-exp_taxofficer/README.md",
+        "validation": "npc-exp_taxofficer/validation.json",
+        "generatedTurnaround": "npc-exp_taxofficer/generated-turnaround.png",
+        "priorCandidate": "npc-exp_taxofficer/prior-v2.png"
+      },
+      "battlePose": "follow-up after candidate review"
+    },
+    {
+      "id": "npc-exp_wanghuan",
+      "task": [
+        "D"
+      ],
+      "status": "done",
+      "measured": {
+        "originalFrontHeight": 227,
+        "frontHeight": 215,
+        "medianStrideHeadRatio": 1.0058,
+        "minStrideHeadRatio": 0.9984,
+        "maxStrideHeadRatio": 1.0113,
+        "baselines": [
+          253
+        ],
+        "originalFrontSaturation": 0.401,
+        "candidateFrontSaturation": 0.602,
+        "beforeHeadRatio": 0.293,
+        "afterHeadRatio": 0.2884,
+        "beforeBodyRatio": 0.4558,
+        "afterBodyRatio": 0.4372,
+        "headLimit": 0.29,
+        "bodyLimit": 0.46,
+        "minStrideHeadAreaRatio": 0.9984,
+        "maxStrideHeadAreaRatio": 1.0113,
+        "baseline": 253
+      },
+      "output": {
+        "sheet": "npc-exp_wanghuan/npc-exp_wanghuan.png",
+        "readme": "npc-exp_wanghuan/README.md",
+        "validation": "npc-exp_wanghuan/validation.json",
+        "generatedTurnaround": "npc-exp_wanghuan/generated-turnaround.png",
+        "priorCandidate": "npc-exp_wanghuan/prior-v2.png"
+      },
+      "battlePose": "follow-up after candidate review"
+    }
+  ],
+  "revision": "Task B/D proportions and identity corrected after parent review; Tasks A/C folders unchanged."
+}

@@ -1,0 +1,300 @@
+{
+  "id": "npc-exp_shanshiqi",
+  "before": {
+    "headRatio": 0.3256,
+    "bodyRatio": 0.4884
+  },
+  "base": {
+    "headRatio": 0.3256,
+    "bodyRatio": 0.4884
+  },
+  "after": {
+    "headRatio": 0.2977,
+    "bodyRatio": 0.4512
+  },
+  "factors": {
+    "head": 0.9153,
+    "body": 0.9214
+  },
+  "hem": {
+    "source": 0.75,
+    "target": 0.73,
+    "bootAnchor": 0.9
+  },
+  "strideAreaRange": [
+    0.9966,
+    1.0085
+  ],
+  "frontHeight": 215,
+  "baselines": [
+    253
+  ],
+  "exception": "Gold-plumed helmet.",
+  "source": "prior-v2",
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "bbox": {
+        "left": 47,
+        "top": 39,
+        "right": 143,
+        "bottom": 253,
+        "width": 97,
+        "height": 215
+      },
+      "height": 215,
+      "baseline": 253,
+      "headWidth": 64,
+      "bodyWidth": 97,
+      "headRatio": 0.29767441860465116,
+      "bodyRatio": 0.4511627906976744,
+      "headArea": 1991,
+      "headAreaRatio": 1,
+      "headFactor": 0.9152857142857141,
+      "bodyFactor": 0.9214285714285715
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "bbox": {
+        "left": 45,
+        "top": 37,
+        "right": 145,
+        "bottom": 253,
+        "width": 101,
+        "height": 217
+      },
+      "height": 217,
+      "baseline": 253,
+      "headWidth": 65,
+      "bodyWidth": 98,
+      "headRatio": 0.2995391705069124,
+      "bodyRatio": 0.45161290322580644,
+      "headArea": 1993,
+      "headAreaRatio": 1.001,
+      "headFactor": 0.9290149999999999,
+      "bodyFactor": 0.9214285714285715
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "bbox": {
+        "left": 46,
+        "top": 39,
+        "right": 144,
+        "bottom": 253,
+        "width": 99,
+        "height": 215
+      },
+      "height": 215,
+      "baseline": 253,
+      "headWidth": 64,
+      "bodyWidth": 96,
+      "headRatio": 0.29767441860465116,
+      "bodyRatio": 0.44651162790697674,
+      "headArea": 2008,
+      "headAreaRatio": 1.0085,
+      "headFactor": 0.9290149999999999,
+      "bodyFactor": 0.9214285714285715
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "bbox": {
+        "left": 56,
+        "top": 38,
+        "right": 132,
+        "bottom": 253,
+        "width": 77,
+        "height": 216
+      },
+      "height": 216,
+      "baseline": 253,
+      "headWidth": 71,
+      "bodyWidth": 68,
+      "headRatio": 0.3287037037037037,
+      "bodyRatio": 0.3148148148148148,
+      "headArea": 2211,
+      "headAreaRatio": 1,
+      "headFactor": 0.9152857142857141,
+      "bodyFactor": 0.9214285714285715
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "bbox": {
+        "left": 37,
+        "top": 39,
+        "right": 154,
+        "bottom": 253,
+        "width": 118,
+        "height": 215
+      },
+      "height": 215,
+      "baseline": 253,
+      "headWidth": 69,
+      "bodyWidth": 91,
+      "headRatio": 0.3209302325581395,
+      "bodyRatio": 0.4232558139534884,
+      "headArea": 2218,
+      "headAreaRatio": 1.0032,
+      "headFactor": 0.9015564285714284,
+      "bodyFactor": 0.9214285714285715
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "bbox": {
+        "left": 41,
+        "top": 38,
+        "right": 150,
+        "bottom": 253,
+        "width": 110,
+        "height": 216
+      },
+      "height": 216,
+      "baseline": 253,
+      "headWidth": 71,
+      "bodyWidth": 75,
+      "headRatio": 0.3287037037037037,
+      "bodyRatio": 0.3472222222222222,
+      "headArea": 2215,
+      "headAreaRatio": 1.0018,
+      "headFactor": 0.9290149999999999,
+      "bodyFactor": 0.9214285714285715
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "bbox": {
+        "left": 58,
+        "top": 38,
+        "right": 137,
+        "bottom": 253,
+        "width": 80,
+        "height": 216
+      },
+      "height": 216,
+      "baseline": 253,
+      "headWidth": 71,
+      "bodyWidth": 67,
+      "headRatio": 0.3287037037037037,
+      "bodyRatio": 0.3101851851851852,
+      "headArea": 2255,
+      "headAreaRatio": 1,
+      "headFactor": 0.9152857142857141,
+      "bodyFactor": 0.9214285714285715
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "bbox": {
+        "left": 37,
+        "top": 37,
+        "right": 154,
+        "bottom": 253,
+        "width": 118,
+        "height": 217
+      },
+      "height": 217,
+      "baseline": 253,
+      "headWidth": 72,
+      "bodyWidth": 84,
+      "headRatio": 0.3317972350230415,
+      "bodyRatio": 0.3870967741935484,
+      "headArea": 2269,
+      "headAreaRatio": 1.0062,
+      "headFactor": 0.9290149999999999,
+      "bodyFactor": 0.9214285714285715
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "bbox": {
+        "left": 39,
+        "top": 38,
+        "right": 151,
+        "bottom": 253,
+        "width": 113,
+        "height": 216
+      },
+      "height": 216,
+      "baseline": 253,
+      "headWidth": 71,
+      "bodyWidth": 78,
+      "headRatio": 0.3287037037037037,
+      "bodyRatio": 0.3611111111111111,
+      "headArea": 2257,
+      "headAreaRatio": 1.0009,
+      "headFactor": 0.8878271428571427,
+      "bodyFactor": 0.9214285714285715
+    },
+    {
+      "row": 3,
+      "col": 0,
+      "bbox": {
+        "left": 45,
+        "top": 38,
+        "right": 146,
+        "bottom": 253,
+        "width": 102,
+        "height": 216
+      },
+      "height": 216,
+      "baseline": 253,
+      "headWidth": 68,
+      "bodyWidth": 102,
+      "headRatio": 0.3148148148148148,
+      "bodyRatio": 0.4722222222222222,
+      "headArea": 1772,
+      "headAreaRatio": 1,
+      "headFactor": 0.9152857142857141,
+      "bodyFactor": 0.9214285714285715
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "bbox": {
+        "left": 45,
+        "top": 38,
+        "right": 146,
+        "bottom": 253,
+        "width": 102,
+        "height": 216
+      },
+      "height": 216,
+      "baseline": 253,
+      "headWidth": 69,
+      "bodyWidth": 100,
+      "headRatio": 0.3194444444444444,
+      "bodyRatio": 0.46296296296296297,
+      "headArea": 1766,
+      "headAreaRatio": 0.9966,
+      "headFactor": 0.9290149999999999,
+      "bodyFactor": 0.9214285714285715
+    },
+    {
+      "row": 3,
+      "col": 2,
+      "bbox": {
+        "left": 44,
+        "top": 38,
+        "right": 146,
+        "bottom": 253,
+        "width": 103,
+        "height": 216
+      },
+      "height": 216,
+      "baseline": 253,
+      "headWidth": 71,
+      "bodyWidth": 100,
+      "headRatio": 0.3287037037037037,
+      "bodyRatio": 0.46296296296296297,
+      "headArea": 1787,
+      "headAreaRatio": 1.0085,
+      "headFactor": 0.9427442857142856,
+      "bodyFactor": 0.9214285714285715
+    }
+  ]
+}

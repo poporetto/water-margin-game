@@ -70,3 +70,52 @@ The existing `classic-batch-next20-refinement-v2/correct_assigned_tones.py` mate
 The user set the standard: heroes 227 px and NPCs 215 px.
 
 Codex repacked 16 heroes to 227 and fixed the walking rows listed above. The user then restored the deliberate taller heights for Liu Tang and Yang Zhi (250) and for Tao Zongwang and Cao Zheng (244). Twelve heroes stay at 227: baoxu, caifu, dengfei, duxing, huyanzhuo, jiaoting, lingzhen, sunli, suochao, tanglong, yanshun and zhangheng. The after-fix contact sheets are in `after/`.
+
+## Head and body proportions (5 December 2026)
+
+This pass checks head-to-body proportion and face style on all 314 front neutrals. Everything is in [proportion/](proportion/):
+
+- `norm-01..09.png`: every figure scaled to the same height with feet aligned. The red line is Song Jiang's chin (26 % down from the crown), blue is his belt (45 %) and grey is his robe hem (73 %).
+- `heads-01..09.png`: close-ups of the upper half at the same normalised scale, with Song Jiang as the first cell on every page for reference.
+- `lineup-heavy-builds.png` and `lineup-softer-faces.png`: the candidates below at actual game scale next to Song Jiang.
+
+Song Jiang, the style anchor, is about 3.8 heads tall: crown at 40, chin at 97, belt at 137 and feet at 255 in his cell.
+
+**Method note.** Automatic face detection (`prop.cjs`, `landmarks.json`) is not reliable on these sprites. Helmets, cheek guards, beards and warm-coloured clothing throw off both skin-colour and seeded flood-fill detection. Its outlier list (Guo Sheng, Huyan Zhuo, Tong Guan, Zhang Dujian and others) was checked by eye, and every case was a detection error. The findings below come from the visual sheets.
+
+### Result
+
+The proportions are consistent. Heroes and NPCs, men and women, armoured and robed, all share the same original Classic template: chin within a few pixels of Song Jiang's line, belt at the same level, legs about a quarter of the height. No hero reads as out of proportion. The deliberate variations hold up and should stay:
+
+- Big builds: Lu Zhishen, Lu Da, Li Kui, Lei Heng, Qin Ming, Guan Sheng.
+- Short characters: Shi Qian, Wang Ying, Wu Dalang and the children (`npc-child`, `npc-cangzhouboy`, `npc-yunge`).
+- Women: slimmer shoulders and a slightly smaller head.
+
+### Worth a look
+
+1. **Three squat, big-headed NPCs** (`lineup-heavy-builds.png`):
+   - `npc-exp_rockagent` and `npc-exp_falsechief` have heads about 20 % wider than Song Jiang's and very wide, short bodies. Next to everyone else they read as a more chibi template.
+   - `npc-hanbolong` is similar, and at 238 px he is also taller than most heroes.
+
+   The butcher `npc-zhengtu`, `npc-cuidaocheng` and `npc-renyuan` are heavy too, but their heads stay in scale. They look like big men rather than a different template.
+2. **A softer face style** (`lineup-softer-faces.png`): Sun Xin, Hou Jian, Du Xing, Meng Kang, Xue Yong, Zheng Tianshou, Yang Chun, Zou Run and An Daoquan have paler, more realistic faces. Their eyes are smaller, the features finer, the hands and limbs a little thinner, and the costume colours more muted (mean saturation 0.37 against 0.47 for the other heroes). Their proportions are correct. The difference is in face rendering: the bold orange skin and large dark eyes of the Song Jiang template are toned down. Most come from the Tong Wei and Tang Long batches.
+3. **The Righteous Expedition NPCs** (`npc-exp_*`) remain the grittiest group, as the style section above notes. Their proportions match the rest.
+
+### Walk-cycle head consistency
+
+The sheets above show only the front neutral. This check compares each stride cell with its own row's neutral, so hats and helmets cancel out. It measures the opaque area of the head region (top 20 % of the figure, above the shoulders), using `walkheads.cjs`, which writes `walk-head-pulse.json`.
+
+**This is the main proportion problem.** In many sheets the head is drawn larger in the stride frames than in the approved standing neutral. Because the engine plays 0 → 1 → 0 → 2, the head swells on every step. It is also the problem flagged in October for the front walks of Dai Zong, Wang Jin and the others. Song Jiang is the control: his stride heads match his neutral exactly.
+
+- Of the 244 sheets that walk, 17 have stride heads at least 10 % larger by area (about 5–8 % wider), 65 at least 6 %, and none smaller. The 70 standing-only NPCs don't step, so they can't pulse.
+- Worst (median stride ÷ neutral): `npc-villager2` 1.16, `npc-linren` 1.16, `likui` 1.15, `npc-gambler` 1.15, `qinming` 1.14, `npc-executioner` 1.13, `npc-hudao` 1.13, `npc-cangzhouboy` 1.13, `baisheng` 1.12, `lufang` 1.12, `npc-peiruhai` 1.12, `npc-hetao` 1.12, `npc-laoduguan` 1.12, `npc-innkeep` 1.11, `gudasao` 1.11, `zhugui` 1.10, `npc-guard` 1.10.
+- `walk-head-pulse-1.png` and `-2.png` show them by eye: down and left rows, neutral then both strides, with Song Jiang first. Some stride faces also change tone (Gambler, Pei Ruhai, Lao Duguan).
+- The fix is to rescale or redraw the stride heads to match each neutral, the same treatment as `classic-front-head-consistency-v1`.
+
+### Open item from the height standard
+
+The 227/215 standard was applied only to the heroes. Several NPCs are still off the 215 NPC height: `npc-hanbolong` at 238, plus the guards, soldiers, executioner and `exp_*` NPCs at 224–231.
+
+### Softer faces: a question, not a defect
+
+The softer-face group above (Sun Xin, Hou Jian, Du Xing, Meng Kang, Xue Yong, Zheng Tianshou, Yang Chun, Zou Run, An Daoquan) comes from the Tong Wei and Tang Long batches, which the user reviewed character by character in November. Whether to bring them toward the bold template is a style choice, not a fix.

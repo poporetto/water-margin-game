@@ -1,0 +1,239 @@
+{
+  "id": "npc-exp_taxofficer",
+  "sheet": {
+    "width": 576,
+    "height": 1024
+  },
+  "generatedSource": {
+    "width": 941,
+    "height": 1672
+  },
+  "targetFrontHeight": 215,
+  "actualFrontHeight": 215,
+  "medianStrideHeadRatio": 1.0097,
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "bbox": {
+        "left": 47,
+        "top": 39,
+        "right": 143,
+        "bottom": 253,
+        "width": 97,
+        "height": 215
+      },
+      "headArea": 2268,
+      "headCenterX": 95.09391534391534,
+      "baseline": 253,
+      "headRatio": 1,
+      "changedPixels": 0
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "bbox": {
+        "left": 47,
+        "top": 39,
+        "right": 144,
+        "bottom": 253,
+        "width": 98,
+        "height": 215
+      },
+      "headArea": 2308,
+      "headCenterX": 97.236568457539,
+      "baseline": 253,
+      "headRatio": 1.0176,
+      "beforeHeadRatio": 1.0176,
+      "scale": 1
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "bbox": {
+        "left": 46,
+        "top": 39,
+        "right": 144,
+        "bottom": 253,
+        "width": 99,
+        "height": 215
+      },
+      "headArea": 2303,
+      "headCenterX": 97.24576639166305,
+      "baseline": 253,
+      "headRatio": 1.0154,
+      "beforeHeadRatio": 1.0154,
+      "scale": 1
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "bbox": {
+        "left": 56,
+        "top": 37,
+        "right": 135,
+        "bottom": 253,
+        "width": 80,
+        "height": 217
+      },
+      "headArea": 2234,
+      "headCenterX": 92.95747538048344,
+      "baseline": 253,
+      "headRatio": 1,
+      "changedPixels": 0
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "bbox": {
+        "left": 40,
+        "top": 38,
+        "right": 151,
+        "bottom": 253,
+        "width": 112,
+        "height": 216
+      },
+      "headArea": 2219,
+      "headCenterX": 99.9206849932402,
+      "baseline": 253,
+      "headRatio": 0.9933,
+      "beforeHeadRatio": 0.9933,
+      "scale": 1
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "bbox": {
+        "left": 41,
+        "top": 37,
+        "right": 149,
+        "bottom": 253,
+        "width": 109,
+        "height": 217
+      },
+      "headArea": 2210,
+      "headCenterX": 100.49547511312217,
+      "baseline": 253,
+      "headRatio": 0.9893,
+      "beforeHeadRatio": 0.9893,
+      "scale": 1
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "bbox": {
+        "left": 55,
+        "top": 38,
+        "right": 135,
+        "bottom": 253,
+        "width": 81,
+        "height": 216
+      },
+      "headArea": 2257,
+      "headCenterX": 96.32432432432432,
+      "baseline": 253,
+      "headRatio": 1,
+      "changedPixels": 0
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "bbox": {
+        "left": 38,
+        "top": 38,
+        "right": 153,
+        "bottom": 253,
+        "width": 116,
+        "height": 216
+      },
+      "headArea": 2271,
+      "headCenterX": 88.44253632760898,
+      "baseline": 253,
+      "headRatio": 1.0062,
+      "beforeHeadRatio": 1.0062,
+      "scale": 1
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "bbox": {
+        "left": 39,
+        "top": 37,
+        "right": 152,
+        "bottom": 253,
+        "width": 114,
+        "height": 217
+      },
+      "headArea": 2287,
+      "headCenterX": 86.73677306515086,
+      "baseline": 253,
+      "headRatio": 1.0133,
+      "beforeHeadRatio": 1.0133,
+      "scale": 1
+    },
+    {
+      "row": 3,
+      "col": 0,
+      "bbox": {
+        "left": 47,
+        "top": 38,
+        "right": 144,
+        "bottom": 253,
+        "width": 98,
+        "height": 216
+      },
+      "headArea": 2210,
+      "headCenterX": 96.27601809954751,
+      "baseline": 253,
+      "headRatio": 1,
+      "changedPixels": 0
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "bbox": {
+        "left": 46,
+        "top": 38,
+        "right": 144,
+        "bottom": 253,
+        "width": 99,
+        "height": 216
+      },
+      "headArea": 2164,
+      "headCenterX": 96.12523105360444,
+      "baseline": 253,
+      "headRatio": 0.9792,
+      "beforeHeadRatio": 0.9792,
+      "scale": 1
+    },
+    {
+      "row": 3,
+      "col": 2,
+      "bbox": {
+        "left": 45,
+        "top": 38,
+        "right": 145,
+        "bottom": 253,
+        "width": 101,
+        "height": 216
+      },
+      "headArea": 2269,
+      "headCenterX": 95.5495813133539,
+      "baseline": 253,
+      "headRatio": 1.0267,
+      "beforeHeadRatio": 1.0267,
+      "scale": 1
+    }
+  ],
+  "headAdjustments": [],
+  "minStrideHeadRatio": 0.9792,
+  "maxStrideHeadRatio": 1.0267,
+  "headRatioPass": true,
+  "edgeClipping": false,
+  "baselinePass": true,
+  "finalChecks": {
+    "technicalPass": true,
+    "targetFrontHeight": 215,
+    "edgeClipping": false
+  }
+}

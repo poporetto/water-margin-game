@@ -1,0 +1,267 @@
+{
+  "id": "npc-exp_rockagent",
+  "sheet": {
+    "width": 576,
+    "height": 1024,
+    "cellWidth": 192,
+    "cellHeight": 256
+  },
+  "method": "Smooth vertical landmark remap plus continuously tapered horizontal head and torso resampling; per-stride head width adjusted to each row neutral. No rectangular head splice or palette reduction.",
+  "source": "npc-exp_rockagent/prior-v2.png",
+  "before": {
+    "headRatio": 0.3814,
+    "bodyRatio": 0.4651
+  },
+  "after": {
+    "headRatio": 0.307,
+    "bodyRatio": 0.4837
+  },
+  "headLimit": 0.32,
+  "bodyLimit": 0.5,
+  "exception": "Wide-brimmed official hat; deliberately heavy build.",
+  "hem": {
+    "source": 0.79,
+    "target": 0.73,
+    "bootAnchor": 0.9
+  },
+  "checks": {
+    "twelveCells": true,
+    "frontHeight215": true,
+    "headRatio": true,
+    "bodyRatio": true,
+    "headArea": true,
+    "baseline": true,
+    "noClipping": true
+  },
+  "technicalPass": true,
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "bbox": {
+        "left": 44,
+        "top": 39,
+        "right": 147,
+        "bottom": 253,
+        "width": 104,
+        "height": 215
+      },
+      "height": 215,
+      "baseline": 253,
+      "headRegionArea": 1838,
+      "headWidthRatio": 0.307,
+      "bodyWidthRatio": 0.4837,
+      "edgeClipping": false,
+      "headRegionAreaRatio": 1
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "bbox": {
+        "left": 43,
+        "top": 39,
+        "right": 147,
+        "bottom": 253,
+        "width": 105,
+        "height": 215
+      },
+      "height": 215,
+      "baseline": 253,
+      "headRegionArea": 1861,
+      "headWidthRatio": 0.3116,
+      "bodyWidthRatio": 0.4884,
+      "edgeClipping": false,
+      "headRegionAreaRatio": 1.0125
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "bbox": {
+        "left": 42,
+        "top": 39,
+        "right": 149,
+        "bottom": 253,
+        "width": 108,
+        "height": 215
+      },
+      "height": 215,
+      "baseline": 253,
+      "headRegionArea": 1838,
+      "headWidthRatio": 0.3023,
+      "bodyWidthRatio": 0.5023,
+      "edgeClipping": false,
+      "headRegionAreaRatio": 1
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "bbox": {
+        "left": 54,
+        "top": 41,
+        "right": 134,
+        "bottom": 253,
+        "width": 81,
+        "height": 213
+      },
+      "height": 213,
+      "baseline": 253,
+      "headRegionArea": 1542,
+      "headWidthRatio": 0.2488,
+      "bodyWidthRatio": 0.3333,
+      "edgeClipping": false,
+      "headRegionAreaRatio": 1
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "bbox": {
+        "left": 36,
+        "top": 43,
+        "right": 154,
+        "bottom": 253,
+        "width": 119,
+        "height": 211
+      },
+      "height": 211,
+      "baseline": 253,
+      "headRegionArea": 1546,
+      "headWidthRatio": 0.2464,
+      "bodyWidthRatio": 0.455,
+      "edgeClipping": false,
+      "headRegionAreaRatio": 1.0026
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "bbox": {
+        "left": 38,
+        "top": 43,
+        "right": 153,
+        "bottom": 253,
+        "width": 116,
+        "height": 211
+      },
+      "height": 211,
+      "baseline": 253,
+      "headRegionArea": 1545,
+      "headWidthRatio": 0.2512,
+      "bodyWidthRatio": 0.3791,
+      "edgeClipping": false,
+      "headRegionAreaRatio": 1.0019
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "bbox": {
+        "left": 57,
+        "top": 42,
+        "right": 136,
+        "bottom": 253,
+        "width": 80,
+        "height": 212
+      },
+      "height": 212,
+      "baseline": 253,
+      "headRegionArea": 1522,
+      "headWidthRatio": 0.25,
+      "bodyWidthRatio": 0.3396,
+      "edgeClipping": false,
+      "headRegionAreaRatio": 1
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "bbox": {
+        "left": 36,
+        "top": 42,
+        "right": 154,
+        "bottom": 253,
+        "width": 119,
+        "height": 212
+      },
+      "height": 212,
+      "baseline": 253,
+      "headRegionArea": 1539,
+      "headWidthRatio": 0.25,
+      "bodyWidthRatio": 0.4575,
+      "edgeClipping": false,
+      "headRegionAreaRatio": 1.0112
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "bbox": {
+        "left": 38,
+        "top": 43,
+        "right": 153,
+        "bottom": 253,
+        "width": 116,
+        "height": 211
+      },
+      "height": 211,
+      "baseline": 253,
+      "headRegionArea": 1524,
+      "headWidthRatio": 0.2512,
+      "bodyWidthRatio": 0.3981,
+      "edgeClipping": false,
+      "headRegionAreaRatio": 1.0013
+    },
+    {
+      "row": 3,
+      "col": 0,
+      "bbox": {
+        "left": 44,
+        "top": 43,
+        "right": 146,
+        "bottom": 253,
+        "width": 103,
+        "height": 211
+      },
+      "height": 211,
+      "baseline": 253,
+      "headRegionArea": 1806,
+      "headWidthRatio": 0.3128,
+      "bodyWidthRatio": 0.4882,
+      "edgeClipping": false,
+      "headRegionAreaRatio": 1
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "bbox": {
+        "left": 41,
+        "top": 42,
+        "right": 150,
+        "bottom": 253,
+        "width": 110,
+        "height": 212
+      },
+      "height": 212,
+      "baseline": 253,
+      "headRegionArea": 1818,
+      "headWidthRatio": 0.3113,
+      "bodyWidthRatio": 0.5189,
+      "edgeClipping": false,
+      "headRegionAreaRatio": 1.0066
+    },
+    {
+      "row": 3,
+      "col": 2,
+      "bbox": {
+        "left": 41,
+        "top": 42,
+        "right": 150,
+        "bottom": 253,
+        "width": 110,
+        "height": 212
+      },
+      "height": 212,
+      "baseline": 253,
+      "headRegionArea": 1825,
+      "headWidthRatio": 0.3113,
+      "bodyWidthRatio": 0.5189,
+      "edgeClipping": false,
+      "headRegionAreaRatio": 1.0105
+    }
+  ]
+}

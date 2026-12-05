@@ -1,0 +1,272 @@
+{
+  "id": "npc-hudao",
+  "source": "assets/sprites/npc-hudao.png",
+  "sheet": {
+    "width": 576,
+    "height": 1024
+  },
+  "method": "Smooth two-axis head warp; cubic taper between 26% and 36% of figure height; lower body copied exactly.",
+  "neutralCellsPixelExact": true,
+  "medianStrideHeadRatio": 1.0053,
+  "minStrideHeadRatio": 1.0048,
+  "maxStrideHeadRatio": 1.0053,
+  "valid": true,
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "bbox": {
+        "left": 54,
+        "top": 40,
+        "right": 137,
+        "bottom": 254,
+        "width": 84,
+        "height": 215
+      },
+      "headArea": 1510,
+      "headCenterX": 95.37086092715232,
+      "baseline": 254,
+      "headRatio": 1,
+      "changedPixels": 0
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "bbox": {
+        "left": 46,
+        "top": 46,
+        "right": 137,
+        "bottom": 253,
+        "width": 92,
+        "height": 208
+      },
+      "headArea": 1518,
+      "headCenterX": 94.10606060606061,
+      "baseline": 253,
+      "headRatio": 1.0053,
+      "beforeHeadRatio": 1.1285,
+      "beforeBaseline": 253,
+      "changedPixels": 3592,
+      "bodyChangedPixels": 0,
+      "scale": 0.90327
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "bbox": {
+        "left": 48,
+        "top": 46,
+        "right": 138,
+        "bottom": 253,
+        "width": 91,
+        "height": 208
+      },
+      "headArea": 1518,
+      "headCenterX": 94.27272727272727,
+      "baseline": 253,
+      "headRatio": 1.0053,
+      "beforeHeadRatio": 1.1252,
+      "beforeBaseline": 253,
+      "changedPixels": 3555,
+      "bodyChangedPixels": 0,
+      "scale": 0.90453
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "bbox": {
+        "left": 56,
+        "top": 39,
+        "right": 134,
+        "bottom": 254,
+        "width": 79,
+        "height": 216
+      },
+      "headArea": 1666,
+      "headCenterX": 93.59603841536615,
+      "baseline": 254,
+      "headRatio": 1,
+      "changedPixels": 0
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "bbox": {
+        "left": 42,
+        "top": 49,
+        "right": 145,
+        "bottom": 253,
+        "width": 104,
+        "height": 205
+      },
+      "headArea": 1674,
+      "headCenterX": 93.37395459976105,
+      "baseline": 253,
+      "headRatio": 1.0048,
+      "beforeHeadRatio": 1.1723,
+      "beforeBaseline": 253,
+      "changedPixels": 4134,
+      "bodyChangedPixels": 0,
+      "scale": 0.87976
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "bbox": {
+        "left": 44,
+        "top": 49,
+        "right": 140,
+        "bottom": 253,
+        "width": 97,
+        "height": 205
+      },
+      "headArea": 1674,
+      "headCenterX": 92.34587813620071,
+      "baseline": 253,
+      "headRatio": 1.0048,
+      "beforeHeadRatio": 1.1783,
+      "beforeBaseline": 253,
+      "changedPixels": 4098,
+      "bodyChangedPixels": 0,
+      "scale": 0.88003
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "bbox": {
+        "left": 52,
+        "top": 39,
+        "right": 133,
+        "bottom": 253,
+        "width": 82,
+        "height": 215
+      },
+      "headArea": 1928,
+      "headCenterX": 98.22769709543569,
+      "baseline": 253,
+      "headRatio": 1,
+      "changedPixels": 0
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "bbox": {
+        "left": 43,
+        "top": 41,
+        "right": 153,
+        "bottom": 253,
+        "width": 111,
+        "height": 213
+      },
+      "headArea": 1938,
+      "headCenterX": 97.24406604747162,
+      "baseline": 253,
+      "headRatio": 1.0052,
+      "beforeHeadRatio": 1.0016,
+      "beforeBaseline": 253,
+      "changedPixels": 3190,
+      "bodyChangedPixels": 0,
+      "scale": 1.00363
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "bbox": {
+        "left": 52,
+        "top": 42,
+        "right": 149,
+        "bottom": 253,
+        "width": 98,
+        "height": 212
+      },
+      "headArea": 1938,
+      "headCenterX": 98.31733746130031,
+      "baseline": 253,
+      "headRatio": 1.0052,
+      "beforeHeadRatio": 0.9746,
+      "beforeBaseline": 253,
+      "changedPixels": 3778,
+      "bodyChangedPixels": 0,
+      "scale": 1.01337
+    },
+    {
+      "row": 3,
+      "col": 0,
+      "bbox": {
+        "left": 54,
+        "top": 40,
+        "right": 136,
+        "bottom": 254,
+        "width": 83,
+        "height": 215
+      },
+      "headArea": 1513,
+      "headCenterX": 94.60740251156642,
+      "baseline": 254,
+      "headRatio": 1,
+      "changedPixels": 0
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "bbox": {
+        "left": 52,
+        "top": 47,
+        "right": 139,
+        "bottom": 253,
+        "width": 88,
+        "height": 207
+      },
+      "headArea": 1521,
+      "headCenterX": 94.61735700197238,
+      "baseline": 253,
+      "headRatio": 1.0053,
+      "beforeHeadRatio": 1.1381,
+      "beforeBaseline": 253,
+      "changedPixels": 3608,
+      "bodyChangedPixels": 0,
+      "scale": 0.91251
+    },
+    {
+      "row": 3,
+      "col": 2,
+      "bbox": {
+        "left": 51,
+        "top": 46,
+        "right": 141,
+        "bottom": 253,
+        "width": 91,
+        "height": 208
+      },
+      "headArea": 1521,
+      "headCenterX": 94.27547666009204,
+      "baseline": 253,
+      "headRatio": 1.0053,
+      "beforeHeadRatio": 1.1309,
+      "beforeBaseline": 253,
+      "changedPixels": 3568,
+      "bodyChangedPixels": 0,
+      "scale": 0.90422
+    }
+  ],
+  "removedFloatingSpecks": [
+    {
+      "row": 1,
+      "col": 1,
+      "pixels": 4
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "pixels": 5
+    }
+  ],
+  "finalChecks": {
+    "technicalPass": true,
+    "targetFrontHeight": null,
+    "neutralPixelExact": true,
+    "lowerBodyPixelExact": true,
+    "baselinePreserved": true,
+    "edgeClipping": false
+  }
+}

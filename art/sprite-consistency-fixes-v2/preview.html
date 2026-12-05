@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sprite fixes v2: now vs new</title>
+<style>
+  body { margin: 0; font: 14px/1.4 system-ui, sans-serif; background: #e9e2d0; color: #2b2418; }
+  header { position: sticky; top: 0; z-index: 2; background: #2b2418; color: #f3ead6; padding: 10px 16px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+  header h1 { font-size: 16px; margin: 0 12px 0 0; }
+  header button { background: #4a3f2c; color: #f3ead6; border: 1px solid #7a6a4c; border-radius: 4px; padding: 4px 10px; cursor: pointer; }
+  header button.on { background: #c9a24a; color: #2b2418; }
+  header label { font-size: 13px; }
+  main { padding: 12px 16px 40px; }
+  .card { background: #f6f1e4; border: 1px solid #cbbd9c; border-radius: 6px; margin: 0 0 12px; padding: 8px 10px; }
+  .card h2 { font-size: 14px; margin: 0 0 6px; }
+  .card h2 small { font-weight: normal; color: #7a6a4c; margin-left: 8px; }
+  .sides { display: flex; gap: 18px; flex-wrap: wrap; }
+  .side { display: flex; flex-direction: column; }
+  .side .lab { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: #7a6a4c; margin-bottom: 2px; }
+  .side.new .lab { color: #2f6b2f; font-weight: 600; }
+  .row { display: flex; gap: 2px; }
+  canvas { background: #ddd3bb; border-radius: 3px; }
+  .side.new canvas { background: #d6dcc2; }
+  .dirs { display: flex; gap: 2px; font-size: 10px; color: #7a6a4c; }
+  .dirs span { width: 96px; text-align: center; }
+  .ref { border-left: 3px solid #c9a24a; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Sprite fixes v2: now vs new</h1>
+  <span id="filters"></span>
+  <label>Speed <input id="speed" type="range" min="2" max="12" value="6"></label>
+  <label><input id="pause" type="checkbox"> Pause</label>
+</header>
+<main id="list"></main>
+<script>
+const GROUPS = [
+  { key: 'exp', label: 'Righteous Expeditions + Han Bolong', test: r => r.task.includes('D') || r.task.includes('B') },
+  { key: 'heroes', label: 'Nine bolder heroes', test: r => r.task.includes('C') },
+  { key: 'walk', label: 'Walk head-swell fixes', test: r => r.task.includes('A') && !r.task.includes('C') && !r.task.includes('B') && !r.task.includes('D') },
+];
+const SEQ = [0, 1, 0, 2];
+const DIRS = ['down', 'left', 'right', 'up'];
+const S = 0.5, CW = 192, CH = 256, W = CW * S, H = CH * S;
+const anims = [];
+let tick = 0;
+
+function load(src) {
+  return new Promise(res => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = src; });
+}
+function canvas() { const c = document.createElement('canvas'); c.width = W; c.height = H; return c; }
+function draw(c, img, row, col) {
+  const g = c.getContext('2d'); g.clearRect(0, 0, W, H);
+  if (img) g.drawImage(img, col * CW, row * CH, CW, CH, 0, 0, W, H);
+}
+function side(label, img, cls) {
+  const d = document.createElement('div'); d.className = 'side ' + cls;
+  d.innerHTML = `<div class="lab">${label}</div>`;
+  const row = document.createElement('div'); row.className = 'row';
+  const still = canvas(); draw(still, img, 0, 0); still.title = 'standing'; row.appendChild(still);
+  DIRS.forEach((_, r) => { const c = canvas(); row.appendChild(c); anims.push({ c, img, r }); });
+  d.appendChild(row);
+  const dirs = document.createElement('div'); dirs.className = 'dirs';
+  dirs.innerHTML = '<span>standing</span>' + DIRS.map(x => `<span>walk ${x}</span>`).join('');
+  d.appendChild(dirs);
+  return d;
+}
+async function card(id, note, isRef) {
+  const [now, neu] = await Promise.all([
+    load(`../../assets/sprites/${id}.png`),
+    isRef ? null : load(`${id}/${id}.png?v=${Date.now()}`),
+  ]);
+  const el = document.createElement('div'); el.className = 'card' + (isRef ? ' ref' : '');
+  el.innerHTML = `<h2>${id}<small>${note}</small></h2>`;
+  const sides = document.createElement('div'); sides.className = 'sides';
+  sides.appendChild(side(isRef ? 'style reference (in game)' : 'now (in game)', now, 'now'));
+  if (!isRef) sides.appendChild(side('new candidate', neu, 'new'));
+  el.appendChild(sides);
+  return el;
+}
+async function show(groupKey) {
+  document.querySelectorAll('#filters button').forEach(b => b.classList.toggle('on', b.dataset.k === groupKey));
+  history.replaceState(null, '', '#' + groupKey);
+  anims.length = 0;
+  const list = document.getElementById('list'); list.innerHTML = '';
+  const g = GROUPS.find(x => x.key === groupKey);
+  list.appendChild(await card('songjiang', 'Song Jiang, the style anchor', true));
+  for (const r of window.RESULTS.filter(g.test)) {
+    list.appendChild(await card(r.id, 'task ' + r.task.join('+'), false));
+  }
+}
+function loop() {
+  if (!document.getElementById('pause').checked) {
+    const f = SEQ[tick % 4];
+    anims.forEach(a => draw(a.c, a.img, a.r, f));
+    tick++;
+  }
+  setTimeout(loop, 1000 / +document.getElementById('speed').value);
+}
+fetch('results.json').then(r => r.json()).then(j => {
+  window.RESULTS = j.results;
+  const f = document.getElementById('filters');
+  GROUPS.forEach(g => {
+    const n = j.results.filter(g.test).length;
+    const b = document.createElement('button'); b.dataset.k = g.key; b.textContent = `${g.label} (${n})`;
+    b.onclick = () => show(g.key); f.appendChild(b);
+  });
+  show((location.hash || '#exp').slice(1));
+  loop();
+});
+</script>
+</body>
+</html>
